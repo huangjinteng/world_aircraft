@@ -1,0 +1,78 @@
+{
+  "id": "b-2-family",
+  "name": { "zh": "B-2“幽灵”系列", "en": "Northrop Grumman B-2 Spirit family" },
+  "aliases": ["B-2", "Spirit", "幽灵", "Stealth Bomber"],
+  "summary": "源于先进技术轰炸机（ATB）计划的飞翼隐身战略轰炸机家族，量产型只有B-2A；全部21架按Block 30标准服役，2026年美空军决定延寿，配合B-21形成过渡。",
+  "timeline": [
+    {
+      "id": "atb",
+      "designation": "ATB（先进技术轰炸机）",
+      "designationEn": "Advanced Technology Bomber",
+      "year": "1979",
+      "status": "prototype",
+      "summary": "1979年启动的隐身战略轰炸机计划，1981年选定诺斯罗普/波音团队的飞翼方案；项目从高空突防调整为低空突防后进行了较大设计修改，最终发展为B-2A。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-2a",
+      "designation": "B-2A",
+      "designationEn": "Northrop Grumman B-2A Spirit",
+      "year": "1989",
+      "status": "in-service",
+      "aircraftId": "b-2a",
+      "summary": "1989年7月17日首飞，1988—2000年生产21架；1997年1月达到初始作战能力，2003年12月具备完全作战能力。现役19架，2026年美空军决定延寿升级，暂未确定退役时间。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "b-2a-block-30",
+      "designation": "B-2A Block 30",
+      "designationEn": "B-2A Block 30 configuration",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "B-2A的服役构型标准：全部生产机按Block 30标准完成交付后改装（PDCI），2003年9月完成最后改装，同年12月具备完全作战能力；该构型具备JDAM等精确制导武器的使用能力。",
+      "sourceIds": ["f1", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Northrop B-2 Spirit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Air Force Plans to Keep B-1s Through 2037, Fly B-2s Longer",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-plans-to-fly-b-1s-b-2s-through-2037/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "United States nuclear weapons, 2026",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/premium/2026-03/united-states-nuclear-weapons-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "U.S. Airmen and Sailors Conduct B-2 LRASM Live-Fire Sinking Exercise",
+      "publisher": "U.S. Air Force (Kadena Air Base)",
+      "url": "https://www.kadena.af.mil/News/Article/4529308/us-airmen-and-sailors-conduct-b-2-lrasm-live-fire-sinking-exercise/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "美国空军B-2轰炸机PDCI改装计划圆满完成(附图)",
+      "publisher": "新浪军事",
+      "url": "http://mil.news.sina.com.cn/2003-11-27/166597.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

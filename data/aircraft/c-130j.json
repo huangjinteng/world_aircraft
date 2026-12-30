@@ -1,0 +1,196 @@
+{
+  "id": "c-130j",
+  "familyId": "c-130-family",
+  "name": {
+    "zh": "C-130J“超级大力神”",
+    "en": "Lockheed Martin C-130J Super Hercules",
+    "aliases": ["C-130J", "Super Hercules", "超级大力神", "Herk", "Herky Bird", "大力神"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime", "note": "C-130J由洛克希德·马丁研制；C-130系列最初由洛克希德公司设计" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1996-04-05",
+  "introduced": "1999",
+  "summary": "C-130“大力神”家族的最新量产型，换装AE 2100D3涡桨、六叶复合材料螺旋桨和全玻璃化数字座舱，机组减至3人；作为可在短距、简陋跑道起降的中型战术运输机，生产线仍在运行，2026年累计交付超过570架。",
+  "overview": [
+    {
+      "text": "C-130J是C-130家族的最新量产型，1994年12月获英国皇家空军启动订单，1996年4月5日首飞。研制中曾因失速特性和垂尾结冰问题延迟，1998年9月取得FAA型号合格证，1999年开始交付。与C-130E/H相比，换装AE 2100D3涡桨和六叶复合材料螺旋桨后，航程增加约40%、最大速度提高约21%、起飞距离缩短约41%。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该机保持上单翼、四发涡桨、后部货桥的布局，但采用全玻璃化座舱、双平视显示器和双任务计算机，机组为2名飞行员和1名装载员，不再设领航员和随机工程师；主飞控仍为常规液压助力机械操纵，配数字化自动飞行控制系统、自动油门和失速推杆器。标准型最大商载19,051千克，可载92名乘客、64名伞兵、6个463L托盘或72副担架；加长4.6米的C-130J-30可载128名乘客、92名伞兵和8个托盘。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "作为多任务平台，C-130J衍生出AC-130J炮艇机、MC-130J特种作战加油机、HC-130J战斗搜救机、KC-130J空中加油机、WC-130J气象侦察机和E-130J战略通信中继机，另有民用型LM-100J。生产线仍在佐治亚州玛丽埃塔运行，2022年3月累计交付达到500架，截至2026年10月全球机队超过570架；英国皇家空军已于2023年6月退役C-130J，2026年12月越南签约采购3架。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["战术运输机", "中型运输机", "C-130J", "超级大力神", "洛克希德·马丁", "涡桨", "tactical airlift", "Hercules"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "2名飞行员和1名装载员；不再设领航员和随机工程师" },
+    "passengers": {
+      "typical": 0,
+      "max": 92,
+      "note": "无固定旅客座椅；货舱加装座椅后可载92人，C-130J-30加长型为128人"
+    },
+    "troops": { "typical": 64, "max": 92, "note": "标准型可伞降64名武装士兵；C-130J-30为92名" },
+    "notes": "标准型可载6个463L托盘或72副担架；C-130J-30为8个托盘、97副担架。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 29.79, "unit": "m", "basis": "reported", "note": "97 ft 9 in；标准型", "sourceIds": ["s1"] },
+    "wingspan": { "value": 40.41, "unit": "m", "basis": "reported", "note": "132 ft 7 in", "sourceIds": ["s1"] },
+    "height": { "value": 11.84, "unit": "m", "basis": "reported", "note": "38 ft 10 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 162.1, "unit": "m²", "basis": "reported", "note": "1,745 sq ft", "sourceIds": ["s1"] },
+    "notes": "以上为标准型C-130J数据；C-130J-30机身加长4.6米，机长和翼展不变。"
+  },
+  "weights": {
+    "empty": { "value": 34274, "unit": "kg", "basis": "reported", "note": "75,562 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 74389, "unit": "kg", "basis": "reported", "note": "164,000 lb（2.5g条件）；C-130J-30最大起飞重量更高", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 19051,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "42,000 lb；C-130J-30通常标44,000 lb（约20吨），另有22吨说法，口径可能对应不同燃油和过载条件。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "货舱长12.50 m、宽3.05 m、高2.74 m；C-130J-30加长型货舱长约16.76 m，可装8个463L托盘，后部货桥装卸。",
+    "sourceIds": ["s1"]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 670,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "362 kn，Mach 0.59（22,000 ft）",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 644, "unit": "km/h", "basis": "reported", "note": "348 kn", "sourceIds": ["s1"] },
+    "range": {
+      "value": 3300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大正常载重34,000 lb（15,422 kg）时约1,800 nmi",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 8500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "42,000 lb载重时的实用升限；绝对升限约12,310 m（40,386 ft）",
+      "sourceIds": ["s1"]
+    },
+    "notes": "性能数据为标准型C-130J；C-130J-30因加长机身和更高起飞重量，航程与升限随载荷构型变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Rolls-Royce AE 2100D3",
+      "type": "涡桨发动机，配六叶Dowty R391复合材料恒速螺旋桨",
+      "power": {
+        "value": 3458,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约4,637 shp；Flight International试飞报告称平额定3,500 kW（39°C）",
+        "sourceIds": ["s1", "s3"]
+      },
+      "notes": "配双通道全权限数字发动机控制（FADEC）；六叶桨叶后掠，可顺桨和反桨。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力机械操纵，配数字化自动飞行控制系统",
+    "features": ["液压助力机械主飞控（非电传）", "数字式自动飞行控制与飞行指引", "自动油门", "平视显示器（HUD）", "失速警告与推杆器"],
+    "notes": "C-130J的升级集中在数字航电和双人制座舱，主飞控仍保留C-130系列的液压助力机械操纵。",
+    "sourceIds": ["s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，左右主起落架各为前后串联的2个单轮，共6轮",
+    "notes": "可在未铺装跑道起降；主起落架收入机身两侧整流罩。",
+    "sourceIds": ["s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-130j/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "美国空军马里兰空军国民警卫队的一架 C-130J“超级大力神”运输机在云层上空飞行",
+      "caption": "美国空军马里兰空军国民警卫队第 135 空运中队的 C-130J“超级大力神”（97-1351）在训练飞行中",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-130J_135th_AS_Maryland_ANG_in_flight.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/c-130j/cockpit.jpg",
+      "width": 1600,
+      "height": 2133,
+      "alt": "C-130J“超级大力神”驾驶舱内景，可见多功能显示屏、中央操纵台和操纵盘",
+      "caption": "加拿大皇家空军第 436 运输中队的 CC-130J“超级大力神”驾驶舱（C-130J 系列，2014 年）",
+      "author": "Beeper (Wikimedia Commons)",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC-130J_Hercule_Cockpit.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed Martin C-130J Super Hercules",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_C-130J_Super_Hercules",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C-130J Super Hercules",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/c130.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Ready for work",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/1999/08/ready-for-work/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "U.S. Navy receives C-130J-30 Super Hercules to become future TACAMO platform, E-130J Phoenix II",
+      "publisher": "Lockheed Martin",
+      "url": "https://lockheedmartin.gcs-web.com/news-releases/news-release-details/us-navy-receives-c-130j-30-super-hercules-become-future-tacamo",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Military Aircraft Characteristics (TSC 13-2)",
+      "publisher": "U.S. Army Corps of Engineers, Transportation Systems Center",
+      "url": "https://transportation.erdc.dren.mil/tsmcx/downloads/Military%20Aircraft%20Characteristics%20TSC%2013-2%20Dec%2013%20Rev%202.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

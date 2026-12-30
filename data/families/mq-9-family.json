@@ -1,0 +1,131 @@
+{
+  "id": "mq-9-family",
+  "name": { "zh": "MQ-9“死神”系列", "en": "General Atomics MQ-9 Reaper family" },
+  "aliases": ["MQ-9", "MQ-9A", "MQ-9B", "Reaper", "Predator B", "死神"],
+  "summary": "通用原子公司研制的中空长航时察打一体无人机系列：Predator B 验证机 2001 年首飞，MQ-9A 于 2007 年服役并衍生 Block 5 与增程型；MQ-9B 发展出可适航认证的 SkyGuardian、海上型 SeaGuardian 和短距起降型 STOL，英国在此基础上装备 Protector RG Mk1；MQ-9A 生产线于 2026 年重启。",
+  "timeline": [
+    {
+      "id": "mq-9a",
+      "designation": "MQ-9A",
+      "designationEn": "MQ-9A Reaper (Predator B)",
+      "year": "2001",
+      "status": "in-service",
+      "aircraftId": "mq-9a",
+      "summary": "Predator B 验证机于 2001 年 2 月 2 日首飞，2002 年两架 YMQ-9 评估机交付；生产型于 2007 年开始服役，同年 10 月达到初始作战能力。MQ-9 在 MQ-9B 出现后改称 MQ-9A。2026 年 12 月，GA-ASI 宣布重启 MQ-9A 生产线。",
+      "sourceIds": ["f1", "f2", "f3", "f6"]
+    },
+    {
+      "id": "mq-9a-block-5",
+      "designation": "MQ-9A Block 5",
+      "designationEn": "MQ-9A Block 5",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "2012 年 5 月 24 日首飞；换装 Lynx AN/APY-8 Block 20A 合成孔径雷达，提高电气功率与通信能力，采用拖臂式主起落架并具备自动起降能力，有效载荷能力较早期型提高。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mq-9a-er",
+      "designation": "MQ-9A ER",
+      "designationEn": "MQ-9A Extended Range",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "增程型，通过外挂副油箱、加强起落架、四叶螺旋桨和新的燃油管理系统，将续航从约 27 小时提高到约 34 小时；2015 年 8 月完成首次作战飞行。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mq-9b-skyguardian",
+      "designation": "MQ-9B SkyGuardian",
+      "designationEn": "MQ-9B SkyGuardian",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "MQ-9B 的基线可适航认证型号，2016 年 11 月首飞；翼展 24 m，续航 40 小时以上，设 9 个挂点、外挂能力约 2,155 kg；英国皇家空军的 Protector RG Mk1 即基于该型。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "mq-9b-seaguardian",
+      "designation": "MQ-9B SeaGuardian",
+      "designationEn": "MQ-9B SeaGuardian",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "MQ-9B 海上任务型，可配 Seaspray 7500E V2 海上搜索雷达、360° 水面搜索雷达、AIS 以及声呐浮标和反潜任务套件；日本海上保安厅自 2022 年 10 月起使用 3 架。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "mq-9b-stol",
+      "designation": "MQ-9B STOL",
+      "designationEn": "MQ-9B Short Takeoff and Landing",
+      "year": "2022",
+      "status": "planned",
+      "summary": "2022 年 5 月 10 日公布的短距起降套件方案，以 Mojave 验证机的机翼、尾翼和螺旋桨为基础，使 MQ-9B 可在短跑道和两栖舰艇上起降；GA-ASI 目前将其列为在研型号，公开资料尚未确认首飞。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "protector-rg-mk1",
+      "designation": "Protector RG Mk1",
+      "designationEn": "Protector RG Mk1",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "英国皇家空军基于 MQ-9B SkyGuardian 的型号；2023 年 9 月 30 日接收首架，2025 年 9 月接替退役的 MQ-9A，2026 年 10 月已有 11 架服役、5 架仍在测试评估。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "mq-9a-block-10",
+      "designation": "MQ-9A Block 10",
+      "designationEn": "MQ-9A Block 10",
+      "year": "2026",
+      "status": "planned",
+      "summary": "GA-ASI 在 2026 年 12 月重启 MQ-9A 生产线时提出的改进计划，拟整合更先进的自主任务、通信与武器集成能力；尚未形成服役机队，计划先恢复 Block 5 生产再向 Block 10 过渡。",
+      "sourceIds": ["f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "General Atomics MQ-9 Reaper",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "MQ-9A Reaper (Predator B)",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/remotely-piloted-aircraft/mq-9a",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "MQ-9 Reaper",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "MQ-9B SkyGuardian",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/remotely-piloted-aircraft/mq-9b-skyguardian",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "MQ-9B STOL",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/remotely-piloted-aircraft/mq-9b-stol",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "General Atomics Reopens Legendary MQ-9A Reaper Production Line",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/ga-reopens-legendary-mq-9a-reaper-production-line",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

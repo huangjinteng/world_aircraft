@@ -1,0 +1,229 @@
+{
+  "id": "su-35s",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-35S",
+    "en": "Sukhoi Su-35S",
+    "aliases": ["Su-35S", "Su-35", "苏-35", "Flanker-E", "Flanker-M", "超级侧卫", "Super Flanker"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["ru"],
+  "organizations": [
+    { "id": "sukhoi", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2008-02-19",
+  "introduced": "2014-02",
+  "summary": "俄罗斯空天军的单座双发重型多用途战斗机，是苏-27 深度现代化改型 T-10BM 的批产型，装 AL-41F1S 推力矢量发动机和 Irbis-E 雷达，强调超机动性与远程制空、多用途能力。2008年首飞，2014年开始批量交付，目前仍在生产并持续交付。",
+  "overview": [
+    {
+      "text": "苏-35 的名称最早用于1980年代的苏-27M 改进型，1992年公开时改称苏-35；2003年苏霍伊启动更彻底的 T-10BM 现代化计划，该机于2008年2月19日首飞。俄罗斯空军2009年订购48架，成为启动客户，批产型正式编号为苏-35S（S 意为 Stroyevoy，即“战斗/批产型”）。首架批产型于2011年5月首飞，2012年12月起交付，2014年2月正式进入作战服役。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "苏-35S 为单座布局，取消早期苏-27M 的鸭翼，依靠 AL-41F1S 发动机的三维推力矢量喷管和综合飞行/推进控制实现超机动；装 N035 Irbis-E 无源相控阵雷达、OLS-35 红外搜索跟踪系统、L175M Khibiny-M 电子对抗系统和 OAR 导弹逼近告警系统，并采取降低雷达截面的措施。全机12个外挂点可载约8,000 kg 武器，包括 R-27、R-77-1、R-73、Kh-31、Kh-59等，另装1门30毫米机炮。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "苏-35S 于2014年正式服役，2016年起在叙利亚部署，2022年后参与俄乌冲突。俄罗斯的苏-35S 仍在持续生产和交付：2025年5月俄罗斯国家技术集团（Rostec）宣布联合航空制造集团交付新一批苏-35S，2025年12月又完成当年最后一批交付。中国空军在2015年订购24架，2018年起服役；公开报道还提到阿尔及利亚、埃塞俄比亚等出口用户。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["四代半战斗机", "重型多用途", "单座", "推力矢量", "超机动", "俄罗斯空天军", "苏-27改型", "multirole"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 15.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 19000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 34500, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2400,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空约 Mach 2.25；海平面约 1,400 km/h（Mach 1.13）",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 1170,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "中等高度不开加力超音速巡航约 Mach 1.1+",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 3600, "unit": "km", "basis": "reported", "note": "高空；海平面约 1,580 km", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1600, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 4500, "unit": "km", "basis": "reported", "note": "带2个副油箱", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 280, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": {
+      "value": 1.13,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "50%内部燃油状态；满载内部燃油时约 0.92",
+      "sourceIds": ["s1"]
+    },
+    "wingLoading": { "value": 408, "unit": "kg/m²", "basis": "reported", "note": "50%燃油状态", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-41F1S（izdeliye 117S）",
+      "type": "带加力涡扇发动机，配三维推力矢量喷管",
+      "thrustDry": { "value": 86.3, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": {
+        "value": 137.3,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "紧急状态推力约 142.2 kN",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控，综合飞行/推进控制",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "三维推力矢量喷管", "综合飞行/推进控制"],
+    "note": "推力矢量喷管与飞控综合，可进行大迎角机动和过失速机动。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；无舰载尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 8000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-77-1",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "主动雷达制导中距空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-27",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中远程空空导弹，含多种导引头型别",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-31",
+        "roles": ["anti-ship", "anti-radiation"],
+        "integration": "integrated",
+        "note": "Kh-31A 反舰，Kh-31P/PD 反辐射",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-59",
+        "roles": ["land-attack", "anti-ship"],
+        "integration": "integrated",
+        "note": "Kh-59M/ME 对地，Kh-59MK 反舰",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 kg 级无制导炸弹，用于对地攻击",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "12个挂点包括2个翼尖挂架和10个翼下/机身挂点；可混挂空空、反舰、反辐射和对地武器。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-35s/hero.jpg",
+      "width": 1600,
+      "height": 901,
+      "alt": "苏-35S 战斗机着陆后打开减速伞滑行",
+      "caption": "苏-35S 着陆后释放减速伞滑行（2019 年“航空飞镖”比赛）。",
+      "author": "Andrei Shmatko",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-35S_bn15_2019-1.jpg",
+      "sourceTitle": "File:Sukhoi Su-35S bn15 2019-1.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/su-35s/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "俄罗斯空天军苏-35S 战斗机侧视飞行",
+      "caption": "俄罗斯空天军苏-35S 战斗机飞行中（机身编号 52）。",
+      "author": "Anna Zvereva",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force,_RF-81719,_Sukhoi_Su-35S_(49581740157).jpg",
+      "sourceTitle": "File:Russian Air Force, RF-81719, Sukhoi Su-35S (49581740157).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/su-35s/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "两架苏-35S 战斗机编队飞行",
+      "caption": "两架苏-35S 战斗机编队飞行。",
+      "author": "Dmitry Terekhov",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Su-35S_(36349482281).jpg",
+      "sourceTitle": "File:Su-35S (36349482281).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "UAC Supplied the New Su-35S to the Ministry of Defence of the Russian Federation",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/en/media/news/uac-supplied-the-new-su-35s-to-the-ministry-of-defence-of-the-russian-federation/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "This year’s final batch of Su-35S fighters delivered to Russian Defense Ministry — Rostec",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2064449",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

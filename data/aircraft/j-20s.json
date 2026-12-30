@@ -1,0 +1,269 @@
+{
+  "id": "j-20s",
+  "familyId": "j-20-family",
+  "name": {
+    "zh": "歼-20S",
+    "en": "Chengdu J-20S",
+    "aliases": ["J-20S", "歼-20 双座型", "J-20AS（早期分析称谓）"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2021-11",
+  "introduced": "2025",
+  "summary": "歼-20 的双座型，也是世界上首型双座隐身战斗机；后座飞行员负责态势管理、电子战和无人机协同，2024 年珠海航展公开，2025 年 9 月阅兵首次以实机亮相。",
+  "overview": [
+    {
+      "text": "歼-20S 是歼-20 系列的双座改型，2021 年 10 月首次出现滑行中的原型机影像，同年 11 月开始试飞，成为世界上首型双座隐身战斗机。2021 年 11 月至 2025 年 3 月间，外界共观察到 5 架该型原型机；2024 年 11 月，该型在珠海航展以缩比模型形式首次公开，2025 年 7 月出现带有空军部队编号的涂装，2025 年 9 月 3 日以实机参加阅兵，官方媒体同时确认其已列入现役装备。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "根据官方媒体介绍，歼-20S 是重型隐身多用途战斗机，具备中远程制空、对地和对海精确打击、态势感知、电子干扰和战术指挥控制能力，并可与无人机协同作战。后座飞行员可在前方执行战术指挥，或负责操控无人机、管理传感器与武器，从而分担前座飞行员在复杂空战环境中的负荷。",
+      "sourceIds": ["s2", "s3"]
+    },
+    {
+      "text": "外界分析认为，双座布局使该机可能承担空中预警指挥、电子战或“忠诚僚机”式的有人-无人协同任务；中国官方媒体在 2026 年进一步确认其多用途定位。J-20S 未公布单独的尺寸、重量和性能数据，本档案中的相应数值均以歼-20 的公开数据为基础估计。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "双座", "有人-无人协同", "电子战", "stealth", "manned-unmanned teaming"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗机，无旅客座位" },
+    "notes": "前座为飞行员，后座为任务/武器系统操作员。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.2,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "J-20S 未公布单独尺寸，按 J-20 公开数据估计；双座座舱与背脊变化可能使外形略有差异。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 13.01,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按 J-20 公开数据估计。",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 4.69,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按 J-20 公开数据估计。",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 73,
+      "unit": "m²",
+      "basis": "estimated",
+      "note": "按 J-20 公开数据估计。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 37000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "J-20S 未公布重量数据，此值按 J-20 公开最大起飞重量估计；增加后座及任务设备后实际重量可能更高。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2130,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按 J-20 公开值（Mach 2.0）估计；J-20S 官方数值未公布。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 5500,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按 J-20 带 2 个副油箱的公开航程估计。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 2000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按 J-20 公开作战半径估计。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 20000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按 J-20 公开升限估计。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供 J-20S 的完整数值化飞行包线；此处以 J-20 的公开参数为参考生成示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "沈阳 WS-10C 涡扇发动机（原型）",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 142,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "为 WS-10C 的公开推力值（约 142–147 kN）；J-20S 自身未公布推力数据。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "公开影像与报道多认为 J-20S 原型沿用 WS-10C；是否换装 WS-15 未获官方确认。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（fly-by-wire）",
+    "features": ["静不稳定鸭式布局", "全动鸭翼", "全动外倾垂尾", "双座任务系统"],
+    "notes": "后座配备任务系统，负责传感器管理、电子战与无人机协同；具体飞控余度构型未公开。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 11000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "J-20S 未公布载弹量，此值按 J-20 公开最大载弹能力估计。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "internalStations": 6,
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "沿用歼-20 的侧弹舱近距离空空导弹配置。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "主弹舱内挂远程空空导弹；后座可参与武器与任务管理。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "早期公开资料将 PL-12 列入内置弹舱可携带弹种，官方未单独确认。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-17",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "有公开报道称可外挂，官方未确认。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "ls-6",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "公开资料将 LS-6 系列小直径制导炸弹列为拟整合弹药。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "弹舱布局与歼-20 相同（主弹舱加两侧弹舱、共 4 个翼下挂点）；公开资料未显示其装有内置机炮。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-20s/hero.jpg",
+      "width": 1290,
+      "height": 623,
+      "alt": "歼-20S 双座隐身战斗机在空中飞行，机号 78933 清晰可见",
+      "caption": "歼-20S 双座型隐身战斗机飞行中（机号 78933）",
+      "author": "Military Watch Magazine",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_J-20S.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-20s/photo-2.jpg",
+      "width": 1880,
+      "height": 1160,
+      "alt": "2025 年胜利日阅兵中编队飞行的歼-20 系列战斗机",
+      "caption": "2025 年 9 月 3 日抗战胜利 80 周年阅兵式上的歼-20 系列编队；歼-20S 同日在阅兵中公开亮相",
+      "author": "President of Russia（Kremlin.ru）",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_J-20_flying_at_the_2025_China_Victory_Day_Parade.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-20s/photo-3.jpg",
+      "width": 1379,
+      "height": 919,
+      "alt": "2022 年长春航空展上飞行的歼-20 单座型战斗机",
+      "caption": "2022 年长春航空展上飞行的歼-20 单座型；歼-20S 为其双座发展型",
+      "author": "N509FZ",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-20_at_CCAS2022_(20220827103424).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393203708"
+    },
+    {
+      "id": "s2",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS68b8e805a3108622abc9ec46.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Details of upgraded J-20A, J-20S stealth aircraft unveiled by official media amid 15th anniv. of J-20's maiden flight",
+      "publisher": "China Military (Global Times)",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16436849.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,20 @@
+{
+  "countries": [
+    { "id": "cn", "name": { "zh": "中国", "en": "China" }, "aliases": ["PRC", "中华人民共和国"], "iso": "CN", "historical": false },
+    { "id": "us", "name": { "zh": "美国", "en": "United States" }, "aliases": ["USA", "United States of America", "美利坚合众国"], "iso": "US", "historical": false },
+    { "id": "ru", "name": { "zh": "俄罗斯", "en": "Russia" }, "aliases": ["Russian Federation", "俄罗斯联邦"], "iso": "RU", "historical": false },
+    { "id": "su", "name": { "zh": "苏联", "en": "Soviet Union" }, "aliases": ["USSR", "苏维埃社会主义共和国联盟"], "iso": "SU", "historical": true, "period": "1922–1991" },
+    { "id": "gb", "name": { "zh": "英国", "en": "United Kingdom" }, "aliases": ["UK", "Britain", "大不列颠及北爱尔兰联合王国"], "iso": "GB", "historical": false },
+    { "id": "fr", "name": { "zh": "法国", "en": "France" }, "aliases": ["French Republic", "法兰西共和国"], "iso": "FR", "historical": false },
+    { "id": "de", "name": { "zh": "德国", "en": "Germany" }, "aliases": ["Deutschland", "联邦德国"], "iso": "DE", "historical": false },
+    { "id": "it", "name": { "zh": "意大利", "en": "Italy" }, "aliases": ["Italia", "意大利共和国"], "iso": "IT", "historical": false },
+    { "id": "es", "name": { "zh": "西班牙", "en": "Spain" }, "aliases": ["España", "西班牙王国"], "iso": "ES", "historical": false },
+    { "id": "se", "name": { "zh": "瑞典", "en": "Sweden" }, "aliases": ["Sverige", "瑞典王国"], "iso": "SE", "historical": false },
+    { "id": "be", "name": { "zh": "比利时", "en": "Belgium" }, "aliases": ["België", "比利时王国"], "iso": "BE", "historical": false },
+    { "id": "lu", "name": { "zh": "卢森堡", "en": "Luxembourg" }, "aliases": ["Luxembourg"], "iso": "LU", "historical": false },
+    { "id": "tr", "name": { "zh": "土耳其", "en": "Türkiye" }, "aliases": ["Turkey", "Türkiye Cumhuriyeti", "土耳其共和国"], "iso": "TR", "historical": false },
+    { "id": "ua", "name": { "zh": "乌克兰", "en": "Ukraine" }, "aliases": ["Ukrayina", "乌克兰"], "iso": "UA", "historical": false },
+    { "id": "il", "name": { "zh": "以色列", "en": "Israel" }, "aliases": ["State of Israel", "以色列国"], "iso": "IL", "historical": false },
+    { "id": "ch", "name": { "zh": "瑞士", "en": "Switzerland" }, "aliases": ["Swiss Confederation", "瑞士联邦"], "iso": "CH", "historical": false }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "space-shuttle-family",
+  "name": { "zh": "航天飞机轨道器系列", "en": "Space Shuttle orbiter family" },
+  "aliases": ["Space Shuttle", "STS Orbiter", "航天飞机", "航天飞机轨道器"],
+  "summary": "美国 1981–2011 年运营的可重复使用轨道器家族，由企业号大气层试验机与哥伦比亚、挑战者、发现、亚特兰蒂斯、奋进五架轨道飞行器组成；挑战者号和哥伦比亚号两次事故后，机队在 2011 年全部退役，无载人货运型 Shuttle-C 停留在方案阶段。",
+  "timeline": [
+    {
+      "id": "enterprise",
+      "designation": "企业号（OV-101）",
+      "designationEn": "Space Shuttle Enterprise (OV-101)",
+      "year": "1977",
+      "status": "retired",
+      "summary": "首架轨道器，用于进场与着陆试验（ALT）。1977 年 2 月 18 日首次由航天飞机运输机驮载飞行，1977 年 8 月 12 日首次自由滑翔，共完成 5 次自由滑翔飞行；未安装主发动机和实用热防护系统，从未进入轨道。1985 年移交史密森学会，现展于纽约无畏号博物馆。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "space-shuttle-orbiter",
+      "designation": "航天飞机轨道器（生产型）",
+      "designationEn": "Space Shuttle orbiter (production type)",
+      "year": "1981",
+      "status": "retired",
+      "aircraftId": "space-shuttle-orbiter",
+      "summary": "生产型轨道器的通用规格（本档案数据以 OV-105“奋进”号为例）。哥伦比亚、挑战者、发现、亚特兰蒂斯、奋进五架轨道飞行器在 1981–2011 年间共执行 135 次任务，2011 年 7 月全部退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "columbia",
+      "designation": "哥伦比亚号（OV-102）",
+      "designationEn": "Space Shuttle Columbia (OV-102)",
+      "year": "1981",
+      "status": "retired",
+      "summary": "哥伦比亚号是首架具备轨道飞行能力的轨道器，1981 年 4 月 12 日执行 STS-1，完成航天飞机首次轨道飞行；2003 年 2 月 1 日执行 STS-107 再入时解体，7 名乘员遇难。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "challenger",
+      "designation": "挑战者号（OV-099）",
+      "designationEn": "Space Shuttle Challenger (OV-099)",
+      "year": "1983",
+      "status": "retired",
+      "summary": "原为结构试验件 STA-099，后改装为完整轨道器，1983 年 4 月 4 日首飞；1986 年 1 月 28 日执行 STS-51-L，升空 73 秒后解体，7 名乘员遇难。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "discovery",
+      "designation": "发现号（OV-103）",
+      "designationEn": "Space Shuttle Discovery (OV-103)",
+      "year": "1984",
+      "status": "retired",
+      "summary": "1984 年 8 月 30 日首飞，共执行 39 次轨道任务，是机队中飞行次数最多的轨道器；2011 年 3 月 9 日完成最后一次飞行 STS-133，现展于史密森学会乌德瓦-哈齐中心。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "atlantis",
+      "designation": "亚特兰蒂斯号（OV-104）",
+      "designationEn": "Space Shuttle Atlantis (OV-104)",
+      "year": "1985",
+      "status": "retired",
+      "summary": "1985 年 10 月 3 日首飞，共执行 33 次任务；2011 年 7 月 21 日执行 STS-135，完成航天飞机计划最后一次飞行。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "endeavour",
+      "designation": "奋进号（OV-105）",
+      "designationEn": "Space Shuttle Endeavour (OV-105)",
+      "year": "1992",
+      "status": "retired",
+      "summary": "使用结构备件建造以替代在挑战者号事故中损失的轨道器；1992 年 5 月 7 日首飞，共执行 25 次任务，2011 年 6 月 1 日完成最后一次飞行。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "shuttle-c",
+      "designation": "Shuttle-C 货运型",
+      "designationEn": "Shuttle-C",
+      "year": "1984",
+      "status": "cancelled",
+      "summary": "1984–1995 年间研究的无载人货运改型，以货运模块替代轨道器，沿用外储箱、固体助推器和主发动机，以期降低重型运载成本；未进入研制，方案在 1990 年代终止。",
+      "sourceIds": ["f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Space Shuttle orbiter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Space Shuttle program",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Space Shuttle Enterprise",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Enterprise",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Shuttle-C",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shuttle-C",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/space-shuttle/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "x-37b",
+  "familyId": "x-37-family",
+  "name": {
+    "zh": "X-37B 轨道试验飞行器",
+    "en": "Boeing X-37B Orbital Test Vehicle",
+    "aliases": ["X-37B", "OTV", "Orbital Test Vehicle", "轨道试验飞行器", "X-37B OTV"]
+  },
+  "categoryId": "spaceplane",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "波音幻影工厂负责设计、制造与保障" },
+    { "id": "nasa", "role": "partner", "note": "1999 年发起 X-37 项目，2004 年前负责前期技术验证" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-04-22",
+  "summary": "美国波音为空军/太空军研制的可重复使用无人空天飞行器，由运载火箭送入轨道、自主再入并水平着陆，主要承担在轨技术试验和可返回载荷任务，已执行多次长期在轨飞行。",
+  "overview": [
+    {
+      "text": "X-37 项目 1999 年由 NASA 启动，2004 年转交国防高级研究计划局（DARPA），2006 年由美国空军接手发展 X-37B“轨道试验飞行器”（OTV）。2010 年 4 月 22 日，首架 X-37B 由宇宙神 V 发射入轨，12 月 3 日自主返场着陆；此后两架飞行器持续执行长期在轨试验，OTV-7 于 2023 年 12 月由猎鹰重型发射、2025 年 3 月着陆，OTV-8 于 2025 年 8 月 21 日由猎鹰 9 发射，任务包括激光通信与量子惯性传感器试验。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "X-37B 长约 8.9 m、翼展约 4.5 m，发射质量约 5 t，外形约为航天飞机轨道器的四分之一。其有效载荷舱约 2.1 m × 1.2 m，带重 227 kg；OTV-6 起可在尾部加装服务舱以搭载更多试验载荷。飞行器采用可重复使用热防护、自主制导导航与控制、太阳能电池与锂离子电池，再入后可自动着陆于范登堡、肯尼迪航天中心或爱德华兹空军基地。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "X-37B 长期由美国空军快速能力办公室管理，并与美国太空军合作实施发射、在轨运行和回收。多数任务细节保密，官方表述重点是可重复使用航天技术、在轨试验与可返回硬件验证；两架飞行器已累计在轨数千天，单次最长任务 OTV-6 达到 908 天。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["空天飞行器", "可重复使用", "无人航天器", "轨道试验", "美国太空军", "spaceplane", "OTV"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "无人航天器，无机上乘员" },
+    "passengers": { "typical": 0, "max": 0, "note": "无载人能力" },
+    "notes": "由地面控制中心实施任务规划与在轨管理，飞行器具备自主飞行和自动着陆能力。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.92, "unit": "m", "basis": "reported", "note": "29 ft 3 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 4.55, "unit": "m", "basis": "reported", "note": "14 ft 11 in", "sourceIds": ["s1"] },
+    "height": { "value": 2.9, "unit": "m", "basis": "reported", "note": "9 ft 6 in；双垂尾布局", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "launchMass": { "value": 4990, "unit": "kg", "basis": "reported", "note": "约 11,000 lb；为发射时质量，不含运载火箭", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 227,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "有效载荷舱约 2.1 m × 1.2 m；OTV-6 起可加装服务舱，实际试验载荷随任务变化。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 28044, "unit": "km/h", "basis": "reported", "note": "轨道速度约 7.8 km/s；再入阶段可达 Mach 25 量级，并非大气层内常规飞行速度", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 400, "unit": "km", "basis": "reported", "note": "低地球轨道运行；OTV-1 轨道约 401–422 km，OTV-7 进入高椭圆轨道，具体轨道高度未完全公开；此处为低轨典型值，非常规大气层升限", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "unavailable",
+    "note": "不适用常规大气层飞行包线：X-37B 由运载火箭送入轨道，入轨后依靠自身推进系统进行轨道机动，再入后以高超声速滑翔并自动着陆，公开资料不足以绘制常规速度—高度包线。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Aerojet Rocketdyne AR2-3",
+      "type": "可贮存推进剂火箭发动机（轨道机动与离轨）",
+      "thrustDry": { "value": 29.4, "unit": "kN", "basis": "reported", "note": "NASA 时期设计推力 6,600 lbf；公开资料称后改用四氧化二氮/肼类自燃推进剂", "sourceIds": ["s1"] },
+      "notes": "电力由砷化镓太阳能电池与锂离子电池提供，不属于主推进系统。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "自主制导、导航与飞行控制系统（无人）",
+    "features": [
+      "自主再入与自动进场着陆",
+      "自主制导、导航与控制",
+      "气动舵面与反作用控制推进器协同",
+      "地面预编程/遥控任务支持"
+    ],
+    "notes": "X-37B 是继暴风雪号和航天飞机之后具备自动着陆能力的可重复使用航天器；再入后可在无人状态下自动对准跑道并接地。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，设计用于跑道水平着陆；主要回收场为范登堡太空军基地、肯尼迪航天中心航天飞机跑道和爱德华兹空军基地。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/x-37b/hero.jpg",
+      "width": 1600,
+      "height": 916,
+      "alt": "X-37B（OTV-1）夜间停在范登堡空军基地跑道上，机身可见波音与美国空军标识",
+      "caption": "2010 年 12 月 3 日，X-37B（OTV-1）完成首次轨道测试任务后停在范登堡空军基地跑道上。",
+      "author": "Michael Stonecypher / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_X-37B_after_landing_at_Vandenberg_AFB,_3_December_2010.jpg",
+      "sourceTitle": "File:Boeing X-37B after landing at Vandenberg AFB, 3 December 2010.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/x-37b/photo-2.jpg",
+      "width": 1600,
+      "height": 1034,
+      "alt": "X-37B（OTV-4）在肯尼迪航天中心着陆后，穿着防护服的地勤人员在旁作业",
+      "caption": "2017 年 5 月 7 日，X-37B（OTV-4）在肯尼迪航天中心航天飞机着陆设施着陆，地勤人员在旁作业。",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-37B_OTV4_landed_at_Kennedy_Space_Center_(170507-O-FH989-001).jpg",
+      "sourceTitle": "File:X-37B OTV4 landed at Kennedy Space Center (170507-O-FH989-001).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/x-37b/photo-3.jpg",
+      "width": 1600,
+      "height": 3458,
+      "alt": "X-37B 轨道试验飞行器竖直置于整流罩内，机翼与双垂尾清晰可见",
+      "caption": "美国太空军发布的 X-37B 照片：飞行器竖直置于整流罩内，两侧罩瓣张开，机翼与双垂尾清晰可见。",
+      "author": "Staff Sgt. Adam Shanks / U.S. Space Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-37B_concludes_mission_(221111-F-XX000-0004).jpg",
+      "sourceTitle": "File:X-37B concludes mission (221111-F-XX000-0004).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing X-37",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_X-37",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "X-37B",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/space/x37b",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "X-37B Orbital Test Vehicle",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104539/x-37b-orbital-test-vehicle/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "j-35-family",
+  "name": { "zh": "歼-35 系列", "en": "Shenyang FC-31/J-35 family" },
+  "aliases": ["FC-31", "J-35", "J-35A", "J-31", "鹘鹰", "Gyrfalcon"],
+  "summary": "由沈飞自筹资金研制的 FC-31“鹘鹰”验证机发展而来，形成舰载型 J-35 与空军型 J-35A 两个服役型号，并衍生 J-35AE 出口型和 J-31B 等方案，是中国第二型第五代战斗机家族。",
+  "timeline": [
+    {
+      "id": "fc-31-v1",
+      "designation": "FC-31“鹘鹰”验证机（31001）",
+      "designationEn": "Shenyang FC-31 (prototype 31001)",
+      "year": "2012",
+      "status": "prototype",
+      "summary": "沈飞自筹资金研制的出口导向验证机，2012 年 10 月 31 日首飞，同年在珠海航展公开；装两台俄制 RD-93，为后续改进和舰载化奠定基础。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "fc-31-v2",
+      "designation": "FC-31 V2（31003）",
+      "designationEn": "Shenyang FC-31 V2 (prototype 31003)",
+      "year": "2016",
+      "status": "prototype",
+      "summary": "第二架验证机，2016 年 12 月 23 日首飞；换装国产 WS-13E，改为一整块座舱盖并重新设计垂尾，最大起飞重量提高到约 28 吨。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "j-35",
+      "designation": "J-35",
+      "designationEn": "J-35 (carrier-based variant)",
+      "year": "2021",
+      "status": "in-service",
+      "aircraftId": "j-35",
+      "summary": "舰载型；2021 年 10 月 29 日首飞，配弹射起飞杆、折叠机翼和拦阻钩；2025 年 9 月 3 日阅兵首次正式公开，9 月 22 日中国海军宣布其已在福建舰完成电磁弹射起飞与拦阻着舰训练。",
+      "sourceIds": ["f1", "f2", "f3", "f5"]
+    },
+    {
+      "id": "j-35a",
+      "designation": "J-35A",
+      "designationEn": "J-35A (land-based variant)",
+      "year": "2023",
+      "status": "in-service",
+      "aircraftId": "j-35a",
+      "summary": "空军陆基型；2023 年 9 月 26 日首飞，2024 年 11 月 5 日空军宣布其将在珠海航展公开、12 日完成首次公开飞行，2025 年 9 月 3 日参加阅兵，首批已交付部队。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "j-31b",
+      "designation": "J-31B",
+      "designationEn": "J-31B Gyrfalcon",
+      "year": "2024",
+      "status": "unknown",
+      "summary": "2024 年 7 月官方媒体视频中出现的方案，据称将增加各可挂至少两枚导弹的侧弹舱；其面向空军还是海军的定位以及实际服役状态，公开信息尚未确认。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "j-35ae",
+      "designation": "J-35AE",
+      "designationEn": "J-35AE (export variant)",
+      "year": "2026",
+      "status": "prototype",
+      "summary": "以空军型 J-35A 为基础的出口型；2026 年 5 月 1 日公开首架原型机（编号 001），据报道巴基斯坦计划采购至多 40 架并保留增购选项。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Shenyang J-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392945871"
+    },
+    {
+      "id": "f2",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS68b8e805a3108622abc9ec46.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "Update: Fujian aircraft carrier obtains electromagnetic catapult launch and recovery capabilities",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20250922/f51d39ef905b4a9db58549108f38337d/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "J-35A fighter jet to debut at Airshow China",
+      "publisher": "Ministry of National Defense / Xinhua",
+      "url": "http://eng.mod.gov.cn/xb/News_213114/TopStories/16349604.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "China's New Sword: Stealth fighters led by the J-35 make public debut",
+      "publisher": "CGTN",
+      "url": "https://news.cgtn.com/news/2025-09-03/China-s-New-Sword-Stealth-fighters-led-by-the-J-35-make-public-debut-1Gn4f4d2iMo/share_amp.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

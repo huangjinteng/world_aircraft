@@ -1,0 +1,271 @@
+{
+  "id": "tu-160m",
+  "familyId": "tu-160-family",
+  "name": {
+    "zh": "图-160M“白天鹅”",
+    "en": "Tupolev Tu-160M",
+    "aliases": ["Tu-160M", "图-160M", "图-160M2", "Tu-160M2", "白天鹅", "White Swan", "Blackjack"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["ru"],
+  "organizations": [
+    { "id": "tupolev", "role": "prime", "note": "图波列夫设计局/图波列夫股份公司，负责Tu-160M总体设计与系统集成" },
+    { "id": "kazan-aircraft-plant", "role": "manufacturer", "note": "喀山飞机制造厂（图波列夫分支），负责总装、改装与试飞" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2014-11",
+  "introduced": "2014-12",
+  "summary": "图-160超音速可变后掠翼战略轰炸机的现代化升级型，重点更新雷达、航电、通信与NK-32-02发动机。2014年改装型首飞，2020年全面现代化型首飞，2022年新造机首飞；交付进度多次延期，2025年12月俄军再接收2架Tu-160M。",
+  "overview": [
+    {
+      "text": "Tu-160是苏联图波列夫设计局研制的超音速可变后掠翼战略轰炸机，1981年12月18日首飞、1987年4月服役，北约代号Blackjack。1992年停产，苏联时期约生产35架；苏联解体后俄罗斯和乌克兰分别继承机队，俄方1999年从乌克兰购回8架。Tu-160M是其现代化升级工程，首架换装新雷达与航电的Tu-160M于2014年11月首飞、同年12月交付。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "2015年俄方决定恢复Tu-160生产，2018年签署首批10架新造Tu-160M2合同（后续规划扩大到约50架）。2020年11月3日，换装NK-32-02发动机的全面现代化Tu-160M首飞；2022年1月12日首架新造机首飞。此后交付多次延期，据公开报道，2023—2024年仅有少量新造和升级机交付；2025年12月17日，俄国防部长别洛乌索夫宣布再接收2架Tu-160M。公开资料对在役总数的估计约15—18架，统计口径和可用状态不一。",
+      "sourceIds": ["s1", "s2", "s4", "s5", "s6"]
+    },
+    {
+      "text": "Tu-160M保持图-160的气动布局：机长54.1米、全展翼展55.7米（后掠65°时35.6米）、乘员4人、4台NK-32-02加力涡扇发动机（单台加力推力约245 kN）。最大速度约Mach 2.05，实用升限16,000米，不空中加油航程约12,300千米；俄方称新发动机使航程增加约1,000千米。飞机采用电传飞控、可变后掠翼和十字形尾翼，不具备B-2式隐身能力，主要依靠远程巡航导弹在防区外发射。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Tu-160M的武器全部内挂：2个弹舱、2部旋转发射器，可载12枚Kh-101/Kh-102/Kh-555巡航导弹，最大载弹量45,000千克。Kh-101为常规弹头、Kh-102为核弹头、Kh-555为早期常规巡航导弹。2023年俄方称Tu-160已配备射程约6,500千米的Kh-BD巡航导弹，但该弹未列入本目录武器白名单，因此未在weapons中新建条目。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["战略轰炸机", "图-160M", "白天鹅", "超音速", "可变后掠翼", "NK-32-02", "巡航导弹", "bomber"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "飞行员、副驾驶、领航/轰炸员、防御系统操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "4名乘员均配备K-36LM弹射座椅。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 54.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": {
+      "value": 55.7,
+      "unit": "m",
+      "basis": "reported",
+      "note": "全展（后掠20°）；后掠65°时约35.6米",
+      "sourceIds": ["s1"]
+    },
+    "height": { "value": 13.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 400, "unit": "m²", "basis": "reported", "note": "全展状态；后掠状态约360 m²", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 110000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 275000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2220,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "12,200米高度约Mach 2.05",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 960,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约Mach 0.9",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 12300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "不空中加油、Mach 0.77、携6枚Kh-55SM并在中段发射的公开数据；俄方称换装NK-32-02后航程增加约1,000 km",
+      "sourceIds": ["s1", "s3"]
+    },
+    "combatRadius": {
+      "value": 7300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "亚音速任务构型；Mach 1.5超音速任务约2,000 km。公开资料与不空中加油航程的统计口径可能不一致。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 16000, "unit": "m", "basis": "reported", "note": "约52,000 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 70, "unit": "m/s", "basis": "reported", "note": "约14,000 ft/min", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.37, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 742, "unit": "kg/m²", "basis": "reported", "note": "机翼全后掠状态", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Kuznetsov NK-32-02",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 137.3, "unit": "kN", "basis": "reported", "note": "单台约137 kN（原NK-32数据）", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 245, "unit": "kN", "basis": "reported", "note": "单台约55,000 lbf；NK-32-02输出与原NK-32相当，燃油效率提高", "sourceIds": ["s1", "s2"] },
+      "notes": "Tu-160M换装NK-32-02发动机，俄方称航程可增加约1,000千米。",
+      "sourceIds": ["s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（fly-by-wire）",
+    "features": [
+      "可变后掠翼（全展约20°，全后掠约65°）",
+      "前缘全展缝翼与双缝襟翼",
+      "十字形尾翼"
+    ],
+    "notes": "公开资料称Tu-160采用电传飞控与翼身融合布局，机头配有空中受油管；具体余度与系统架构未公开。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架；主起落架为多轮纵列布局，适应约275吨的最大起飞重量。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 45000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "两个内部弹舱合计约45,000 kg；每舱可挂约22,500 kg自由落体武器或安装旋转发射器。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 0,
+    "internalStations": 12,
+    "weapons": [
+      {
+        "weaponId": "kh-101",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "常规弹头隐身巡航导弹；2部旋转发射器各挂6枚，共12枚。2015年11月首次在叙利亚实战使用。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-102",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "Kh-101的核弹头型号，Tu-160M核常兼备能力的核心武器。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-555",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "由Kh-55SM发展而来的常规巡航导弹；2008年起Tu-160改进型具备使用能力。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "Tu-160弹舱公开资料称可携自由落体炸弹；但Tu-160M对FAB-500的具体挂载认证、批次与数量未公开，此处仅作能力线索而非已确认集成。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "Tu-160M的2个内部弹舱各配1部6联装旋转发射器（共12个内部挂位），也可携带自由落体炸弹；飞机无自卫机炮。2023年俄方公开的Kh-BD巡航导弹（射程约6,500 km）未列入本目录武器白名单，未新建武器条目。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-160m/hero.jpg",
+      "width": 1064,
+      "height": 614,
+      "alt": "新制造的图-160M战略轰炸机首飞起飞",
+      "caption": "2022年1月12日，首架新制造的图-160M战略轰炸机完成首飞。",
+      "author": "Ministry of Industry and Trade of the Russian Federation (Minpromtorg)",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_first_flight_of_the_newly_manufactured_Tu-160M.png",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "air-to-air",
+      "type": "photo",
+      "src": "/media/aircraft/tu-160m/air-to-air.jpg",
+      "width": 1600,
+      "height": 800,
+      "alt": "图-160战略轰炸机（RF-94110“瓦列里·契卡洛夫”号）在山区上空飞行",
+      "caption": "2012年8月，图-160（RF-94110“瓦列里·契卡洛夫”号）在山区上空飞行。该机为图-160M改装前的基线型，图-160M沿用相同机体与可变后掠翼布局。",
+      "author": "Vadim Savitsky / Ministry of Defence of the Russian Federation",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air-to-air_with_a_Tupolev_Tu-160.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/tu-160m/3view.png",
+      "width": 1600,
+      "height": 2052,
+      "alt": "图-160“白天鹅”三视图线图",
+      "caption": "图-160“白天鹅”三视图。图-160M的机体外形与基线型相同，主要变化在航电、雷达和发动机。",
+      "author": "Mike1979 Russia",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-160_3-view_graphic.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-160",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "The fully modernized Tu-160M missile carrier bomber performs its first flight with new engines",
+      "publisher": "Tupolev",
+      "url": "https://tupolev.ru/en/press/news/2020/the-fully-modernized-tu-160m-missile-carrier-bomber-performs-its-first-flight-with-new-engines-/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "俄图-160M战略轰炸机换装新型发动机后成功首飞",
+      "publisher": "新华社",
+      "url": "https://www.xinhuanet.com/world/2020-11/04/c_1126696403.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Delayed Tu-160M deliveries continue with two handed over in 2025",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/russia-tu-160m-bombers-2025-deliveries/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Russia delivers two Tu-160M strategic bombers",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/russia-delivers-tu-160m-strategic-bombers",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Russia Promised 50 New Tu-160M Bombers in 2015. Ten Years Later It Has Delivered Two, and Its Whole Fleet Is 15",
+      "publisher": "19FortyFive",
+      "url": "https://www.19fortyfive.com/2026/07/russia-promised-50-new-tu-160m-bombers-in-2015-ten-years-later-it-has-delivered-two-and-its-whole-fleet-is-15/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

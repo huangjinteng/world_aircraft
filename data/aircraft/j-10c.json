@@ -1,0 +1,259 @@
+{
+  "id": "j-10c",
+  "familyId": "j-10-family",
+  "name": {
+    "zh": "歼-10C",
+    "en": "Chengdu J-10C",
+    "aliases": ["J-10C", "歼-10C 猛龙", "Vigorous Dragon"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2013-12-26",
+  "introduced": "2018-04-16",
+  "summary": "歼-10 系列当前主力单发多用途战斗机，换装国产有源相控阵雷达、WS-10B 发动机并整合 PL-10、PL-15 等武器，2017 年阅兵首次公开，2018 年 4 月起担负战斗值班。",
+  "overview": [
+    {
+      "text": "歼-10C 是歼-10B 的进一步改进型，属于第四代半战斗机。该型于 2013 年 12 月 26 日首飞，2015 年开始批量生产，2017 年 7 月参加建军 90 周年阅兵并首次公开亮相，2018 年 4 月 16 日开始担负战斗值班任务。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "该机沿用歼-10 系列的鸭式三角翼和单发布局，采用 DSI 进气道，换装国产有源相控阵雷达（公开资料多称 KLJ-7A，但官方未正式公布型号）和 WS-10B 涡扇发动机，可携带 PL-10 近距空空导弹与 PL-15 远程空空导弹，同时保留对地、对海精确打击能力。与歼-10A 的脉冲多普勒雷达和歼-10B 的相控阵雷达相比，歼-10C 的航电、传感器融合与武器体系进一步提升，并采取了一定的雷达隐身措施。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "歼-10C 的出口型为歼-10CE。2022 年 3 月，首批 6 架歼-10CE 交付巴基斯坦空军并举行接装仪式；公开报道称该出口型配装有源相控阵雷达、WS-10B 发动机以及 PL-10E、PL-15E 等外贸武器。歼-10C 与歼-20、歼-16 共同构成中国空军现役主力作战机群。",
+      "sourceIds": ["s1", "s2", "s3", "s5"]
+    }
+  ],
+  "tags": ["多用途战斗机", "单发", "有源相控阵雷达", "第四代半", "歼-10", "multirole", "AESA"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.8, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 37, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "不同公开资料尺寸略有差异，另有约 16.5 m × 9.7 m × 5.4 m 的报道值。"
+  },
+  "weights": {
+    "empty": {
+      "value": 9750,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-10 系列公开空重值。",
+      "sourceIds": ["s4"]
+    },
+    "maxTakeoff": {
+      "value": 19277,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": ["s2", "s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1900,
+      "unit": "km/h",
+      "basis": "calculated",
+      "note": "公开规格为 Mach 1.8；1,900 km/h 为按高空声速换算的约值，非官方原始数值。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 1850, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": {
+      "value": 2950,
+      "unit": "km",
+      "basis": "reported",
+      "note": "另有带副油箱约 3,389 km 的报道值。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "combatRadius": { "value": 1240, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17000, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.04, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 381, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "沈阳 WS-10B 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 89.17, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "公开值约 135–144 kN；另有报道称该机使用 WS-10A、加力推力约 13.2 吨。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "早期批次曾使用俄制 AL-31FN，后续逐步换装国产 WS-10B；2021 年官方影像首次确认 WS-10B 装在现役歼-10C 上。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（fly-by-wire）",
+    "features": ["鸭式三角翼布局", "静不稳定设计", "腹部 DSI 进气道"],
+    "notes": "鸭翼与主翼配合提高大迎角机动性；具体飞控余度构型未公开。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料所列外挂载荷；另有约 7,000 kg 的报道值。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "hardpoints": 11,
+    "gun": "1× 23 mm GSh-23 双管机炮",
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "sourceIds": ["s1", "s5"]
+      },
+      {
+        "weaponId": "kd-88",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "integrated",
+        "note": "YJ-91 反辐射型；另有 YJ-91A 反舰型用于对海攻击的报道。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "ls-6",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "11 个挂点包括 6 个翼下、2 个进气道下方和 3 个机腹挂点；可挂副油箱，并可使用激光制导炸弹、卫星制导炸弹等精确制导弹药。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "j-10c-hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-10c/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2025 年空军航空开放活动（长春）上的歼-10C 战斗机静态展示",
+      "caption": "2025 年空军航空开放活动（长春）上的歼-10C 战斗机静态展示，前景为配套展示的机载武器。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10C_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10c-j-10ce",
+      "type": "photo",
+      "src": "/media/aircraft/j-10c/j-10ce-zhuhai-2024.jpg",
+      "width": 1600,
+      "height": 1062,
+      "alt": "巴基斯坦空军歼-10CE 战斗机在 2024 年珠海航展地面展示",
+      "caption": "2024 年珠海航展上的歼-10CE 出口型（巴基斯坦空军涂装）。",
+      "author": "Z3144228",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10CE_for_Pakistan_air_force_in_Zhuhai_airshow_2024.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10c-j-10a",
+      "type": "photo",
+      "src": "/media/aircraft/j-10c/j-10a-base.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "歼-10A 战斗机（歼-10C 的基础型）在跑道上滑跑",
+      "caption": "歼-10A 战斗机，歼-10C 是在歼-10 系列基础上发展的改进型；图为 2008 年拍摄的基础型。",
+      "author": "mxiong",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_10.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "s2",
+      "title": "“争气机”是这样“炼”成的",
+      "publisher": "科普时报（科技日报社）",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2026-02/27/content_601469.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "J-10 (Jian 10) Vigorous Dragon Multirole Tactical Fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/j-10",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Pakistan Air Force inducts 6 Chinese J-10CE jets",
+      "publisher": "China Military (China Daily)",
+      "url": "http://eng.chinamil.com.cn/CHINA_209163/WeaponryEquipment/News_209182/15951799.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

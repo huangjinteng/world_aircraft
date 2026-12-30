@@ -1,0 +1,105 @@
+{
+  "id": "concorde-family",
+  "name": { "zh": "协和式超音速客机系列", "en": "Concorde family" },
+  "aliases": ["协和", "Concorde", "Concorde family", "Aérospatiale/BAC Concorde"],
+  "summary": "英法联合研制的协和超音速客机家族，1969 年原型首飞、1976 年投入运营，共建造 20 架（含 6 架原型/预生产/发展机），2003 年全部退役；计划中的 Concorde B 因订单不足和燃油成本上升而取消。",
+  "timeline": [
+    {
+      "id": "concorde-001",
+      "designation": "协和 001（F-WTSS）",
+      "designationEn": "Concorde 001 prototype",
+      "year": "1969",
+      "status": "prototype",
+      "summary": "法国总装的首架原型机，1969 年 3 月 2 日在图卢兹首飞；用于气动、系统与发动机试飞，1973 年后退役并保存在勒布尔歇航空博物馆。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "concorde-002",
+      "designation": "协和 002（G-BSST）",
+      "designationEn": "Concorde 002 prototype",
+      "year": "1969",
+      "status": "prototype",
+      "summary": "英国总装的原型机，1969 年 4 月 9 日在菲尔顿首飞；现保存于约维尔顿舰队航空兵博物馆。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "concorde-preproduction",
+      "designation": "协和 101/102（预生产型）",
+      "designationEn": "Concorde 101/102 pre-production aircraft",
+      "year": "1971",
+      "status": "prototype",
+      "summary": "两架预生产型用于接近生产标准的验证：英国 G-AXDN（101）于 1971 年 12 月 17 日首飞，法国 F-WTSA（102）于 1973 年 1 月 10 日首飞；分别保存于达克斯福德帝国战争博物馆和勒布尔歇航空博物馆。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "concorde-development",
+      "designation": "协和 201/202（发展型）",
+      "designationEn": "Concorde 201/202 development aircraft",
+      "year": "1973",
+      "status": "prototype",
+      "summary": "两架发展型用于最终取证与航线验证：201（F-WTSB）于 1973 年 12 月 6 日首飞，202（G-BBDG）于 1974 年首飞；202 现存于布鲁克兰博物馆。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "concorde",
+      "designation": "协和式（生产型）",
+      "designationEn": "Aérospatiale/BAC Concorde (production)",
+      "year": "1976",
+      "status": "retired",
+      "aircraftId": "concorde",
+      "summary": "1976 年 1 月 21 日由英航和法航同时投入商业运营，共生产 14 架生产型（英法各 7 架）；2000 年法航 4590 航班空难后停飞，2003 年 5 月 30 日法航、10 月 24 日英航结束商业运营，全部退役。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "concorde-b",
+      "designation": "Concorde B（协和 B 型方案）",
+      "designationEn": "Concorde B (proposed variant)",
+      "year": "1976",
+      "status": "cancelled",
+      "summary": "1976 年协和投入商业运营后，法国宇航提出 B 型方案，计划增大燃油容量、加大机翼并加装前缘缝翼，换装无需加力的更大推力发动机，目标增加约 805 km（500 mi）航程并降低噪声；因订单不足和燃油成本上升而取消，未制造。",
+      "sourceIds": ["f1", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Concorde",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Concorde",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Concorde aircraft histories",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Concorde_aircraft_histories",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "End of an era for Concorde",
+      "publisher": "BBC News",
+      "url": "http://news.bbc.co.uk/1/hi/uk/3211053.stm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "Concorde, Fox Alpha, Air France",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/aerospatiale-bac-concorde/nasm_A20030139000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Concorde (avion)",
+      "publisher": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

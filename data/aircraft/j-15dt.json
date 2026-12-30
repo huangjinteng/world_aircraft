@@ -1,0 +1,229 @@
+{
+  "id": "j-15dt",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-15DT",
+    "en": "Shenyang J-15DT",
+    "aliases": ["J-15DT", "歼15DT", "歼-15D 弹射改进型", "舰载电子战飞机"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2025",
+  "introduced": "2025",
+  "summary": "歼-15 系列的双座舰载电子战飞机，在歼-15D/歼-15DH 基础上改进而来，增加电磁弹射适配并改进雷达罩和天线布置，中国官方称其为“弹滑兼容型舰载电子战飞机”。2025年9月阅兵首次公开，11月随福建舰完成弹射起飞和着舰训练，主要担负编队支援干扰和反辐射打击。",
+  "overview": [
+    {
+      "text": "歼-15DT 是歼-15 系列舰载电子战飞机的最新改进型。其前身可追溯到2016年10月首飞的歼-15D 双座电子战型；该型在2024年珠海航展公开并进入海军服役，2025年9月官方名称公开为歼-15DH，采用滑跃起飞。歼-15DT 并非歼-15D 的简单复制：它沿用双座电子战布局和翼尖、翼下干扰吊舱，但针对电磁弹射进行了结构与系统适配，机头雷达罩外形和机身天线布置也有调整；官方称其为“弹滑兼容型舰载电子战飞机”，即同时兼容弹射和滑跃起飞。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "官方在2025年9月3日阅兵报道中只称其为“我国自主研发的弹滑兼容型舰载电子战飞机”，未公布具体任务细节。按照公开报道，歼-15DT 主要担负航母编队的支援干扰（含随队干扰和远距支援干扰）以及反辐射打击，与歼-15T、歼-35、空警-600等舰载机共同构成航母编队作战体系；其电子战角色与美国海军 EA-18G“咆哮者”相近。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "公开资料没有给出歼-15DT 首飞的具体日期；该型于2025年8月前后首次被拍到，9月3日阅兵首次正式公开。2025年11月18日，新华社报道歼-15DT 与歼-35、歼-15T、空警-600等在福建舰完成多架次弹射起飞和着舰训练，这是福建舰入列后的首次海上实兵训练，表明该型已进入实装训练阶段。官方未公布其正式入列时间，本档案中 firstFlight 与 introduced 的年份按公开曝光和公开训练时间填写。",
+      "sourceIds": ["s2", "s4", "s5"]
+    }
+  ],
+  "tags": ["舰载电子战", "电子攻击", "双座", "福建舰", "弹射起飞", "反辐射打击", "electronic warfare", "carrier-based"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座电子战飞机，后座为任务系统操作员，无旅客座位" },
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 22.28, "unit": "m", "basis": "estimated", "note": "按歼-15 系列公开尺寸估计；歼-15DT 机头雷达罩和天线布置有修形", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "estimated", "note": "折叠后约 7.4 m；按歼-15 系列估计", "sourceIds": ["s1"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "estimated", "sourceIds": ["s1"] },
+    "wingArea": { "value": 67.84, "unit": "m²", "basis": "estimated", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 17500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-15 平台公开估计值；电子战设备可能使空重增加",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 33000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-15 平台公开估计值；电子战型实际最大起飞重量未公布",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2300,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按歼-15 系列公开估计值；电子战吊舱会增加阻力，实际性能未公布",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按歼-15 系列公开估计值下调，考虑电子战吊舱与任务载荷；实际航程未公布",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "estimated", "note": "按歼-15 系列公开估计值", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-15DT 的数值化飞行包线；此处按歼-15 系列公开估计性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B（原型机曾用 WS-10H）",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "estimated",
+        "note": "按歼-15 系列公开资料估计，推力区间约 122.6–135 kN；歼-15DT 未公布官方数据",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度三轴数字电传飞控",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "四余度飞控系统"],
+    "note": "沿用歼-15 系列的电传体系；电子战任务设备与飞控、导航的交联细节未公开。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前起落架加强并加装弹射起飞杆",
+    "notes": "配尾钩用于拦阻着舰，机翼可折叠；可兼容福建舰的电磁弹射和辽宁舰、山东舰的滑跃起飞。",
+    "sourceIds": ["s1", "s2", "s5"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-15 平台公开值估计；电子战吊舱会占用挂点和载荷，实际任务载荷未公布",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 12,
+    "weapons": [
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "歼-15 系列（含歼-15D）公开资料列出霹雳-15；歼-15DT 的正式集成状态未公布，可能用于自卫",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "歼-15 系列使用的近距空空导弹；歼-15DT 是否挂载未获公开确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "unconfirmed",
+        "note": "官方仅称其具备反辐射打击能力，未公布导弹型号；公开资料将鹰击-91列为歼-15 系列的反辐射武器",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "作为电子战飞机，歼-15DT 以外挂电子干扰/侦察吊舱为主，保留自卫用空空导弹并可能承担反辐射打击；公开资料未确认其是否保留30毫米机炮，也未公布具体武器型号与挂载构型。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-15dt/hero.jpg",
+      "width": 1600,
+      "height": 895,
+      "alt": "歼-35、歼-15T 与歼-15DT 三型舰载机编队飞行",
+      "caption": "歼-35、歼-15T 与歼-15DT 编队飞行（中国新闻社视频截图）。",
+      "author": "中国新闻社",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-35_J-15T_J-15DT_formation_CNS.png",
+      "sourceTitle": "File:J-35 J-15T J-15DT formation CNS.png"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-15dt/photo-2.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "两架歼-15T 和一架歼-15D 舰载战斗机编队飞行",
+      "caption": "2024 年珠海航展上的歼-15T 与歼-15D；歼-15DT 是在歼-15D 基础上发展的弹射改进型，此图用于展示歼-15 系列。",
+      "author": "Z3144228",
+      "license": { "name": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_J-15Ts_and_a_J-15D_in_Zhuhai_airshow_2024.jpg",
+      "sourceTitle": "File:Two J-15Ts and a J-15D in Zhuhai airshow 2024.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-15dt/photo-3.jpg",
+      "width": 1600,
+      "height": 890,
+      "alt": "歼-15T 停在福建舰飞行甲板弹射器位置",
+      "caption": "福建舰上的歼-15T；歼-15DT 与之同属歼-15 系列弹射型舰载机。",
+      "author": "中国新闻社",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-15T.jpg",
+      "sourceTitle": "File:J-15T.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "阅兵现场丨舰载机梯队：四型舰载机同时公开亮相",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20250903/7936d72ad35c4d94afe8faf48cd4c68e/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Airshow China 2024: China unveils operationalised J-15D electronic warfare aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/airshow-china-2024-china-unveils-operationalised-j-15d-electronic-warfare-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Our Best Look At China’s New J-15DT Carrier-Based Electronic Warfare Jet",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/our-best-look-at-chinas-new-j-15dt-carrier-based-electronic-warfare-jet",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "海军福建舰开展入列后首次海上实兵训练",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20251118/97616c7763fe45ecb9f89f830ebbdcf5/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

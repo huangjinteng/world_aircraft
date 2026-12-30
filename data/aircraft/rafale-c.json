@@ -1,0 +1,213 @@
+{
+  "id": "rafale-c",
+  "familyId": "rafale-family",
+  "name": {
+    "zh": "阵风 C",
+    "en": "Dassault Rafale C",
+    "aliases": ["Rafale C", "阵风C", "阵风", "Rafale"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["fr"],
+  "organizations": [
+    { "id": "dassault", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1991-05-19",
+  "introduced": "2006",
+  "summary": "法国达索研制的单座双发多用途战斗机，采用鸭式三角翼与数字电传飞控，是法国空天军“全能”作战体系的核心机型之一。C 型为空军单座型，承担制空、对地/对海打击与核威慑等任务。",
+  "overview": [
+    {
+      "text": "“阵风”源自法国 1980 年代独立推进的 ACX 计划。法国 1985 年退出欧洲战斗机联合研制后，达索继续发展验证机；Rafale A 于 1986 年 7 月首飞，单座 C 型原型机于 1991 年 5 月首飞。首架作战型单座 C 于 2005 年 6 月交付法国空军，F2 标准在 2006 年达到初始作战能力。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "C 型采用无尾三角翼加近距耦合鸭翼布局、放宽静稳定性与数字电传飞控（四余度，三数字通道加一模拟通道），配 RBE2 有源相控阵雷达、SPECTRA 电子战系统与 OSF 红外搜索跟踪系统，强调在同一架次内兼顾多种任务的“全能”多用途能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "法国空天军的“阵风”先后引入 F1、F2、F3 标准；F3-R 标准于 2018 年通过鉴定，集成“流星”远程空空导弹等能力；首架 F4.1 标准飞机于 2023 年交付，F5 标准正在规划。出口型已交付埃及、印度、卡塔尔、希腊等国，并向阿联酋、印度尼西亚等国销售。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战斗机", "多用途战斗机", "鸭式三角翼", "电传飞控", "阵风", "Rafale", "fighter", "canard delta"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 15.27, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.34, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 45.7, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 9850, "unit": "kg", "basis": "reported", "note": "C 型空重；B 型约 10,300 kg，M 型约 10,600 kg。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 24500, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1912,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空约 Mach 1.8；低空约 1,390 km/h（Mach 1.1）。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 1056,
+      "unit": "km",
+      "basis": "reported",
+      "note": "维基百科给出的作战半径，条件为“高-低-高”突防任务、3 个副油箱、2 枚 SCALP-EG 与 4 枚 MICA；该数值在维基百科中缺少引用，仅作参考。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 3700, "unit": "km", "basis": "reported", "note": "带 3 个副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15835, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 304.8, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 328, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Snecma M88-4e",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 50, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 75, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控（三数字通道加一模拟通道）",
+    "features": ["无尾三角翼加近距耦合鸭翼", "静不稳定布局", "数字电传飞控", "放宽静稳定性"],
+    "note": "负纵向稳定性由数字电传飞控补偿；鸭翼与三角翼组合提供大迎角与低速操纵能力。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前起落架与主起落架均为单轮",
+    "notes": "空军型常规起降；舰载 M 型另加强起落架并加装尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "外部燃料与武器总挂载能力；14 个外挂点中约 5 个可挂重型装备。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 14,
+    "gun": "1× 30 mm GIAT 30/M791 机炮，125 发",
+    "weapons": [
+      {
+        "weaponId": "mica",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "MICA EM/IR，兼顾近距格斗与超视距空战。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "meteor",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "F3-R 标准于 2018 年通过鉴定后集成。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "scalp-eg",
+        "roles": ["land-attack", "air-to-ground"],
+        "integration": "integrated",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "aasm-hammer",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "AASM“锤子”系列模块化制导炸弹，覆盖 125–1,000 kg 级。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "exocet-am39",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "中央机腹挂点可挂 1 枚 AM39“飞鱼”反舰导弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "“阵风”以 14 个外挂点实现多用途挂载；法国型还可使用 ASMP-A 核巡航导弹。本文只登记白名单内的主要武器。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "rafale-c-kecskemet",
+      "type": "photo",
+      "src": "/media/aircraft/rafale-c/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "拉法尔 C 战斗机在航展上进行机动飞行，机头朝左下方",
+      "caption": "法国空军拉法尔 C（113-IY）在 2010 年凯奇凯梅特国际航展上进行机动飞行。",
+      "author": "KGyST",
+      "license": { "name": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arm%C3%A9e_de_l%27Air_Rafale_C_2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "rafale-c-riat-2018",
+      "type": "photo",
+      "src": "/media/aircraft/rafale-c/photo-2.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "拉法尔 C 战斗机在蓝天中作大坡度机动",
+      "caption": "法国空军拉法尔 C（4-GI）在 2018 年英国皇家国际航空纹身会（RIAT）上机动飞行。",
+      "author": "Jim van de Burgt",
+      "license": { "name": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4-GI,_130,_2018,_c-s,_Fairford,_Rafale_C_-_7176_(54063679135).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "rafale-three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/rafale-c/3view.png",
+      "width": 1600,
+      "height": 1075,
+      "alt": "拉法尔战斗机三视图线图，展示俯视、正视和侧视",
+      "caption": "拉法尔三视图线图（通用构型示意）；本档案对象为单座 C 型。",
+      "author": "Patrick Rogel",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_3-view_line_drawing.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Dassault Rafale",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Rafale specifications and performance data",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/defense/rafale/specifications-and-performance-data/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Rafale F3-R standard qualified by the DGA",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/group/press/press-kits/rafale-f3-r-standard-qualified-dga/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

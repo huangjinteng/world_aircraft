@@ -1,0 +1,191 @@
+{
+  "id": "h-6-family",
+  "name": { "zh": "轰-6系列", "en": "Xi'an H-6 family" },
+  "aliases": ["轰6", "H-6", "Badger", "战神", "雷神"],
+  "summary": "以苏联图-16为基础发展而来的中国空中打击平台，从核/常规轰炸和反舰导弹载机，到轰-6K/H-6J常规远程打击与轰-6N空基核力量，持续改进服役六十余年。",
+  "timeline": [
+    {
+      "id": "h-6",
+      "designation": "轰-6（早期仿制/基本型）",
+      "designationEn": "H-6 (license-built Tu-16)",
+      "year": "1959",
+      "status": "retired",
+      "summary": "1957年中苏协议引进图-16；1959年用苏联散件组装的首架轰-6在哈尔滨首飞，1968年12月24日西飞首架全国产轰-6首飞，1969年服役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "h-6a",
+      "designation": "轰-6A（轰-6甲）",
+      "designationEn": "H-6A nuclear bomber",
+      "year": "1965",
+      "status": "in-service",
+      "summary": "中国第一型核轰炸机，1965年5月14日执行首次空爆原子弹试验；核任务后来由更晚的型号接替。",
+      "sourceIds": ["f1", "f2", "f10"]
+    },
+    {
+      "id": "h-6i",
+      "designation": "轰-6I",
+      "designationEn": "H-6I (Spey-powered variant)",
+      "year": "1978",
+      "status": "cancelled",
+      "summary": "换装4台罗尔斯·罗伊斯“斯贝”涡扇的试验改型，1978年首飞；因成本、维护和论证问题于1980年下马，未量产。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "h-6d",
+      "designation": "轰-6D",
+      "designationEn": "H-6D maritime strike bomber",
+      "year": "1981",
+      "status": "retired",
+      "summary": "第一种可携带空舰导弹的轰-6改型，1981年首飞、1985年定型批量生产，可挂2枚C-601反舰导弹；曾出口伊拉克并在两伊战争中使用。",
+      "sourceIds": ["f2", "f5"]
+    },
+    {
+      "id": "h-6u",
+      "designation": "轰油-6（轰-6U）",
+      "designationEn": "H-6U aerial refuelling tanker",
+      "year": "1994",
+      "status": "in-service",
+      "summary": "在轰-6基础上改装的专用空中加油机，1991年首飞、1994年定型服役；2025年阅兵报道仍称其承担加油任务，并逐步由运油-20A接替。",
+      "sourceIds": ["f2", "f9"]
+    },
+    {
+      "id": "h-6h",
+      "designation": "轰-6H",
+      "designationEn": "H-6H cruise missile carrier",
+      "year": "1998",
+      "status": "in-service",
+      "summary": "可携带空地导弹/巡航导弹的防区外打击型，1998年首飞、1999年批量生产，曾挂载KD-63等导弹。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "h-6g",
+      "designation": "轰-6G",
+      "designationEn": "H-6G",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "2004年后交付的改进型，突出远海超视距对海/对地精确打击，可携带鹰击-83K、鹰击-12等反舰导弹；公开资料对其任务定位表述不完全一致。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "h-6m",
+      "designation": "轰-6M",
+      "designationEn": "H-6M cruise missile carrier",
+      "year": "2006",
+      "status": "in-service",
+      "summary": "轰-6H的进一步改进型，每侧翼下增加挂架，取消自卫机炮，改善电子压制能力；2023年后有报道称其作为无侦-8高空高速无人机的投放平台。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "h-6k",
+      "designation": "轰-6K“战神”",
+      "designationEn": "H-6K",
+      "year": "2007",
+      "status": "in-service",
+      "aircraftId": "h-6k",
+      "summary": "2007年1月5日首飞、2011年服役的深度改进型；换装D-30KP-2涡扇、机头雷达和玻璃化座舱，翼下6个重型挂架，可携带长剑-20、鹰击-12等导弹。",
+      "sourceIds": ["f4", "f5", "f3"]
+    },
+    {
+      "id": "h-6n",
+      "designation": "轰-6N“雷神”",
+      "designationEn": "H-6N",
+      "year": "2019",
+      "status": "in-service",
+      "aircraftId": "h-6n",
+      "summary": "2019年国庆阅兵首次公开的空中受油型；取消机腹弹舱、改为半埋式重载挂点，可挂载JL-1空射弹道导弹和KD-20巡航导弹，承担空基核打击任务。",
+      "sourceIds": ["f6", "f7", "f8"]
+    },
+    {
+      "id": "h-6j",
+      "designation": "轰-6J",
+      "designationEn": "H-6J maritime strike bomber",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "在轰-6K基础上改进的海军航空兵型，2019年首次有公开报道、2020年7月国防部记者会公开其南海训练；突出反舰能力，可挂鹰击-12，翼尖挂电子侦察吊舱。",
+      "sourceIds": ["f2", "f5", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Xi'an H-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_H-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "轰-6",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BD%B0-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华社",
+      "url": "http://www.xinhuanet.com//mil/2015-09/06/c_128198674_5.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "航展集结！轰-6K率先前往珠海",
+      "publisher": "央视网",
+      "url": "https://military.cctv.com/2026/11/28/ARTIB8dtMXU5TdOTJAGK8zIf261127.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "“不怕‘六爷’挂得多，就怕‘六爷’挂一颗”，轰-6N挂惊雷-1引关注",
+      "publisher": "央视新闻（搜狐转载）",
+      "url": "https://www.sohu.com/a/1060440985_255783",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "首次亮相！这些空中梯队的装备 闪亮登场",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/zt/2019nzt/qzzhrmghgcl70znyb/ybfz/kztd/9642114.html?big=fan",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "阅兵专号｜轰炸机梯队：战神展翼 换羽高飞",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.mil.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407668.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "“惊雷-1”补全我国“三位一体”战略核力量",
+      "publisher": "央视网（光明网转载）",
+      "url": "https://m.gmw.cn/2025-12/28/content_1304282104.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f9",
+      "title": "阅兵专号｜加受油机梯队：长空之吻 为战续航",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407669.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f10",
+      "title": "List of active People's Liberation Army Air Force aircraft",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_active_People%27s_Liberation_Army_Air_Force_aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

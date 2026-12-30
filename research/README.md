@@ -1,0 +1,12 @@
+# Research workspace
+
+本目录用于检索日志、人工复核备注、图片候选和一次性 QA 脚本；**不进入站点构建**。
+
+- `cache/` 与临时截图已在 `.gitignore` 中忽略。
+- 正式可追溯的数据来源写入 `data/aircraft/<id>.json` 的 `sources` 与 `data/families/<familyId>.json` 的 `sources`。
+- 图片来源与许可写入 `data/aircraft/<id>.json` 的 `media[].sourceUrl` / `author` / `license`。
+
+`pnpm data:validate --strict` 是发布前的最终门槛；`pnpm test` 和 `pnpm test:e2e` 覆盖检索、数据与主要浏览路径。
+
+`all-pages-check.mjs` 是发布前的页面级冒烟检查：在 `pnpm preview` 运行时执行
+`node research/all-pages-check.mjs`，它会遍历 64 个详情页并检查全部图片加载、重复 id 与浏览器报错。

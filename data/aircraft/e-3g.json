@@ -1,0 +1,203 @@
+{
+  "id": "e-3g",
+  "familyId": "e-3-family",
+  "name": {
+    "zh": "E-3G“望楼”",
+    "en": "Boeing E-3G Sentry",
+    "aliases": ["E-3G", "E-3G Sentry", "AWACS", "Block 40/45", "望楼"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "以波音707-320B机体改装；雷达与任务系统由诺斯罗普·格鲁曼等承包商提供。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2012",
+  "introduced": "2014-07-28",
+  "summary": "E-3预警机的最新美军升级型，由E-3B/C按Block 40/45标准改造，换装开放式任务计算、现代化操作台与通信系统；2014年7月达到初始作战能力，承担战区空中预警、指挥引导和战场管理。截至2026年初美空军仅维持约16架，3月27日一架E-3G在沙特遭袭严重损毁。",
+  "overview": [
+    {
+      "text": "E-3“望楼”是以波音707-320B为平台的机载预警与控制系统（AWACS），美空军自1977年起接装。E-3G是Block 40/45升级型，由E-3B/C改装，重点换装开放式架构任务计算机、操作员工作台和现代化通信与电子支援设备，并配合DRAGON飞行甲板升级和数字座舱；首架升级机于2012年首飞，2014年7月28日达到初始作战能力，2015年11月起在“坚定决心行动”中首次战斗部署。",
+      "sourceIds": ["s1", "s2", "s4", "s5"]
+    },
+    {
+      "text": "E-3G保留背负式旋转雷达罩（直径约9.1米），主要传感器为AN/APY-1/AN/APY-2脉冲多普勒雷达，并配二次监视雷达、电子支援措施和Link 16/JTIDS数据链；机内14个操作员工作台用于监视、识别、武器控制、战场管理和通信。Block 40/45升级自动化了部分原先人工完成的功能，提高威胁跟踪与任务计算能力；机队可通过空中受油延长滞空，机组轮换可在机上休息区进行。在E-7形成能力前，E-3的后续升级主要限于传感器、通信、组网和计算，重点为AWACS通信集成计划（ACIP），包括超视距卫星通信、第二代北约UHF和抗干扰GPS。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "美国空军2023财年将E-3机队从31架缩减至16架，以集中资源维持剩余飞机；2024年任务可出动率约55.7%，备件和维护压力较大。2025年空军曾提出取消E-7“楔尾”采购、转向天基系统与E-2D，但该计划在2026年被逆转，国会和五角大楼恢复相关经费，E-7首架交付推迟至2028年。关于E-3最终退役时间，公开来源说法不一：有报道称计划在2029财年前逐步退役，也有报道称E-3可能服役至2035年。2026年3月27日，一架E-3G（序列号81-0005）在沙特阿拉伯苏丹王子空军基地遭伊朗无人机和导弹袭击，严重受损，公开报道对其是否完全损毁说法不一；另有1架E-3受损。",
+      "sourceIds": ["s1", "s2", "s3", "s6"]
+    }
+  ],
+  "tags": ["预警机", "空中预警", "AWACS", "战场管理", "Block 40/45", "E-3G", "command and control"],
+  "occupancy": {
+    "crew": {
+      "min": 17,
+      "max": 23,
+      "note": "飞行机组4人（正副驾驶、领航员、飞行工程师），任务机组13–19人；部分资料提到E-3G(II)等后续座舱升级可减少1人。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，机内为任务舱、机组休息区和厨房。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 46.61, "unit": "m", "basis": "reported", "note": "152 ft 11 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 44.42, "unit": "m", "basis": "reported", "note": "145 ft 9 in。", "sourceIds": ["s1"] },
+    "height": { "value": 12.6, "unit": "m", "basis": "reported", "note": "41 ft 4 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 283, "unit": "m²", "basis": "reported", "note": "3,050 ft²。", "sourceIds": ["s1"] },
+    "notes": "背负式雷达罩直径约9.1米、中心厚约1.8米，由2根支柱架高约3.4米。"
+  },
+  "weights": {
+    "empty": { "value": 83915, "unit": "kg", "basis": "reported", "note": "185,000 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 157397,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "347,000 lb；《Air & Space Forces》另列 335,000 lb（约151,953 kg），差异可能来自型号标准或构型。",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 854, "unit": "km/h", "basis": "reported", "note": "461 kn。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 580, "unit": "km/h", "basis": "reported", "note": "310 kn，最佳巡航速度。", "sourceIds": ["s1"] },
+    "range": {
+      "value": 7400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "4,000 nmi；同一条目另称不加油航程超过5,000 nmi（约9,300 km），两处口径不一致。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 8800,
+      "unit": "m",
+      "basis": "reported",
+      "note": "29,000 ft（最低值）；《Air & Space Forces》另称升限高于35,000 ft（约10,700 m）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "不加油续航8小时以上；E-3D/E-3F及沙特部分E-3A使用CFM56发动机，续航约11小时。E-3G使用TF33发动机，可通过空中受油延长任务时间。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney TF33-PW-100A",
+      "type": "涡轮风扇发动机",
+      "thrustDry": {
+        "value": 96,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约21,500 lbf；《Air & Space Forces》列为21,000 lb。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "E-3G沿用E-3B/C的TF33发动机；E-3D、E-3F及沙特部分E-3A改用CFM56-2发动机。每台发动机驱动发电机，为雷达和任务电子设备供电。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械式飞行操纵系统（非电传飞控）",
+    "features": [
+      "沿用波音707-320B的常规飞行操纵布局",
+      "配自动飞行/自动驾驶与飞行管理系统",
+      "DRAGON升级换装5块6×8英寸彩色显示器、双CDU、数字音频分配、Mode 5/ADS-B、Inmarsat与VDL数据链和TAWS"
+    ],
+    "notes": "E-3G的Block 40/45升级主要针对任务计算机、操作员工作台、通信和电子支援系统，DRAGON项目针对飞行甲板航电；任务系统包括AN/APY-1/AN/APY-2雷达、二次监视雷达、电子支援措施和Link 16。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，起落架可收放；无舰载尾钩。机体保留单点地面受油和空中受油能力。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/e-3g/hero.jpg",
+      "width": 1600,
+      "height": 1031,
+      "alt": "美国空军 E-3“望楼”预警机在空中飞行，机背的旋转雷达罩清晰可见",
+      "caption": "美国空军 E-3“望楼”预警机（E-3 系列，尾号 71-1407）执行任务（2019 年 10 月）",
+      "author": "Senior Airman Roslyn Ward / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E-3_Sentry_Airborne_Warning_and_Control_System_(AWACS)_conducts_a_mission.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "operator",
+      "type": "detail",
+      "src": "/media/aircraft/e-3g/operator.jpg",
+      "width": 1600,
+      "height": 1064,
+      "alt": "北约 E-3 预警机任务舱内的两名系统操作员在显示台前工作",
+      "caption": "北约 E-3“望楼”预警机任务舱内的系统操作员（2008 年）；图为 E-3 系列，非 E-3G 专属",
+      "author": "Mass Communication Specialist 3rd Class Dustin Kelling / U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E-3_Sentry_system_operator_of_NATO.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing E-3 Sentry",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "E-3 Sentry",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/e-3-awacs/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Key E-3 AWACS Damaged in Iranian Attack on Saudi Air Base",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/key-e-3-awacs-aircraft-damaged-iranian-attack-saudi-air-base/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "AWACS upgrade achieves initial operational capability",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/494300/awacs-upgrade-achieves-initial-operational-capability/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "First flight (E-3 Block 40/45 upgrade)",
+      "publisher": "U.S. Air Force (Hanscom Air Force Base)",
+      "url": "https://www.hanscom.af.mil/News/Photos/igphoto/2000168907/mediaid/1272104/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "AWACS Enters the Homestretch",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/awacs-enters-the-homestretch/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

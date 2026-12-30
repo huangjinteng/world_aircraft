@@ -1,0 +1,173 @@
+{
+  "id": "space-shuttle-orbiter",
+  "familyId": "space-shuttle-family",
+  "name": {
+    "zh": "航天飞机轨道器",
+    "en": "Space Shuttle orbiter",
+    "aliases": ["Space Shuttle Orbiter", "Orbiter Vehicle", "OV-105", "航天飞机轨道飞行器"]
+  },
+  "categoryId": "spaceplane",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "rockwell-international", "role": "prime", "note": "轨道器主承包商，负责机体、乘员舱、热防护系统与总装" },
+    { "id": "nasa", "role": "partner", "note": "项目主管与运营机构" }
+  ],
+  "status": "retired",
+  "firstFlight": "1981-04-12",
+  "introduced": "1981-04-12",
+  "retired": "2011-07-21",
+  "summary": "美国航天飞机计划的可重复使用轨道器，1981 年 4 月至 2011 年 7 月间支撑了 135 次载人轨道任务，是唯一实现多次轨道往返并以水平着陆方式返回的载人航天飞机。",
+  "overview": [
+    {
+      "text": "航天飞机计划于 1972 年正式启动。企业号（OV-101）1977 年完成进场与着陆试验，1981 年 4 月 12 日哥伦比亚号执行 STS-1，首次把轨道器送入轨道。此后哥伦比亚、挑战者、发现、亚特兰蒂斯与奋进五架轨道器共执行 135 次任务；挑战者号（1986 年）和哥伦比亚号（2003 年）两次事故各造成 7 名航天员遇难。2011 年 7 月 21 日亚特兰蒂斯号完成 STS-135 后，轨道器机队全部退役。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "轨道器采用三角翼布局，机长约 37.2 m、翼展约 23.8 m，尾部装 3 台 RS-25 主发动机与 2 台轨道机动发动机（OMS），另有 44 台反作用控制（RCS）推进器。主体为铝合金结构，表面覆盖由二氧化硅瓦、增强碳-碳和柔性隔热毯组成的热防护系统；再入后以无动力滑翔方式水平着陆。货舱约 18.3 m × 4.6 m，可向近地轨道运送载荷并带回部分货物。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["航天飞机", "可重复使用航天器", "近地轨道", "NASA", "spaceplane", "reusable spacecraft"],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 7,
+      "note": "按任务配置 2–7 人；指令长与驾驶员固定，其余为任务专家/载荷专家。NASA 公开资料称最多 7 人，ESA 技术资料给出典型 7 人、最多 11 人（含救援构型）。"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "未设定期客运座位；随行任务专家计入乘员。" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 37.24, "unit": "m", "basis": "reported", "note": "122 ft 2 in；ESA 技术资料列 37.237 m", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 23.79, "unit": "m", "basis": "reported", "note": "78 ft 1 in", "sourceIds": ["s1", "s3"] },
+    "height": { "value": 17.86, "unit": "m", "basis": "reported", "note": "58 ft 7 in，起落架放下状态", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 249.9, "unit": "m²", "basis": "reported", "note": "2,690 ft²", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 78000, "unit": "kg", "basis": "reported", "note": "约 171,961 lb；各轨道器因改进略有差异", "sourceIds": ["s1", "s3"] },
+    "maxTakeoff": { "value": 110000, "unit": "kg", "basis": "reported", "note": "242,508 lb；最大着陆重量另约 100,000 kg", "sourceIds": ["s1", "s3"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 24400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "送入约 204 km 近地轨道的最大载荷；另有 24,310 kg 说法；送往国际空间站（约 407 km）时约 12,500 kg。货舱约 18.3 m × 4.6 m，可带回约 16,000 kg 货物。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 27870, "unit": "km/h", "basis": "reported", "note": "轨道速度约 7.8 km/s（Mach 25 量级）；再入阶段速度更高，并非大气层内常规飞行速度", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 643, "unit": "km", "basis": "reported", "note": "近地轨道运行高度约 185–643 km（公开规格），此处取上限；非常规大气层升限", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "unavailable",
+    "note": "不适用常规大气层飞行包线：上升段依赖主发动机与固体助推器，入轨后再入并作无动力滑翔，速度与高度跨越大范围，公开资料没有可用于常规包线图的完整数值数据。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "Rocketdyne Block II RS-25（航天飞机主发动机）",
+      "type": "液氢/液氧火箭发动机",
+      "thrustDry": { "value": 1860, "unit": "kN", "basis": "reported", "note": "真空推力，每台；发动机可上下/左右摆动 10.5°/8.5°，参与上升段控制", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    },
+    {
+      "count": 2,
+      "designation": "Aerojet AJ10-190（轨道机动系统，OMS）",
+      "type": "自燃推进剂（一甲基肼/四氧化二氮）火箭发动机",
+      "thrustDry": { "value": 26.7, "unit": "kN", "basis": "reported", "note": "真空推力，每台", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    },
+    {
+      "count": 44,
+      "designation": "反作用控制系统（RCS）推进器",
+      "type": "自燃推进剂姿控火箭发动机",
+      "notes": "前部 14 台主推力器 + 2 台微调推力器，尾部两侧各 12 台主推力器 + 2 台微调推力器。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控，五台 IBM AP-101 通用计算机冗余",
+    "features": [
+      "数字电传飞控",
+      "五台 IBM AP-101 冗余计算机",
+      "再入气动舵面（升降副翼、方向舵/减速板、机身襟翼）",
+      "RCS 姿态控制与 OMS 轨道机动",
+      "后期具备自动着陆能力"
+    ],
+    "notes": "上升段由三台主发动机摆动和 RCS 控制姿态，再入段由气动舵面与 RCS 协同控制；轨道器在 20 世纪 90 年代已具备自动着陆能力，用于应急处置。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前起落架与主起落架均为单轮",
+    "notes": "起落架通过热防护层上的舱门向下放出，一旦放出不能收起；只能手动释放，采用三重冗余液压，液压失效时由火工品解锁。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/space-shuttle-orbiter/hero.jpg",
+      "width": 1600,
+      "height": 862,
+      "alt": "亚特兰蒂斯号航天飞机轨道器放下起落架，准备降落在肯尼迪航天中心跑道",
+      "caption": "2008 年 2 月 20 日，亚特兰蒂斯号轨道器完成 STS-122 任务后进近肯尼迪航天中心航天飞机着陆设施跑道。",
+      "author": "NASA/Chuck Luzier",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Atlantis_landing_at_KSC_following_STS-122_(crop).jpg",
+      "sourceTitle": "File:Space Shuttle Atlantis landing at KSC following STS-122 (crop).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/space-shuttle-orbiter/photo-2.jpg",
+      "width": 1600,
+      "height": 1050,
+      "alt": "亚特兰蒂斯号航天飞机在 STS-125 任务中从肯尼迪航天中心发射升空",
+      "caption": "2009 年 5 月 11 日，亚特兰蒂斯号执行 STS-125 哈勃空间望远镜维修任务时发射升空。",
+      "author": "NASA",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:STS-125_Atlantis_Liftoff.jpg",
+      "sourceTitle": "File:STS-125 Atlantis Liftoff.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Space Shuttle orbiter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/space-shuttle/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Shuttle technical facts",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Space_Shuttle/Shuttle_technical_facts",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Space Shuttle program",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

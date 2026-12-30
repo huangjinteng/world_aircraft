@@ -1,0 +1,281 @@
+{
+  "id": "h-6k",
+  "familyId": "h-6-family",
+  "name": {
+    "zh": "轰-6K“战神”",
+    "en": "Xi'an H-6K strategic bomber",
+    "aliases": ["轰-6K", "H-6K", "战神", "God of War"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "xian-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2007-01-05",
+  "introduced": "2011",
+  "summary": "轰-6家族深度改进的远程战略轰炸机，2007年1月5日首飞、2011年服役；换装D-30KP-2涡扇发动机，翼下6个重型挂架，可携带长剑-20、鹰击-12等远程导弹，是空军空基远程打击的主力。",
+  "overview": [
+    {
+      "text": "轰-6K于2007年1月5日首飞，2011年正式服役；相对早期轰-6改装率超过90%，取消机头透明领航舱和机尾自卫炮塔，机头换装雷达，驾驶舱玻璃化，机组成员由6人减至3人（2015年新华社报道为4人，公开说法不一）。",
+      "sourceIds": ["s4", "s5", "s3"]
+    },
+    {
+      "text": "动力为2台D-30KP-2涡扇发动机，最大航程约8,000 km，作战半径约3,500 km，翼下6个重型挂架，最大载弹量公开口径为12—15吨（2026年央视称可达15吨，英文维基等资料列为12,000 kg）。2015年9月，轰-6K在纪念抗战胜利70周年阅兵中首次公开亮相；同年3月首次前出第一岛链赴西太平洋训练。",
+      "sourceIds": ["s5", "s1", "s3", "s7"]
+    },
+    {
+      "text": "武器方面，轰-6K是中国第一款可携带长剑-20（KD-20）空射巡航导弹的平台，并可挂载鹰击-12超音速反舰导弹和KD-88空地导弹；后续公开报道和影像显示其还可挂载高超声速导弹（外界称鹰击-21），该弹未列入当前武器目录。",
+      "sourceIds": ["s5", "s6"]
+    },
+    {
+      "text": "2025年9月3日阅兵中，3架轰-6N、3架轰-6K和3架轰-6J同场受阅；2026年11月，轰-6K作为空军首架参展飞机抵达珠海参加第十六届中国航展。",
+      "sourceIds": ["s7", "s4"]
+    }
+  ],
+  "tags": ["战略轰炸机", "轰-6K", "战神", "空射巡航导弹", "反舰导弹", "D-30KP-2", "bomber"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "2015年新华社称4人（驾驶、副驾驶、电子战/通信官、领航/轰炸官）；2026年央视称机组由6人减为3人，具体编制公开说法不一" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "公开报道中实际乘员为3—4人；2019年后官方报道出现“武器控制师”岗位。",
+    "sourceIds": ["s3", "s5", "s7"]
+  },
+  "dimensions": {
+    "length": { "value": 34.8, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 33, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 10.36, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 165, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "上述为轰-6/H-6K平台公开尺寸；H-6K机头与尾锥重新设计。"
+  },
+  "weights": {
+    "empty": { "value": 37200, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 95000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "机腹弹舱改为油箱，H-6K不承担货运任务。",
+      "sourceIds": ["s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1050,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 768,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约Mach 0.75。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 8000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2026年央视报道数据；英文维基通用规格表为6,000 km。",
+      "sourceIds": ["s5"]
+    },
+    "combatRadius": {
+      "value": 3500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2026年央视报道数据；部分资料称超过3,500 km。",
+      "sourceIds": ["s5"]
+    },
+    "serviceCeiling": {
+      "value": 12800,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Soloviev D-30KP-2",
+      "type": "俄制中低涵道比涡扇发动机",
+      "thrustDry": { "value": 118, "unit": "kN", "basis": "reported", "note": "约12,000 kgf。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "模拟式飞行控制系统（保留机械操纵接口，公开资料未证实采用数字电传）",
+    "features": ["数据总线航电", "模拟式飞控/自动驾驶辅助", "玻璃化座舱", "武器控制师席位"],
+    "notes": "《航空知识》刊文称H-6K航电采用数据总线、飞控为模拟式并与原有机械飞控对接；官方未公布飞控细目。",
+    "sourceIds": ["s8", "s7"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式、可收放；H-6K取消机尾自卫炮塔并重新设计尾锥。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 15000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2026年央视报道称最大载弹量可达15吨；英文维基及2020年前后报道为12,000 kg，差异可能源于挂载构型或改进批次。",
+      "sourceIds": ["s5", "s1"]
+    },
+    "hardpoints": 6,
+    "internalStations": 0,
+    "weapons": [
+      {
+        "weaponId": "kd-20",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "央视称轰-6K是中国第一款可携带长剑-20空射巡航导弹的平台；目录使用kd-20条目。",
+        "sourceIds": ["s5"]
+      },
+      {
+        "weaponId": "yj-12",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "2016年起公开画面显示轰-6K挂载鹰击-12，后续报道称可携多枚。",
+        "sourceIds": ["s5", "s1"]
+      },
+      {
+        "weaponId": "kd-88",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "2017年简氏援引央视画面报道H-6K携带KD-88空地导弹及配套制导吊舱。",
+        "sourceIds": ["s6"]
+      }
+    ],
+    "notes": "机腹弹舱改为油箱，H-6K无内置弹舱；后续公开影像出现疑似空射弹道/高超声速导弹挂载（外界有鹰击-21等说法），该弹种未列入当前武器目录，未在weapons中新建。",
+    "sourceIds": ["s5", "s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/h-6k/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2021 年国际军事比赛期间滑行的轰-6K 轰炸机",
+      "caption": "2021 年国际军事比赛期间降落的轰-6K。",
+      "author": "Andrei Shmatko",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_H-6K.jpg",
+      "sourceTitle": "File:Xian H-6K.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/h-6k/photo-2.jpg",
+      "width": 1600,
+      "height": 924,
+      "alt": "2015 年飞行中的轰-6K 轰炸机",
+      "caption": "2015 年 11 月日本防卫省拍摄的轰-6K 飞行画面。",
+      "author": "日本防卫省统合幕僚监部",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H-6K_20211_20151127.jpg",
+      "sourceTitle": "File:H-6K 20211 20151127.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/h-6k/photo-3.jpg",
+      "width": 1600,
+      "height": 1013,
+      "alt": "2018 年珠海航展前降落的轰-6K 轰炸机",
+      "caption": "2018 年珠海航展前在珠海金湾机场降落的轰-6K。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H-6K_landing_(cropped).jpg",
+      "sourceTitle": "File:H-6K landing (cropped).jpg"
+    },
+    {
+      "id": "plan-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/h-6k/plan-view.png",
+      "width": 1600,
+      "height": 1768,
+      "alt": "轰-6 加长翼尖型俯视剪影线图",
+      "caption": "轰-6 加长翼尖型俯视剪影（Greg Goebel 绘制，公有领域）；这是轰-6 家族的线图，并非轰-6K 专属三视图。",
+      "author": "Greg Goebel",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_H-6_(extended_wing)_top-view_silhouette.png",
+      "sourceTitle": "File:Xian H-6 (extended wing) top-view silhouette.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an H-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_H-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "轰-6",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BD%B0-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华社",
+      "url": "http://www.xinhuanet.com//mil/2015-09/06/c_128198674_5.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "航展集结！轰-6K率先前往珠海",
+      "publisher": "央视网",
+      "url": "https://military.cctv.com/2026/11/28/ARTIB8dtMXU5TdOTJAGK8zIf261127.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "“不怕‘六爷’挂得多，就怕‘六爷’挂一颗”，轰-6N挂惊雷-1引关注",
+      "publisher": "央视新闻（搜狐转载）",
+      "url": "https://www.sohu.com/a/1060440985_255783",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "简氏：轰6K对地打击能力大升级 可携带多型导弹",
+      "publisher": "中国网",
+      "url": "http://military.china.com.cn/2017-01/11/content_40077468.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "阅兵专号｜轰炸机梯队：战神展翼 换羽高飞",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.mil.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407668.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "轰6，凤凰涅槃",
+      "publisher": "航空知识",
+      "url": "https://m.163.com/dy/article/ICK9UNIL051284IN.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

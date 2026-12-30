@@ -1,0 +1,331 @@
+{
+  "organizations": [
+    {
+      "id": "airbus",
+      "name": { "zh": "空中客车", "en": "Airbus" },
+      "aliases": ["空客", "Airbus SE", "Airbus S.A.S."],
+      "countryIds": ["fr", "de", "es", "gb"],
+      "kind": "consortium",
+      "founded": "1970",
+      "notes": "欧洲跨国航空航天企业，客机产品线统称空中客车。"
+    },
+    {
+      "id": "airbus-defence-and-space",
+      "name": { "zh": "空中客车防务与航天", "en": "Airbus Defence and Space" },
+      "aliases": ["Airbus D&S", "空客防务与航天"],
+      "countryIds": ["de", "fr", "es", "gb"],
+      "kind": "division",
+      "parentId": "airbus"
+    },
+    {
+      "id": "airbus-helicopters",
+      "name": { "zh": "空中客车直升机", "en": "Airbus Helicopters" },
+      "aliases": ["Airbus Helicopters", "Eurocopter", "欧洲直升机"],
+      "countryIds": ["fr", "de"],
+      "kind": "division",
+      "parentId": "airbus"
+    },
+    {
+      "id": "boeing",
+      "name": { "zh": "波音", "en": "Boeing" },
+      "aliases": ["Boeing Company", "The Boeing Company", "波音公司"],
+      "countryIds": ["us"],
+      "kind": "company",
+      "founded": "1916"
+    },
+    {
+      "id": "lockheed-martin",
+      "name": { "zh": "洛克希德·马丁", "en": "Lockheed Martin" },
+      "aliases": ["Lockheed Martin Corporation", "洛马", "洛克希德"],
+      "countryIds": ["us"],
+      "kind": "company",
+      "founded": "1995"
+    },
+    {
+      "id": "lockheed-martin-skunk-works",
+      "name": { "zh": "洛克希德·马丁臭鼬工厂", "en": "Lockheed Martin Skunk Works" },
+      "aliases": ["臭鼬", "臭鼬工厂", "Skunk Works", "LM Skunk Works"],
+      "countryIds": ["us"],
+      "kind": "division",
+      "parentId": "lockheed-martin",
+      "notes": "洛克希德·马丁的先进设计部门，曾主导 U-2、SR-71、F-117、F-22、F-35 等项目的设计工作。"
+    },
+    {
+      "id": "northrop-grumman",
+      "name": { "zh": "诺斯罗普·格鲁曼", "en": "Northrop Grumman" },
+      "aliases": ["Northrop Grumman Corporation", "诺格", "Northrop"],
+      "countryIds": ["us"],
+      "kind": "company",
+      "founded": "1994"
+    },
+    {
+      "id": "general-dynamics",
+      "name": { "zh": "通用动力", "en": "General Dynamics" },
+      "aliases": ["General Dynamics Corporation", "通用动力公司"],
+      "countryIds": ["us"],
+      "kind": "company",
+      "founded": "1952"
+    },
+    {
+      "id": "dassault",
+      "name": { "zh": "达索航空", "en": "Dassault Aviation" },
+      "aliases": ["Dassault", "达索", "Avions Marcel Dassault"],
+      "countryIds": ["fr"],
+      "kind": "company",
+      "founded": "1929"
+    },
+    {
+      "id": "eurofighter",
+      "name": { "zh": "欧洲战斗机公司", "en": "Eurofighter Jagdflugzeug GmbH" },
+      "aliases": ["Eurofighter", "欧洲战斗机", "EFA"],
+      "countryIds": ["de", "es", "it", "gb"],
+      "kind": "consortium",
+      "founded": "1986",
+      "notes": "由空中客车防务与航天、BAE 系统公司和莱昂纳多共同持股的欧洲战斗机联合体。"
+    },
+    {
+      "id": "bae-systems",
+      "name": { "zh": "BAE 系统公司", "en": "BAE Systems" },
+      "aliases": ["BAE", "British Aerospace", "英国宇航"],
+      "countryIds": ["gb"],
+      "kind": "company"
+    },
+    {
+      "id": "leonardo",
+      "name": { "zh": "莱昂纳多", "en": "Leonardo S.p.A." },
+      "aliases": ["Leonardo", "Finmeccanica", "阿莱尼亚", "Alenia Aermacchi"],
+      "countryIds": ["it"],
+      "kind": "company"
+    },
+    {
+      "id": "saab",
+      "name": { "zh": "萨博", "en": "Saab AB" },
+      "aliases": ["Saab", "萨伯"],
+      "countryIds": ["se"],
+      "kind": "company"
+    },
+    {
+      "id": "united-aircraft-corporation",
+      "name": { "zh": "联合航空制造集团", "en": "United Aircraft Corporation" },
+      "aliases": ["UAC", "OAK", "联合航空制造公司"],
+      "countryIds": ["ru"],
+      "kind": "company",
+      "founded": "2006"
+    },
+    {
+      "id": "sukhoi",
+      "name": { "zh": "苏霍伊", "en": "Sukhoi" },
+      "aliases": ["Sukhoi Company", "苏霍伊设计局", "苏霍伊公司"],
+      "countryIds": ["ru"],
+      "kind": "company",
+      "parentId": "united-aircraft-corporation"
+    },
+    {
+      "id": "tupolev",
+      "name": { "zh": "图波列夫", "en": "Tupolev" },
+      "aliases": ["Tupolev Design Bureau", "图波列夫设计局", "图波列夫公司"],
+      "countryIds": ["ru"],
+      "kind": "design_bureau",
+      "parentId": "united-aircraft-corporation"
+    },
+    {
+      "id": "ilyushin",
+      "name": { "zh": "伊留申", "en": "Ilyushin" },
+      "aliases": ["Ilyushin Design Bureau", "伊柳辛", "伊留申设计局"],
+      "countryIds": ["ru"],
+      "kind": "design_bureau",
+      "parentId": "united-aircraft-corporation"
+    },
+    {
+      "id": "russian-helicopters",
+      "name": { "zh": "俄罗斯直升机", "en": "Russian Helicopters" },
+      "aliases": ["Russian Helicopters JSC", "俄直"],
+      "countryIds": ["ru"],
+      "kind": "company"
+    },
+    {
+      "id": "mil",
+      "name": { "zh": "米尔设计局", "en": "Mil Moscow Helicopter Plant" },
+      "aliases": ["Mil", "米尔", "米里设计局"],
+      "countryIds": ["ru"],
+      "kind": "design_bureau",
+      "parentId": "russian-helicopters"
+    },
+    {
+      "id": "kamov",
+      "name": { "zh": "卡莫夫", "en": "Kamov" },
+      "aliases": ["Kamov Design Bureau", "卡莫夫设计局"],
+      "countryIds": ["ru"],
+      "kind": "design_bureau",
+      "parentId": "russian-helicopters"
+    },
+    {
+      "id": "antonov",
+      "name": { "zh": "安东诺夫", "en": "Antonov" },
+      "aliases": ["Antonov Company", "安东诺夫设计局"],
+      "countryIds": ["ua"],
+      "kind": "company"
+    },
+    {
+      "id": "aerospatiale",
+      "name": { "zh": "法国宇航", "en": "Aérospatiale" },
+      "aliases": ["Aerospatiale", "SNIAS", "法国航空航天公司"],
+      "countryIds": ["fr"],
+      "kind": "company",
+      "notes": "协和飞机法方主承包商，1999 年后并入欧洲宇航防务集团。"
+    },
+    {
+      "id": "british-aircraft-corporation",
+      "name": { "zh": "英国飞机公司", "en": "British Aircraft Corporation" },
+      "aliases": ["BAC", "British Aircraft Corp."],
+      "countryIds": ["gb"],
+      "kind": "company",
+      "notes": "协和飞机英方主承包商。"
+    },
+    {
+      "id": "rockwell-international",
+      "name": { "zh": "罗克韦尔国际", "en": "Rockwell International" },
+      "aliases": ["Rockwell", "罗克韦尔"],
+      "countryIds": ["us"],
+      "kind": "company"
+    },
+    {
+      "id": "nasa",
+      "name": { "zh": "美国国家航空航天局", "en": "NASA" },
+      "aliases": ["National Aeronautics and Space Administration", "美国宇航局"],
+      "countryIds": ["us"],
+      "kind": "agency"
+    },
+    {
+      "id": "npo-energia",
+      "name": { "zh": "能源科研生产联合体", "en": "NPO Energia" },
+      "aliases": ["Energia", "NPO Energiya", "能源联合体"],
+      "countryIds": ["ru"],
+      "kind": "company"
+    },
+    {
+      "id": "npo-molniya",
+      "name": { "zh": "闪电科研生产联合体", "en": "NPO Molniya" },
+      "aliases": ["Molniya", "NPO Molniya", "闪电联合体"],
+      "countryIds": ["ru"],
+      "kind": "company"
+    },
+    {
+      "id": "general-atomics",
+      "name": { "zh": "通用原子", "en": "General Atomics" },
+      "aliases": ["General Atomics Aeronautical Systems", "GA-ASI", "通用原子航空系统"],
+      "countryIds": ["us"],
+      "kind": "company"
+    },
+    {
+      "id": "baykar",
+      "name": { "zh": "拜卡", "en": "Baykar" },
+      "aliases": ["Baykar Makina", "Baykar Defence", "拜卡尔"],
+      "countryIds": ["tr"],
+      "kind": "company"
+    },
+    {
+      "id": "sikorsky",
+      "name": { "zh": "西科斯基", "en": "Sikorsky Aircraft" },
+      "aliases": ["Sikorsky", "西科斯基飞机公司"],
+      "countryIds": ["us"],
+      "kind": "company",
+      "parentId": "lockheed-martin",
+      "founded": "1923"
+    },
+    {
+      "id": "bell",
+      "name": { "zh": "贝尔", "en": "Bell Textron" },
+      "aliases": ["Bell Helicopter", "贝尔直升机", "Bell Aircraft"],
+      "countryIds": ["us"],
+      "kind": "company",
+      "founded": "1935"
+    },
+    {
+      "id": "textron-aviation",
+      "name": { "zh": "德事隆航空", "en": "Textron Aviation" },
+      "aliases": ["Textron", "Beechcraft", "Raytheon Aircraft", "比奇"],
+      "countryIds": ["us"],
+      "kind": "company"
+    },
+    {
+      "id": "avic",
+      "name": { "zh": "中国航空工业集团", "en": "Aviation Industry Corporation of China" },
+      "aliases": ["AVIC", "中航工业", "中国航空工业集团公司"],
+      "countryIds": ["cn"],
+      "kind": "state_entity",
+      "founded": "2008"
+    },
+    {
+      "id": "chengdu-aircraft",
+      "name": { "zh": "成都飞机工业集团", "en": "Chengdu Aircraft Corporation" },
+      "aliases": ["成飞", "CAC", "成飞公司", "成都飞机工业（集团）有限责任公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "shenyang-aircraft",
+      "name": { "zh": "沈阳飞机工业集团", "en": "Shenyang Aircraft Corporation" },
+      "aliases": ["沈飞", "SAC", "沈飞公司", "沈阳飞机工业（集团）有限公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "xian-aircraft",
+      "name": { "zh": "西安飞机工业集团", "en": "Xi'an Aircraft Industry Group" },
+      "aliases": ["西飞", "XAC", "西飞公司", "西安飞机工业（集团）有限责任公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "shaanxi-aircraft",
+      "name": { "zh": "陕西飞机工业集团", "en": "Shaanxi Aircraft Corporation" },
+      "aliases": ["陕飞", "SAC-Shaanxi", "陕飞公司", "陕西飞机工业（集团）有限公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "harbin-aircraft",
+      "name": { "zh": "哈尔滨飞机工业集团", "en": "Harbin Aircraft Industry Group" },
+      "aliases": ["哈飞", "HAIG", "哈飞公司", "哈尔滨飞机工业（集团）有限责任公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "changhe-aircraft",
+      "name": { "zh": "昌河飞机工业集团", "en": "Changhe Aircraft Industries Corporation" },
+      "aliases": ["昌飞", "CAIC", "昌飞公司", "昌河飞机工业（集团）有限责任公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "hongdu",
+      "name": { "zh": "洪都航空工业集团", "en": "Hongdu Aviation Industry Group" },
+      "aliases": ["洪都", "HAIG-Hongdu", "洪都公司", "江西洪都航空工业集团有限责任公司"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "parentId": "avic"
+    },
+    {
+      "id": "comac",
+      "name": { "zh": "中国商用飞机有限责任公司", "en": "COMAC" },
+      "aliases": ["中国商飞", "商飞", "Commercial Aircraft Corporation of China"],
+      "countryIds": ["cn"],
+      "kind": "company",
+      "founded": "2008"
+    },
+    {
+      "id": "kazan-aircraft-plant",
+      "name": { "zh": "喀山飞机制造厂", "en": "Kazan Aircraft Plant" },
+      "aliases": ["KAP", "Kazan Aviation Plant", "喀山航空工厂"],
+      "countryIds": ["ru"],
+      "kind": "company"
+    }
+  ]
+}

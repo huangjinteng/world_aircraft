@@ -1,0 +1,270 @@
+{
+  "id": "c919",
+  "familyId": "c919-family",
+  "name": {
+    "zh": "C919",
+    "en": "COMAC C919",
+    "aliases": ["中国商飞 C919", "C919 干线客机", "COMAC C919", "C919 narrow-body"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "comac", "role": "prime", "note": "研制、总装、销售与客户支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2017-05-05",
+  "introduced": "2023-05-28",
+  "summary": "中国商飞研制的 158–192 座级单通道双发涡扇干线客机，2017 年首飞、2022 年取证、2023 年投入商业运营；目前正推进 C919-600 高高原缩短型和 C919-800 加长型，并接受 EASA 验证试飞。",
+  "overview": [
+    {
+      "text": "C919 于 2008 年立项，2015 年 11 月 2 日首架下线，2017 年 5 月 5 日首飞，2022 年 9 月 29 日取得中国民航局型号合格证，2022 年 12 月 9 日向中国东方航空交付首架，2023 年 5 月 28 日完成首次商业航班。2024 年 8 月 28 日，中国国际航空和中国南方航空同时接收首架 C919，其中国航首架为延程型（ER），C919 从单一启动用户扩展到三家国有航空公司；2024 年 12 月 19 日，C919 累计承运旅客突破 100 万人次。",
+      "sourceIds": ["s1", "s2", "s10"]
+    },
+    {
+      "text": "C919 为单通道窄体机，采用 158–192 座布局（8 座公务舱加 150 座经济舱至全经济舱 192 座），标准航程 4,075 km、延程型 5,555 km；装两台 CFM International LEAP-1C 涡扇发动机，最大起飞重量 75,100 kg（STD）/78,900 kg（ER），巡航 Mach 0.785，升限约 12,131 m。飞控为全权限电传系统并采用侧杆，起落架为前三点式可收放，由利勃海尔 LAMC 航空（长沙）合资公司负责；机体以铝合金为主。",
+      "sourceIds": ["s1", "s2", "s5", "s9", "s12"]
+    },
+    {
+      "text": "交付与产能方面，截至 2025 年 11 月，商飞称 C919 累计交付 26 架、在 30 余条航线上运营。2025 年商飞原计划交付 30 架，实际公开统计约 15–16 架；2025 年 5 月美国曾暂停 LEAP-1C 发动机对华销售，7 月恢复。2026 年公开报道的交付目标为 28 架以上，但截至 2026 年 11 月仅交付约 12 架，产能仍受发动机与供应链限制。",
+      "sourceIds": ["s1", "s4", "s8"]
+    },
+    {
+      "text": "2026 年，C919 项目继续推进系列化与国际化：1 月 EASA 确认已在上海开展 C919 验证试飞；C919-600 高高原缩短型于 1 月总装下线、7 月 29 日首飞，典型布局 140–160 座；C919-800 加长型计划 2030 年前投入服务，最多 240 座；8 月 13 日国航开通北京—乌兰巴托首个定期国际航班；12 月 7 日珠海航展签署 210 架 C919 家族订单。",
+      "sourceIds": ["s1", "s3", "s6", "s7"]
+    }
+  ],
+  "tags": ["干线客机", "单通道客机", "窄体客机", "C919", "中国商飞", "narrow-body", "COMAC"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组" },
+    "passengers": {
+      "typical": 158,
+      "max": 192,
+      "note": "典型 8J+150Y 共 158 座，全经济舱高密度最多 192 座；C919-600 为 140–160 座、C919-800 为 200–240 座。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 38.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": {
+      "value": 35.8,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含翼梢小翼；设计章节另有 33.6 m（基本翼）或 35.4 m（含小翼）的说法。",
+      "sourceIds": ["s1"]
+    },
+    "height": { "value": 11.95, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 129.15, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 45700, "unit": "kg", "basis": "reported", "note": "使用空重（OEW）", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 75100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "C919 STD 型为 75,100 kg；C919 ER 型为 78,900 kg。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大使用速度 Mach 0.82。",
+      "sourceIds": ["s11"]
+    },
+    "cruiseSpeed": {
+      "value": 835,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航 Mach 0.785（部分资料写作 Mach 0.78）。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 4075,
+      "unit": "km",
+      "basis": "reported",
+      "note": "C919 STD 型标准商载航程；C919 ER 型为 5,555 km。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 12131,
+      "unit": "m",
+      "basis": "reported",
+      "note": "39,800 ft。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International LEAP-1C28（基本型）/ LEAP-1C30 或 LEAP-1C30B1（延程型）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 129.98,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "基本型 LEAP-1C28 最大起飞推力 29,220 lbf；延程型 LEAP-1C30 为 137.1 kN。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "全时全权限电传飞控系统（full-authority fly-by-wire），配侧杆",
+    "features": ["全时全权限数字电传操纵", "侧杆（sidestick）控制", "控制律在国内民用飞机上首次自行研发设计", "霍尼韦尔提供主飞控系统"],
+    "note": "霍尼韦尔为 C919 提供包含电子、作动、MEMS 传感器、侧杆和其他驾驶舱控制部件在内的电传飞控方案。",
+    "sourceIds": ["s5", "s12"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；利勃海尔 LAMC 航空（长沙）合资公司负责 ARJ21/C919 起落架的总装与交付。",
+    "sourceIds": ["s1", "s9"]
+  },
+  "media": [
+    {
+      "id": "c919-hero",
+      "type": "photo",
+      "src": "/media/aircraft/c919/hero.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "中国东方航空 C919-100ER 客机在新加坡航展地面展示",
+      "caption": "2024 年新加坡航展上的中国东方航空 C919-100ER（注册号 B-919A）。",
+      "author": "S5A-0043",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_China_Eastern_Airlines_Comac_C919-100ER_B-919A_@_Singapore_Airshow_2024-02-25_(2).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "c919-photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/c919/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "中国东方航空 C919（B-919A）在北京首都国际机场进近着陆",
+      "caption": "2022 年 12 月，东航首架 C919（B-919A）在北京首都国际机场进行 100 小时验证飞行时着陆。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-919A@PEK_(20221226151722).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "c919-detail",
+      "type": "detail",
+      "src": "/media/aircraft/c919/detail.jpg",
+      "width": 1600,
+      "height": 2400,
+      "alt": "中国东方航空 C919（B-919A）翼梢小翼细节",
+      "caption": "东航 C919（B-919A）的翼梢小翼细节。",
+      "author": "Yuezhi Huang",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winglet_on_China_Eastern_B-919A.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Comac C919",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comac_C919",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C919",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/products/ca/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "First plateau version aircraft of C919 completes maiden flight",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202607/31/t20260731_7405788.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "COMAC attends Dubai Airshow: C919 and C909 debut in Middle East",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202511/18/t20251118_7404857.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Honeywell Named C919 Supplier",
+      "publisher": "Aviation Today",
+      "url": "https://www.aviationtoday.com/2010/07/15/honeywell-named-c919-supplier/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Órgão regulador de segurança aérea da Europa faz voos teste com jatos da chinesa Comac",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/pt/negocio/433LDPJK6NLNBLLIZOEBTRYBY4-2026-01-15/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "COMAC secures orders for 220 jets at Zhuhai Airshow",
+      "publisher": "China Daily",
+      "url": "https://global.chinadaily.com.cn/a/202612/07/WS6b165775e4b03ebf851a0bb6.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "港媒：C919将加快交付",
+      "publisher": "环球网",
+      "url": "https://www.163.com/dy/article/KK8S52UR0514R9OJ.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s9",
+      "title": "Liebherr à bord du C919",
+      "publisher": "Liebherr-Aerospace",
+      "url": "https://www.liebherr.com/fr-ma/aerospace-et-ferroviaire/aerospace/produits-et-solutions/zoom-sur-quelques-programmes/c919/c919-5606796",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s10",
+      "title": "A new phase in multi-user operations: Delivery of the first C919 to Air China and China Southern",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20240830/1de73b43e5a448438faf2c4809f82590/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s11",
+      "title": "科普图解：一图带你了解国产大飞机C919有多厉害",
+      "publisher": "人民网",
+      "url": "http://kpzg.people.com.cn/BIG5/n1/2022/0523/c404214-32427506.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s12",
+      "title": "【C919身边人】副总师黎先平：总体，代表了一架飞机的水平",
+      "publisher": "国务院国资委",
+      "url": "http://wap.sasac.gov.cn/n2588025/n2641611/n4518442/c8545985/content.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

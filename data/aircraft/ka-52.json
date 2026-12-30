@@ -1,0 +1,245 @@
+{
+  "id": "ka-52",
+  "familyId": "ka-50-family",
+  "name": {
+    "zh": "卡-52“短吻鳄”",
+    "en": "Kamov Ka-52 Alligator",
+    "aliases": ["Ka-52", "Alligator", "短吻鳄", "卡-52", "Hokum B"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["ru"],
+  "organizations": [
+    { "id": "kamov", "role": "designer", "note": "卡莫夫设计局并入俄罗斯直升机后负责设计" },
+    { "id": "russian-helicopters", "role": "manufacturer", "note": "由阿尔谢尼耶夫“进步”航空制造厂生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-06-25",
+  "introduced": "2011-05",
+  "summary": "卡莫夫在卡-50 基础上发展的双座并列武装直升机，采用共轴反转双旋翼、无尾桨布局和弹射救生系统，具备昼夜侦察、目标指示与反装甲打击能力，是俄罗斯陆军航空兵 2020 年代的主力攻击直升机。",
+  "overview": [
+    {
+      "text": "Ka-52 是 Ka-50 的双座改进型，1997 年 6 月 25 日首飞，2008 年开始批量生产，2011 年 5 月进入俄军服役。它改用并列双座布局，增加雷达与光电转塔，机翼挂点从 Ka-50 的 4 个增加到 6 个，并保留共轴反转旋翼与弹射座椅。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Ka-52 装备 2 台 VK-2500 涡轴发动机（单台 2,400 马力），最大起飞重量 10,800 kg，最大速度 300 km/h，航程 460 km，升限 5,500 m；可挂 12 枚 9K121“旋风”或 9M120“攻击”反坦克导弹、S-8/S-13 火箭弹和 Igla 系列空空导弹。截至 2026 年，俄军约装备 59 架 Ka-52 与 20 架 Ka-52M，埃及另有 46 架 Ka-52E。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Ka-52M 于 2020 年 8 月首飞、2023 年 1 月开始交付，换装探测距离更远的 GOES-451M 光电系统、加强起落架、改进座舱，并增加 LMUR（产品 305）导弹，俄军计划采购 114 架。Ka-52K 舰载型采用折叠旋翼和机翼、加强起落架与防腐蚀处理，挂点减至 4 个，2015 年 3 月首飞；4 架预生产型完成试验并具备量产条件，但截至 2026 年尚未大批量列装。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "Ka-52", "卡-52", "短吻鳄", "Alligator", "coaxial rotor"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "并列双座：飞行员与武器系统操作员，双套操纵" },
+    "passengers": { "typical": 0, "max": 0, "note": "专用武装直升机，无旅客或兵员座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.0, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "rotorDiameter": { "value": 14.5, "unit": "m", "basis": "reported", "note": "两副共轴反转三叶旋翼，每副直径 14.5 m", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 5.0, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "机身长 14.2 m，翼展 7.3 m；无尾桨。"
+  },
+  "weights": {
+    "empty": { "value": 7800, "unit": "kg", "basis": "reported", "note": "俄方公开资料列约 7.8 t；不同批次和构型有差异", "sourceIds": ["s5"] },
+    "maxTakeoff": {
+      "value": 10800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄国防部旧页面列 10,400 kg；Ka-52E 出口型最大起飞重量 12,200 kg",
+      "sourceIds": ["s2", "s3", "s6"]
+    },
+    "notes": "早期预生产型使用 TV3-117VMA 发动机，量产型换装 VK-2500；正常起飞重量约 10 吨级。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 300,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大允许速度 310 km/h（俄文维基）；Ka-52E 官方数据同为 300 km/h",
+      "sourceIds": ["s2", "s3"]
+    },
+    "cruiseSpeed": { "value": 260, "unit": "km/h", "basis": "reported", "sourceIds": ["s2", "s3"] },
+    "range": { "value": 460, "unit": "km", "basis": "reported", "note": "内部燃油", "sourceIds": ["s2", "s3"] },
+    "ferryRange": { "value": 1110, "unit": "km", "basis": "reported", "note": "转场航程", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 5500, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2", "s3"] },
+    "rateOfClimb": {
+      "value": 15,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "俄文维基列表；Ka-52E 官方数据 16 m/s，早期资料为 8 m/s",
+      "sourceIds": ["s2", "s3"]
+    },
+    "notes": "静升限约 4,000 m；数据随发动机批次、外挂构型和外界温度变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov VK-2500",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1790,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "起飞功率 2,400 shp；紧急功率 2,700 shp；预生产型与首批量产机使用 TV3-117VMA",
+        "sourceIds": ["s2"]
+      },
+      "sourceIds": ["s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "自动化飞行导航系统（SAU-800 自动驾驶仪），双套操纵",
+    "features": ["共轴反转双旋翼（无尾桨）", "自动驾驶与增稳", "并列双座双套操纵", "K-37-800M 弹射救生"],
+    "notes": "Ka-52 的自动化飞行导航系统可在手动、半自动和自动模式下控制飞行；共轴双旋翼取消尾桨，尾梁受损后仍可返回。",
+    "sourceIds": ["s2", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架单轮，主起落架单轮",
+    "notes": "可收放；舰载型 Ka-52K 采用加强起落架。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "6 挂点构型；早期 4 挂点构型为 2,000 kg，Rosoboronexport 的 Ka-52E 页面列最大载荷 2,942 kg",
+      "sourceIds": ["s2", "s3", "s4"]
+    },
+    "hardpoints": 6,
+    "gun": "1× 30 mm 2A42 机炮（460 发）",
+    "weapons": [
+      {
+        "weaponId": "9k121-vikhr",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多 12 枚（两侧各 6），最大射程约 8 至 10 km；也可使用 9M120 Ataka 反坦克导弹（未列入本目录）。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "4 个 B-8V20A 火箭巢，每巢 20 枚 S-8；另有 S-13 122 mm 火箭（未列入本目录）。",
+        "sourceIds": ["s2"]
+      },
+      {
+        "weaponId": "igla-s",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "Ka-52M 可配 Igla-S，最多 4 枚；基本型使用 9M39 Igla-V（未列入本目录）。",
+        "sourceIds": ["s2"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "公开资料称可挂 4 枚 500 kg 级航空炸弹；具体型别未逐项列出，通常包含 FAB-500 系列。",
+        "sourceIds": ["s2"]
+      }
+    ],
+    "notes": "俄文资料还列出 9M120 Ataka、S-13 火箭、LMUR（Ka-52M）等，均未列入本目录；公开资料提及的 Kh-25ML/MP 空地及反辐射导弹，其在 Ka-52 上的批量集成缺乏近期确证，故未单列。Ka-52K 正测试 Kh-35、Kh-38 等反舰/空地导弹，尚未形成批量服役能力。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ka-52/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "雪地上空迎面飞来的 Ka-52“短吻鳄”攻击直升机",
+      "caption": "俄罗斯空军的 Ka-52“短吻鳄”（黄色 99 号），2012 年 4 月。",
+      "author": "Alex Beltyukov",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-52.jpg",
+      "sourceTitle": "File:Kamov Ka-52.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ka-52/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "在 MAKS-2009 航展上进行飞行表演的 Ka-52",
+      "caption": "2009 年莫斯科国际航空航天展（MAKS-2009）上进行飞行表演的 Ka-52。",
+      "author": "Vlsergey",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ka-52_at_MAKS-2009.jpg",
+      "sourceTitle": "File:Ka-52 at MAKS-2009.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "cockpit",
+      "src": "/media/aircraft/ka-52/photo-3.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "Ka-52 并列双座座舱内部",
+      "caption": "俄罗斯空军 Ka-52 的并列双座座舱，2015 年 7 月。",
+      "author": "Fedor Leukhin",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Kamov_Ka-52_cockpit_(19604206626).jpg",
+      "sourceTitle": "File:Russian Air Force Kamov Ka-52 cockpit (19604206626).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kamov Ka-50",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-50",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ка-52",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-52",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Ka-52E",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/combat-and-combat-transport-helicopters/ka-52e/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Ka-52",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/content/files/press-rel/Ka-52%20PAS.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Наследник «Черной акулы»: в чем кроется гигантский потенциал Ка-52",
+      "publisher": "Телеканал «Звезда»",
+      "url": "https://tvzvezda.ru/news/201811120758-s673.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Боевой ударный вертолет Ка-52 «Аллигатор»",
+      "publisher": "Министерство обороны Российской Федерации",
+      "url": "https://structure.mil.ru/structure/forces/air/weapons/aviation/more.htm?id=10344128@morfMilitaryModel",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

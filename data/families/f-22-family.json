@@ -1,0 +1,97 @@
+{
+  "id": "f-22-family",
+  "name": { "zh": "F-22“猛禽”系列", "en": "Lockheed Martin F-22 Raptor family" },
+  "aliases": ["F-22", "Raptor", "猛禽"],
+  "summary": "从 ATF 计划验证机 YF-22 发展而来的第五代隐身制空战斗机家族；量产型仅有 F-22A，双座型、舰载型和战斗轰炸型均停留在计划阶段。",
+  "timeline": [
+    {
+      "id": "yf-22",
+      "designation": "YF-22",
+      "designationEn": "Lockheed YF-22",
+      "year": "1990",
+      "status": "prototype",
+      "summary": "ATF 计划验证机，1990 年 9 月首飞，1991 年赢得与 YF-23 的竞争，为 F-22A 的气动布局、推力矢量与航电架构奠定基础。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-22a",
+      "designation": "F-22A",
+      "designationEn": "F-22A Raptor",
+      "year": "1997",
+      "status": "in-service",
+      "aircraftId": "f-22a",
+      "summary": "量产单座型；1997 年首飞，2005 年服役，2000 年代初曾短暂改用 F/A-22 编号，2005 年恢复 F-22A。共生产 195 架，2011 年停产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-22b",
+      "designation": "F-22B",
+      "designationEn": "F-22B (proposed two-seat variant)",
+      "year": "1996",
+      "status": "cancelled",
+      "summary": "计划中的双座战斗型，与 F-22A 保持相同作战能力；1996 年因节省研制费用而取消，原定试验机订单转为 F-22A。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-22n",
+      "designation": "F-22N / NATF-22",
+      "designationEn": "Naval F-22 variant",
+      "year": "1991",
+      "status": "cancelled",
+      "summary": "美国海军 NATF 计划下的舰载型研究，考虑采用可变后掠翼并扩大武器挂载；1991 年随计划取消，未获正式编号。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "fb-22",
+      "designation": "FB-22",
+      "designationEn": "Lockheed Martin FB-22",
+      "year": "2002",
+      "status": "cancelled",
+      "summary": "基于 F-22 机身、放大三角翼的超声速隐身区域轰炸机方案，设想可携带至多 30 枚小直径炸弹；2006 年随四年度防务评审取消。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "x-44-manta",
+      "designation": "X-44 MANTA",
+      "designationEn": "Lockheed Martin X-44 MANTA",
+      "year": "2000",
+      "status": "cancelled",
+      "summary": "基于 F-22 的无尾、多轴推力矢量验证机方案，取消所有气动控制面；2000 年因经费停止而终止。",
+      "sourceIds": ["f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed Martin F-22 Raptor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Lockheed YF-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_YF-22",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Lockheed Martin FB-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_FB-22",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Lockheed Martin X-44 MANTA",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_X-44_MANTA",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

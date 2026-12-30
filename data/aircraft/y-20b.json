@@ -1,0 +1,242 @@
+{
+  "id": "y-20b",
+  "familyId": "y-20-family",
+  "name": {
+    "zh": "运-20B“鲲鹏”",
+    "en": "Xi'an Y-20B Kunpeng",
+    "aliases": ["Y-20B", "运-20B", "鲲鹏", "胖妞", "Kunpeng"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "xian-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2020-11",
+  "introduced": "2025",
+  "summary": "运-20家族换装4台国产WS-20大涵道比涡扇的改进型；2020年11月首飞，2024—2025年开始服役，2025年9月3日首次公开受阅，2026年珠海航展首次公开飞行表演和货舱展示。",
+  "overview": [
+    {
+      "text": "运-20B是运-20A的换发改进型。2020年11月，换装4台WS-20的运-20B首飞；Janes称其于2024—2025年开始进入空军服役。2025年9月3日，3架运-20B首次公开受阅；2026年12月珠海航展，运-20B首次公开飞行展示并开放货舱。",
+      "sourceIds": ["s5", "s6", "s4", "s8"]
+    },
+    {
+      "text": "动力为4台国产WS-20大涵道比涡扇发动机，单台约140 kN；相比D-30KP-2推力更大、耗油更低，使运-20B达到66吨的设计载重，航程和飞行性能进一步提升。2026年4月，运-20B首次执行赴韩接迎志愿军烈士遗骸任务。",
+      "sourceIds": ["s3", "s6", "s7"]
+    },
+    {
+      "text": "运-20B采用模块化任务设计，可加装软管加油吊舱执行多用途加油运输（MRTT）任务，图中加油构型仍保留货舱空间；官方还表示其具备向预警机、电子战平台等角色拓展的潜力。",
+      "sourceIds": ["s6", "s9"]
+    }
+  ],
+  "tags": ["战略运输机", "运-20B", "WS-20", "国产发动机", "大涵道比涡扇", "MRTT", "airlift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "正副驾驶和货物装卸员；公开报道称机组3人" },
+    "passengers": { "typical": 0, "max": 0, "note": "运输机，无旅客座位" },
+    "troops": { "typical": 120, "max": 300, "note": "公开数据为运-20级别载员能力，具体构型载员未单独公布" },
+    "notes": "货舱可加装乘客甲板；换装WS-20后最大载重达到66吨。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 47, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "wingspan": { "value": 45, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "height": { "value": 15, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "wingArea": { "value": 310, "unit": "m²", "basis": "reported", "sourceIds": ["s3"] },
+    "notes": "平台尺寸与运-20A相同；公开资料另有翼展50米口径。"
+  },
+  "weights": {
+    "empty": { "value": 100000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 220000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 66000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "换装WS-20后达到的设计载重指标。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 920,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开常见值；部分资料给出900/926 km/h。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": {
+      "value": 7800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开规格表数据（载2辆15式坦克）；不同载重构型航程口径不一。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 10000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "转场航程（载16.5吨货物）；公开报道称换装WS-20后航程进一步增加。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 13000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Shenyang WS-20",
+      "type": "国产大涵道比涡扇发动机",
+      "thrustDry": { "value": 140, "unit": "kN", "basis": "reported", "note": "中文资料有140—160 kN说法，本档案取140 kN。", "sourceIds": ["s1", "s2"] },
+      "notes": "WS-20以WS-10核心机为基础研制，替代D-30KP-2。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": ["数字电传操纵", "液压系统与飞控计算机升级", "全玻璃化座舱与高度集成航电"],
+    "notes": "中国军网报道飞行员称运-20B与运-20A相比动力、液压等系统均换代，操纵品质提升；具体余度等级公开资料未披露。",
+    "sourceIds": ["s7", "s9"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主起落架每侧3组双轮，共12个主轮；前起落架双轮",
+    "notes": "14轮多支柱、宽轮距布局，适应简易和软质跑道。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/y-20b/hero.jpg",
+      "width": 6048,
+      "height": 4024,
+      "alt": "运-20B 运输机在珠海航展上空低空通场，四台 WS-20 发动机清晰可见",
+      "caption": "运-20B（机号 20440）在 2026 年珠海航展上进行低空通场",
+      "author": "Benlisquare",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_Xi%27an_Y-20B_(20440)_performing_low_altitude_flyby_at_Zhuhai_Air_Show_2026.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/y-20b/photo-2.jpg",
+      "width": 6048,
+      "height": 4024,
+      "alt": "从下往上拍摄的运-20B 运输机，可见机翼下四台发动机",
+      "caption": "运-20B（机号 20440）在 2026 年珠海航展上向左压坡度盘旋，机翼下四台 WS-20 发动机",
+      "author": "Benlisquare",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_Xi%27an_Y-20B_(20440)_banking_left_at_Zhuhai_Air_Show_2026.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/y-20b/photo-3.jpg",
+      "width": 6048,
+      "height": 4024,
+      "alt": "低空飞行中的运-20B 运输机侧面轮廓",
+      "caption": "运-20B（机号 20440）低空飞行侧面轮廓（2026 年珠海航展）",
+      "author": "Benlisquare",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_Xi%27an_Y-20B_(20440)_low_altitude_side_profile_at_Zhuhai_Air_Show_2026.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an Y-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_Y-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "运-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://www.chinadaily.com.cn/a/202509/04/WS68b8e805a3108622abc9ec46_5.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "阅兵专号｜运输机梯队：鲲鹏乘风 扶摇万里",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407694.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Airshow China 2021: China testing two types of indigenous engines for Y-20 transport aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/airshow-china-2021-china-testing-two-types-of-indigenous-engines-for-y-20-transport-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "China discloses MRTT capability for Y-20B transport aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/china-discloses-mrtt-capability-for-y-20b-transport-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "Official PLA Y-20 promo video debuts rare footage of H-6N aerial refueling, surface-to-air missile loading",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16470438.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "PLA Air Force Aircraft for Airshow China 2026 all arrive in Zhuhai",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16503494.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s9",
+      "title": "State media explains modular refueling pods' role in Y-20B dual tanker-transport capability",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16494710.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

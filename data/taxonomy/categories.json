@@ -1,0 +1,85 @@
+{
+  "categories": [
+    {
+      "id": "airliner",
+      "name": { "zh": "客机", "en": "Airliner" },
+      "slug": "airliner",
+      "tagline": "民用运输 · 航线客机",
+      "description": "用于定期航线运输的民用飞机，包含窄体与宽体、常规与超音速客机。档案关注座位布局、航程、动力与客舱方案。",
+      "icon": "airliner",
+      "order": 1
+    },
+    {
+      "id": "fighter",
+      "name": { "zh": "战斗机", "en": "Fighter" },
+      "slug": "fighter",
+      "tagline": "制空 · 多用途 · 舰载",
+      "description": "以空战为主、兼顾对地/对海打击的战术飞机。档案包含飞控、武器挂载、传感器与型号迭代。",
+      "icon": "fighter",
+      "order": 2
+    },
+    {
+      "id": "transport",
+      "name": { "zh": "军用运输机", "en": "Military Transport" },
+      "slug": "transport",
+      "tagline": "战略投送 · 战术空运",
+      "description": "执行人员、装备与货物投送的军用运输平台，按载重、货舱、短距起降与战略航程区分。",
+      "icon": "transport",
+      "order": 3
+    },
+    {
+      "id": "bomber",
+      "name": { "zh": "轰炸机", "en": "Bomber" },
+      "slug": "bomber",
+      "tagline": "战略打击 · 防区外投射",
+      "description": "以对地/对海打击为核心任务的军用飞机，记录载弹量、弹舱/挂点、巡航导弹与核常任务能力。",
+      "icon": "bomber",
+      "order": 4
+    },
+    {
+      "id": "helicopter",
+      "name": { "zh": "直升机", "en": "Helicopter" },
+      "slug": "helicopter",
+      "tagline": "旋翼 · 通用 · 攻击",
+      "description": "依靠旋翼提供升力与推力的航空器，覆盖武装攻击、通用运输、舰载与特种任务型号。",
+      "icon": "helicopter",
+      "order": 5
+    },
+    {
+      "id": "special",
+      "name": { "zh": "特种任务机", "en": "Special Mission Aircraft" },
+      "slug": "special",
+      "tagline": "预警 · 加油 · 巡逻",
+      "description": "承担预警指挥、空中加油、海上巡逻、电子侦察等任务的特种平台，平台出身与任务系统是档案重点。",
+      "icon": "special",
+      "order": 6
+    },
+    {
+      "id": "trainer",
+      "name": { "zh": "教练机", "en": "Trainer" },
+      "slug": "trainer",
+      "tagline": "飞行员培养 · 战斗入门",
+      "description": "从初级/中级飞行训练到战斗入门的高级教练机与战斗教练机，记录训练定位、飞控与座舱配置。",
+      "icon": "trainer",
+      "order": 7
+    },
+    {
+      "id": "spaceplane",
+      "name": { "zh": "航天飞机 / 空天飞行器", "en": "Spaceplane" },
+      "slug": "spaceplane",
+      "tagline": "轨道往返 · 可重复使用",
+      "description": "可在大气层与近地空间往返的轨道器或空天飞行器，记录乘员、轨道性能、热防护与着陆方式。",
+      "icon": "spaceplane",
+      "order": 8
+    },
+    {
+      "id": "uav",
+      "name": { "zh": "无人机", "en": "Unmanned Aircraft" },
+      "slug": "uav",
+      "tagline": "无人作战 · 侦察监视",
+      "description": "无需机上乘员的遥控/自主航空器，涵盖察打一体、长航时侦察与隐身无人作战平台。",
+      "icon": "uav",
+      "order": 9
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "uh-60m",
+  "familyId": "uh-60-family",
+  "name": {
+    "zh": "UH-60M“黑鹰”",
+    "en": "Sikorsky UH-60M Black Hawk",
+    "aliases": ["UH-60M", "Black Hawk", "黑鹰", "UH-60", "H-60"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "sikorsky",
+      "role": "prime",
+      "note": "现属洛克希德·马丁公司，负责 UH-60M 的设计、生产与持续升级"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2003-09-17",
+  "introduced": "2006-07",
+  "summary": "UH-60“黑鹰”系列的现役通用型，换装 T700-GE-701D 发动机、改进旋翼与数字化座舱，可执行空中突击、运输、医疗后送和灾害救援等任务，是美国陆军数量最多的通用直升机。",
+  "overview": [
+    {
+      "text": "UH-60M 是 UH-60L 的后续升级型，2003 年 9 月首飞，2006 年 7 月开始交付，2007 年 12 月获准全速生产。它采用 T700-GE-701D 发动机、改进型旋翼桨叶和数字化座舱与导航系统，载荷与高温高原性能优于 L 型。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该型可搭载 2 名飞行员和 2 名舱门机组成员，最多运送约 11 至 12 名士兵，或吊运约 4.1 吨货物；机身两侧可装舱门机枪，并可用 ESSS/ETS 短翼挂载副油箱或武器。2025 年 1 月美国陆军装备约 931 架 UH-60M，澳大利亚、瑞典、斯洛伐克、希腊等国也在采购或使用。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "2026 年 3 月，西科斯基完成 H-60Mx 验证机的 MATRIX 自主套件集成并交付美国陆军；该机把传统的机械/液压主操纵改为全权限电传飞控，是陆军 H-60 系列中首架电传、可选驾驶飞机，标准 UH-60M 仍保留机械驾驶系统。",
+      "sourceIds": ["s4"]
+    }
+  ],
+  "tags": ["通用直升机", "多用途直升机", "UH-60M", "黑鹰", "Black Hawk", "utility helicopter", "medium-lift"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 4, "note": "2 名飞行员；典型另有 2 名舱门机枪手/机组成员" },
+    "troops": {
+      "typical": 11,
+      "max": 12,
+      "note": "维基百科按 11 名士兵；洛克希德·马丁称可载 12 名全副武装士兵"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.76, "unit": "m", "basis": "reported", "note": "含旋翼", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 16.36, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.13, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "机身长 15.27 m、机身宽 2.36 m；主旋翼四叶、尾桨四叶。"
+  },
+  "weights": {
+    "empty": { "value": 5675, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 9979, "unit": "kg", "basis": "reported", "note": "22,000 lb；最大毛重", "sourceIds": ["s1", "s2"] },
+    "notes": "内部载荷约 1,450 kg，外挂吊运约 4,100 kg。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 4100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "外挂吊运；内部约 1,450 kg。洛克希德·马丁页面称内部或外部载荷合计 4,080 kg（9,000 lb）",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 294,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "159 kn；部分军方/出口资料标 300 km/h",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 282,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "152 kn，最大航程状态；另有 230 km/h 巡航说法",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": { "value": 590, "unit": "km", "basis": "reported", "note": "320 nmi 作战范围", "sourceIds": ["s1"] },
+    "ferryRange": {
+      "value": 2221,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,199 nmi，带 ESSS 短翼与副油箱",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 5800,
+      "unit": "m",
+      "basis": "reported",
+      "note": "19,000 ft；部分资料标 6,000 m",
+      "sourceIds": ["s1"]
+    },
+    "rateOfClimb": { "value": 8.36, "unit": "m/s", "basis": "reported", "note": "1,646 ft/min", "sourceIds": ["s1"] },
+    "notes": "巡航速度为最大航程状态；出口用户与机型手册的巡航/航程数据因任务构型而异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric T700-GE-701D",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1418,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "维基百科列表 1,902 shp（1,418 kW）；部分资料按 2,000 shp（1,491 kW）计",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字自动飞行控制系统（AFCS），液压机械主操纵",
+    "features": ["数字自动飞行控制与增稳", "四叶全铰接主旋翼与弹性轴承", "数字座舱与综合导航", "可配外挂燃油系统"],
+    "notes": "标准 UH-60M 保留机械/液压主操纵；2026 年交付的 H-60Mx 试验机改为全权限电传飞控。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "后三点式：两具主起落架各单轮，尾部一具尾轮",
+    "notes": "不可收放；主起落架为双级油气减震，机身与座椅按抗坠毁标准设计。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/uh-60m/hero.jpg",
+      "width": 1600,
+      "height": 1032,
+      "alt": "台湾地区陆军编号 901 的 UH-60M“黑鹰”通用直升机",
+      "caption": "台湾地区陆军（中华民国陆军）的 UH-60M“黑鹰”通用直升机，机号 901。",
+      "author": "中華民國總統府",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ROCA_UH-60M_Black_Hawk.jpg",
+      "sourceTitle": "File:ROCA UH-60M Black Hawk.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/uh-60m/photo-2.jpg",
+      "width": 1600,
+      "height": 1143,
+      "alt": "两架 UH-60M 准备降落在“巴丹”号两栖攻击舰飞行甲板",
+      "caption": "美国陆军第160特种作战航空团的两架 UH-60M，2006 年 2 月准备降落于“巴丹”号两栖攻击舰。",
+      "author": "PHAN Pedro A. Rodriguez, USN",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_UH-60M,_160th_SOAR_on_USS_Bataan_on_10_Feb._2006.jpg",
+      "sourceTitle": "File:Two UH-60M, 160th SOAR on USS Bataan on 10 Feb. 2006.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/uh-60m/photo-3.png",
+      "width": 1600,
+      "height": 961,
+      "alt": "UH-60 黑鹰直升机三视图",
+      "caption": "UH-60“黑鹰”三视图（UH-60 系列通用外形，并非 UH-60M 专属配置）。",
+      "author": "FOX 52",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60_Black_Hawk_orthographical_image.svg",
+      "sourceTitle": "File:Sikorsky UH-60 Black Hawk orthographical image.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sikorsky UH-60 Black Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "UH-60M BLACK HAWK Helicopter",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/sikorsky-uh-60m-black-hawk-helicopter.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "UH-60M Black Hawk Helicopter (Selected Acquisition Report, December 2021)",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Selected_Acquisition_Reports/FY_2021_SARS/22-F-0762_UH-60M_SAR_2021.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Sikorsky Completes Integration of MATRIX Autonomy Suite on U.S. Army's UH-60Mx BLACK HAWK Helicopter",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2026-03-23-Sikorsky-Completes-Integration-of-MATRIX-Autonomy-Suite-on-U-S-Armys-UH-60MX-Black-Hawk-R-Helicopter",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

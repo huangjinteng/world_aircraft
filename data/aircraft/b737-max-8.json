@@ -1,0 +1,325 @@
+{
+  "id": "b737-max-8",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737 MAX 8",
+    "en": "Boeing 737 MAX 8",
+    "aliases": [
+      "737 MAX 8",
+      "737-8",
+      "B737 MAX 8",
+      "MAX 8",
+      "Boeing 737-8"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "研制、总装与客户支持"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2016-01-29",
+  "introduced": "2017-05-22",
+  "summary": "波音 737 MAX 家族中首个投入运营的改型，换装 CFM LEAP-1B 并采用分裂式翼梢小翼与升级航电；2016 年首飞、2017 年由马印航空投入运营，是 178 座级单通道客机的主力，2019—2020 年因两起空难全球停飞后完成复飞。",
+  "overview": [
+    {
+      "text": "波音于 2011 年 8 月 30 日推出 737 MAX，MAX 8 于 2013 年 7 月完成构型冻结，2016 年 1 月 29 日首飞；2017 年 5 月首架交付马印航空，5 月 22 日在吉隆坡—新加坡航线上投入商业运营。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "MAX 8 长 39.52 m、翼展 35.9 m，最大起飞重量 82,640 kg，装两台 LEAP-1B28 涡扇（每台 28,690 lbf）。与 737NG 相比，该机采用分裂式翼梢小翼、重新设计的尾锥和 787 风格的大尺寸驾驶舱显示屏；为容纳更大直径的风扇，前起落架加长约 8 in，主起落架、支撑结构和部分机身蒙皮相应加强。典型两舱 178 座、最大 210 座，航程 3,500 nmi（6,482 km），最大使用 Mach 0.82、巡航 Mach 0.79。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s8"
+      ]
+    },
+    {
+      "text": "2018 年 10 月 29 日狮航 610 航班与 2019 年 3 月 10 日埃塞俄比亚航空 302 航班两起空难后，737 MAX 于 2019 年 3 月在全球范围内停飞；美国联邦航空局（FAA）于 2020 年 11 月 18 日批准复飞，巴西 Gol 航空于 12 月 9 日率先恢复商业运营，中国民航局于 2021 年 12 月批准复飞。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "2024 年 1 月 5 日阿拉斯加航空 1282 航班发生门塞脱落，FAA 随后限制 737 MAX 增产并要求波音改进质量与安全流程。2026 年 8 月 3 日 FAA 认证 MAX 7，首架于 12 月 15 日交付西南航空；2026 年 10 月 20 日 FAA 认证 MAX 10。MAX 8 仍是 MAX 家族的订单与交付主力，截至 2026 年中约占未交付 737 MAX 订单的 58%。",
+      "sourceIds": [
+        "s1",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ]
+    }
+  ],
+  "tags": [
+    "窄体客机",
+    "单通道客机",
+    "737 MAX",
+    "波音",
+    "LEAP-1B",
+    "MCAS",
+    "narrow-body"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "双人制飞行机组"
+    },
+    "passengers": {
+      "typical": 178,
+      "max": 210,
+      "note": "波音现行技术参数：两舱布局 160–180 座，最大 210 座；本档案取常见两舱 178 座为典型值。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 39.52,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 35.9,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 12.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "机身宽 3.76 m；翼展不含分裂式翼梢小翼的额外展开。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 82640,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "182,200 lb。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  },
+  "cargo": {
+    "volume": {
+      "value": 43.6,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "1,540 cu ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 876,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。",
+      "sourceIds": [
+        "s8"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 844,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航 Mach 0.79；按 35,000 ft 标准大气换算约 844 km/h。",
+      "sourceIds": [
+        "s8"
+      ]
+    },
+    "range": {
+      "value": 6482,
+      "unit": "km",
+      "basis": "reported",
+      "note": "3,500 nmi。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12497,
+      "unit": "m",
+      "basis": "reported",
+      "note": "41,000 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International LEAP-1B28",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 127.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "28,690 lbf；MAX 8 的典型取证构型，家族另有不同推力选型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵（非全电传），扩展扰流板采用电传操纵",
+    "features": [
+      "钢索、滑轮与液压助力主操纵面",
+      "扩展扰流板电传操纵",
+      "MCAS 机动特性增强系统（事故后修改）",
+      "驾驶盘（yoke）操纵"
+    ],
+    "note": "为保持与 737NG 的型别通用性，波音仅对飞控作有限改动；MCAS 用于补偿更大发动机短舱带来的俯仰特性，在两起空难后由 FAA/EASA 要求修改。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "前起落架加长约 8 in（约 20 cm）以容纳 LEAP-1B，主起落架与支撑结构加强。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-max-8/hero.jpg",
+      "alt": "波音 737-8 MAX（N8704Q）在范堡罗航展",
+      "caption": "波音 737-8 MAX（N8704Q）在 2016 年范堡罗航展",
+      "author": "Oleg V. Belyakov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-8_MAX_FIA16_Belyakov_(cropped).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-max-8/photo-2.jpg",
+      "alt": "波音 737 MAX 8（N7201S）在范堡罗航展",
+      "caption": "波音 737 MAX 8（N7201S）在 2018 年范堡罗国际航展",
+      "author": "Steve Lynes",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EGLF_-_Boeing_737_Max_-_N7201S_(43406207022).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 737 MAX",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_737_MAX",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "737 MAX",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/commercial/737max",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Type Certificate Data Sheet A16WE",
+      "publisher": "Federal Aviation Administration",
+      "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Federal Aviation Administration Issues Certification for Boeing 737 MAX-10",
+      "publisher": "Federal Aviation Administration",
+      "url": "https://www.faa.gov/newsroom/federal-aviation-administration-issues-certification-boeing-737-max-10",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "FAA certifies Boeing's 737 MAX 7, its smallest MAX model",
+      "publisher": "The Seattle Times",
+      "url": "https://www.seattletimes.com/business/boeing-aerospace/faa-certifies-boeings-737-max-7-its-smallest-max-model/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Boeing delivers first 737-7 to Southwest Airlines",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Here's How Many 737 MAX Jets Boeing Builds Per Month In 2026",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/how-many-737-max-jets-boeing-builds-month-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "This Is How Fast The Boeing 737 MAX Can Fly",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/how-fast-boeing-737-max/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

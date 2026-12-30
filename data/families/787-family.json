@@ -1,0 +1,88 @@
+{
+  "id": "787-family",
+  "name": { "zh": "波音 787“梦想客机”系列", "en": "Boeing 787 Dreamliner family" },
+  "aliases": ["787", "Dreamliner", "梦想客机", "Boeing 787 family"],
+  "summary": "波音 787 系列是 2009 年首飞的双发宽体客机家族，以复合材料机体、无引气电气架构和电传飞控为特点，包括 787-8、787-9、787-10 三个量产型和已取消的 787-3；787-9/10 于 2026 年获得 FAA 增重型批准。",
+  "timeline": [
+    {
+      "id": "787-8",
+      "designation": "787-8",
+      "designationEn": "Boeing 787-8 Dreamliner",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "家族首个型号，2009 年 12 月 15 日首飞，2011 年 10 月 25 日由全日空投入商业运营；机身长 56.7 m，典型两舱 242 座，采用两台 GEnx-1B 或 Trent 1000 发动机。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b787-9",
+      "designation": "787-9",
+      "designationEn": "Boeing 787-9 Dreamliner",
+      "year": "2013",
+      "status": "in-service",
+      "aircraftId": "b787-9",
+      "summary": "2013 年 9 月 17 日首飞，2014 年 8 月 7 日由全日空投入商业运营；是家族订单最多的改型，2026 年 3 月获 FAA 批准 iMTOW 增重型，最大起飞重量提高至 259,228 kg。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "787-10",
+      "designation": "787-10",
+      "designationEn": "Boeing 787-10 Dreamliner",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "2017 年 3 月 31 日首飞，2018 年 3 月 25 日交付启动客户新加坡航空，2018 年 4 月 3 日投入商业运营；机身长 68.3 m，典型两舱 336 座，航程 6,330 nmi（11,723 km）。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "787-3",
+      "designation": "787-3",
+      "designationEn": "Boeing 787-3 (cancelled)",
+      "year": "2004",
+      "status": "cancelled",
+      "summary": "最初规划的日本国内短程型，缩短翼展至 51.7 m 以适配机场登机口，载客 290–330 人；2010 年 12 月因订单转换和发展资源集中于 787-8 而被取消。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "787f",
+      "designation": "787F（拟议货机）",
+      "designationEn": "Boeing 787 Freighter (proposed)",
+      "year": "2022",
+      "status": "planned",
+      "summary": "波音研究中的原厂货机型，尚未正式启动；2026 年公开报道仍显示未立项，业界关注其作为 767-300F 后续方案的可能性。",
+      "sourceIds": ["f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing 787 Dreamliner",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "787 Technical Specifications",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/commercial/787#technical-specifications",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "FAA clears higher takeoff weight for 787-9 and 787-10",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/features/2026/03/faa-clears-higher-takeoff-weight-for-787-9-and-787-10",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Airbus Built The A350F, But Why Hasn't Boeing Produced A 787 Freighter?",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/airbus-built-a350f-why-boeing-no-787f/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "yy-20a",
+  "familyId": "y-20-family",
+  "name": {
+    "zh": "运油-20A（YY-20A）",
+    "en": "Xi'an YY-20A aerial refuelling aircraft",
+    "aliases": ["运油-20", "运油-20A", "YY-20", "YY-20A", "Y-20U", "YU-20"]
+  },
+  "categoryId": "special",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "xian-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2018",
+  "introduced": "2022",
+  "summary": "在运-20A基础上研制的专用空中加油型。2022年空军宣布其正式服役，同年首次在珠海航展公开飞行；采用三点软式加油系统，可同时为两架战斗机加油，并保留空运、空降和空投能力。",
+  "overview": [
+    {
+      "text": "运油-20A以运-20A为基础平台，官方称其保留空运、空降和空投能力，可实现三点软式加油。2022年7月31日，空军发言人宣布国产运油-20已正式进入空军部队服役；同年11月，运油-20A首次在珠海航展公开飞行展示。",
+      "sourceIds": ["s3", "s4"]
+    },
+    {
+      "text": "外界卫星图像显示运-20加油型于2018年出现，随后开展试飞；中文维基称其2019年起试飞、2020年6月首次曝光。2022年珠海航展及其后公开报道使用运油-20A/YY-20A编号（英文报道亦称YU-20），此前外界称Y-20U或YU-20。2026年6月官方宣传片首次公开运油-20为轰-6N加油，此前已为歼-20、歼-16等战斗机加油。",
+      "sourceIds": ["s1", "s2", "s3", "s4", "s5", "s6"]
+    },
+    {
+      "text": "公开报道称其最大载油量超过100吨，可供输油量超过50吨，约相当于4架轰油-6；两侧翼下吊舱可同时为2架战斗机加油，机身中线加油点适用于轰炸机、预警机等大型机。后机身设有空中加油操作员工作站。",
+      "sourceIds": ["s2"]
+    },
+    {
+      "text": "2025年9月3日阅兵中，3架运油-20A分别与轰-6N、歼-16、歼-20组成加受油机梯队，模拟空中加油状态通过天安门；官方称运油-20A载油量更大、作战半径更广、滞空时间更长。",
+      "sourceIds": ["s8"]
+    },
+    {
+      "text": "与运-20A相比，运油-20A的起落架舱整流罩改为更锐利的直线过渡，以改善尾部气流；2026年珠海航展上仍作为现役加油机参展。",
+      "sourceIds": ["s2", "s7"]
+    }
+  ],
+  "tags": ["空中加油机", "运油-20A", "YY-20A", "三点软式加油", "特种任务机", "aerial refuelling"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "飞行机组约3人，另设空中加油操作员；确切编制未公开" },
+    "passengers": { "typical": 0, "max": 0, "note": "加油机，无旅客座位" },
+    "notes": "官方称保留运-20A的空运、空降和空投能力，兵员容量未单独公布。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 47, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 45, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 15, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 310, "unit": "m²", "basis": "estimated", "note": "按运-20A平台数据估算。", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "empty": { "value": 100000, "unit": "kg", "basis": "estimated", "note": "按运-20A平台空重估算，加油设备增重未公开。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 220000, "unit": "kg", "basis": "estimated", "note": "按运-20A平台最大起飞重量估算。", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 55000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "官方称保留空运、空降、空投能力；加油构型在货舱布置燃油系统，实际货运能力未公布，按运-20A的55吨估算。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 920,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按运-20A平台估算。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 4500,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按运-20A标准载重航程估算；加油构型作战半径未公开。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 7800,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按运-20A转场航程估算。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 13000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按运-20A平台估算。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供加油型的完整飞行包线；此处仅由平台速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Soloviev D-30KP-2",
+      "type": "俄制中低涵道比涡扇发动机",
+      "thrustDry": { "value": 118, "unit": "kN", "basis": "reported", "note": "约12,000 kgf。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": ["数字电传操纵", "液压与飞控计算机冗余（公开资料表述）", "全玻璃化座舱与高度集成航电"],
+    "notes": "按运-20A平台配置；具体余度等级公开资料未披露。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主起落架每侧3组双轮，共12个主轮；前起落架双轮",
+    "notes": "起落架舱整流罩改为更锐利的直线过渡，以改善尾部气流；14轮多支柱布局。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "yy-20a-hero",
+      "type": "photo",
+      "src": "/media/aircraft/yy-20a/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "运油-20A 空中加油机在 2023 年长春航空开放活动上起飞",
+      "caption": "2023 年空军航空开放活动（长春）上起飞的运油-20A（YY-20A），机翼下可见加油吊舱。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:YY-20A_taking_off_at_CCAS2023_(20230724094838).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "yy-20a-refueling-pod",
+      "type": "detail",
+      "src": "/media/aircraft/yy-20a/refueling-pod.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "运-20 系列翼下软管式空中加油吊舱特写",
+      "caption": "2024 年珠海航展上展出的运-20 系列翼下软管加油吊舱。",
+      "author": "Z3144228",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-20_aerial_refueling_pod.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "yy-20a-refueling-j-16",
+      "type": "photo",
+      "src": "/media/aircraft/yy-20a/refueling-j-16.jpg",
+      "width": 1600,
+      "height": 1036,
+      "alt": "运油-20（YY-20）为歼-16 战斗机进行空中加油",
+      "caption": "2024 年 11 月，运油-20（YY-20 系列，编号 20844）在宫古海峡上空为歼-16 战斗机加油，日本防卫省拍摄。",
+      "author": "日本防卫省 / 日本航空自卫队",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_YY-20_20844_refueling_J-16_2024-11-30.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an Y-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_Y-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "运-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "第十四届中国航展开幕 “20家族”齐亮相 多个大国重器首秀",
+      "publisher": "中国青年报（环球网转载）",
+      "url": "https://m.163.com/dy/article/HLNSN2750514R9OJ.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "第十四届中国航展今日开幕 运油-20A首次公开飞行展示",
+      "publisher": "央广网",
+      "url": "https://m.163.com/dy/article/HLM3SFR70514R9NP.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Official PLA Y-20 promo video debuts rare footage of H-6N aerial refueling, surface-to-air missile loading",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16470438.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "State media explains modular refueling pods' role in Y-20B dual tanker-transport capability",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16494710.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "聚焦第十六届中国航展｜攥指成拳 制胜空天",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/yw_208727/16505540.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "阅兵专号｜加受油机梯队：长空之吻 为战续航",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407669.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

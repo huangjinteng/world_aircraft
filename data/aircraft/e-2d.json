@@ -1,0 +1,193 @@
+{
+  "id": "e-2d",
+  "familyId": "e-2-family",
+  "name": {
+    "zh": "E-2D“先进鹰眼”",
+    "en": "Northrop Grumman E-2D Advanced Hawkeye",
+    "aliases": ["E-2D", "Advanced Hawkeye", "先进鹰眼", "Hawkeye", "鹰眼"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "northrop-grumman",
+      "role": "prime",
+      "note": "E-2系列最初由格鲁曼公司研制，格鲁曼于1994年并入诺斯罗普·格鲁曼。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2007-08",
+  "introduced": "2014-10",
+  "summary": "美国海军舰载固定翼预警指挥机，是E-2系列第四代主要型别，换装AN/APY-9机械/电子混合扫描雷达、新型任务计算机、玻璃座舱和协同交战能力，并具备空中受油能力；2007年8月首飞，2014年10月达到初始作战能力，是海军一体化火控-防空（NIFC-CA）的核心节点。2026年4月美海军接收第70架，2026年8月Block II升级完成关键设计评审。",
+  "overview": [
+    {
+      "text": "E-2D“先进鹰眼”是E-2“鹰眼”系列的最新主要型别，由格鲁曼公司（1994年并入诺斯罗普·格鲁曼）研制。它沿用上单翼、四垂尾、7.3米旋转雷达罩和机翼折叠布局，换装AN/APY-9 UHF波段有源相控阵雷达、任务计算机、卫星通信、飞行管理系统、玻璃座舱、T56-A-427A发动机和空中受油系统；2007年8月首飞，2014年10月达到初始作战能力，2015年3月随“西奥多·罗斯福”号航母开始首次作战部署。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "E-2D的主要任务是为航母打击群提供空中早期预警、指挥控制、战斗管理和海空监视。AN/APY-9雷达将机械旋转与电子扫描结合，配合协同交战能力（CEC）、Link 16、战术目标网络技术（TTNT）、多功能信息分发系统（MIDS）和电子支援措施，可融合舰艇、飞机和本机传感器数据，并通过海军一体化火控-防空（NIFC-CA）为SM-6、AIM-120等武器提供超视距火控引导。副驾驶可作为“战术第四操作员”，重新配置主显示器以调取雷达、IFF、Link 16/CEC数据；该机还可承担搜救、通信中继和应急空中交通管制。",
+      "sourceIds": ["s1", "s6"]
+    },
+    {
+      "text": "截至2026年，美海军已于4月30日接收第70架E-2D；2026年8月Block II升级通过关键设计评审，采用开放任务系统、现代化座舱、更高算力和增强网络安全，计划2030年前交付，7月美海军又授予3架Block II飞机合同。日本已接收12架，另有6架计划2029年前交付；法国订购3架，计划2027年交付。2025—2026年，E-2D继续随航母打击群前沿部署。",
+      "sourceIds": ["s1", "s2", "s3", "s4", "s5", "s7"]
+    }
+  ],
+  "tags": ["舰载预警机", "空中早期预警", "AEW&C", "协同交战能力", "CEC", "NIFC-CA", "E-2D", "advanced hawkeye"],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 5,
+      "note": "正副驾驶、雷达操作员、战斗信息中心军官和飞机控制军官；副驾驶可兼任“战术第四操作员”。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，机内为任务工作站。"
+    },
+    "sourceIds": ["s1", "s6"]
+  },
+  "dimensions": {
+    "length": { "value": 17.596, "unit": "m", "basis": "reported", "note": "57 ft 8¾ in；公开规格多沿用E-2C机体数据。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 24.56, "unit": "m", "basis": "reported", "note": "80 ft 7 in。", "sourceIds": ["s1"] },
+    "height": { "value": 5.582, "unit": "m", "basis": "reported", "note": "18 ft 3¾ in；雷达罩可下收约0.6米以适应旧式航母机库，但该功能已不再使用。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 65, "unit": "m²", "basis": "reported", "note": "700 ft²。", "sourceIds": ["s1"] },
+    "notes": "E-2D沿用E-2C的机体尺寸和旋转雷达罩（直径约7.3米），内部任务设备和座舱已更新。"
+  },
+  "weights": {
+    "empty": { "value": 18234, "unit": "kg", "basis": "reported", "note": "40,200 lb（E-2C公开规格）。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 26082, "unit": "kg", "basis": "reported", "note": "57,500 lb（E-2C公开规格）。", "sourceIds": ["s1"] },
+    "notes": "E-2D任务设备增加，实际空重和最大起飞重量可能与E-2C公开数值略有差异，公开资料未列出E-2D专用数值。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 650, "unit": "km/h", "basis": "reported", "note": "350 kn（E-2C公开规格）。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 474, "unit": "km/h", "basis": "reported", "note": "256 kn。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2708, "unit": "km", "basis": "reported", "note": "1,462 nmi。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 10600, "unit": "m", "basis": "reported", "note": "34,700 ft。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 355, "unit": "kg/m²", "basis": "reported", "note": "72.7 lb/ft²。", "sourceIds": ["s1"] },
+    "notes": "具备空中受油能力；不加油续航约6小时（陆基8小时），受油后可延长在站时间。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Allison/Rolls-Royce T56-A-427A",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 3800,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约5,100 shp；E-2C使用T56-A-427，E-2D换装T56-A-427A。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "沿用E-2系列常规飞行操纵系统，配数字飞行管理系统",
+    "features": [
+      "数字化玻璃座舱",
+      "数字飞行管理系统（FMS）",
+      "副驾驶可重配置主显示器，作为战术第四操作员"
+    ],
+    "notes": "公开资料未披露E-2D改装电传飞控；升级重点是AN/APY-9雷达、任务计算机、通信、导航、座舱和空中受油能力。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；装舰载拦阻尾钩，前起落架可连接弹射器；机翼可折叠。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/e-2d/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "美国海军 E-2D“先进鹰眼”预警机飞越诺福克海军基地，机背圆盘雷达罩清晰可见",
+      "caption": "美国海军第 125 舰载预警机中队（VAW-125）的 E-2D“先进鹰眼”飞越诺福克海军基地（2014 年 3 月 20 日）",
+      "author": "Mass Communication Specialist 2nd Class Ernest R. Scott / U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_E-2D_Hawkeye_flies_over_Naval_Base_Norfolk_(13315193084).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "refueling-probe",
+      "type": "detail",
+      "src": "/media/aircraft/e-2d/refueling-probe.jpg",
+      "width": 1600,
+      "height": 1153,
+      "alt": "机头装有空中受油探管的 E-2D“先进鹰眼”预警机在云层上飞行",
+      "caption": "美国海军第 120 舰载预警机中队的 E-2D“先进鹰眼”（169066，首架具备空中受油能力的 E-2D）准备降落诺福克海军基地（2019 年 9 月 9 日）",
+      "author": "Mass Communication Specialist 3rd Class Nikita Custer / U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northrop_Grumman_E-2D_Hawkeye_with_inflight_refueling_probe_in_flight_on_9_September_2019_(190909-N-PW480-0023).JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Grumman E-2 Hawkeye",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_E-2_Hawkeye",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Northrop Grumman's E-2D Advanced Hawkeye Strengthens Mission Readiness for Global Forces",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/e-2d/northrop-grummans-e-2d-advanced-hawkeye-strengthens-mission-readiness-for-global-forces",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Northrop Grumman Delivers E-2D Advanced Hawkeye's Most Significant Upgrade in Platform History",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/e-2d/northrop-grumman-delivers-e-2d-advanced-hawkeye-significant-platform-upgrade",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "E-2D Block II Clears Critical Design Review, Accelerating Next-Generation Command and Control To The Fleet",
+      "publisher": "U.S. Navy (PMA-231), via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/572543",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "E-2D Advanced Hawkeye Aircraft (E-2D AHE) Modernized Selected Acquisition Report (FY2027 PB)",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Selected_Acquisition_Reports/PB_2027_MSARs/E-2D_AHE_MSAR_FY2027_PBv3.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "FY2025 E-2D Advanced Hawkeye",
+      "publisher": "Director, Operational Test and Evaluation",
+      "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2025/navy/2025e-2d.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Contracts for July 22, 2026",
+      "publisher": "U.S. Department of War",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4552684/contracts-for-july-22-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

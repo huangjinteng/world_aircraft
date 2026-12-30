@@ -1,0 +1,154 @@
+{
+  "id": "t-6a",
+  "familyId": "t-6-family",
+  "name": {
+    "zh": "T-6A“得克萨斯人”II",
+    "en": "Beechcraft T-6A Texan II",
+    "aliases": ["T-6A", "Texan II", "T-6", "得克萨斯人II", "Harvard II"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "textron-aviation", "role": "prime", "note": "原由雷神飞机/霍克比奇生产，现为德事隆航空" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1998-07-15",
+  "introduced": "2001",
+  "summary": "美国联合初级飞机训练系统（JPATS）选定的单发涡桨基础教练机，由比奇在皮拉图斯 PC-9 基础上改进而来。T-6A 长期承担美国空军、海军飞行学员的基础训练任务，并出口多个国家。",
+  "overview": [
+    {
+      "text": "T-6A 是美军 JPATS 计划的产物，由比奇在瑞士皮拉图斯 PC-9 基础上改进而来。首架量产型 T-6A 于 1998 年 7 月 15 日首飞，2000–2001 年先后进入穆迪和兰道夫空军基地，逐步取代 T-37B 与 T-34C 教练机；至 2015 年产量已超过 900 架。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机为下单翼、串列双座、单发涡桨布局，装一台普惠加拿大 PT6A-68 发动机，采用前三点式可收放起落架、马丁-贝克 Mk.16 弹射座椅和座舱盖破碎系统。主飞行操纵面由机械传动，配电动配平，前后座均可操纵；襟翼与起落架为液压驱动。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "除美国空军、海军外，希腊、以色列、伊拉克、摩洛哥、加拿大（当地称 CT-156“哈佛”II）等国也使用 T-6A 或同系列机型。作为基础教练机，T-6A 本身不装固定武器；武装与轻攻击任务由后续 AT-6 系列承担。截至 2025–2026 年，T-6 系列仍在生产并向越南、日本等新客户拓展。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["教练机", "初级教练机", "涡桨", "JPATS", "T-6A", "Texan II", "trainer", "turboprop"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 10.16, "unit": "m", "basis": "reported", "note": "33 ft 4 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.19, "unit": "m", "basis": "reported", "note": "33 ft 5 in。", "sourceIds": ["s1"] },
+    "height": { "value": 3.25, "unit": "m", "basis": "reported", "note": "10 ft 8 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 16.49, "unit": "m²", "basis": "reported", "note": "177.5 sq ft。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 2135, "unit": "kg", "basis": "reported", "note": "4,707 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 2948, "unit": "kg", "basis": "reported", "note": "6,500 lb；另有 6,300 lb 的正常起飞重量说法。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 515,
+      "unit": "km/h",
+      "basis": "official",
+      "note": "美国空军资料卡列为 320 mph（约 515 km/h）；公开资料将 364 mph（586 km/h）列为不可超过速度，二者口径不同。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": { "value": 1667, "unit": "km", "basis": "official", "note": "900 nmi。", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 9449, "unit": "m", "basis": "official", "note": "31,000 ft。", "sourceIds": ["s1", "s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney Canada PT6A-68",
+      "type": "涡桨发动机，四叶恒速变距螺旋桨",
+      "power": { "value": 820, "unit": "kW", "basis": "reported", "note": "1,100 shp。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（非电传），电动配平",
+    "features": ["主飞行操纵面机械传动", "电动配平", "前后座均可操纵", "液压操纵襟翼与起落架"],
+    "note": "T-6A 未采用电传飞控，操纵面通过机械连杆/钢索传动。",
+    "sourceIds": ["s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "液压收放，具备差动刹车与前轮转向。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/t-6a/hero.jpg",
+      "width": 1600,
+      "height": 1143,
+      "alt": "美国空军 T-6A“得克萨斯人”II 初级教练机在空中飞行",
+      "caption": "美国空军第 558 飞行训练中队的 T-6A“得克萨斯人”II 教练机在飞行中。",
+      "author": "Master Sgt. David Richards / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-6A_Texan_II.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/t-6a/photo-2.jpg",
+      "width": 1600,
+      "height": 930,
+      "alt": "希腊空军 T-6A“得克萨斯人”II 教练机在布尔诺航展地面展示（编号 029）",
+      "caption": "2007 年捷克布尔诺国际航展上静态展示的希腊空军 T-6A“得克萨斯人”II 教练机（编号 029）。",
+      "author": "Voytek S",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raytheon_T-6A_Texan_II,_Brno_CIAF_2007_(Greek_Air_Force_01).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/t-6a/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "美国空军 T-6A“得克萨斯人”II 教练机在航展上飞行",
+      "caption": "2016 年美国俄克拉何马州 Take to the Skies 航展上飞行的美国空军 T-6A（来自兰道夫空军基地）。",
+      "author": "Balon Greyjoy",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-6_Texan_Take_to_the_Skies_Airfest_2016.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Beechcraft T-6 Texan II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beechcraft_T-6_Texan_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "T-6A Texan II",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104548/t-6a-texan-ii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "T-6A JPATS Texan II / Harvard II",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/t-6.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

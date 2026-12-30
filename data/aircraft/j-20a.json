@@ -1,0 +1,259 @@
+{
+  "id": "j-20a",
+  "familyId": "j-20-family",
+  "name": {
+    "zh": "歼-20A",
+    "en": "Chengdu J-20A",
+    "aliases": ["J-20A", "歼-20A 改进型", "J-20B（早期外界称谓）"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2022-12",
+  "introduced": "2025",
+  "summary": "歼-20 的单座改进型，采用加高背脊、修形机头与优化进气道，换装新型大推力发动机并升级航电与传感器，2025 年 9 月 3 日阅兵首次公开亮相。",
+  "overview": [
+    {
+      "text": "歼-20A 是歼-20 基线型的单座改进型，早期曾被部分分析人士称为“歼-20B”。2022 年 12 月，采用新机体的改进型原型机（外界称 2051 号）首飞；2025 年 9 月 3 日，1 架歼-20S、2 架歼-20A 与 2 架歼-20 组成箭形编队参加阅兵，歼-20A 由此首次公开亮相。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "与基线型相比，歼-20A 在外观上最明显的变化是座舱盖后方的背脊明显加高、座舱盖与机身过渡更平滑，同时采用修形机头和经过优化的进气道。中国媒体援引军事专家称，加高背脊可减少座舱后方的气流分离、降低阻力，并为新设备、系统乃至额外燃油提供空间；另有分析认为其航电、软件、传感器和机身材料均有升级，并加强了供电与散热能力。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "动力方面，歼-20A 被认为换装国产 WS-15 大推力涡扇发动机，从而支撑更高的飞行性能和载荷能力；中国日报称其新发动机“被广泛认为”采用推力矢量技术，但官方并未确认喷管构型。J-20A 未公布单独的尺寸、重量和性能数据，本档案中的相应数值均以歼-20 的公开数据为基础估计。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "单座", "歼-20改进型", "WS-15", "stealth", "J-20A"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.2,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "J-20A 未公布单独尺寸，按 J-20 公开数据估计；加高背脊后实际外形可能略有变化。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 13.01,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按 J-20 公开数据估计。",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 4.69,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按 J-20 公开数据估计。",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 73,
+      "unit": "m²",
+      "basis": "estimated",
+      "note": "按 J-20 公开数据估计。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 37000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "J-20A 未公布空重与最大起飞重量，此值按 J-20 公开最大起飞重量估计；因结构、设备和发动机变化，实际重量可能更高。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2130,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按 J-20 公开值（Mach 2.0）估计；J-20A 换装 WS-15 后的官方数值未公布。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 5500,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按 J-20 带 2 个副油箱的公开航程估计。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 2000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按 J-20 公开作战半径估计。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 20000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按 J-20 公开升限估计；换装 WS-15 后的实际升限未公布。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供 J-20A 的完整数值化飞行包线；此处以 J-20 的公开参数为参考生成示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "沈阳 WS-15 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 180,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "公开报道给出的单台加力推力范围约 161.86–180 kN；本档案取上限。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "2023 年 6 月起出现装配两台 WS-15 的歼-20 原型机试飞影像；部分公开报道称配推力矢量喷管，但官方未确认。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（fly-by-wire）",
+    "features": ["静不稳定鸭式布局", "全动鸭翼", "全动外倾垂尾", "升级的飞控软件"],
+    "notes": "公开报道称 J-20A 对飞控与航电软件进行了升级，可能具备推力矢量控制能力，但未获官方确认。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 11000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "J-20A 未公布载弹量，此值按 J-20 公开最大载弹能力估计。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "internalStations": 6,
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "沿用歼-20 的侧弹舱近距离空空导弹配置。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "主弹舱内挂远程空空导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "早期公开资料将 PL-12 列入可内挂弹种，官方未单独确认。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-17",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "有公开报道称可外挂，官方未确认。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "ls-6",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "公开资料将 LS-6 系列小直径制导炸弹列为拟整合弹药。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "弹舱布局与歼-20 相同（主弹舱加两侧弹舱、共 4 个翼下挂点）；公开资料未显示其装有内置机炮。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-20a/hero.jpg",
+      "width": 720,
+      "height": 480,
+      "alt": "2026 年珠海航展上的歼-20A 战斗机",
+      "caption": "2026 年珠海航展上展出的歼-20A。",
+      "author": "Warens Goodwill",
+      "license": { "name": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_J-20A_at_Zhuhai_Airshow_2026.jpg",
+      "sourceTitle": "File:Chinese J-20A at Zhuhai Airshow 2026.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-20a/photo-2.jpg",
+      "width": 1600,
+      "height": 987,
+      "alt": "2025 年 9 月 3 日阅兵中编队飞行的歼-20 系列战斗机",
+      "caption": "2025 年 9 月 3 日阅兵中飞越北京的歼-20 系列战斗机；歼-20A 也在该次阅兵中首次公开亮相。",
+      "author": "俄罗斯总统新闻局（Kremlin.ru）",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_J-20_flying_at_the_2025_China_Victory_Day_Parade.jpg",
+      "sourceTitle": "File:Chengdu J-20 flying at the 2025 China Victory Day Parade.jpg"
+    },
+    {
+      "id": "3view",
+      "type": "orthographic",
+      "src": "/media/aircraft/j-20a/3view.png",
+      "width": 1600,
+      "height": 1120,
+      "alt": "歼-20 基础型三视图线图",
+      "caption": "歼-20 基础型三视图线图（Kaboldy 绘制）；并非歼-20A 专属图纸。",
+      "author": "Kaboldy",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_J-20.svg",
+      "sourceTitle": "File:Chengdu J-20.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393203708"
+    },
+    {
+      "id": "s2",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS68b8e805a3108622abc9ec46.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Details of upgraded J-20A, J-20S stealth aircraft unveiled by official media amid 15th anniv. of J-20's maiden flight",
+      "publisher": "China Military (Global Times)",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16436849.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,195 @@
+{
+  "id": "f-35c",
+  "familyId": "f-35-family",
+  "name": {
+    "zh": "F-35C“闪电II”",
+    "en": "Lockheed Martin F-35C Lightning II",
+    "aliases": ["F-35C", "Lightning II", "闪电II", "CATOBAR", "舰载型"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime", "note": "总承包商，负责系统集成与总装" },
+    { "id": "lockheed-martin-skunk-works", "role": "designer", "note": "先进项目部门，主导 JSF 方案与 X-35 验证机设计" },
+    { "id": "northrop-grumman", "role": "partner", "note": "机体与任务系统合作方" },
+    { "id": "bae-systems", "role": "partner", "note": "机体与电子系统合作方" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-06-06",
+  "introduced": "2019-02-28",
+  "summary": "F-35 家族的舰载型，专为弹射起飞/拦阻着舰（CATOBAR）设计，具有较大机翼、折叠翼尖、加强起落架和可重复使用的尾钩，供美国海军和海军陆战队使用。",
+  "overview": [
+    {
+      "text": "F-35C 是 JSF 计划的舰载型。洛克希德·马丁的 X-35C 验证机于 2000 年 12 月 16 日首飞，首架 F-35C（CF-1）于 2010 年 6 月 6 日首飞，美国海军于 2019 年 2 月 28 日宣布初始作战能力。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "为适应弹射起飞和拦阻着舰，F-35C 采用跨度为 13.1 米、面积 62.1 平方米的较大机翼，并增加折叠翼尖、增大的控制面、双轮前起落架、加强起落架和可重复使用的尾钩；内油约 8,958 千克，过载限制 7.5g。该型没有内置机炮，可在机腹中线挂载 25 mm GAU-22/A 炮舱。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F-35C 由美国海军和海军陆战队使用，2024 年首次参与对也门的实战打击；2024 年 9 月进行 LRASM 外挂飞行试验，2025 年 3 月的集成试验进一步扩展到 F-35B。2026 年 11 月，F-35C 在杰拉尔德·R·福特级航母 PCU 约翰·F·肯尼迪号（CVN-79）上完成首次弹射起飞与拦阻着舰。",
+      "sourceIds": ["s1", "s3", "s5", "s6"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "舰载", "CATOBAR", "航母", "尾钩", "stealth"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 15.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 13.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 62.1, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 15686, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 31751, "unit": "kg", "basis": "reported", "note": "70,000 lb 级。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1976, "unit": "km/h", "basis": "reported", "note": "高空 Mach 1.6；海平面约 Mach 1.06。", "sourceIds": ["s1"] },
+    "range": { "value": 2222, "unit": "km", "basis": "reported", "note": "1,200 nmi 以上，内部燃油。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1241, "unit": "km", "basis": "reported", "note": "670 nmi，内部燃油。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.75, "unit": "ratio", "basis": "reported", "note": "满内油状态；50% 内油时约 0.91。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney F135-PW-400",
+      "type": "带加力涡扇发动机，舰载型采用耐盐雾腐蚀材料",
+      "thrustDry": { "value": 125, "unit": "kN", "basis": "reported", "sourceIds": ["s1", "s4"] },
+      "thrustAfterburner": { "value": 191, "unit": "kN", "basis": "reported", "note": "洛克希德·马丁 F-35C 产品卡标 F135-PW-100 / 40,000 lb 加力（约 178 kN），而 F135 公开型号资料将舰载型列为 PW-400。", "sourceIds": ["s1", "s4", "s2"] },
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "全权限数字电传飞控",
+    "features": ["静不稳定气动布局", "数字电传飞控", "加大机翼与控制面", "舰载进近低速控制", "折叠翼尖"],
+    "note": "F-35C 通过增大的翼面和操纵面改善低速操纵性，以满足航母进近和着舰要求。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；双轮前起落架，加强起落架，舰载尾钩可重复使用；机翼可折叠。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 8165, "unit": "kg", "basis": "reported", "note": "18,000 lb 武器载荷；隐身构型仅用内部弹舱。", "sourceIds": ["s1"] },
+    "hardpoints": 6,
+    "internalStations": 4,
+    "gun": "无内置机炮；可挂载 Terma 多用炮舱（内置 1× 25 mm GAU-22/A，220 发），挂于机腹中线",
+    "weapons": [
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "integrated", "note": "内置弹舱内侧挂点，必要时可外挂。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9x-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼尖挂点。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-31-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "2,000 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-38-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-39-sdb", "roles": ["air-to-ground"], "integration": "integrated", "note": "每站最多 4 枚。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-158-jassm", "roles": ["air-to-ground"], "integration": "tested", "note": "Block 4 外挂集成，2024–2025 年进行飞行试验。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "agm-158c-lrasm", "roles": ["anti-ship", "land-attack"], "integration": "tested", "note": "2024 年 9 月完成 F-35C 首次 LRASM 集成飞行试验。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "agm-88g-aargm", "roles": ["anti-radiation"], "integration": "planned", "note": "计划由 F-35C 内置携带。", "sourceIds": ["s1"] }
+    ],
+    "notes": "隐身构型以内部弹舱为主；翼下外挂点可在非隐身任务中挂载副油箱或大型防区外武器。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "f-35c-chesapeake",
+      "type": "photo",
+      "src": "/media/aircraft/f-35c/hero.jpg",
+      "width": 1600,
+      "height": 1257,
+      "alt": "F-35C 舰载型战斗机在切萨皮克湾上空试飞，机头朝左",
+      "caption": "F-35C 舰载型试验机 CF-1 在切萨皮克湾上空试飞（2011 年 2 月）。",
+      "author": "U.S. Navy / Andy Wolfe",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CF-1_flight_test.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-35c-carrier-landing",
+      "type": "photo",
+      "src": "/media/aircraft/f-35c/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "F-35C 在乔治·华盛顿号航母甲板上着舰，尾钩勾住阻拦索",
+      "caption": "第 147 战斗攻击机中队的 F-35C 在乔治·华盛顿号航母上着舰，尾钩勾住阻拦索（2023 年 12 月）。",
+      "author": "U.S. Navy / Mass Communication Specialist 2nd Class Nicholas A. Russell",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VFA-147_F-35C_catches_the_wire_on_USS_George_Washington.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-35c-fallon",
+      "type": "photo",
+      "src": "/media/aircraft/f-35c/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "F-35C 与 F/A-18E/F 编队飞越法伦海军航空站训练区",
+      "caption": "第 101 战斗攻击机中队的 F-35C 与 F/A-18E/F 编队飞越法伦海军航空站训练区（2015 年 9 月）。",
+      "author": "U.S. Navy / Lt. Cmdr. Darin Russell",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-35C_NAS_Fallon.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed Martin F-35 Lightning II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-35C Lightning II Product Card",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/fg15-1280_003_f-35c_pc.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "F-35 Lightning II",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-35.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Pratt & Whitney F135",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_F135",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "F-35C Lightning II Completes First Launch and Recovery Aboard a Gerald R. Ford-Class Aircraft Carrier",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2026-11-19-F-35C-Lightning-II-Completes-First-Launch-and-Recovery-Aboard-a-Gerald-R-Ford-Class-Aircraft-Carrier",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "LRASM Performs Flight Test in F-35 Integration Test Series",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2025-3-4-lrasm-performs-flight-test-in-f-35-integration-test-series",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "p-8-family",
+  "name": { "zh": "P-8“海神”海上巡逻机系列", "en": "Boeing P-8 Poseidon family" },
+  "aliases": ["P-8", "Poseidon", "海神", "P-8A", "P-8I", "Poseidon MRA1"],
+  "summary": "由波音737-800改装的喷气式海上巡逻/反潜家族，包括美国海军P-8A、印度P-8I“海王星”和英国Poseidon MRA1；以声呐浮标、Mk 54鱼雷、AGM-84“鱼叉”导弹和先进传感器承担反潜、反水面与情报监视侦察任务。2026年4月P-8A“增量3第2批次”达到初始作战能力，全球交付已超过178架。",
+  "timeline": [
+    {
+      "id": "p-8a",
+      "designation": "P-8A“海神”",
+      "designationEn": "P-8A Poseidon",
+      "year": "2009",
+      "status": "in-service",
+      "aircraftId": "p-8a",
+      "summary": "2009年4月25日首飞，2013年11月29日达到初始作战能力；9人机组、11个挂点，公开武器载荷约5,670千克。2026年4月“增量3第2批次”达到初始作战能力，同年7月全球交付178架；澳大利亚P-8A在2026年完成AGM-158C LRASM实弹测试。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5", "f6", "f7", "f8"]
+    },
+    {
+      "id": "p-8-ags",
+      "designation": "P-8 AGS",
+      "designationEn": "P-8 Airborne Ground Surveillance",
+      "year": "2010",
+      "status": "cancelled",
+      "summary": "波音2010年向美国空军提出的对地监视改型，计划在机腹挂载有源相控阵雷达吊舱，具备地面移动目标指示和合成孔径雷达能力，用于替换E-8 JSTARS；未获采购。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "p-8i",
+      "designation": "P-8I“海王星”",
+      "designationEn": "P-8I Neptune",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "印度海军型，装AN/ASQ-508A磁异探测仪、APS-143C(V)3后视雷达和符合出口要求的APY-10雷达，集成印度国产Data Link II和IFF。2009年订购8架，2011年9月29日首飞，2013年5月15日首架抵达拉贾利海军航空站；后续4架于2020—2022年交付，2026年2月批准增购6架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "poseidon-mra1",
+      "designation": "Poseidon MRA1",
+      "designationEn": "Poseidon MRA Mk1",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "英国皇家空军对P-8A的编号，共9架；2019年7月13日首飞，2019年10月29日首架交付，2020年4月1日达到初始作战能力，2022年1月交付完毕，服役于第120和第201中队。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "p-8a-increment-3-block-2",
+      "designation": "P-8A Increment 3 Block 2",
+      "designationEn": "P-8A Increment 3 Block 2",
+      "year": "2026",
+      "status": "in-service",
+      "summary": "2026年4月达到初始作战能力；改装包括新机体支架、雷达罩、天线、传感器和线路，新作战系统、更高计算能力与安全架构、宽带卫星通信、反潜信号情报和航迹管理系统。",
+      "sourceIds": ["f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing P-8 Poseidon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "P-8 Poseidon",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/patrol-early-warning-and-battle-management/p-8-poseidon.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "P-8A Poseidon Multi-mission Maritime Aircraft (MMA)",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=724&Article=2166300",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Germany completes first Poseidon aircraft delivery batch",
+      "publisher": "IN Defence",
+      "url": "https://indefencemag.com/germany-completes-first-poseidon-aircraft-delivery-batch/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "P-8A Poseidon Reaches IOC with Increment 3 Block 2 Modifications",
+      "publisher": "Seapower Magazine (Naval Air Systems Command release)",
+      "url": "https://seapowermagazine.org/p-8a-poseidon-reaches-ioc-with-increment-3-block-2-modifications/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "A47 – Boeing Poseidon",
+      "publisher": "Royal Australian Air Force",
+      "url": "https://www.airforce.gov.au/sites/default/files/2023-02/A47%e2%80%93%20Boeing%20Poseidon%20%e2%80%93%20pp572-575.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "Air Force modernises air-launched strike",
+      "publisher": "Australian Department of Defence",
+      "url": "https://www.defence.gov.au/news-events/releases/2026-09-11/air-force-modernises-air-launched-strike",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "Navy's P-8A Aircraft Program reaches Initial Operational Capability",
+      "publisher": "Naval Air Systems Command",
+      "url": "https://www.navair.navy.mil/node/20591",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

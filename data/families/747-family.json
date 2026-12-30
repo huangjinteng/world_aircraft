@@ -1,0 +1,147 @@
+{
+  "id": "747-family",
+  "name": { "zh": "波音 747 系列", "en": "Boeing 747 family" },
+  "aliases": ["747", "Jumbo Jet", "珍宝客机", "Boeing 747 family"],
+  "summary": "波音 747 是 1969 年首飞的首款宽体四发客机家族，以双层客舱和高载客量著称；从 747-100/200/300/400、747SP 发展到 747-8。747 生产线于 2022 年结束，目前仍有 747-400 和 747-8 系列在运营。",
+  "timeline": [
+    {
+      "id": "747-100",
+      "designation": "747-100",
+      "designationEn": "Boeing 747-100",
+      "year": "1969",
+      "status": "retired",
+      "summary": "1969 年 2 月 9 日首飞，1970 年 1 月 22 日由泛美航空投入纽约—伦敦航线；是首款宽体民航客机，采用部分双层客舱，客运型已全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "747-200",
+      "designation": "747-200",
+      "designationEn": "Boeing 747-200",
+      "year": "1969",
+      "status": "in-service",
+      "summary": "1969 年 10 月 11 日首飞，1971 年由荷兰皇家航空投入运营；增加燃油与最大起飞重量，并衍生 747-200B/F/Combi 等。商业客运已基本退出，但美国空军 VC-25A 与 E-4B 仍以 747-200 平台在役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "747-sp",
+      "designation": "747SP",
+      "designationEn": "Boeing 747SP",
+      "year": "1975",
+      "status": "retired",
+      "summary": "1975 年 7 月 4 日首飞，1976 年由泛美航空投入运营；缩短机身、增大航程的“特殊性能”型，共生产 45 架。客运已退役，现仅存少量试验/公务机。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "747-300",
+      "designation": "747-300",
+      "designationEn": "Boeing 747-300",
+      "year": "1982",
+      "status": "in-service",
+      "summary": "1982 年 10 月 5 日首飞，1983 年由瑞士航空投入运营；首次加长上层客舱，共生产 81 架。客运已退出，仍有少量货机在役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "747-400",
+      "designation": "747-400",
+      "designationEn": "Boeing 747-400",
+      "year": "1988",
+      "status": "in-service",
+      "summary": "1988 年 4 月 29 日首飞，1989 年 2 月 9 日由西北航空投入运营；采用翼梢小翼、玻璃座舱和新一代涡扇发动机，是 747 产量最大的系列，客运与货运型仍有大量在役。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "747-400f",
+      "designation": "747-400F",
+      "designationEn": "Boeing 747-400F",
+      "year": "1993",
+      "status": "in-service",
+      "summary": "全货型，1993 年 5 月 4 日首飞，1993 年 11 月由卢森堡航空投入运营；主要生产至 2009 年，至今仍是洲际货运的主力之一。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "747-8f",
+      "designation": "747-8F",
+      "designationEn": "Boeing 747-8F",
+      "year": "2010",
+      "status": "in-service",
+      "summary": "2010 年 2 月 8 日首飞，2011 年 10 月交付国泰航空货运；是 747-8 的首个型号，最后一架 747（第 1574 架）即 747-8F，于 2022 年 12 月下线、2023 年 1 月 31 日交付阿特拉斯航空。",
+      "sourceIds": ["f2", "f7"]
+    },
+    {
+      "id": "b747-8",
+      "designation": "747-8I（747-8 洲际型）",
+      "designationEn": "Boeing 747-8 Intercontinental",
+      "year": "2011",
+      "status": "in-service",
+      "aircraftId": "b747-8",
+      "summary": "2011 年 3 月 20 日首飞，2011 年 12 月 14 日获 FAA 认证，2012 年 6 月 1 日由汉莎航空投入商业运营；747-8I 共交付 48 架（含公务/政府型），生产随 747 系列于 2022 年结束。截至 2026 年，仅汉莎、大韩航空和中国国航运营 747-8I 客运航班。",
+      "sourceIds": ["f2", "f5", "f6", "f8"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing 747",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Boeing 747-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Boeing 747SP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747SP",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Boeing 747-400",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-400",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "747-8 Airplane Characteristics for Airport Planning",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/748_REV_C.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Special Conditions: The Boeing Company, Model 747-8; Upper Deck Occupancy",
+      "publisher": "Federal Register / FAA",
+      "url": "https://www.federalregister.gov/documents/2011/10/11/2011-25504/special-conditions-the-boeing-company-model-747-8-upper-deck-occupancy",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "The Last Boeing 747 Leaves the Factory",
+      "publisher": "The New York Times",
+      "url": "https://www.nytimes.com/2023/01/31/business/last-boeing-747-plane.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "The Longest Nonstop Boeing 747-8 Routes In 2026",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/longest-nonstop-boeing-747-8-routes-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

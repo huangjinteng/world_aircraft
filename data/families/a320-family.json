@@ -1,0 +1,201 @@
+{
+  "id": "a320-family",
+  "name": { "zh": "空中客车 A320 系列", "en": "Airbus A320 family" },
+  "aliases": ["A320", "A320 家族", "A320ceo/A320neo 系列", "Airbus A320 family"],
+  "summary": "空中客车从 1984 年启动的单通道干线客机家族，1988 年投入使用，以全数字电传飞控和侧杆操纵为标志；从 A318、A319、A320、A321 的 ceo/neo 两代发展到 A321LR、A321XLR，并衍生出公务机和货机改装型，2026 年家族订单已突破 2 万架。",
+  "timeline": [
+    {
+      "id": "a320-100",
+      "designation": "A320-100",
+      "designationEn": "Airbus A320-100",
+      "year": "1987",
+      "status": "retired",
+      "summary": "家族首型，1987 年 2 月 22 日首飞，1988 年 4 月由法国航空投入商业运营；仅生产 21 架，未采用后续 -200 的翼尖帆片与增容油箱，已全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a320-200",
+      "designation": "A320-200",
+      "designationEn": "Airbus A320-200",
+      "year": "1988",
+      "status": "in-service",
+      "summary": "在 A320-100 基础上增加油箱容量并采用翼尖帆片，成为 A320ceo 的主力型；A320 家族率先在民航客机上采用全数字电传飞控。A320ceo 生产线于 2021 年结束，但大量 A320-200 仍在役。",
+      "sourceIds": ["f1", "f8"]
+    },
+    {
+      "id": "a318",
+      "designation": "A318",
+      "designationEn": "Airbus A318",
+      "year": "2002",
+      "status": "in-service",
+      "summary": "家族最短机身型，2002 年 1 月 15 日首飞、2003 年 7 月由边疆航空投入运营；最多 132 座，曾获欧洲适航当局批准用于伦敦城市机场等大角度进近程序，共获 80 架订单，截至 2026 年 11 月仍有 24 架在役。A320neo 一代未提供 A318 换发型。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "a319",
+      "designation": "A319",
+      "designationEn": "Airbus A319",
+      "year": "1995",
+      "status": "in-service",
+      "summary": "A320 的缩短型，1995 年 8 月 25 日首飞、1996 年 4 月交付瑞士航空；典型两舱 124 座，航程 6,650 km（装鲨鳍小翼时 6,850 km）。A319ceo 累计交付超过 1,400 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a321-100",
+      "designation": "A321-100",
+      "designationEn": "Airbus A321-100",
+      "year": "1993",
+      "status": "retired",
+      "summary": "首个加长型，1993 年 3 月 11 日首飞、1994 年 1 月由汉莎航空投入运营；机身较 A320 加长 6.93 m，采用双缝襟翼，最大起飞重量约 83 t。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a321-200",
+      "designation": "A321-200",
+      "designationEn": "Airbus A321-200",
+      "year": "1996",
+      "status": "in-service",
+      "summary": "增加燃油与推力、最大起飞重量提高至 93 t，1996 年 12 月首飞、1997 年 4 月由君主航空投入运营；是 A321ceo 的主要生产型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a319neo",
+      "designation": "A319neo",
+      "designationEn": "Airbus A319neo",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "A319 的换发型，2017 年 3 月 31 日首飞，2018 年 12 月 21 日取得 FAA/EASA 型号合格证；2022 年 2 月由中国南方航空首次投入运营，典型两舱 140 座、最多 160 座。",
+      "sourceIds": ["f2", "f7"]
+    },
+    {
+      "id": "a320neo",
+      "designation": "A320neo",
+      "designationEn": "Airbus A320neo",
+      "year": "2014",
+      "status": "in-service",
+      "aircraftId": "a320neo",
+      "summary": "家族换发主力，2014 年 9 月 25 日首飞、2015 年 11 月 24 日取得 EASA/FAA 联合型号合格证，2016 年 1 月 25 日由汉莎航空投入运营；换装 LEAP-1A 或 PW1100G，典型两舱 165 座、最多 194 座，航程约 6,300 km。",
+      "sourceIds": ["f2", "f3", "f4"]
+    },
+    {
+      "id": "a321neo",
+      "designation": "A321neo",
+      "designationEn": "Airbus A321neo",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "2016 年 2 月 9 日首飞，2017 年 5 月由维珍美国投入运营；机身与 A321ceo 相同，但加强起落架与机翼，最大起飞重量最高 97 t；2023 年成为订单量最大的民航客机改型。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "a321lr",
+      "designation": "A321LR",
+      "designationEn": "Airbus A321LR",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "远程型，2018 年 1 月 31 日首飞、2018 年 10 月 2 日取证，2018 年 11 月 13 日首架交付 Arkia；增加 3 个附加中央油箱，两舱 206 座时航程约 4,000 nmi（7,400 km），最大起飞重量 97 t。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "a321xlr",
+      "designation": "A321XLR",
+      "designationEn": "Airbus A321XLR",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "超远程型，2022 年 6 月 15 日首飞，2024 年 7 月 19 日取得 EASA 型号合格证；采用后部中央油箱和加强起落架，最大起飞重量 101 t、航程 4,700 nmi（8,700 km）；2024 年 11 月 14 日由伊比利亚航空首次投入商业运营。",
+      "sourceIds": ["f2", "f5", "f6"]
+    },
+    {
+      "id": "acj319neo-acj320neo",
+      "designation": "ACJ319neo / ACJ320neo",
+      "designationEn": "Airbus Corporate Jet 319neo / 320neo",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "公务机改型，ACJ319neo 可载 8 名乘客飞行 6,750 nmi（12,500 km），ACJ320neo 可载 25 名乘客飞行 6,000 nmi（11,000 km）；首架 ACJ320neo 于 2019 年 1 月交付，ACJ319neo 于 2019 年 4 月首飞。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "a321p2f",
+      "designation": "A321P2F",
+      "designationEn": "Airbus A321 Passenger-to-Freighter",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "A321 客改货型，2020 年 1 月 22 日首架改装机首飞，2020 年 10 月 27 日首架交付澳洲航空；可载约 27.9 t、航程约 4,300 km。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a320p2f",
+      "designation": "A320P2F",
+      "designationEn": "Airbus A320 Passenger-to-Freighter",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "A320 客改货型，2021 年 12 月 8 日首飞，2022 年 3 月获补充型号合格证；可载约 27 t、航程约 3,500 km。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Airbus A320 family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A320_family",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Airbus A320neo family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A320neo_family",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "A320neo",
+      "publisher": "Airbus",
+      "url": "https://www.aircraft.airbus.com/en/aircraft/a320-family/a320neo",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Type Certificate Data Sheet for Airbus A318 – A319 – A320 – A321",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/documents/type-certificates/aircraft-cs-25-cs-22-cs-23-cs-vla-cs-lsa/easaa064",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Airbus A321XLR takes off for the first time",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2022-06-airbus-a321xlr-takes-off-for-the-first-time",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Iberia launches the new A321XLR worldwide",
+      "publisher": "Iberia",
+      "url": "https://grupo.iberia.com/pressrelease/details/21272",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "南航集团全球首家运营高性能“高高原”机型A319neo",
+      "publisher": "中国民航局",
+      "url": "http://www.caac.gov.cn/PHONE/GLJ_PHONE/ZNGLJ/ZN_XXGK/ZN_HYDT/202203/t20220301_212054.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "40 years of A320 Family innovation",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/stories/2024-03-40-years-of-a320-family-innovation",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

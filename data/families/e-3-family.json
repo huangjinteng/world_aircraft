@@ -1,0 +1,173 @@
+{
+  "id": "e-3-family",
+  "name": { "zh": "E-3“望楼”预警机系列", "en": "Boeing E-3 Sentry family" },
+  "aliases": ["E-3", "Sentry", "AWACS", "望楼", "E-3 Sentry"],
+  "summary": "以波音707-320B为平台的机载预警与指挥机家族，自1977年服役以来发展出美空军E-3A/B/C/G、英国E-3D、法国E-3F以及沙特E-3A/KE-3A/RE-3A等型别；生产线1992年结束，共建造68架。美国空军机队已缩减至约16架，E-7替换计划在2025—2026年经历反复；北约计划以Saab GlobalEye在2035年前后接替E-3A。",
+  "timeline": [
+    {
+      "id": "ec-137d",
+      "designation": "EC-137D",
+      "designationEn": "Boeing EC-137D",
+      "year": "1972",
+      "status": "prototype",
+      "summary": "两架AWACS雷达试验机，1972年2月9日首飞；分别安装西屋和休斯雷达参加对比试飞，1973年选定西屋AN/APY-1，随后改装为E-3A标准。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-3a",
+      "designation": "E-3A",
+      "designationEn": "E-3A Sentry",
+      "year": "1977",
+      "status": "in-service",
+      "summary": "基本生产型，装TF33发动机和AN/APY-1雷达；美空军接收24架后改为E-3B，沙特接收5架采用CFM56发动机的出口型。首架1977年3月交付，全系列生产至1992年，共68架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "nato-e-3a",
+      "designation": "NATO E-3A",
+      "designationEn": "NATO E-3A Sentry",
+      "year": "1982",
+      "status": "in-service",
+      "summary": "北约采购18架，1982年1月接收首架，同年2月开始飞行运营，1988年底达到全面作战能力；现约14架，2019—2026年实施“最终寿命延长计划”（FLEP）以维持到2035年前后，北约已选定Saab GlobalEye作为后继机型。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "e-3b",
+      "designation": "E-3B",
+      "designationEn": "E-3B Sentry",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "由24架E-3A按Block 20标准升级，首架1984年7月重新交付；换装现代化任务计算机、Have Quick抗干扰通信等，后续多数飞机升级为E-3G。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "e-3c",
+      "designation": "E-3C",
+      "designationEn": "E-3C Sentry",
+      "year": "1984",
+      "status": "retired",
+      "summary": "Block 25标准的10架，配备AN/APY-2雷达、额外电子控制台和改进任务计算机，增强海上监视与电子支援能力；后多架升级为E-3G，截至2026年已不在美空军公开的现役变型清单中。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "ke-3a",
+      "designation": "KE-3A",
+      "designationEn": "KE-3A tanker",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "沙特采购8架，基于E-3机体但采用CFM56发动机，不装预警任务系统，仅作空中加油机；1987年9月前交付完毕，部分后来改装为RE-3A。",
+      "sourceIds": ["f1", "f8"]
+    },
+    {
+      "id": "e-3d",
+      "designation": "E-3D“哨兵”AEW.1",
+      "designationEn": "E-3D Sentry AEW.1",
+      "year": "1991",
+      "status": "retired",
+      "summary": "英国皇家空军型，共7架，1991年起交付；采用CFM56发动机、受油探管、翼尖电子支援吊舱和海上监视能力。2021年全部退役，其中3架售予智利，2架可飞、1架作备件。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-3f",
+      "designation": "E-3F",
+      "designationEn": "E-3F Sentry",
+      "year": "1991",
+      "status": "in-service",
+      "summary": "法国型，共4架，1991年起交付，采用CFM56发动机。法国2025年12月订购2架Saab GlobalEye（另有2架选择权），计划2029—2032年交付以替换E-3F。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "re-3a",
+      "designation": "RE-3A",
+      "designationEn": "RE-3A strategic reconnaissance aircraft",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "沙特以KE-3A改装的战略电子侦察型，共3架；2004年前后形成能力，任务系统和外形与美空军RC-135类似，至少1架加装加长机头。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-3g",
+      "designation": "E-3G",
+      "designationEn": "E-3G Sentry (Block 40/45)",
+      "year": "2014",
+      "status": "in-service",
+      "aircraftId": "e-3g",
+      "summary": "Block 40/45升级型，首架升级机2012年首飞，2014年7月28日达到初始作战能力。换装开放式任务计算、现代化操作台、通信和电子支援设备；截至2026年初美空军E-3机队约16架，2024年任务可出动率约55.7%，2026年3月27日一架E-3G在沙特被袭击严重损毁。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f7", "f9"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing E-3 Sentry",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "E-3 Sentry",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/e-3-awacs/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Key E-3 AWACS Damaged in Iranian Attack on Saudi Air Base",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/key-e-3-awacs-aircraft-damaged-iranian-attack-saudi-air-base/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "AWACS upgrade achieves initial operational capability",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/494300/awacs-upgrade-achieves-initial-operational-capability/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "NATO AWACS Fact Sheet",
+      "publisher": "NATO Airborne Early Warning & Control Force",
+      "url": "https://awacs.nato.int/resources/site1/General/media%20center/NATO%20AWACS%20Press%20Kit%202023/Factsheet/NATO%20AWACS%20Factsheet%20AUG%202023.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Boeing E-3/E-6 Series",
+      "publisher": "Forecast International",
+      "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=249",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "AWACS Enters the Homestretch",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/awacs-enters-the-homestretch/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "Saudi Arabia's A330 MRTT Tankers",
+      "publisher": "Defense Industry Daily",
+      "url": "https://www.defenseindustrydaily.com/saudis-confirm-a330-mrtt-tanker-buy-04532/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f9",
+      "title": "First flight (E-3 Block 40/45 upgrade)",
+      "publisher": "U.S. Air Force (Hanscom Air Force Base)",
+      "url": "https://www.hanscom.af.mil/News/Photos/igphoto/2000168907/mediaid/1272104/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": "c909",
+  "familyId": "c909-family",
+  "name": {
+    "zh": "C909（原 ARJ21“翔凤”）",
+    "en": "COMAC C909",
+    "aliases": ["ARJ21", "ARJ21-700", "翔凤", "Xiangfeng", "C909", "中国商飞 C909"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "comac", "role": "prime", "note": "研制、总装、销售与客户支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2008-11-28",
+  "introduced": "2016-06-28",
+  "summary": "中国商飞研制的 78–97 座级中短程双发涡扇支线客机，原名 ARJ21“翔凤”，2024 年 11 月统一更名为 C909；2016 年投入商业运营，已发展出公务机、货机、医疗机、应急指挥机和灭火机等型别。",
+  "overview": [
+    {
+      "text": "ARJ21（21 世纪新一代支线飞机）项目于 2002 年启动，2008 年 11 月 28 日首飞，2014 年 12 月 30 日取得中国民航局型号合格证，2015 年交付成都航空，2016 年 6 月 28 日投入商业运营。2024 年 11 月，中国商飞在珠海航展宣布 ARJ21 增加商业名称 C909，与 C919、C929 统一为“商飞+型号”的命名体系。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "C909 采用下单翼、尾吊两台 General Electric CF34-10A 涡扇发动机、高平尾和可收放前三点式起落架，机翼为 25°后掠超临界翼型。标准客舱每排 5 座，提供两舱 78 座、全经济舱 90 座以及 95/97 座高密度布局，航程 2,225 km（STD）至 3,700 km（ER）。驾驶舱采用 Collins Pro Line 21 综合航电，主飞控为霍尼韦尔三轴电传系统（无机械备份），起落架由利勃海尔供应；C909 还可使用最高 50% 掺混比例的可持续航空燃料（SAF）。",
+      "sourceIds": ["s1", "s2", "s4", "s5", "s6", "s7"]
+    },
+    {
+      "text": "2025 年以来，老挝航空于 3 月接收首架 C909，越捷于 4 月以湿租方式在越南运营，国航于 7 月开通呼和浩特—乌兰巴托定期国际航线；截至 2025 年 11 月，商飞称超过 170 架 C909 已交付、在 790 余条航线上运营，并进入东南亚市场。首架 C909 医疗机于 2025 年 9 月交付中国飞龙通用航空；2026 年 2 月 C909 灭火机在新加坡航展获山西成功通航 6 架订单（3 架确认、3 架意向），12 月在珠海航展首次亮相并启动首架交付。2026 年 6 月 22 日，首架 C909 公务机 CBJ 投入商业运营；2026 年 12 月 7 日，C909 在珠海航展再获 40 架订单。生产方面，上海浦东第二条 C909 总装线设计年产能约 30 架。",
+      "sourceIds": ["s1", "s3", "s8", "s9", "s10", "s11", "s12"]
+    }
+  ],
+  "tags": ["支线客机", "涡扇支线客机", "ARJ21", "C909", "中国商飞", "regional jet", "COMAC"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组" },
+    "passengers": {
+      "typical": 78,
+      "max": 97,
+      "note": "两舱布局 78 座，全经济舱 90 座，高密度 95 或 97 座；商飞 2025 年后产品资料统一为 78–97 座。"
+    },
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 33.46, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 27.28, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 8.44, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 79.86, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 24955, "unit": "kg", "basis": "reported", "note": "使用空重（OEW）", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 40500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "C909 STD 型为 40,500 kg；C909 ER 型为 43,500 kg。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大使用速度 Mach 0.82。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 828,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "正常巡航速度 Mach 0.78。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 2225,
+      "unit": "km",
+      "basis": "reported",
+      "note": "C909 STD 型（1,200 nmi）；C909 ER 型为 3,700 km（2,000 nmi）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 11900,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric CF34-10A16",
+      "type": "高涵道比涡扇发动机，尾吊安装",
+      "thrustDry": {
+        "value": 75.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "最大起飞推力 17,057 lbf，无加力。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "三轴电传飞控（Honeywell 主飞行控制系统，无机械备份）",
+    "features": ["三轴电传操纵（副翼、升降舵、方向舵）", "无机械备份", "霍尼韦尔提供主飞控系统"],
+    "note": "2003 年霍尼韦尔与派克汉尼汾赢得 ARJ21 主飞控系统合同；霍尼韦尔称该系统以三轴电传架构降低机组负担和机体重量。",
+    "sourceIds": ["s5", "s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放布局；起落架由利勃海尔与 Aircraft Braking Systems 于 2003 年赢得合同。",
+    "sourceIds": ["s6", "s7"]
+  },
+  "media": [
+    {
+      "id": "c909-hero",
+      "type": "photo",
+      "src": "/media/aircraft/c909/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "成都航空 C909（原 ARJ21）支线客机停靠在成都天府国际机场",
+      "caption": "成都航空 C909（C909ER）在成都天府国际机场，摄于 2023 年 3 月。",
+      "author": "Yuezhi Huang",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_Airlines_C909ER.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "c909-cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/c909/cabin.jpg",
+      "width": 1600,
+      "height": 2134,
+      "alt": "中国南方航空 C909（ARJ21）客舱内部，可见座椅与行李架",
+      "caption": "中国南方航空 C909（ARJ21）客舱内部。",
+      "author": "Lhzss8",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E8%88%AAARJ21%E8%88%B1%E5%86%85.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "c909-photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/c909/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "中国南方航空 C909（ARJ21-700）客机在郑州新郑国际机场",
+      "caption": "中国南方航空 C909（原 ARJ21-700，注册号 B-653Z）在郑州新郑国际机场，摄于 2023 年 11 月。",
+      "author": "Windmemories",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20231118_Comac_ARJ21-700_of_China_Southern_Airlines_(B-653Z)_at_CGO_02.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Comac C909",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comac_C909",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C909",
+      "publisher": "COMAC",
+      "url": "https://english.comac.cc/products/c909/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "COMAC attends Dubai Airshow: C919 and C909 debut in Middle East",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202511/18/t20251118_7404857.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "ARJ21 gets commercial name C909: COMAC unifies names of aircraft products as \"COMAC+\"",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202411/20/t20241120_7396558.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Honeywell gains the 2022 supplier of the year on Quality Excellence Award from Comac",
+      "publisher": "Honeywell Aerospace",
+      "url": "https://www.honeywellaerospace.com/us/en/company/newsroom/2023/04/honeywell-gains-the-2022-supplier-of-the-year-on-quality-excellence-award-from-comac",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "AVIC I awards contracts for ARJ21 work",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/ops-safety/2003/09/avic-i-awards-contracts-for-arj21-work/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "C909 (ARJ21-700) Aircraft Characteristics for Airport Planning",
+      "publisher": "COMAC",
+      "url": "http://www.comac.cc/fujian/c909acap_en.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "First CBJ put into commercial operation",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202607/07/t20260707_7405687.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s9",
+      "title": "First C909 medical rescue aircraft delivered in central China",
+      "publisher": "Xinhua / China.org.cn",
+      "url": "http://www.china.org.cn/2025-09/10/content_118070552.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s10",
+      "title": "山西成功通航与中国商飞公司签署6架C909灭火机订单",
+      "publisher": "COMAC",
+      "url": "http://m.comac.cc/xw/202602/03/t20260203_7405053.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s11",
+      "title": "C909灭火机首次亮相中国航展 首架机交付工作正式启动",
+      "publisher": "COMAC 上海飞机制造有限公司",
+      "url": "http://samc.comac.cc/xwzx/sfyxw/202612/07/t20261207_7406554.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s12",
+      "title": "中国国产客机C919和C909分别签署210架、40架订单",
+      "publisher": "中国新闻网",
+      "url": "http://news.china.com.cn/2026-12/07/content_118803848.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

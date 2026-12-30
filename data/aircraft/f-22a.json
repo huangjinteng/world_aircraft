@@ -1,0 +1,251 @@
+{
+  "id": "f-22a",
+  "familyId": "f-22-family",
+  "name": {
+    "zh": "F-22A“猛禽”",
+    "en": "Lockheed Martin F-22A Raptor",
+    "aliases": ["F-22", "F-22A", "猛禽", "Raptor", "Super Raptor"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime" },
+    { "id": "lockheed-martin-skunk-works", "role": "designer" },
+    { "id": "boeing", "role": "partner", "note": "机体、航电与生产合作方" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-09-07",
+  "introduced": "2005-12-15",
+  "summary": "美国空军的第一型第五代隐身战斗机，以超音速巡航、低可探测性、传感器融合和超视距空战能力为核心，长期被视为空中优势战斗机的标杆。",
+  "overview": [
+    {
+      "text": "F-22 源自 1980 年代的先进战术战斗机（ATF）计划。YF-22 原型于 1990 年首飞，在竞争中胜出后发展为 F-22A；1997 年首架生产型 F-22A 首飞，2005 年达到初始作战能力。生产于 2011 年结束，共制造 195 架（含 8 架试验机）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用低可探测气动外形、内置武器弹舱、二元推力矢量喷管和综合飞行推进控制。AN/APG-77 有源相控阵雷达、AN/ALR-94 电子支援系统与机间数据链使其强调先敌发现、先敌开火；不开加力即可达到约 Mach 1.76 的超音速巡航是其标志性能力。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "空中优势", "超音速巡航", "推力矢量", "stealth", "air superiority"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 18.92, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 13.56, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.08, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 78.04, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 19700, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 38000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2414,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空 Mach 2.25；海平面约 Mach 1.21（800 kn）",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 1870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "超音速巡航（supercruise）约 Mach 1.76，不开加力",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 2960,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,600 nmi；带 2 个外挂副油箱时更远",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 3220, "unit": "km", "basis": "reported", "note": "1,740 nmi", "sourceIds": ["s1"] },
+    "combatRadius": {
+      "value": 850,
+      "unit": "km",
+      "basis": "reported",
+      "note": "460 nmi；含 100 nmi 超音速巡航，干净构型",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 19812, "unit": "m", "basis": "reported", "note": "65,000 ft", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.08, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 377, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、超音速巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney F119-PW-100",
+      "type": "带加力涡扇发动机，配二元推力矢量喷管",
+      "thrustDry": { "value": 116, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 156, "unit": "kN", "basis": "reported", "note": "部分资料称最大加力推力可达 37,000 lbf", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "三余度数字电传飞控（triplex-redundant fly-by-wire）",
+    "features": ["静不稳定气动布局", "数字电传飞控", "二元推力矢量喷管", "综合飞行推进控制"],
+    "note": "飞控计算机、FADEC 与推力矢量协同工作，使飞机具备高迎角控制能力。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前起落架与主起落架均为单轮",
+    "notes": "配应急拦阻钩，可在跑道末端使用拦阻索。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9072,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "4 个翼下挂点各 5,000 lb 的额定外部挂载能力；隐身构型只使用内部弹舱，最大实际作战载荷视任务构型而定。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "internalStations": 8,
+    "gun": "1× 20 mm M61A2 Vulcan 六管机炮，480 发",
+    "weapons": [
+      {
+        "weaponId": "aim-120-amraam",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "内部弹舱可挂 6 枚 AIM-120C/D；典型空战构型另带 2 枚 AIM-9。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "aim-9x-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "两侧弹舱各挂 1 枚 AIM-9M/X。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-32-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "对地构型可内挂 2 枚 1,000 lb 级 GBU-32 JDAM 和 2 枚 AIM-120。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "gbu-39-sdb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "可内挂 8 枚 250 lb 级 GBU-39 小直径炸弹，或 4 枚 GBU-39 与 4 枚 AIM-120 混挂。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "内置弹舱是保持隐身的主要挂载方式；4 个翼下挂点既可挂副油箱，也可外挂 AIM-120 等武器。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-22a/hero.jpg",
+      "width": 1988,
+      "height": 1491,
+      "alt": "F-22A“猛禽”在嘉手纳空军基地附近飞行",
+      "caption": "F-22A“猛禽”飞行照片（2009 年，嘉手纳空军基地附近）",
+      "author": "Master Sgt. Andy Dunaway / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flight-line",
+      "type": "photo",
+      "src": "/media/aircraft/f-22a/flight-line.jpg",
+      "width": 3000,
+      "height": 1919,
+      "alt": "多架 F-22A“猛禽”停放在希卡姆空军基地的停机坪上",
+      "caption": "F-22A 机群在希卡姆空军基地停机坪，准备前往嘉手纳的首次海外部署（2007 年）",
+      "author": "Tech. Sgt. Shane A. Cuomo / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_-_070212-F-2034C-110.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-22a/3view.png",
+      "width": 670,
+      "height": 1008,
+      "alt": "F-22A“猛禽”三视图线图",
+      "caption": "F-22A“猛禽”三视图线图（美国空军）",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-22A_Raptor_3-view_line_drawing.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/f-22a/cockpit.jpg",
+      "width": 1320,
+      "height": 746,
+      "alt": "F-22A 战斗机座舱特写，飞行员佩戴头盔与氧气面罩",
+      "caption": "F-22A“猛禽”座舱特写，可见飞行员的头盔与氧气面罩",
+      "author": "Lisa Carroll / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_cockpit_close-up.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-22a/photo-2.jpg",
+      "width": 2736,
+      "height": 1822,
+      "alt": "F-22A“猛禽”在航展上进行飞行表演，发动机喷口出现加力燃烧的激波钻石",
+      "caption": "F-22A“猛禽”在 2008 年安德鲁斯空军基地联合勤务开放日上进行飞行表演",
+      "author": "Rob Shenk",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-22A_Raptor_JSOH.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed Martin F-22 Raptor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-22 Raptor Fact Sheet",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104506/f-22-raptor/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "F-22 Raptor",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-22.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

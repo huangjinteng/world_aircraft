@@ -1,0 +1,261 @@
+{
+  "id": "j-15t",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-15T",
+    "en": "Shenyang J-15T",
+    "aliases": ["J-15T", "歼15T", "飞鲨", "J-15B（媒体旧称）", "Flanker-X2"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2016-07",
+  "introduced": "2024-10",
+  "summary": "歼-15 的单座弹射型舰载多用途战斗机，换装有源相控阵雷达和国产发动机，可在福建舰上电磁弹射，同时保留滑跃起飞能力，中国官方称其具备“弹滑一体”能力。2016年首飞，2024年公开亮相，2025年9月完成福建舰首次弹射起飞和着舰训练。",
+  "overview": [
+    {
+      "text": "歼-15T 是歼-15 的改进型，媒体早期多称其为“歼-15B”。原型机于2016年7月首飞，前起落架经过加强并加装弹射起飞杆，机体结构和航电也相应改进。公开资料称其换装有源相控阵雷达、新一代航电和国产 WS-10 系列发动机，并可兼容霹雳-10、霹雳-15等新型空空导弹。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "该型既可由福建舰的电磁弹射器起飞，也能从辽宁舰、山东舰的滑跃甲板起飞。新华社在2025年9月3日阅兵报道中称，歼-15T“适配电磁弹射系统，具备弹滑一体能力”。与歼-15 相比，歼-15T 的改进重点是弹射起飞、起降结构、雷达与航电，而非简单更换发动机。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "2024年10月，歼-15T 与歼-15D 被公开报道随辽宁舰、山东舰在南海活动，歼-15T 并于当年11月首次在珠海航展公开亮相。2025年9月22日，新华社报道歼-15T 已在福建舰完成首次弹射起飞和着舰训练，标志着福建舰具备电磁弹射和回收能力；同年11月，歼-15T 又参加了福建舰入列后的首次海上实兵训练。",
+      "sourceIds": ["s1", "s2", "s5", "s6"]
+    }
+  ],
+  "tags": ["舰载战斗机", "弹射起飞", "弹滑一体", "多用途", "福建舰", "四代半", "carrier-based", "CATOBAR"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座舰载战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 22.28, "unit": "m", "basis": "estimated", "note": "公开资料按歼-15 估计，歼-15T 未单独公布尺寸", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "estimated", "note": "折叠后约 7.4 m", "sourceIds": ["s1"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "estimated", "sourceIds": ["s1"] },
+    "wingArea": { "value": 67.84, "unit": "m²", "basis": "estimated", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 17500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "歼-15 公开估计值；歼-15T 加强起落架和机体，空重可能略有增加",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 33000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "歼-15 公开估计值；弹射型实际最大起飞重量未公布",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2300,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按歼-15 公开估计值 Mach 2.17；歼-15T 未单独公布",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 3500, "unit": "km", "basis": "estimated", "note": "按歼-15 公开估计值", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1270, "unit": "km", "basis": "estimated", "note": "按歼-15 公开估计值", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "estimated", "note": "按歼-15 公开估计值", "sourceIds": ["s1"] },
+    "thrustToWeight": {
+      "value": 1.01,
+      "unit": "ratio",
+      "basis": "estimated",
+      "note": "公开估计约 0.93–1.07，取决于发动机和载荷状态",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-15T 的数值化飞行包线；此处按歼-15 系列公开估计性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B（原型机曾用 WS-10H）",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "estimated",
+        "note": "公开资料给出约 122.6–135 kN 区间，具体取决于发动机批次；歼-15T 未公布官方推力数据",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度三轴数字电传飞控",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "四余度飞控系统"],
+    "note": "沿用歼-15 系列的四余度三轴电传体系，舰载起降时与飞行指引和甲板作业保障配合。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前起落架加强并加装弹射起飞杆",
+    "notes": "配尾钩用于拦阻着舰，机翼可折叠；弹射起飞和拦阻回收均经过结构加强。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "歼-15 公开值约 6,500 kg；歼-15T 弹射型可能具备更高最大挂载，但未公布",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-15T 可挂载的新型近距空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-15T 可挂载的远程空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-15 系列使用的中距空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "空射反舰导弹；2026年7月公开影像显示歼-15T 挂载4枚该型导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kd-88",
+        "roles": ["air-to-ground", "land-attack"],
+        "integration": "unconfirmed",
+        "note": "歼-15 系列公开资料列出该弹，歼-15T 的具体集成状态未由官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "unconfirmed",
+        "note": "歼-15 系列公开资料列出该弹，歼-15T 是否用于反辐射任务未见官方说明",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "歼-15T 延续歼-15 的重型舰载多用途定位，突出反舰、对地和防空压制能力，同时保持制空作战能力；舰载构型通常需兼顾弹射/拦阻重量限制。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-15t/hero.jpg",
+      "width": 1600,
+      "height": 898,
+      "alt": "歼-15T 舰载战斗机从福建舰甲板电磁弹射升空",
+      "caption": "歼-15T 在福建舰上进行电磁弹射起飞（中国新闻社视频截图）。",
+      "author": "中国新闻社",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-15T_electromagnetic_catapult_launch_on_the_Type_003_Fujian.png",
+      "sourceTitle": "File:Shenyang J-15T electromagnetic catapult launch on the Type 003 Fujian.png"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-15t/photo-2.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "两架歼-15T 和一架歼-15D 舰载战斗机编队飞行",
+      "caption": "2024 年珠海航展飞行展示中的两架歼-15T 与一架歼-15D。",
+      "author": "Z3144228",
+      "license": { "name": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_J-15Ts_and_a_J-15D_in_Zhuhai_airshow_2024.jpg",
+      "sourceTitle": "File:Two J-15Ts and a J-15D in Zhuhai airshow 2024.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-15t/photo-3.jpg",
+      "width": 1600,
+      "height": 890,
+      "alt": "歼-15T 停在福建舰飞行甲板弹射器位置",
+      "caption": "福建舰飞行甲板上的歼-15T 舰载战斗机。",
+      "author": "中国新闻社",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-15T.jpg",
+      "sourceTitle": "File:J-15T.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "秀我中国丨中国海军三型舰载机在福建舰成功完成起降训练",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/20250922/12df11ebeab64ba2a6d6e442f66449a7/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "阅兵现场丨舰载机梯队：四型舰载机同时公开亮相",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20250903/7936d72ad35c4d94afe8faf48cd4c68e/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Airshow China 2024: China unveils operationalised J-15D electronic warfare aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/airshow-china-2024-china-unveils-operationalised-j-15d-electronic-warfare-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "歼15T落地珠海",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://www.avic.com.cn/c/2026-12-01/650073.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "海军福建舰开展入列后首次海上实兵训练",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20251118/97616c7763fe45ecb9f89f830ebbdcf5/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

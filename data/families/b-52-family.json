@@ -1,0 +1,149 @@
+{
+  "id": "b-52-family",
+  "name": { "zh": "B-52“同温层堡垒”系列", "en": "Boeing B-52 Stratofortress family" },
+  "aliases": ["B-52", "Stratofortress", "同温层堡垒", "BUFF"],
+  "summary": "从YB-52原型到B-52H的八发远程战略轰炸机家族，A至G型已全部退役，B-52H是现役唯一型号；通过换装F130发动机和新型有源相控阵雷达的B-52J计划，这一家族预计将延续到2050年代。",
+  "timeline": [
+    {
+      "id": "yb-52",
+      "designation": "YB-52",
+      "designationEn": "Boeing YB-52",
+      "year": "1952",
+      "status": "prototype",
+      "summary": "首架可飞原型，1952年4月15日首飞；采用8台涡喷发动机、35°后掠翼和自行车式起落架，奠定了B-52系列的基本布局。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52a",
+      "designation": "B-52A",
+      "designationEn": "Boeing B-52A",
+      "year": "1954",
+      "status": "retired",
+      "summary": "1954年8月5日首飞，仅生产3架，均由波音用于研发和试飞；增加了空中受油能力，为后续量产型铺路。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52b",
+      "designation": "B-52B",
+      "designationEn": "Boeing B-52B",
+      "year": "1955",
+      "status": "retired",
+      "summary": "1955年1月25日首飞，是首个进入美国空军服役的作战型；共生产50架（含27架RB-52B侦察/轰炸两用型），1960年代中期退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52c",
+      "designation": "B-52C",
+      "designationEn": "Boeing B-52C",
+      "year": "1956",
+      "status": "retired",
+      "summary": "1956年3月9日首飞，共35架；增大燃油容量并改进航程、航电，20世纪70年代初退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52d",
+      "designation": "B-52D",
+      "designationEn": "Boeing B-52D",
+      "year": "1956",
+      "status": "retired",
+      "summary": "1956年5月14日首飞，共170架；越南战争期间承担“Arc Light”常规轰炸，后期“Big Belly”改装大幅提高了载弹量，1983年退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52e",
+      "designation": "B-52E",
+      "designationEn": "Boeing B-52E",
+      "year": "1957",
+      "status": "retired",
+      "summary": "1957年10月3日首飞，共100架；重点改进轰炸/导航系统和电子战设备，20世纪70年代初退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52f",
+      "designation": "B-52F",
+      "designationEn": "Boeing B-52F",
+      "year": "1958",
+      "status": "retired",
+      "summary": "1958年5月6日首飞，共89架；换装J57-P-43W涡喷发动机，20世纪70年代末退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-52g",
+      "designation": "B-52G",
+      "designationEn": "Boeing B-52G",
+      "year": "1958",
+      "status": "retired",
+      "summary": "1958年8月31日首飞、1959年2月服役，共生产193架；采用整体湿翼、翼下副油箱并取消副翼，1991年海湾战争后逐步退役，1994年全部退出现役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-52h",
+      "designation": "B-52H",
+      "designationEn": "Boeing B-52H Stratofortress",
+      "year": "1961",
+      "status": "in-service",
+      "aircraftId": "b-52h",
+      "summary": "1961年3月6日首飞、同年5月交付，共生产102架；换装TF33涡扇发动机，是现役唯一型号。2026年美国空军库存76架，计划通过CERP发动机和RMP雷达升级为B-52J，服役至2050年代。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "b-52j",
+      "designation": "B-52J",
+      "designationEn": "Boeing B-52J",
+      "year": "2033",
+      "status": "planned",
+      "summary": "B-52H的现代化升级型：CERP换装8台罗尔斯·罗伊斯F130发动机，RMP换装AN/APQ-188有源相控阵雷达，并更新座舱显示、发电与液压系统。计划2033年前后具备初始作战能力；2025年12月装新雷达的飞机首飞，2026年11月首架CERP试验机抵达波音圣安东尼奥工厂。",
+      "sourceIds": ["f1", "f3", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing B-52 Stratofortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "B-52",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/theboeingcompany/us/en/defense/fighters-and-bombers/b-52.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Air Force Signs $2 Billion Deal to Re-Engine Two B-52s for Testing",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-2-billion-deal-re-engine-b-52s-testing/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Boeing begins B-52 engine upgrade to keep US bomber flying through 2050s",
+      "publisher": "Interesting Engineering",
+      "url": "https://interestingengineering.com/military/b-52-engine-swap-for-modernization",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "2026 USAF Almanac: Weapons & Platforms",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/2026/06/Almanac2026_Weapons-Platforms-1.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

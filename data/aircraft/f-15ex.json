@@ -1,0 +1,194 @@
+{
+  "id": "f-15ex",
+  "familyId": "f-15-family",
+  "name": {
+    "zh": "F-15EX“鹰II”",
+    "en": "Boeing F-15EX Eagle II",
+    "aliases": ["F-15EX", "Eagle II", "鹰II", "先进鹰", "Advanced Eagle"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "由波音圣路易斯工厂生产，该厂原属麦克唐纳·道格拉斯" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2021-02-02",
+  "introduced": "2024-07",
+  "summary": "F-15EX“鹰II”是美国空军基于 F-15QA 发展的多用途战斗机，用于接替 F-15C/D 并补充 F-22/F-35，保留 F-15 系列的重载荷与远程能力，同时换装数字电传飞控、AESA 雷达和现代化电子战系统。",
+  "overview": [
+    {
+      "text": "F-15EX“鹰II”是美国空军为补充 F-22 数量不足、接替老化的 F-15C/D 而采购的多用途战斗机，基于为卡塔尔研制的 F-15QA 发展。2019–2020 年确定方案，2021 年 2 月 2 日首飞，2024 年 7 月达到初始作战能力，主要承担本土和基地防空、巡航导弹防御、护航以及远程防区外打击。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "与 F-15E 相比，F-15EX 采用数字电传飞控、AN/APG-82(V)1 AESA 雷达、AN/ALQ-250 EPAWSS 电子战系统、Legion Pod IRST21 红外搜索跟踪、ADCP II 任务计算机和大屏座舱，机体寿命约 20,000 小时，并保留 F-15E 的重载荷能力。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "2024 年 6 月获准全速生产；2025 年波音圣路易斯工厂罢工和供应链问题导致交付延迟，FOC 预计将晚于原定 2027 年 7 月的节点，定义批飞机交付推迟至 2028 年 2 月；2026 年首批 F-15EX 进驻日本嘉手纳，截至 2026 年底公开报道已交付约 25 架。计划总量在 2026 年报道中约为 267–268 架，较早期方案多次上调。",
+      "sourceIds": ["s1", "s3", "s5", "s6"]
+    }
+  ],
+  "tags": ["第四代战斗机", "多用途", "重型战斗机", "远程打击", "防空", "空优", "4th generation"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗机，无旅客座位" },
+    "notes": "通常为双座（飞行员与武器系统官）；基本制空任务也可由单座运行。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 19.43, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 13.06, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.69, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 56.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 16103, "unit": "kg", "basis": "reported", "note": "不带保形油箱；带保形油箱时约 18,140 kg。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 36741, "unit": "kg", "basis": "reported", "note": "81,000 lb。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2655, "unit": "km/h", "basis": "reported", "note": "高空 Mach 2.5；低空约 Mach 1.2（1,482 km/h）。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1272, "unit": "km", "basis": "reported", "note": "687 nmi。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 3900, "unit": "km", "basis": "reported", "note": "2,100 nmi，带保形油箱和 3 个外挂副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "60,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 250, "unit": "m/s", "basis": "reported", "note": "公开资料列 50,000 ft/min 以上。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.93, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric F110-GE-129",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 76.31, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 131, "unit": "kN", "basis": "reported", "note": "29,500 lbf 级。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": ["数字电传飞控", "放宽静稳定性", "无迎角限制（波音公开宣称）", "改善大迎角与不对称挂载下的操纵品质"],
+    "note": "F-15EX 用数字电传飞控取代了早期 F-15 的混合电子/机械操纵系统，并重新启用此前被停用的两个翼下挂点。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；沿用 F-15 系列布局，机翼不可折叠，不具备舰载起降能力。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 13400, "unit": "kg", "basis": "reported", "note": "29,500 lb 外挂能力；实际载荷随挂点、保形油箱和任务构型变化。", "sourceIds": ["s1", "s4"] },
+    "hardpoints": 23,
+    "gun": "1× 20 mm M61A1 Vulcan 六管机炮，500 发",
+    "weapons": [
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "integrated", "note": "标准空优构型可挂 12 枚 AIM-120/AIM-9X 的组合。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "aim-9x-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼下/翼尖挂点。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "agm-158-jassm", "roles": ["air-to-ground", "land-attack"], "integration": "integrated", "note": "防区外对地打击武器。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "agm-154-jsow", "roles": ["air-to-ground"], "integration": "integrated", "note": "滑翔制导炸弹。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-31-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "2,000 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-38-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-39-sdb", "roles": ["air-to-ground"], "integration": "integrated", "note": "可多联挂载。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-12-paveway-ii", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级激光制导炸弹。", "sourceIds": ["s1"] },
+      { "weaponId": "mk-82", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级常规炸弹；亦可作为制导炸弹战斗部。", "sourceIds": ["s1"] }
+    ],
+    "notes": "23 个挂点（部分资料按 25 个计，含保形油箱和机身挂点）；标准空优构型为 12 枚 AIM-120/AIM-9X，宣传中的 22 枚方案需 AMBER 复合挂架，尚未测试或拨款。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "f-15ex-refueling",
+      "type": "photo",
+      "src": "/media/aircraft/f-15ex/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "F-15EX 双座战斗机在空中飞行，机头朝左",
+      "caption": "美国空军第 40 飞行测试中队的 F-15EX 在加利福尼亚州北部上空进行空中加油训练（2021 年 5 月）。",
+      "author": "U.S. Air Force / Ethan Wagner",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15EX_Eagle_II.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-15ex-portland",
+      "type": "photo",
+      "src": "/media/aircraft/f-15ex/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "F-15EX 从波特兰空军国民警卫队基地起飞",
+      "caption": "美国空军国民警卫队第 142 联队的 F-15EX 从俄勒冈州波特兰空军国民警卫队基地起飞（2025 年 6 月）。",
+      "author": "U.S. Air National Guard / Staff Sgt. Nichole Sanchez",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15EX_142d_WG.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-15ex-first-delivery",
+      "type": "photo",
+      "src": "/media/aircraft/f-15ex/photo-3.jpg",
+      "width": 1600,
+      "height": 1012,
+      "alt": "首架 F-15EX 停放在埃格林空军基地",
+      "caption": "首架 F-15EX 抵达佛罗里达州埃格林空军基地（2021 年 3 月 11 日）。",
+      "author": "U.S. Air Force / Ilka Cole",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_first_F-15EX_of_USAF.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing F-15EX Eagle II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F-15EX_Eagle_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-15EX",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/fighters-and-bombers/f-15ex-eagle",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "FY2024 F-15EX Eagle II",
+      "publisher": "Director, Operational Test and Evaluation",
+      "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2024/af/2024f-15ex.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "F-15EX Eagle II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-15ex/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "F-15EX Modernized Selected Acquisition Report (FY2027 PB)",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Selected_Acquisition_Reports/PB_2027_MSARs/F15EX_MSAR_FY2027_PB.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "First F-15EXs Arrive At Kadena Air Base In Japan, 25 Now Delivered To The USAF",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/first-f-15exs-arrive-in-okinawa-25-now-delivered-to-the-usaf",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

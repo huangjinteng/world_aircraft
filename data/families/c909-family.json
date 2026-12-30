@@ -1,0 +1,155 @@
+{
+  "id": "c909-family",
+  "name": { "zh": "C909 系列（原 ARJ21）", "en": "COMAC C909 (ARJ21) family" },
+  "aliases": ["ARJ21", "ARJ21 系列", "翔凤", "Xiangfeng", "C909"],
+  "summary": "中国商飞中短程支线客机家族，以 ARJ21-700 为起点，2024 年统一更名为 C909；在 STD/ER 客机之外发展了 CBJ 公务机、CCF 货机、MSJ 医疗机、EMJ 应急指挥机和 FFJ 灭火机等任务型别。",
+  "timeline": [
+    {
+      "id": "arj21-700",
+      "designation": "ARJ21-700",
+      "designationEn": "ARJ21-700",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "家族基线型，2008 年 11 月 28 日首飞，2014 年 12 月 30 日取得 CAAC 型号合格证，2015 年交付成都航空，2016 年 6 月 28 日投入商业运营；采用两台 CF34-10A 发动机和 90 座级布局。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c909",
+      "designation": "C909（STD / ER）",
+      "designationEn": "COMAC C909 STD/ER",
+      "year": "2024",
+      "status": "in-service",
+      "aircraftId": "c909",
+      "summary": "2024 年 11 月 ARJ21 增加商业名称 C909；STD/ER 两构型覆盖 78–97 座、2,225–3,700 km 航程，截至 2025 年 11 月超过 170 架交付并在 790 余条航线运营；2026 年 12 月珠海航展再获 40 架订单。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f9"]
+    },
+    {
+      "id": "c909-cbj",
+      "designation": "C909 CBJ",
+      "designationEn": "COMAC Business Jet (C909 CBJ)",
+      "year": "2026",
+      "status": "in-service",
+      "summary": "C909 平台的大型高端公务机，客舱可布置 12–29 座；已取得 CAAC 型号合格证，2026 年 6 月 22 日首架投入商业运营。",
+      "sourceIds": ["f1", "f4", "f5"]
+    },
+    {
+      "id": "c909-ccf",
+      "designation": "C909 CCF（改装货机）",
+      "designationEn": "COMAC Converted Freighter (C909 CCF)",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "由客机改装的货机型，2020 年 5 月启动改装项目、2023 年 1 月 1 日取得 CAAC 型号合格证，2023 年 10 月首批两架交付；最大商载 9,467 kg，航程约 2,780 km。此前公开资料中曾提出过货机型方案。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c909-msj",
+      "designation": "C909 MSJ（医疗机）",
+      "designationEn": "C909 Medical Service Jet (MSJ)",
+      "year": "2025",
+      "status": "in-service",
+      "summary": "医疗救援/转运型，机舱可配置重症监护等医疗模块；首架于 2025 年 9 月 9 日在郑州交付中国飞龙通用航空，最大商载 10 吨、航程 3,700 km，可在高高原机场运行。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "c909-emj",
+      "designation": "C909 EMJ（应急救援指挥机）",
+      "designationEn": "C909 Emergency Management Jet (EMJ)",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "应急救援指挥型，已获 CAAC 设计更改批准/型号合格证；2024 年 2 月河南航投签署 6 架 ARJ21 衍生机订单，包含灭火机、医疗机和应急救援指挥机；该型的单独交付数量未在公开报道中详细披露。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c909-ffj",
+      "designation": "C909 FFJ（灭火机）",
+      "designationEn": "C909 Fire-Fighting Jet (FFJ)",
+      "year": "2026",
+      "status": "in-service",
+      "summary": "2025 年 12 月取得 CAAC 适航批准；2026 年 2 月山西成功通航签署 6 架订单（3 架确认、3 架意向），2026 年 12 月在珠海航展首次亮相并启动首架交付。可装载水、灭火剂或灭火袋，最大装载量 10 吨，机上设 19 个座椅并具备高原机场起降能力。",
+      "sourceIds": ["f1", "f7", "f8"]
+    },
+    {
+      "id": "arj21-900",
+      "designation": "ARJ21-900 / ARJ21-700+（方案）",
+      "designationEn": "ARJ21-900 / ARJ21-700+ (proposed)",
+      "year": "2018",
+      "status": "planned",
+      "summary": "2018 年前后提出的加长型 ARJ21-900（全经济舱 115 座）及减重减阻的 ARJ21-700+ 方案；未见投产或取证的公开报道。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Comac C909",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comac_C909",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "C909",
+      "publisher": "COMAC",
+      "url": "https://english.comac.cc/products/c909/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "ARJ21 gets commercial name C909: COMAC unifies names of aircraft products as \"COMAC+\"",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202411/20/t20241120_7396558.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "COMAC attends Dubai Airshow: C919 and C909 debut in Middle East",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202511/18/t20251118_7404857.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "First CBJ put into commercial operation",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202607/07/t20260707_7405687.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "First C909 medical rescue aircraft delivered in central China",
+      "publisher": "Xinhua / China.org.cn",
+      "url": "http://www.china.org.cn/2025-09/10/content_118070552.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "山西成功通航与中国商飞公司签署6架C909灭火机订单",
+      "publisher": "COMAC",
+      "url": "http://m.comac.cc/xw/202602/03/t20260203_7405053.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "C909灭火机首次亮相中国航展 首架机交付工作正式启动",
+      "publisher": "COMAC 上海飞机制造有限公司",
+      "url": "http://samc.comac.cc/xwzx/sfyxw/202612/07/t20261207_7406554.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "中国国产客机C919和C909分别签署210架、40架订单",
+      "publisher": "中国新闻网",
+      "url": "http://news.china.com.cn/2026-12/07/content_118803848.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

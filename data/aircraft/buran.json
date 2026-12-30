@@ -1,0 +1,158 @@
+{
+  "id": "buran",
+  "familyId": "buran-family",
+  "name": {
+    "zh": "“暴风雪”号航天飞机",
+    "en": "Buran (OK-1K1)",
+    "aliases": ["Buran", "暴风雪", "暴风雪号", "OK-1K1", "1K1"]
+  },
+  "categoryId": "spaceplane",
+  "countryIds": ["su", "ru"],
+  "organizations": [
+    { "id": "npo-molniya", "role": "designer", "note": "轨道器机体与气动外形设计" },
+    { "id": "npo-energia", "role": "prime", "note": "“能源-暴风雪”系统总体与轨道器总装" }
+  ],
+  "status": "retired",
+  "firstFlight": "1988-11-15",
+  "retired": "1993",
+  "summary": "苏联“能源-暴风雪”可重复使用航天系统的首架轨道飞行器，1988 年 11 月 15 日在无人状态下完成唯一一次轨道飞行与全自动着陆；计划于 1993 年取消，轨道器于 2002 年毁于拜科努尔储存机库坍塌。",
+  "overview": [
+    {
+      "text": "苏联于 1976 年正式启动“能源-暴风雪”可重复使用航天系统，以此回应美国航天飞机计划。能源科研生产联合体负责系统总体，闪电科研生产联合体负责轨道器机体与气动设计；1984 年首架全尺寸轨道器出厂，OK-GLI 喷气动力试验机随后完成大气层试飞。1988 年 11 月 15 日，暴风雪号由能源号运载火箭从拜科努尔发射，无人完成两圈轨道飞行后自动返场着陆；此后资金中断，计划于 1993 年 6 月正式终止。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "暴风雪号外形和尺寸与美国航天飞机相近，但自身不装主发动机，入轨由能源号芯级的 4 台 RD-0120 液氢/液氧发动机承担，轨道器只保留轨道机动与姿控推进系统。机体下部覆盖约 38,600 块碳-碳热防护瓦，设计可承受多次再入；自动着陆系统可在无人状态下完成再入、进场和接地，1988 年飞行即验证了这一能力。公开技术规格给出最大发射质量约 105 t、近地轨道有效载荷 30 t、可返回 15–20 t、乘员 2–10 人。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["航天飞机", "可重复使用航天器", "苏联", "能源号", "spaceplane", "Buran"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 10, "note": "官方技术规格标称乘员 2–10 人；驾驶舱按指令长、驾驶员、工程师和任务专家布置，中甲板可加座。唯一一次轨道飞行未载人。" },
+    "passengers": { "typical": 0, "max": 0, "note": "公开规格将全部机上人员计入乘员，未设定期客运座位。" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 36.37, "unit": "m", "basis": "reported", "note": "机身主体长约 30.85 m", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 23.92, "unit": "m", "basis": "reported", "note": "机翼前缘后掠约 78°，外翼后掠约 45°", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 16.35, "unit": "m", "basis": "reported", "note": "起落架放下状态", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 62000, "unit": "kg", "basis": "reported", "note": "干质量约 62 t；另公开结构/着陆系统 42 t、系统与推进 33 t 的质量构成", "sourceIds": ["s1"] },
+    "launchMass": { "value": 105000, "unit": "kg", "basis": "reported", "note": "最大发射质量，含有效载荷与推进剂；着陆质量约 82–87 t", "sourceIds": ["s1", "s2"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 30000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "近地轨道最大载荷 30 t，可带回 15–20 t；货舱长约 18.55 m、直径约 4.65 m。",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 28000, "unit": "km/h", "basis": "reported", "note": "轨道速度约 7.8 km/s；公开资料称自动着陆系统可将下降速度从约 28,000 km/h 减至零", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 1000, "unit": "km", "basis": "reported", "note": "官方技术规格的轨道高度范围 250–1,000 km，此处取上限；非常规大气层升限", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "unavailable",
+    "note": "不适用常规大气层飞行包线：轨道器由能源号送入轨道，自身仅有轨道机动与姿控发动机，再入后作高超声速滑翔并自动着陆，公开资料没有可用于常规包线图的完整数值数据。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "KBKhA RD-0120（能源号芯级）",
+      "type": "液氢/液氧火箭发动机（发射段，非轨道器自带）",
+      "thrustDry": { "value": 1961, "unit": "kN", "basis": "reported", "note": "真空推力，每台；能源号芯级共 4 台；轨道器自身不装主发动机", "sourceIds": ["s3", "s4"] },
+      "sourceIds": ["s3", "s4"]
+    },
+    {
+      "count": 2,
+      "designation": "轨道机动系统（OMS，联合推进系统）",
+      "type": "液氧/煤油轨道机动火箭发动机",
+      "thrustDry": { "value": 86.5, "unit": "kN", "basis": "calculated", "note": "由公开的 OMS 总推力约 173 kN 除以 2 台估算；单台真空推力约 8.8 tf，具体数值公开资料有出入", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机载自动飞控与自动着陆系统",
+    "features": [
+      "全自动再入、进场与着陆",
+      "升降副翼等气动舵面与 RCS 协同控制",
+      "轨道机动与姿控推进系统（OMS/RCS）",
+      "支持无人飞行与有人驾驶两种模式"
+    ],
+    "notes": "1988 年唯一一次轨道飞行在无人状态下完成全自动进场和着陆，公开资料称横向误差约 3 m、纵向约 10 m；该次飞行还验证了轨道器可按预定程序自主完成再入与返场。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；鼻轮位置较美国航天飞机更靠后；尾部配减速伞辅助减速。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/buran/hero.jpg",
+      "width": 1600,
+      "height": 845,
+      "alt": "安-225 运输机背负暴风雪号轨道器在 1989 年巴黎航展上展示",
+      "caption": "1989 年巴黎布尔歇航展上，安-225 运输机背负暴风雪号轨道器供公众参观。",
+      "author": "Master Sgt. Dave Casey / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buran_on_An-225_(Le_Bourget_1989)_(cropped).JPEG",
+      "sourceTitle": "File:Buran on An-225 (Le Bourget 1989) (cropped).JPEG"
+    },
+    {
+      "id": "photo-2",
+      "type": "detail",
+      "src": "/media/aircraft/buran/photo-2.jpg",
+      "width": 1280,
+      "height": 858,
+      "alt": "暴风雪号轨道器尾部近景，可见轨道机动发动机喷口与反作用控制喷口",
+      "caption": "1989 年巴黎航展上暴风雪号轨道器的尾部近景，可见轨道机动发动机喷口与反作用控制喷口。",
+      "author": "Master Sgt. Dave Casey / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buran_partial_rear_view_(Le_Bourget_1989).JPEG",
+      "sourceTitle": "File:Buran partial rear view (Le Bourget 1989).JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Buran (spacecraft)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buran_(spacecraft)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Buran reusable orbiter",
+      "publisher": "RussianSpaceWeb（Anatoly Zak）",
+      "url": "https://russianspaceweb.com/buran.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Buran programme",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buran_programme",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "RD-0120",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RD-0120",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

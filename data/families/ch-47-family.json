@@ -1,0 +1,177 @@
+{
+  "id": "ch-47-family",
+  "name": { "zh": "CH-47“支奴干”系列", "en": "Boeing CH-47 Chinook family" },
+  "aliases": ["CH-47", "Chinook", "支奴干", "H-47", "支奴干系列"],
+  "summary": "采用纵列双旋翼布局的美国重型运输直升机家族，自 1960 年代服役以来历经 A/B/C/D/F 等主要型号，并衍生出 MH-47 特种作战型；至今仍在生产，是西方最重型的现役运输直升机之一。",
+  "timeline": [
+    {
+      "id": "yhc-1b",
+      "designation": "YHC-1B",
+      "designationEn": "Boeing Vertol YHC-1B",
+      "year": "1961",
+      "status": "prototype",
+      "summary": "CH-47 的前身，1961 年 9 月 21 日首飞；由 Vertol Model 114 发展，1962 年定名 CH-47A。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47a",
+      "designation": "CH-47A",
+      "designationEn": "CH-47A Chinook",
+      "year": "1962",
+      "status": "retired",
+      "summary": "首个量产型，1962 年服役，1960 年代起大量用于越南战场；装 T55 发动机、三叶纵列旋翼。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ach-47a",
+      "designation": "ACH-47A",
+      "designationEn": "ACH-47A Guns A Go-Go",
+      "year": "1966",
+      "status": "retired",
+      "summary": "4 架由 CH-47A 改装的武装型，加装 20 毫米机炮、40 毫米榴弹发射器、机枪与火箭发射巢；1966 年赴越南测试，未量产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47b",
+      "designation": "CH-47B",
+      "designationEn": "CH-47B Chinook",
+      "year": "1966",
+      "status": "retired",
+      "summary": "1966 年首飞的改进型，换装更强发动机、改进传动与机身，1967 年开始交付；数量有限。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47c",
+      "designation": "CH-47C",
+      "designationEn": "CH-47C Chinook",
+      "year": "1967",
+      "status": "retired",
+      "summary": "1967 年 10 月首飞、1968 年开始交付的改进型，换装 T55-L-11 发动机与加强传动，成为多国出口主力，曾参与马岛战争等。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47d",
+      "designation": "CH-47D",
+      "designationEn": "CH-47D Chinook",
+      "year": "1982",
+      "status": "in-service",
+      "summary": "1982 年服役的重大升级型，换装更大功率 T55 发动机、复合材料旋翼、玻璃座舱与数字航电；美国陆军共改装/生产约 472 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47j",
+      "designation": "CH-47J / CH-47JA",
+      "designationEn": "CH-47J Chinook",
+      "year": "1986",
+      "status": "in-service",
+      "summary": "日本自卫队采用的 CH-47D 改型，由川崎重工按许可生产；CH-47JA 为增加燃油与 FLIR 的长航程型，1993 年引入。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mh-47e",
+      "designation": "MH-47E",
+      "designationEn": "MH-47E Chinook",
+      "year": "1991",
+      "status": "retired",
+      "summary": "特种作战型，1991 年原型开始生产，共 26 架；增加燃油、地形跟随/回避雷达和空中加油能力，由 CH-47C 改装，后升级为 MH-47G。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mh-47g",
+      "designation": "MH-47G",
+      "designationEn": "MH-47G Chinook",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "第 160 特种作战航空团的远程特种作战型，2004 年首飞并开始交付；在 MH-47E 基础上采用 CAAS 玻璃座舱并引入 CH-47F 的新机身段，具备空中加油、前视红外与地形跟随能力。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "hh-47",
+      "designation": "HH-47",
+      "designationEn": "HH-47 (CSAR-X proposal)",
+      "year": "2006",
+      "status": "cancelled",
+      "summary": "基于 MH-47G 的空军战斗搜救型，2006 年赢得 CSAR-X 竞标，但因抗议和重新招标，项目 2009 年取消。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47f",
+      "designation": "CH-47F",
+      "designationEn": "CH-47F Chinook",
+      "year": "2007",
+      "status": "in-service",
+      "aircraftId": "ch-47f",
+      "summary": "2001 年原型首飞、2006 年首架生产型首飞、2007 年交付；采用 T55-GA-714A 发动机、CAAS 玻璃座舱与 DAFCS 数字飞控。2025 年美国陆军装备 465 架。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "ch-147f",
+      "designation": "CH-147F",
+      "designationEn": "CH-147F Chinook",
+      "year": "2013",
+      "status": "in-service",
+      "summary": "加拿大定制的 CH-47F 衍生型，2013 至 2014 年交付，共 15 架；配备延长航程燃油系统与加拿大专用航电。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mh-47g-block-2",
+      "designation": "MH-47G Block II",
+      "designationEn": "MH-47G Block II Chinook",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "2020 年 9 月首架交付，基于 CH-47F Block II 的改进，增加空中加油、防御辅助套件与低空/恶劣天气飞行辅助系统；计划总量 69 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-47f-block-2",
+      "designation": "CH-47F Block II",
+      "designationEn": "CH-47F Block II Chinook",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "Block II 升级型，最大起飞重量提高至 54,000 lb（24,494 kg），加强机身与传动，引入 APAS 作动器与新燃油系统；2024 年 7 月首架交付，2026 年 10 月首批 4 架交付第 4 步兵师。",
+      "sourceIds": ["f1", "f3", "f4", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing CH-47 Chinook",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "H-47 Chinook",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/h-47-chinook",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Boeing Delivers First CH-47F Block II Chinook Aircraft to U.S. Army",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/news-releases-statements?item=131442",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "CH-47F Chinook: Schwerer Transporthubschrauber",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/ch-47",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "4th CAB Welcomes Game-Changing Block II Chinooks to Fort Carson",
+      "publisher": "U.S. Army / DVIDS",
+      "url": "https://www.dvidshub.net/news/578954/4th-cab-welcomes-game-changing-block-ii-chinooks-fort-carson",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

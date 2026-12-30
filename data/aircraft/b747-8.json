@@ -1,0 +1,354 @@
+{
+  "id": "b747-8",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747-8 洲际型",
+    "en": "Boeing 747-8 Intercontinental",
+    "aliases": [
+      "747-8I",
+      "747-8 Intercontinental",
+      "747-8 洲际客机",
+      "B747-8"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "研制、总装与客户支持"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2011-03-20",
+  "introduced": "2012-06-01",
+  "summary": "波音 747 家族的最终改型——747-8 的客运型，采用加长机身、全新机翼与 GEnx-2B 涡扇，2011 年首飞、2012 年由汉莎航空投入运营；747 系列生产线已于 2022 年结束，但现役 747-8I 仍在少数远程干线运营。",
+  "overview": [
+    {
+      "text": "747-8 于 2005 年 11 月 14 日启动，分为货机 747-8F 与客机 747-8I。747-8F 于 2010 年 2 月 8 日首飞，747-8I 于 2011 年 3 月 20 日首飞，2011 年 12 月 14 日获 FAA 型号合格证；747-8I 于 2012 年 6 月 1 日由汉莎航空投入商业运营。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "747-8I 机身全长 76.25 m，采用全新机翼和四台 GEnx-2B67 涡扇（每台 66,500 lbf），巡航 Mach 0.855，航程 7,730 nmi（14,310 km）；典型三舱 467 座，最大 605 座（主舱 495、上层 110）。客舱采用 787 风格内饰与 LED 照明，扰流板采用电传操纵，并配机动载荷减缓（MLA）与电子防擦尾保护。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "text": "最后一架 747 于 2022 年 12 月 6 日下线，为 747-8F，2023 年 1 月 31 日交付阿特拉斯航空，747 系列生产自此结束。747-8 共交付 155 架，其中 747-8I 48 架、747-8F 107 架；截至 2026 年，汉莎航空、大韩航空和中国国航仍在运营 747-8I 客运航班。",
+      "sourceIds": [
+        "s1",
+        "s6",
+        "s7"
+      ]
+    }
+  ],
+  "tags": [
+    "宽体客机",
+    "四发客机",
+    "747-8",
+    "波音",
+    "洲际",
+    "GEnx",
+    "wide-body"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "双人制飞行机组"
+    },
+    "passengers": {
+      "typical": 467,
+      "max": 605,
+      "note": "典型三舱 467 座；FAA 特殊条件文件列主舱最多 495 座、上层最多 110 座，合计最大 605 座。"
+    },
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 76.25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 68.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 19.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 554,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 220128,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "485,300 lb；使用空重随客舱构型和设备配置变化。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 447700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "987,000 lb。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "cargo": {
+    "volume": {
+      "value": 161.5,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "总货舱容积。英文维基规格表另列散装舱 18.1 m³，以及 12 个全宽或 38 个 LD1 集装箱位；不同资料按集装箱/货板配置统计的口径有差异。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 961,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大使用 Mach 0.90；按 35,000 ft 标准大气换算约 961 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 913,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航 Mach 0.855；按 35,000 ft 标准大气换算约 913 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 14310,
+      "unit": "km",
+      "basis": "reported",
+      "note": "7,730 nmi；维基正文另提及 8,000 nmi 的早期口径。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13137,
+      "unit": "m",
+      "basis": "reported",
+      "note": "43,100 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "速度按 Mach 数换算；实际性能随重量、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric GEnx-2B67",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 295.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台 66,500 lbf（约 296 kN）。",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力主操纵，扰流板采用电传操纵",
+    "features": [
+      "扰流板电传操纵",
+      "机动载荷减缓（MLA）",
+      "电子防擦尾保护"
+    ],
+    "notes": "747-8 保留常规主操纵，但通过电传扰流板实现机动载荷减缓；该功能与 787 的技术路线相近。",
+    "sourceIds": [
+      "s1",
+      "s5"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧四轮小车",
+    "notes": "可收放前三点式起落架。",
+    "sourceIds": [
+      "s1",
+      "s5"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-8/hero.jpg",
+      "alt": "波音 747-8I 原型机（N6067E）起飞",
+      "caption": "波音 747-8I 原型机（N6067E）起飞（2011 年）",
+      "author": "Dave Subelack / Altair78（裁切）",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:747-8I_(N6067E)_takeoff.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/b747-8/cockpit.jpg",
+      "alt": "波音 747-8I 驾驶舱",
+      "caption": "波音 747-8I 驾驶舱（2011 年巴黎航展）",
+      "author": "Alex Beltyukov / Altair78（裁切）",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-8_flight_deck_Beltyukov.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/b747-8/cabin.jpg",
+      "alt": "波音 747-8 洲际型主客舱",
+      "caption": "波音 747-8 洲际型主客舱（资料图）",
+      "author": "Chung Webster / Altair78（裁切）",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_Boeing_747-8_Intercontinental_main_deck.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b747-8/orthographic.png",
+      "width": 1600,
+      "height": 3253,
+      "alt": "波音 747 系列三视图（含 747-8 侧视）",
+      "caption": "波音 747 系列三视图，含 747-8 侧视（家族通用图，非 747-8 专属）",
+      "author": "Julien.scavini",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747_family_v1.0.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "747-8 Airplane Characteristics for Airport Planning",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/748_REV_C.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Special Conditions: The Boeing Company, Model 747-8; Upper Deck Occupancy",
+      "publisher": "Federal Register / FAA",
+      "url": "https://www.federalregister.gov/documents/2011/10/11/2011-25504/special-conditions-the-boeing-company-model-747-8-upper-deck-occupancy",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Boeing Selects Suppliers for 747-8 Propulsion Systems",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/2006-01-18-Boeing-Selects-Suppliers-for-747-8-Propulsion-Systems",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Re-inventing the Legend: The Development of the 747-8",
+      "publisher": "International Council of the Aeronautical Sciences",
+      "url": "http://icas.org/ICAS_ARCHIVE/ICAS2008/PAPERS/073.PDF",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "The Longest Nonstop Boeing 747-8 Routes In 2026",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/longest-nonstop-boeing-747-8-routes-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "The Last Boeing 747 Leaves the Factory",
+      "publisher": "The New York Times",
+      "url": "https://www.nytimes.com/2023/01/31/business/last-boeing-747-plane.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

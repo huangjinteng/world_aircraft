@@ -1,0 +1,196 @@
+{
+  "id": "bayraktar-tb2",
+  "familyId": "tb2-family",
+  "name": {
+    "zh": "“旗手”TB2",
+    "en": "Baykar Bayraktar TB2",
+    "aliases": ["Bayraktar TB2", "TB2", "Bayraktar TB-2", "旗手 TB2"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["tr"],
+  "organizations": [
+    { "id": "baykar", "role": "prime", "note": "研制与生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2014-04-29",
+  "introduced": "2014",
+  "summary": "土耳其拜卡公司研制的中空长航时察打一体无人机，以低成本、易部署和较强的光电侦察与精确打击能力著称，至 2026 年 12 月累计飞行超过 150 万小时、已与 38 个国家签署出口协议，并在叙利亚、利比亚、纳戈尔诺-卡拉巴赫和乌克兰等战场广泛使用。",
+  "overview": [
+    {
+      "text": "TB2 是继 TB1（“恰尔德兰”）之后由拜卡公司研制的新型战术无人机，首飞于 2014 年（Baykar 在 2021 年 4 月 29 日回顾为 2014 年 4 月 29 日，维基百科记为 2014 年 8 月，本档案采用 Baykar 的日期），2014 年起交付土耳其陆军。此后它先后用于土耳其国内反恐行动、叙利亚、利比亚、纳戈尔诺-卡拉巴赫以及乌克兰战场，成为“察打一体”无人机的代表性型号。截至 2024 年 12 月，TB2 全球累计飞行时间达到 100 万小时，至 2026 年 12 月已超过 150 万小时；拜卡称已与 38 个国家签署 TB2 出口协议。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "TB2 采用融合翼身、倒 V 尾和尾部推进双叶变距螺旋桨布局，机体以碳纤维复合材料为主。翼展 12 m，最大起飞重量 700 kg，有效载荷 150 kg，设 4 个翼下挂点；机头可装光电/红外/激光测距照射转塔，也可换装监视雷达或电子支援设备。三余度飞控与传感器融合使飞机能够自主滑行、起飞、巡航和着陆，并可在无地面站依赖的情况下完成全自动起降。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "TB2 的武器以土耳其国产精确弹药为主，包括 MAM-L、MAM-C 激光制导智能微型炸弹和 Cirit 70 mm 激光制导火箭弹，另有 L-UMTAS、BOZOK、KAYI-30 等可选弹药。受 2020 年前后外国发动机和光电系统供应限制影响，拜卡推动采用国产 TM100 发动机和 Aselsan 光电转塔；后续发展出卫星通信型 TB2S、涡轮动力的 TB2T-AI，以及舰载短距起降的 TB3。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["察打一体无人机", "中空长航时", "土耳其", "拜卡", "无人机", "MALE", "UAV"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "机上无乘员；地面控制站通常由飞行员、载荷操作员和任务指挥员 3 人操作" },
+    "passengers": { "typical": 0, "max": 0, "note": "无载人能力" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 6.5, "unit": "m", "basis": "reported", "note": "维基百科列 6.5 m；Baykar 官网标称 6.4 m", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 12, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 2.2, "unit": "m", "basis": "reported", "note": "Baykar 官网数据", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "maxTakeoff": { "value": 700, "unit": "kg", "basis": "reported", "note": "空重未见公开权威数据；有效载荷 150 kg", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 222, "unit": "km/h", "basis": "reported", "note": "120 kn（维基百科）；Baykar 官网列最大巡航/飞行速度 90–110 KTAS（约 167–204 km/h）", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 130, "unit": "km/h", "basis": "reported", "note": "70 kn", "sourceIds": ["s1"] },
+    "range": { "value": 150, "unit": "km", "basis": "reported", "note": "基本型视距任务/通信范围约 150–300 km；TB2S 通过卫星通信可超视距工作", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 6096, "unit": "m", "basis": "official", "note": "Baykar 官网当前标称 20,000 ft（约 6,096 m），使用高度 16,000 ft；维基百科等资料记为 25,000 ft（7,620 m）", "sourceIds": ["s1", "s2"] },
+    "notes": "续航公开数据不一：Baykar 官网列 18 小时以上，维基百科称超过 20 小时，并有无武装构型 27 小时 3 分的飞行记录。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Baykar TM100 或 Rotax 912-iS",
+      "type": "四冲程内燃机（活塞发动机），驱动双叶变距螺旋桨",
+      "power": { "value": 75, "unit": "kW", "basis": "reported", "note": "100 hp；Baykar 官网列 100 hp 内燃机；后续 TB2T-AI 换装涡轮发动机", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "三余度自动飞行控制系统（triple-redundant autopilot）",
+    "features": [
+      "三余度飞控与传感器融合",
+      "全自动滑行、起飞、巡航、着陆",
+      "不依赖 GPS 的惯性导航与传感器融合",
+      "自主紧急着陆",
+      "全自动起降，不依赖地面站"
+    ],
+    "notes": "Baykar 称 TB2 采用三余度自动驾驶仪和传感器融合架构，可在无地面系统支持时完成全自动起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；具备全自动起降和自主紧急着陆能力，可在普通公路等简易场地起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 150,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Baykar 官网标称有效载荷 150 kg；4 个翼下挂点，弹药与光电/雷达载荷共用挂载能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "hardpoints": 4,
+    "weapons": [
+      {
+        "weaponId": "mam-l",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "激光制导智能微型炸弹，TB2 的主要弹药之一；在叙利亚、利比亚和乌克兰战场有使用记录。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "mam-c",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "轻型激光制导智能微型炸弹，与 MAM-L 同属 Roketsan 智能微型弹药家族。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "cirit",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "70 mm 激光制导火箭弹；公开资料列为 TB2 可选弹药。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "公开资料还列出 L-UMTAS 反坦克导弹、BOZOK 激光制导火箭弹、KAYI-30、TOGAN 等土耳其国产弹药，未收入本目录白名单。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/bayraktar-tb2/hero.jpg",
+      "width": 1600,
+      "height": 667,
+      "alt": "“旗手”TB2 无人机在跑道上滑行，垂尾涂有土耳其国旗",
+      "caption": "一架“旗手”TB2 无人机在跑道上滑行，垂尾涂有土耳其国旗（2014 年 11 月）。",
+      "author": "Bayhaluk",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_Runway.jpg",
+      "sourceTitle": "File:Bayraktar TB2 Runway.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/bayraktar-tb2/photo-2.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "乌克兰空军编号 402 的“旗手”TB2 无人机停放在机场",
+      "caption": "乌克兰空军编号 402 的“旗手”TB2 无人机停放在机场。",
+      "author": "Ministry of Defence of Ukraine",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_of_UAF,_2020,_09.jpg",
+      "sourceTitle": "File:Bayraktar TB2 of UAF, 2020, 09.jpg"
+    },
+    {
+      "id": "diagram",
+      "type": "orthographic",
+      "src": "/media/aircraft/bayraktar-tb2/diagram.png",
+      "width": 1600,
+      "height": 1938,
+      "alt": "“旗手”TB2 五视图线图，含机翼下挂载的 MAM-L 与 MAM-C 弹药",
+      "caption": "“旗手”TB2 五视图线图，展示机翼下挂载 MAM-L 与 MAM-C 智能弹药时的构型。",
+      "author": "Alexpl",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayraktar-TB2-draw.svg",
+      "sourceTitle": "File:Bayraktar-TB2-draw.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Baykar Bayraktar TB2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Bayraktar TB2 Armed UAV",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/what-we-do/bayraktar-tb2",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Bayraktar TB2, 7 sene önce bugün ilk uçuşunu gerçekleştirdi",
+      "publisher": "SavunmaTR",
+      "url": "https://www.savunmatr.com/bayraktar-tb2-7-sene-once-bugun-ilk-ucusunu-gerceklestirdi/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "BAYRAKTAR TB2, THE UCAV OF FIRSTS, SURPASSES 1.5 MILLION FLIGHT HOURS",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/press/bayraktar-tb2-the-ucav-of-firsts-surpasses-15-million-flight-hours",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,311 @@
+{
+  "id": "b787-9",
+  "familyId": "787-family",
+  "name": {
+    "zh": "波音 787-9“梦想客机”",
+    "en": "Boeing 787-9 Dreamliner",
+    "aliases": [
+      "787-9",
+      "Dreamliner",
+      "梦想客机",
+      "B787-9"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "研制、总装与客户支持"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2013-09-17",
+  "introduced": "2014-08-07",
+  "summary": "波音 787 家族的中型加长成员，采用复合材料机体、无引气电气系统与电传飞控；2013 年首飞、2014 年由全日空投入运营，是 787 家族订单最多的改型，2026 年 3 月获 FAA 批准提高最大起飞重量的 iMTOW 构型。",
+  "overview": [
+    {
+      "text": "787-9 于 2010 年 7 月 1 日完成详细构型，2013 年 9 月 17 日首飞；2014 年 7 月 8 日首架交付新西兰航空，8 月 7 日全日空率先投入商业运营。与 787-8 相比，机身加长约 6.1 m（20 ft），最大起飞重量提高约 24.7 t（54,500 lb）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "787-9 长 62.81 m、翼展 60.12 m，典型两舱 296 座、全经济舱最多 406 座（出口限制 420 座）；货舱容积 172.4 m³，含 36 个 LD3 集装箱位。该机可选 GEnx-1B 或 Trent 1000 涡扇，巡航 Mach 0.85、最大 Mach 0.90，升限 43,100 ft；iMTOW 构型航程 8,300 nmi（15,372 km），基础重量型按 296 座约 7,565 nmi（14,010 km）。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "text": "787 系列采用复合材料机身与机翼、无引气（bleedless）电气架构、电传飞控、主动阵风减缓、电动刹车和标准双平视显示器；787-9 还采用主动边界层控制以降低尾翼阻力。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "2020—2022 年，787 因机身接缝垫片等制造缺陷多次暂停交付，2022 年 8 月恢复；截至 2025 年 2 月，波音完成 122 架长期封存飞机的返工。2026 年 3 月，FAA 批准 787-9/787-10 提高最大起飞重量，波音称自 2025 年 12 月起生产的飞机在结构上具备更高重量能力。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "宽体客机",
+    "双发客机",
+    "787-9",
+    "波音",
+    "复合材料",
+    "电传飞控",
+    "Dreamliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "双人制飞行机组"
+    },
+    "passengers": {
+      "typical": 296,
+      "max": 406,
+      "note": "两舱典型 296 座；全经济舱最多 406 座，波音 ACAP 列出口限制 420 座。"
+    },
+    "sourceIds": [
+      "s1",
+      "s4"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 62.81,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 60.12,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 17.09,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "机身宽 5.77 m。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 259228,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "iMTOW（增大型）构型的 571,500 lb；2026 年 3 月获 FAA 批准。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  },
+  "cargo": {
+    "volume": {
+      "value": 172.4,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "6,090 cu ft，含 36 个 LD3 集装箱位。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 956,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大使用 Mach 0.90；按 40,000 ft 标准大气换算约 956 km/h。",
+      "sourceIds": [
+        "s1",
+        "s5"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 903,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航 Mach 0.85；按 40,000 ft 标准大气换算约 903 km/h。",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    "range": {
+      "value": 15372,
+      "unit": "km",
+      "basis": "reported",
+      "note": "8,300 nmi（iMTOW 构型）；基础重量型按两舱 296 座约 7,565 nmi（14,010 km）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13137,
+      "unit": "m",
+      "basis": "reported",
+      "note": "43,100 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "速度按 Mach 数换算；实际性能随重量、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric GEnx-1B（另有 Rolls-Royce Trent 1000 选装）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 315.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "71,000 lbf；本档案性能数据对应 GEnx-1B 构型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（fly-by-wire），驾驶盘操纵",
+    "features": [
+      "电传飞控",
+      "主动阵风减缓",
+      "电动扰流板作动器（SEMA）",
+      "标准双平视显示器（HUD）"
+    ],
+    "note": "787 的电传飞控架构与 777 相近，采用驾驶盘而非侧杆。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮小车",
+    "notes": "采用电传刹车；可收放前三点式起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b787-9/hero.jpg",
+      "alt": "波兰航空 787-9（SP-LSA）在东京成田机场滑行",
+      "caption": "波兰航空 787-9（SP-LSA）在东京成田机场滑行（2019 年）",
+      "author": "Hawkeye UK",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98SP-LSA%E2%80%99_LOT_Polish_Airlines.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "air-new-zealand",
+      "type": "photo",
+      "src": "/media/aircraft/b787-9/air-new-zealand.jpg",
+      "alt": "新西兰航空 787-9 在珀斯机场降落",
+      "caption": "新西兰航空 787-9 在珀斯机场降落",
+      "author": "Darren Koch",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Boeing_787-9_Dreamliner_landing_at_Perth_Airport.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flight-deck",
+      "type": "cockpit",
+      "src": "/media/aircraft/b787-9/flight-deck.jpg",
+      "alt": "波音 787 驾驶舱",
+      "caption": "波音 787 驾驶舱（787-8 原型机 N787BA；与 787-9 同系列）",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_N787BA_cockpit_(cropped).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 787 Dreamliner",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_787_Dreamliner",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "787 Technical Specifications",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/commercial/787#technical-specifications",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "FAA clears higher takeoff weight for 787-9 and 787-10",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/features/2026/03/faa-clears-higher-takeoff-weight-for-787-9-and-787-10",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "787 Airplane Characteristics for Airport Planning",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "This Is How Fast The Boeing 787 Dreamliner Can Fly",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/how-fast-boeing-787/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

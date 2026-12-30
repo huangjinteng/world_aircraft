@@ -1,0 +1,193 @@
+{
+  "id": "mi-17",
+  "familyId": "mi-8-family",
+  "name": {
+    "zh": "米-17（米-8MT）",
+    "en": "Mil Mi-17",
+    "aliases": ["Mi-17", "Mi-8MT", "米-8MT", "Hip-H", "河马-H"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["su", "ru"],
+  "organizations": [
+    { "id": "mil", "role": "designer", "note": "米尔莫斯科直升机厂（现属俄罗斯直升机）负责设计" },
+    { "id": "russian-helicopters", "role": "manufacturer", "note": "由喀山和乌兰乌德直升机厂生产；俄军内部称 Mi-8MT" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1975",
+  "introduced": "1975",
+  "summary": "Mi-8MT 的出口型，北约代号“河马-H”，是苏联/俄罗斯研制的中型双发运输直升机；可载 24 名士兵或 4 吨货物，广泛用于运输、医疗后送和部分武装改型，是全世界产量和使用国家最多的直升机系列之一。",
+  "overview": [
+    {
+      "text": "Mi-17 是 Mi-8MT 的出口名称，1975 年随 Mi-8MT 投入生产与使用；俄军内部仍称 Mi-8MT。与早期 Mi-8 相比，它换装 TV3-117MT 发动机、采用为 Mi-14 发展的旋翼与传动，尾桨改至左舷，并加装发动机进气防尘罩。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "基本型可载 3 名机组、24 名士兵或 12 副担架，内部或外挂载荷 4,000 kg；安装两台 TV3-117MT 涡轴发动机，最大起飞重量 13,000 kg，最大速度 250 km/h，升限 5,000 m。苏联/俄罗斯、中国、印度、泰国以及东欧、中东等大量用户使用该系列。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "现代化出口型 Mi-17V-5 换装 TV3-117VM 发动机、跳板尾门和“海豚鼻”机头，最多可载 36 名士兵，货舱 23 m³，升限 6,000 m，航程 675 km；2020 年代俄罗斯继续为 Mi-8MTV-5 系列升级自动驾驶仪与防御系统。Mi-8MT/Mi-17 的运输型一般只在舱门装 PK 机枪，部分武装型（Mi-8AMTSh、Mi-171Sh 等）有 6 个挂点，可挂 S-8 火箭弹和反坦克导弹；由于型别和用户差异很大，本档案不单列武器清单。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["运输直升机", "中型直升机", "Mi-17", "Mi-8MT", "米-17", "Hip", "utility helicopter"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员、副驾驶、飞行工程师" },
+    "troops": {
+      "typical": 24,
+      "max": 24,
+      "note": "基本型 24 名士兵或 12 副担架；Mi-17V-5 最多 36 名"
+    },
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 18.4, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "rotorDiameter": { "value": 21.29, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 5.5, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "主旋翼五叶、尾桨三叶；Mi-17V-5 货舱容积 23 m³。"
+  },
+  "weights": {
+    "empty": { "value": 7100, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": {
+      "value": 13000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 11,100 kg；Mi-17V-5 最大起飞重量同为 13,000 kg",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 4000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部或外挂；Mi-17V-5 最多可载 36 名士兵，部分构型外挂载荷可达 5,000 kg",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 250, "unit": "km/h", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 240, "unit": "km/h", "basis": "reported", "sourceIds": ["s2"] },
+    "range": { "value": 495, "unit": "km", "basis": "reported", "note": "内部燃油；Mi-17V-5 官方数据为 675 km", "sourceIds": ["s2", "s3"] },
+    "ferryRange": { "value": 960, "unit": "km", "basis": "reported", "sourceIds": ["s2"] },
+    "serviceCeiling": {
+      "value": 5000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "基本型；Mi-17V-5 官方数据为 6,000 m",
+      "sourceIds": ["s2", "s3"]
+    },
+    "notes": "以上基本型数据对应 Mi-8MT/Mi-17，现代化出口型因发动机与机载设备不同，航程和升限更高。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV3-117MT",
+      "type": "涡轴发动机",
+      "power": { "value": 1454, "unit": "kW", "basis": "reported", "note": "1,950 shp；Mi-17V-5 使用 TV3-117VM", "sourceIds": ["s2"] },
+      "sourceIds": ["s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械操纵，配自动驾驶仪（Mi-17V-5 换装 PKV-8 数字自动驾驶仪）",
+    "features": ["自动驾驶与增稳", "液压助力主操纵", "驾驶舱双套操纵", "Mi-17V-5 配 PKV-8 与 KNEI-8 综合航电"],
+    "notes": "基本型沿用 Mi-8 的机械液压操纵系统；现代化出口型才引入数字自动驾驶仪和综合航电。",
+    "sourceIds": ["s2", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架单轮",
+    "notes": "不可收放；主起落架位于机身两侧鼓包下方。",
+    "sourceIds": ["s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-17/hero.jpg",
+      "width": 1600,
+      "height": 1048,
+      "alt": "飞行中的俄罗斯空军 Mi-17 直升机",
+      "caption": "俄罗斯空军的 Mi-17（黄色 62 号，注册号 RF-91418），2015 年 8 月。",
+      "author": "Vitaly V. Kuzmin",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Mil_Mi-17_yellow_62.jpg",
+      "sourceTitle": "File:Russian Air Force Mil Mi-17 yellow 62.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-17/photo-2.jpg",
+      "width": 1600,
+      "height": 987,
+      "alt": "飞行中的 Mi-17V-5（Mi-8MTV-5）运输直升机",
+      "caption": "俄罗斯空军的 Mi-17V-5（Mi-8MTV-5）运输直升机，2011 年 4 月。",
+      "author": "Igor Dvurekov",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-17-V5_(Mi-8MTV-5),_Russia_-_Air_Force_AN1905918.jpg",
+      "sourceTitle": "File:Mil Mi-17-V5 (Mi-8MTV-5), Russia - Air Force AN1905918.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/mi-17/photo-3.png",
+      "width": 566,
+      "height": 301,
+      "alt": "Mi-17MD 与 Mi-171 的侧视剪影对比",
+      "caption": "Mi-17MD 与 Mi-171 改型的侧视剪影对比图。",
+      "author": "Greg Goebel",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-17MD_and_Mi-171_side-view_silhouettes.png",
+      "sourceTitle": "File:Mil Mi-17MD and Mi-171 side-view silhouettes.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-17",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mil Mi-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Mi-17V-5",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/military-transport-assault-transport-and-multipurpose-helicopters/mi-17v-5/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Rosoboronexport and Russian Helicopters continue fulfilment of India contract with landmark 3,500th Mi-17",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/content/files/press-rel/press-release-RH-India-en.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Mil Mi-17 - NATO code: HIP-H",
+      "publisher": "Ministry of Defence of the Czech Republic",
+      "url": "https://acr.mo.gov.cz/scripts/detail.php?id=6292",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

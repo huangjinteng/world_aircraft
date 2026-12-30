@@ -1,0 +1,214 @@
+{
+  "id": "a400m",
+  "familyId": "a400m-family",
+  "name": {
+    "zh": "A400M“阿特拉斯”",
+    "en": "Airbus A400M Atlas",
+    "aliases": ["A400M", "Atlas", "阿特拉斯", "Grizzly", "灰熊"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["es", "fr", "de", "gb", "tr", "be", "lu"],
+  "organizations": [
+    { "id": "airbus-defence-and-space", "role": "prime", "note": "前身为空中客车军用飞机（Airbus Military）；总装和交付位于西班牙塞维利亚" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2009-12-11",
+  "introduced": "2013-08",
+  "summary": "欧洲七国联合研制的四发涡桨战术/战略运输机，定位介于C-130与C-17之间；最大商载37吨、货舱容积340立方米，可在短距和未铺装跑道起降，并可执行空中加油、医疗后送等任务。",
+  "overview": [
+    {
+      "text": "A400M起自1982年的未来国际军用运输机（FIMA）研究，后由欧洲多国通过OCCAR推进。最初有法国、德国、意大利、西班牙、英国、土耳其、比利时和卢森堡8个伙伴国，意大利退出后由其余7国继续；南非曾于2005年加入并订购8架，后于2009年取消。首架原型机2009年12月11日在塞维利亚首飞，2013年3月获EASA型号合格证，同年8月交付法国空军。项目经历多年延期和成本超支，2015年5月塞维利亚试飞事故后一度停飞，随后恢复交付，早期飞机的完整战术能力分阶段形成。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用四台Europrop TP400-D6涡桨发动机（单台约8,200千瓦）和八叶复合材料螺旋桨，翼展42.4米、机长45.1米，采用T形尾翼，机体超过30%的结构为复合材料。货舱长17.71米（不含坡道）、宽4.00米、高3.85米，最大商载37吨、货舱容积340立方米，可载116名全副武装士兵或伞兵，或66副担架加25名医护人员；公开规格中的战术起飞距离约980米、着陆距离约770米，可在短距和未铺装跑道起降。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "A400M强调多任务性：除战略/战术运输、伞降和空投外，还可加装翼下加油吊舱或机身中线加油单元执行空中加油，并可输出约51吨燃油；也可承担医疗后送。全机采用电传飞控和侧杆操纵，具备飞行包线保护；主飞控由两套20.7 MPa液压系统供压，并以电备份作动器提供异构冗余；起落架为前三点式，每侧主起落架3组双轮，全机14轮，适应松软和未铺装场地。",
+      "sourceIds": ["s1", "s7"]
+    },
+    {
+      "text": "截至2026年10月31日，公开统计的订单为178架、已交付141架、剩余37架；总装线仍在塞维利亚运行，年产量约8架。德国空军在2014—2026年接收53架，2026年11月又批准增购16架战术构型以替换最早批次，尚待签订合同。出口方面，马来西亚2015年3月、哈萨克斯坦2024年12月分别接收首架；印度尼西亚于2025年11月和2026年3月接收其两架飞机。2026年6月法国启动并行任务系统（PMS）升级，2026年7月A400M首次以滚装消防套件执行灭火任务，空客还在评估把最大商载提高到40吨。",
+      "sourceIds": ["s1", "s4", "s5", "s6"]
+    }
+  ],
+  "tags": ["战术运输机", "战略运输机", "A400M", "阿特拉斯", "空中客车", "涡桨", "欧洲联合研制", "airlift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "2名飞行员和1名装载员；第三名飞行员可选" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座位；货舱可载116名全副武装士兵/伞兵，或布置66副担架加25名医护人员" },
+    "troops": { "typical": 116, "max": 120, "note": "常见规格为116名全副武装士兵/伞兵；西班牙国防部2021年资料称最多可运/投120名伞兵，口径不同" },
+    "notes": "货舱可按任务配置为货运、伞降、医疗后送或加油构型。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 45.1, "unit": "m", "basis": "reported", "note": "148 ft", "sourceIds": ["s1"] },
+    "wingspan": { "value": 42.4, "unit": "m", "basis": "reported", "note": "139 ft 1 in", "sourceIds": ["s1"] },
+    "height": { "value": 14.7, "unit": "m", "basis": "reported", "note": "48 ft 3 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 225.1, "unit": "m²", "basis": "reported", "note": "2,384 sq ft", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 78600, "unit": "kg", "basis": "reported", "note": "173,283 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 141000, "unit": "kg", "basis": "reported", "note": "310,852 lb", "sourceIds": ["s1"] },
+    "maxLanding": { "value": 123000, "unit": "kg", "basis": "reported", "note": "271,000 lb", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 37000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约81,600 lb；官方称最大商载37吨。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "volume": {
+      "value": 340,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "空客公布的货舱容积340 m³；货舱长17.71 m、宽4.00 m、高3.85 m，不含5.40 m坡道。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "notes": "货舱可容纳NH90、CH-47等直升机或装甲车辆；可按任务加装伞兵座椅、担架或加油设备。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 780,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "空客公布最大巡航速度Mach 0.72（不同高度换算约765–780 km/h）；西班牙国防部2021年资料称最高Mach 0.76，口径不同。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "cruiseSpeed": { "value": 780, "unit": "km/h", "basis": "reported", "note": "9,450 m高度约422 kn（781 km/h）", "sourceIds": ["s1"] },
+    "range": {
+      "value": 3300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大商载37吨时约1,800 nmi；30吨载荷约4,500 km、20吨载荷约6,400 km。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 8700, "unit": "km", "basis": "reported", "note": "5,400 mi／4,700 nmi", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12200, "unit": "m", "basis": "reported", "note": "40,000 ft", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 637, "unit": "kg/m²", "basis": "reported", "note": "约130.4 lb/sq ft", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Europrop TP400-D6",
+      "type": "涡桨发动机，配Ratier-Figeac八叶可变距复合材料螺旋桨",
+      "power": {
+        "value": 8200,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约11,000 shp；部分资料标8,250 kW",
+        "sourceIds": ["s1"]
+      },
+      "notes": "每侧两台发动机的螺旋桨旋转方向相反（DBE布局）；四台发动机本体相同，其中两台通过齿轮箱驱动反转螺旋桨；配FADEC。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控，侧杆操纵，带飞行包线保护",
+    "features": ["数字电传飞控", "侧杆操纵", "飞行包线保护", "双套20.7 MPa液压系统加电备份作动", "全玻璃化座舱"],
+    "notes": "与空中客车客机类似但针对军用任务修改；主飞控作动由两套液压系统供压，并以双通道电动液压作动器及电/液混合作动器提供异构冗余，未设第三套液压系统。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮；每侧主起落架3组双轮，共12个主轮",
+    "notes": "全机14轮；多支柱、宽轮距布局降低接地压力，适应海滩、泥地和雪地等未铺装场地；配跪式系统和碳刹车。",
+    "sourceIds": ["s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/a400m/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "空中客车 A400M“阿特拉斯”运输机迎面飞来，机翼上的四副八叶螺旋桨清晰可见",
+      "caption": "空中客车 A400M“阿特拉斯”在 2013 年皇家国际航空纹身会（RIAT）上进行飞行展示（F-WWMZ）",
+      "author": "Tim Felce (Airwolfhound)",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A400M_-_RIAT_2013_(9360601998).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/a400m/cockpit.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "A400M“阿特拉斯”的玻璃座舱，可见多块显示屏、侧杆和顶置控制面板",
+      "caption": "A400M“阿特拉斯”的玻璃座舱与侧杆（2014 年柏林 ILA 航展）",
+      "author": "Oleg Belyakov",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A400M_cockpit_ILA2014.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Airbus A400M Atlas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "A400M",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/products-services/defence/military-aircraft/a400m",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "El 'A400M', preparado para grandes misiones",
+      "publisher": "Ministerio de Defensa de España",
+      "url": "https://www.defensa.gob.es/comun/slider/2021/08/210823-a400m-grandes-misiones.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Germany approves budget to replace 16 older A400Ms with new aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/germany-approves-budget-to-replace-16-older-a400ms-with-new-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Kazakhstan welcomes its first A400M",
+      "publisher": "Shephard",
+      "url": "https://shephardmedia.com/news/air-warfare/kazakhstan-welcomes-its-first-a400m/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Alemanha dá passo decisivo para comprar mais 16 Airbus A400M e prolongar produção",
+      "publisher": "AIRWAY",
+      "url": "https://www.airway.com.br/alemanha-da-passo-decisivo-para-comprar-mais-16-airbus-a400-m-e-prolongar-producao/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "A400M nose and main landing gears",
+      "publisher": "Safran",
+      "url": "https://www.safran-group.com/products-services/a400m-nose-and-main-landing-gears",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

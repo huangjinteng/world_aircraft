@@ -1,0 +1,308 @@
+{
+  "id": "concorde",
+  "familyId": "concorde-family",
+  "name": {
+    "zh": "协和式超音速客机",
+    "en": "Aérospatiale/BAC Concorde",
+    "aliases": [
+      "协和",
+      "Concorde",
+      "Concorde SST",
+      "Aérospatiale-BAC Concorde"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "fr",
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "aerospatiale",
+      "role": "prime",
+      "note": "法方主承包商，负责法国总装与法方试飞"
+    },
+    {
+      "id": "british-aircraft-corporation",
+      "role": "prime",
+      "note": "英方主承包商，负责英国总装与英方试飞"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1969-03-02",
+  "introduced": "1976-01-21",
+  "retired": "2003-10-24",
+  "summary": "英法联合研制的超音速客机，1969 年首飞、1976 年投入跨大西洋航线，巡航 Mach 2.02；共建造 20 架，仅法国航空和英国航空运营，2000 年法航 4590 航班空难后一度停飞，最终于 2003 年全部退役。",
+  "overview": [
+    {
+      "text": "1962 年英法签署协议联合研制，由英国飞机公司（BAC）和法国宇航（Aérospatiale，前身为南方飞机公司）分别承担；1969 年 3 月 2 日法国原型机 001 在图卢兹首飞，4 月 9 日英国原型机 002 首飞。协和共制造 20 架，包括 2 架原型机、2 架预生产型、2 架发展型和 14 架生产型。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "协和采用无水平尾翼的细长三角翼（ogee delta）布局、四台带加力燃烧室的 Rolls-Royce/Snecma Olympus 593 Mk 610 涡喷、下垂式机头和电传飞控；机长 61.66 m，翼展 25.6 m，空重 78.7 t，最大起飞重量 185.07 t。最大速度 Mach 2.04（约 2,179 km/h），巡航 Mach 2.02（约 2,158 km/h），升限 18,300 m，航程约 7,223 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "生产型于 1976 年 1 月 21 日由英国航空和法国航空同时投入商业运营，仅有这两家运营商；典型载客 100 人（公开资料列 92–120 座，高密度 128 座）。由于维护成本高、载客量小，2000 年 7 月 25 日法航 4590 航班空难后停飞，2001 年恢复，最终法航于 2003 年 5 月 30 日、英航于 2003 年 10 月 24 日结束商业运营，全部退役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "超音速客机",
+    "协和",
+    "Mach 2",
+    "三角翼",
+    "电传飞控",
+    "退役",
+    "Concorde",
+    "supersonic airliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "2 名飞行员与 1 名飞行工程师"
+    },
+    "passengers": {
+      "typical": 100,
+      "max": 128,
+      "note": "英国航空和法国航空实际采用 100 座布局；公开资料列 92–120 座，高密度 128 座。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 61.66,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 25.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 12.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 358.25,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 78700,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 185070,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2179,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 2.04，受机体结构温度限制。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 2158,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 2.02。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 7222.8,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 18300,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 25.4,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "海平面爬升率。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Rolls-Royce/Snecma Olympus 593 Mk 610",
+      "type": "带加力燃烧室的涡轮喷气发动机",
+      "thrustDry": {
+        "value": 140,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "31,000 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 169,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "38,050 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（fly-by-wire）",
+    "features": [
+      "电传飞行控制",
+      "数字式发动机进气道控制",
+      "下垂式机头（droop nose）",
+      "无水平尾翼三角翼布局"
+    ],
+    "note": "协和采用电传飞控，机头可下垂以改善起降视野；四台发动机的进气道由数字控制系统调节。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧四轮小车",
+    "notes": "可收放前三点式起落架；主起落架为四轮小车。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/concorde/g-boac.jpg",
+      "alt": "英国航空协和式超音速客机 G-BOAC",
+      "caption": "英国航空协和式超音速客机 G-BOAC",
+      "author": "Eduard Marmet",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/concorde/cockpit.jpg",
+      "alt": "协和式驾驶舱",
+      "caption": "辛斯海姆汽车与技术博物馆中的协和式驾驶舱",
+      "author": "Christian Kath",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ConcordeCockpitSinsheim.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "engine-detail",
+      "type": "detail",
+      "src": "/media/aircraft/concorde/engine-detail.jpg",
+      "alt": "协和式发动机进气道与尾喷口展品",
+      "caption": "史蒂文·乌德瓦·哈齐中心展出的协和式发动机与进气道",
+      "author": "Dockurt2k（英文维基百科）",
+      "license": {
+        "name": "CC BY-SA 2.5",
+        "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concorde_Ramp.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Concorde",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Concorde",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "End of an era for Concorde",
+      "publisher": "BBC News",
+      "url": "http://news.bbc.co.uk/1/hi/uk/3211053.stm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Concorde, Fox Alpha, Air France",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/aerospatiale-bac-concorde/nasm_A20030139000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

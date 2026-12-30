@@ -1,0 +1,260 @@
+{
+  "id": "z-20",
+  "familyId": "z-20-family",
+  "name": {
+    "zh": "直-20",
+    "en": "Harbin Z-20",
+    "aliases": ["Z-20", "直20", "直-20 通用直升机", "Harbin Z-20"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "harbin-aircraft",
+      "role": "prime",
+      "note": "生产制造；总体设计由中国直升机设计研究所负责"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2013-12-23",
+  "introduced": "2019-10-01",
+  "summary": "中国自主研制的 10 吨级中型通用直升机，采用五叶主旋翼、数字电传飞控和旋翼防/除冰技术，具备高原与全天候使用能力；已发展出舰载、反潜和突击等多型，成为陆海空通用的直升机平台。",
+  "overview": [
+    {
+      "text": "直-20 是中国航空工业集团旗下哈尔滨飞机工业集团生产的中型通用直升机，按 10 吨级设计，填补了国产直升机在轻型与重型之间的运力空档。该机 2013 年 12 月 23 日在哈尔滨首飞；2019 年 10 月 1 日在国庆 70 周年阅兵中首次公开亮相，并被官方确认已进入解放军现役。",
+      "sourceIds": ["s1", "s2", "s3", "s4", "s6"]
+    },
+    {
+      "text": "该机采用五叶主旋翼和四叶尾桨，机体大量使用复合材料，配数字电传飞控和不可收放的后三点式起落架。研制中突破了直升机电传飞控、旋翼防/除冰等技术，具备全疆域、全天候使用能力，可在海拔 4,000 米以上地区起降作业；公开资料称其为中国首款采用电传飞控的直升机。",
+      "sourceIds": ["s1", "s2", "s4", "s5"]
+    },
+    {
+      "text": "直-20 平台已实现系列化：舰载通用型 Z-20J、舰载反潜型 Z-20F、陆军突击型 Z-20T 以及空军 Z-20K/KA/KS 等构型先后公开。2026 年珠海航展上，基本型与 J、F、T 型同场展示；Z-20J 已在 071 型船坞登陆舰和 075 型两栖攻击舰上参加两栖演练。",
+      "sourceIds": ["s3", "s7", "s8", "s9"]
+    },
+    {
+      "text": "据《军事平衡 2026》统计，直-20 系列累计产量已超过 230 架。除陆军航空兵外，该机还装备空军、海军航空兵、武警部队和海警，承担人员与物资运输、突击、搜救、反潜等任务。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["通用直升机", "运输直升机", "10吨级", "国产直升机", "电传飞控", "直-20", "utility helicopter", "fly-by-wire"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "正副驾驶" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用运输直升机，无旅客座位" },
+    "troops": {
+      "typical": 12,
+      "max": 16,
+      "note": "《中国青年报》2014 年报道称座舱可载 12 名全副武装士兵；英文维基百科称可载 12–15 名乘员，中文维基百科另称可载 16 名士兵。"
+    },
+    "notes": "机舱中部两侧各有一扇滑动舱门；公开照片显示机身两侧设有多个舷窗。",
+    "sourceIds": ["s1", "s2", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 20, "unit": "m", "basis": "reported", "note": "公开资料为约值（约 65 ft 7 in）", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 16, "unit": "m", "basis": "reported", "note": "五叶主旋翼，公开资料为约值", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 5.3, "unit": "m", "basis": "reported", "note": "约值（约 17 ft 5 in）", "sourceIds": ["s1"] },
+    "notes": "公开数据均为近似值；《中国青年报》2014 年报道称主旋翼为 5 桨叶、尾桨为 4 桨叶。"
+  },
+  "weights": {
+    "empty": { "value": 5000, "unit": "kg", "basis": "estimated", "note": "公开资料普遍给出约 5,000 kg，官方未公布精确空重", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 10000, "unit": "kg", "basis": "reported", "note": "10 吨级；公开资料均取约 10,000 kg", "sourceIds": ["s1", "s2"] },
+    "notes": "空重与最大起飞重量均未见官方精确数据。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 4000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "外部吊挂/外挂载荷约 4,000 kg；机舱内部载货公开资料给出约 1,000–1,500 kg，数据均非官方公布。",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 360,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开资料常用值，另有约 320 km/h 的说法；未注明高度条件",
+      "sourceIds": ["s1", "s2"]
+    },
+    "cruiseSpeed": {
+      "value": 290,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": {
+      "value": 460,
+      "unit": "km",
+      "basis": "reported",
+      "note": "中文维基百科给出 460 km；英文维基百科将 560 km 列为作战半径，另有 460–560 km 的说法",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 6000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "公开资料多写作约 6,000 m（约 20,000 ft），官方未公布；该机可在海拔 4,000 m 以上高原地区起降作业。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "rateOfClimb": {
+      "value": 7.1,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约 1,400 ft/min",
+      "sourceIds": ["s1"]
+    },
+    "notes": "最大速度、航程与升限等主要来自公开资料，官方未发布完整性能数据。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "涡轴-10（WZ-10）",
+      "type": "涡轴发动机（turbo-shaft）",
+      "power": {
+        "value": 1600,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "额定功率约 1,600 kW（约 2,145 shp），应急功率据称可达 2,000 kW；发动机型号与功率均未获官方确认",
+        "sourceIds": ["s1", "s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控系统（fly-by-wire）",
+    "features": ["数字电传操纵", "旋翼防/除冰设计", "综合化航电与玻璃化座舱"],
+    "notes": "航空工业称直-20 研制突破了直升机电传飞控、旋翼防/除冰等技术；公开资料称其为中国首款采用电传飞控的直升机，但未公开余度数量。",
+    "sourceIds": ["s2", "s3", "s4"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "后三点式：主起落架位于机身前部两侧，尾轮位于尾梁后部",
+    "notes": "采用不可收放的后三点式起落架，尾轮在粗暴着陆时先触地；起落架带双腔吸能装置，有利于抗坠毁和乘员存活。",
+    "sourceIds": ["s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/z-20/hero.jpg",
+      "width": 1600,
+      "height": 1000,
+      "alt": "北京展览馆“奋进新时代”主题成就展上展出的直-20 直升机",
+      "caption": "2022 年在北京展览馆“奋进新时代”主题成就展上展出的直-20 直升机。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-20_Helicopter_20221020.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/z-20/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2024 年珠海航展上飞行的直-20J 舰载通用直升机",
+      "caption": "2024 年珠海航展上飞行的直-20J 舰载通用直升机，采用浅灰色海军涂装。",
+      "author": "Z3144228",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-20J_helicopter_20241115.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/z-20/photo-3.jpg",
+      "width": 1600,
+      "height": 772,
+      "alt": "2022 年珠海航展上进行飞行展示的直-20 直升机",
+      "caption": "2022 年珠海航展上进行飞行展示的直-20 直升机（LH982236）。",
+      "author": "中国新闻社",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-20_Airshow_China_2022_fly.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Harbin Z-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1389448875"
+    },
+    {
+      "id": "s2",
+      "title": "直-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "95472741"
+    },
+    {
+      "id": "s3",
+      "title": "一机多型！它们见证中国战机系列化发展 - 中国航展30年",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com/c/2026-12-01/650022.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "2019年多用途直升机直20公开亮相",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com.cn/c/2026-04-03/642356.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "直-20，中国军队的又一款明星装备",
+      "publisher": "中国青年报",
+      "url": "http://zqb.cyol.com/html/2014-02/07/nw.D110000zgqnb_20140207_1-09.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Z-20 helicopter confirmed in Chinese military service",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/CHINA_209163/TopStories_209189/9641983.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Z-20J helicopters join amphibious landing drills on Type 071, 075 ships, signaling enhanced combat capability",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16476466.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "“直-20家族”再添新成员 直-20F首次公开亮相！",
+      "publisher": "央视网",
+      "url": "https://military.cctv.com/2026/11/29/ARTIFX8SN1PCPpUqwbfZrb6P261129.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s9",
+      "title": "直-20T的“突击进化”有多强",
+      "publisher": "科普时报",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2025-11/28/content_597787.htm?div=0",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

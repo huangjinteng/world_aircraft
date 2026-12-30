@@ -1,0 +1,212 @@
+{
+  "id": "j-35",
+  "familyId": "j-35-family",
+  "name": {
+    "zh": "歼-35",
+    "en": "Shenyang J-35",
+    "aliases": ["J-35", "歼-35 舰载型", "蓝鲨", "Blue Shark"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime", "note": "沈阳飞机工业集团研制" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2021-10-29",
+  "introduced": "2025",
+  "summary": "沈阳飞机工业集团研制的双发隐身多用途战斗机，为歼-35 系列的舰载型，配弹射起飞杆、折叠机翼和拦阻钩，可在福建舰上电磁弹射起降，2025 年起进入中国海军航空兵服役。",
+  "overview": [
+    {
+      "text": "歼-35 由沈阳飞机工业集团自筹资金研制的 FC-31“鹘鹰”验证机发展而来。舰载型原型于 2021 年 10 月 29 日首飞，增加弹射起飞杆、折叠机翼和拦阻钩；2023 年 12 月，福建舰甲板上出现该型全尺寸模型；2025 年 9 月 3 日，歼-35 在阅兵中首次正式公开亮相，同月 22 日中国海军宣布其已在福建舰上完成电磁弹射起飞与拦阻着舰训练。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "该机采用隐身外形、DSI 进气道和内置弹舱，公开资料称内弹舱可挂 6 枚空空导弹，并保留 6 个翼下挂点。舰载型具有较大的机翼面积、折叠机翼、双轮前起落架、弹射杆与拦阻钩，可适配福建舰的电磁弹射，也兼容辽宁舰、山东舰的滑跃起飞；机头下方装有光电目标系统，并配备有源相控阵雷达等传感器。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "中国官方媒体称歼-35 与空军型歼-35A 共享大量技术和部件，但按舰载与陆基需求分别优化；与强调高机动的歼-15 系列相比，歼-35 更突出隐身和超视距空战能力，两者可形成互补。公开报道称，歼-35 是首型在航母上完成电磁弹射起飞与拦阻着舰的隐身战斗机。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "舰载战斗机", "电磁弹射", "福建舰", "stealth", "carrier-based"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座舰载战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 17.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.8, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "数据引自公开规格表；舰载型机翼面积大于空军型歼-35A。"
+  },
+  "weights": {
+    "maxTakeoff": { "value": 28000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开规格另列正常起飞重量约 17,500 kg；空重未公布。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1900,
+      "unit": "km/h",
+      "basis": "calculated",
+      "note": "公开规格为高空 Mach 1.8、海平面 Mach 1.14（约 1,400 km/h）；1,900 km/h 为按高空声速换算的约值，非官方原始数值。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 1250,
+      "unit": "km",
+      "basis": "reported",
+      "note": "内油公开作战半径；另有空中加油后约 1,900 km、带外部副油箱约 2,000 km 的说法。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 16000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "贵州 WS-19 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 116,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "WS-19 公开值约 110–116 kN；早期原型使用 WS-21（WS-13X），单台约 93.2 kN。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "公开资料预计换装 WS-19 后具备超音速巡航能力，但截至 2024 年 11 月尚未获得确认。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "全数字电传飞控（三余度、双数据总线）",
+    "features": ["静不稳定布局", "全数字电传飞控", "三余度", "双数据总线", "舰载弹射/拦阻适配"],
+    "notes": "公开资料称飞控为完全数字化设计；舰载型与陆基型的软件和航电按各自任务环境优化。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前起落架双轮，配弹射起飞杆",
+    "notes": "配拦阻钩，机翼可折叠；适配福建舰电磁弹射以及辽宁舰、山东舰的滑跃起飞。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料列为内挂约 2,000 kg、外挂约 6,000 kg 的合计量。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 6,
+    "internalStations": 6,
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "公开规格列为内置弹舱可携带的近距空空导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "公开规格列为内置弹舱可携带的远程空空导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-17",
+        "roles": ["air-to-air"],
+        "integration": "planned",
+        "note": "公开规格将其列为计划整合的远程空空导弹，尚未证实服役。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "内置弹舱可挂 6 枚空空导弹，翼下另有 6 个挂点；公开资料还笼统提到可携带精确制导弹药、反舰/反辐射导弹等，但未逐一证实具体型号。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "j-35-hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-35/hero.jpg",
+      "width": 1600,
+      "height": 851,
+      "alt": "歼-35 隐身舰载战斗机在福建舰甲板上准备弹射起飞",
+      "caption": "2026 年 4 月，福建舰甲板上的歼-35 舰载战斗机（画面截取自公开报道视频）。",
+      "author": "中国新闻社",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAN_J-35_on_Type_003_Fujian.png",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-35-detail",
+      "type": "detail",
+      "src": "/media/aircraft/j-35/detail.jpg",
+      "width": 1600,
+      "height": 1600,
+      "alt": "歼-35 机腹细节，可见内置弹舱与起落架舱",
+      "caption": "2024 年珠海航展上展示的歼-35 机腹，可见内置弹舱与起落架布局。",
+      "author": "Z3144228",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-35%27s_belly.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-35-3view",
+      "type": "orthographic",
+      "src": "/media/aircraft/j-35/j-35-3view.png",
+      "width": 1600,
+      "height": 955,
+      "alt": "歼-35 系列三视图（俯视、正视、侧视）",
+      "caption": "歼-35 系列三视图（Wikimedia Commons 用户绘制，非官方图纸）。",
+      "author": "StickJockey786",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-35_3-view_drawing_(No_BG)_(Updated).png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392945871"
+    },
+    {
+      "id": "s2",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS68b8e805a3108622abc9ec46.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Update: Fujian aircraft carrier obtains electromagnetic catapult launch and recovery capabilities",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20250922/f51d39ef905b4a9db58549108f38337d/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "China's New Sword: Stealth fighters led by the J-35 make public debut",
+      "publisher": "CGTN",
+      "url": "https://news.cgtn.com/news/2025-09-03/China-s-New-Sword-Stealth-fighters-led-by-the-J-35-make-public-debut-1Gn4f4d2iMo/share_amp.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,200 @@
+{
+  "id": "y-20-family",
+  "name": { "zh": "运-20“鲲鹏”系列", "en": "Xi'an Y-20 Kunpeng family" },
+  "aliases": ["运20", "Y-20", "鲲鹏", "胖妞", "Kunpeng"],
+  "summary": "中国首款国产200吨级战略运输机平台，从使用俄制D-30KP-2的运-20/运-20A，到换装国产WS-20的运-20B，并衍生出运油-20A/B加油机和空警-3000预警机。",
+  "timeline": [
+    {
+      "id": "y-20-prototype",
+      "designation": "运-20 原型机",
+      "designationEn": "Y-20 prototype",
+      "year": "2013",
+      "status": "prototype",
+      "summary": "2007年立项，2013年1月26日首飞；多架原型机完成试飞、静力与高寒试验，2014年珠海航展首次公开。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "y-20",
+      "designation": "运-20",
+      "designationEn": "Y-20 (early production)",
+      "year": "2016",
+      "status": "in-service",
+      "aircraftId": "y-20",
+      "summary": "早期生产/基础型，2016年7月6日首批交付空军航空兵部队；使用D-30KP-2，最大载重约55吨。公开资料对运-20与运-20A的指称存在混用。",
+      "sourceIds": ["f5", "f1"]
+    },
+    {
+      "id": "y-20a",
+      "designation": "运-20A",
+      "designationEn": "Y-20A Kunpeng",
+      "year": "2016",
+      "status": "in-service",
+      "aircraftId": "y-20a",
+      "summary": "量产基础型；官方称2013年首飞、2016年7月列装，仍使用D-30KP-2；2025年阅兵中3架运-20A与3架运-20B同场受阅。",
+      "sourceIds": ["f3", "f4"]
+    },
+    {
+      "id": "yy-20a",
+      "designation": "运油-20A（YY-20A）",
+      "designationEn": "YY-20A aerial refuelling aircraft",
+      "year": "2018",
+      "status": "in-service",
+      "aircraftId": "yy-20a",
+      "summary": "加油型；2018年出现并试飞，2022年正式服役、同年首次在珠海航展公开飞行；三点软式加油，保留空运、空降和空投能力。",
+      "sourceIds": ["f1", "f10"]
+    },
+    {
+      "id": "y-20be",
+      "designation": "运-20BE",
+      "designationEn": "Y-20BE (export variant)",
+      "year": "2023",
+      "status": "planned",
+      "summary": "出口型，2023年末迪拜航展确认计划存在；尚未见定型或交付的公开信息。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "kj-3000",
+      "designation": "空警-3000（KJ-3000）",
+      "designationEn": "KJ-3000 AEW&C aircraft",
+      "year": "2024",
+      "status": "testing",
+      "aircraftId": "kj-3000",
+      "summary": "以运-20B为平台的新一代预警机，2024年12月26日首飞；2026年卫星图像显示至少4架，可能开始小批量生产，正式编号与服役状态待确认。",
+      "sourceIds": ["f8", "f9", "f14"]
+    },
+    {
+      "id": "y-20b",
+      "designation": "运-20B",
+      "designationEn": "Y-20B Kunpeng",
+      "year": "2025",
+      "status": "in-service",
+      "aircraftId": "y-20b",
+      "summary": "换装4台国产WS-20；2020年11月首飞，2024—2025年开始服役，2025年9月3日首次公开受阅，2026年珠海航展首次公开飞行和货舱展示。",
+      "sourceIds": ["f4", "f11", "f12", "f13"]
+    },
+    {
+      "id": "yy-20b",
+      "designation": "运油-20B（YY-20B，非官方编号）",
+      "designationEn": "Y-20B MRTT configuration",
+      "year": "2026",
+      "status": "in-service",
+      "aircraftId": "yy-20b",
+      "summary": "基于运-20B的MRTT加油构型；2026年10月官方照片首次公开，编号未获官方确认，货舱不装辅助油箱并保留货运空间。",
+      "sourceIds": ["f6", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Xi'an Y-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_Y-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "运-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "阅兵专号｜运输机梯队：鲲鹏乘风 扶摇万里",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407694.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://www.chinadaily.com.cn/a/202509/04/WS68b8e805a3108622abc9ec46_5.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "为了祖国的蓝天——写在运20飞机列装十周年",
+      "publisher": "中国军网",
+      "url": "http://www.81.mil.cn/zt/2026nzt/tykpzsktkjhkbmtxjsj/mtjj_252917/16470208.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "China reveals Y-20B aircraft in MRTT configuration",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/china-reveals-y-20b-aircraft-in-mrtt-configuration",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "State media explains modular refueling pods' role in Y-20B dual tanker-transport capability",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16494710.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "辞旧迎新，大国利器组团亮相",
+      "publisher": "中国新闻网",
+      "url": "http://www.chinanews.com.cn/sh/2025/01-03/10346897.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f9",
+      "title": "China Now Has Not Only KJ-2000s, Resembling russia's A-50s, but Also the Latest KJ-3000s – What Is Known About These Aircraft?",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/news/china_now_has_not_only_kj_2000s_resembling_russias_a_50s_but_also_the_latest_kj_3000s_what_is_known_about_these_aircraft-20189.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f10",
+      "title": "第十四届中国航展今日开幕 运油-20A首次公开飞行展示",
+      "publisher": "央广网",
+      "url": "https://m.163.com/dy/article/HLM3SFR70514R9NP.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f11",
+      "title": "2025航空装备亮点",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://m.avic.com/c/2026-02-02/639429.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f12",
+      "title": "Airshow China 2021: China testing two types of indigenous engines for Y-20 transport aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/airshow-china-2021-china-testing-two-types-of-indigenous-engines-for-y-20-transport-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f13",
+      "title": "PLA Air Force Aircraft for Airshow China 2026 all arrive in Zhuhai",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16503494.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f14",
+      "title": "China's next-generation KJ-3000 radar planes may have quietly entered production",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/military/article/3372193/chinas-next-generation-kj-3000-radar-planes-may-have-quietly-entered-production",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

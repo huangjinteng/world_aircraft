@@ -1,0 +1,80 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("世界飞机大全", () => {
+  test("home exposes the archive and category entry points", async ({ page }) => {
+    await page.goto("/");
+    await expect(page).toHaveTitle(/世界飞机大全/);
+    await expect(page.getByRole("heading", { level: 1, name: /世界飞机\s*技术档案/ })).toBeVisible();
+    await expect(page.getByRole("link", { name: /战斗机/ }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /浏览全部机型/ })).toBeVisible();
+  });
+
+  test("global search resolves aliases and variant names", async ({ page }) => {
+    await page.goto("/browse?q=%E8%87%AD%E9%BC%AC");
+    await expect(page).toHaveURL(/q=/);
+    await expect(page.getByRole("link", { name: "查看 F-22A“猛禽” 的完整档案" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "查看 F-35A“闪电II” 的完整档案" })).toBeVisible();
+
+    await page.getByRole("searchbox", { name: "在图鉴中搜索" }).fill("图波列夫");
+    await expect(page).toHaveURL(/q=/);
+    await expect(page.getByRole("link", { name: /查看 图-160M/ })).toBeVisible();
+  });
+
+  test("sidebar filters update the URL and result set", async ({ page }) => {
+    await page.goto("/browse");
+    const sidebar = page.locator("aside").first();
+    await sidebar.locator("label").filter({ hasText: "战斗机" }).first().click();
+    await expect(page).toHaveURL(/cat=fighter/);
+    await expect(page.getByText(/共 19 款/)).toBeVisible();
+
+    await sidebar.locator("label").filter({ hasText: "中国" }).first().click();
+    await expect(page).toHaveURL(/country=cn/);
+    const activeChips = page.locator("button", { hasText: "中国" });
+    await expect(activeChips.first()).toBeVisible();
+  });
+
+  test("aircraft detail renders performance, lineage and sources", async ({ page }) => {
+    await page.goto("/aircraft/f-22a");
+    await expect(page.getByRole("heading", { level: 1, name: "F-22A“猛禽”" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "性能与飞行包线" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "武器系统" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "图集与图纸" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "型号沿革" })).toBeVisible();
+    await expect(page.getByText("AIM-120 AMRAAM").first()).toBeVisible();
+    await page.locator("#gallery").scrollIntoViewIfNeeded();
+    await expect(page.locator("#gallery").locator("img").first()).toBeVisible();
+  });
+
+  test("family page collects the whole iteration timeline", async ({ page }) => {
+    await page.goto("/family/y-20-family");
+    await expect(page.getByRole("heading", { level: 1, name: "运-20“鲲鹏”系列" })).toBeVisible();
+    await expect(page.getByText("运-20B").first()).toBeVisible();
+    await expect(page.getByText("空警-3000").first()).toBeVisible();
+  });
+
+  test("category, country and organisation landing pages work", async ({ page }) => {
+    await page.goto("/category/fighter");
+    await expect(page.getByRole("heading", { level: 1, name: "战斗机" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 F-22A/ }).first()).toBeVisible();
+
+    await page.goto("/country/cn");
+    await expect(page.getByRole("heading", { level: 1, name: "中国" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 歼-20S/ }).first()).toBeVisible();
+
+    await page.goto("/manufacturer/lockheed-martin-skunk-works");
+    await expect(page.getByRole("heading", { level: 1, name: "洛克希德·马丁臭鼬工厂" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 F-35A/ }).first()).toBeVisible();
+  });
+
+  test("mobile filter dialog works", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/browse");
+    await page.getByRole("button", { name: /筛选/ }).click();
+    const dialog = page.getByRole("dialog", { name: "筛选机型" });
+    await expect(dialog).toBeVisible();
+    await dialog.locator("label").filter({ hasText: "客机" }).first().click();
+    await page.getByRole("button", { name: /查看 .* 款结果/ }).click();
+    await expect(page).toHaveURL(/cat=airliner/);
+    await expect(page.getByRole("link", { name: /查看 C919/ }).first()).toBeVisible();
+  });
+});

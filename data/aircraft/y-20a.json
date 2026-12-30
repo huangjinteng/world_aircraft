@@ -1,0 +1,221 @@
+{
+  "id": "y-20a",
+  "familyId": "y-20-family",
+  "name": {
+    "zh": "运-20A“鲲鹏”",
+    "en": "Xi'an Y-20A Kunpeng",
+    "aliases": ["Y-20A", "运-20A", "鲲鹏", "胖妞", "Kunpeng"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "xian-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2013-01-26",
+  "introduced": "2016-07-06",
+  "summary": "运-20家族的量产基础型。官方媒体称其2013年1月首飞、2016年7月列装，使用4台D-30KP-2发动机，是换装国产大涵道比涡扇之前的现役主力；2025年9月3日与运-20B同场受阅。",
+  "overview": [
+    {
+      "text": "2025年9月3日阅兵报道明确写到“12年前，运-20A首飞成功”“9年前，运-20A开始正式列装部队”。当天的运输机梯队由3架运-20A和3架运-20B组成，表明运-20A仍是现役主力。",
+      "sourceIds": ["s3"]
+    },
+    {
+      "text": "运-20A延续运-20的气动与货舱布局，公开尺寸和载重数据与基本型一致；受D-30KP-2推力限制，实载约55吨，平台设计指标为66吨。中文维基等资料提及涡扇-18国产化发动机，但公开服役主体仍以D-30KP-2为主；本档案按任务口径把换装WS-20前的量产型记为运-20A。",
+      "sourceIds": ["s2", "s5", "s7"]
+    },
+    {
+      "text": "公开资料对Y-20与Y-20A的指称存在混用：Y-20常作家族名或原型/早期批次，Y-20A指量产基础型。本项目据此建模，Y-20与Y-20A的首飞/列装年份均按2013/2016记录，因官方将2013年首飞、2016年列装的基础型称为运-20A。",
+      "sourceIds": ["s3", "s1"]
+    },
+    {
+      "text": "运-20A采用数字电传飞控、全玻璃化座舱与多支柱起落架。2026年运-20列装十周年时，航空工业官方称运-20已从单一运输平台发展为涵盖运-20A、运-20B、运油-20A等型号的家族。",
+      "sourceIds": ["s4", "s3"]
+    }
+  ],
+  "tags": ["战略运输机", "军用运输机", "运-20A", "鲲鹏", "D-30KP-2", "量产型", "airlift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "正副驾驶和货物装卸员；公开报道称机组3人" },
+    "passengers": { "typical": 0, "max": 0, "note": "运输机，无旅客座位" },
+    "troops": { "typical": 120, "max": 300, "note": "可运载近300名全副武装士兵或120余名伞兵" },
+    "notes": "货舱可加装乘客甲板；设计载重66吨，使用D-30KP-2时约55吨。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 47, "unit": "m", "basis": "reported", "sourceIds": ["s5"] },
+    "wingspan": { "value": 45, "unit": "m", "basis": "reported", "sourceIds": ["s5"] },
+    "height": { "value": 15, "unit": "m", "basis": "reported", "sourceIds": ["s5"] },
+    "wingArea": { "value": 310, "unit": "m²", "basis": "reported", "sourceIds": ["s5"] },
+    "notes": "公开资料对翼展有45米与50米两种口径，本档案采用45米。"
+  },
+  "weights": {
+    "empty": { "value": 100000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 220000, "unit": "kg", "basis": "reported", "sourceIds": ["s5", "s6"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 55000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "使用D-30KP-2时最大载重约55吨；平台设计载重66吨。",
+      "sourceIds": ["s2", "s7", "s5"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 920,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开常见值；另有830/918 km/h说法。",
+      "sourceIds": ["s6", "s1"]
+    },
+    "range": {
+      "value": 4500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "标准载重航程；转场航程约7,800 km。",
+      "sourceIds": ["s5"]
+    },
+    "ferryRange": {
+      "value": 7800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "转场航程；公开报道常把7,800 km称为“最大航程”。",
+      "sourceIds": ["s5", "s6"]
+    },
+    "serviceCeiling": {
+      "value": 13000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s6", "s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Soloviev D-30KP-2",
+      "type": "俄制中低涵道比涡扇发动机",
+      "thrustDry": { "value": 118, "unit": "kN", "basis": "reported", "note": "约12,000 kgf。", "sourceIds": ["s1", "s2"] },
+      "notes": "公开服役构型以D-30KP-2为主；涡扇-18为国产化配套方案，公开资料对其在运-20A上的实际换装范围说法不一。",
+      "sourceIds": ["s2", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": ["数字电传操纵", "液压与飞控计算机冗余（公开资料表述）", "全玻璃化座舱与高度集成航电"],
+    "notes": "中国军网报道飞行员评价其电传飞控响应快、智能化程度高；具体余度等级公开资料未披露。",
+    "sourceIds": ["s4", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主起落架每侧3组双轮，共12个主轮；前起落架双轮",
+    "notes": "14轮多支柱、宽轮距布局，适应简易和软质跑道。",
+    "sourceIds": ["s2", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/y-20a/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "2025 年长春航空展静态展示的运-20A 运输机",
+      "caption": "2025 年长春航空展上静态展示的运-20A。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-20A_at_Changchun_Airshow_20250921.jpg",
+      "sourceTitle": "File:Y-20A at Changchun Airshow 20250921.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/y-20a/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "中国空军编号 20041 的运-20A 运输机",
+      "caption": "中国空军编号 20041 的运-20A（2021 年 8 月摄于俄罗斯佳吉列沃机场）。",
+      "author": "Anna Zvereva",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_Air_Force,_20041,_Xian_Y-20A_(51524456831).jpg",
+      "sourceTitle": "File:Chinese Air Force, 20041, Xian Y-20A (51524456831).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/y-20a/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2016 年珠海航展上飞行展示的运-20 运输机",
+      "caption": "2016 年珠海航展上进行飞行展示的运-20。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-20_at_Airshow_China_2016.jpg",
+      "sourceTitle": "File:Y-20 at Airshow China 2016.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an Y-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_Y-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "运-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "阅兵专号｜运输机梯队：鲲鹏乘风 扶摇万里",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407694.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "为了祖国的蓝天——写在运20飞机列装十周年",
+      "publisher": "中国军网",
+      "url": "http://www.81.mil.cn/zt/2026nzt/tykpzsktkjhkbmtxjsj/mtjj_252917/16470208.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "接英雄回家！运-20“鲲鹏”的高规格",
+      "publisher": "科普中国",
+      "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=0&ar_id=768587",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "外媒：中国国产大型运输机运-20技术能力仅次美俄",
+      "publisher": "人民网",
+      "url": "http://military.people.com.cn/n1/2016/0707/c1011-28534372.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "简氏称运-20可装99坦克 正研发配套国产发动机",
+      "publisher": "央视网",
+      "url": "http://military.cntv.cn/2012/12/31/ARTI1356915498291388.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

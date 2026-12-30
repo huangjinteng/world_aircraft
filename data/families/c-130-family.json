@@ -1,0 +1,241 @@
+{
+  "id": "c-130-family",
+  "name": { "zh": "C-130“大力神”系列", "en": "Lockheed C-130 Hercules family" },
+  "aliases": ["C-130", "Hercules", "大力神", "Super Hercules", "超级大力神"],
+  "summary": "从YC-130原型发展而来的中型战术运输机家族，历经A/B/E/H到C-130J。J型换装涡桨和数字座舱后成为唯一仍在量产的型号，并衍生出AC-130J、MC-130J、HC-130J、KC-130J、WC-130J和E-130J等特殊任务型号；C-130A已退役，C-130B/E/H等较早改型在部分国家仍有使用。",
+  "timeline": [
+    {
+      "id": "yc-130",
+      "designation": "YC-130",
+      "designationEn": "Lockheed YC-130",
+      "year": "1954",
+      "status": "prototype",
+      "summary": "C-130原型，1954年8月23日首飞；采用四台艾里逊T56涡桨和尾部货桥，奠定了家族的高单翼、四发涡桨基本布局。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c-130a",
+      "designation": "C-130A",
+      "designationEn": "C-130A Hercules",
+      "year": "1956",
+      "status": "retired",
+      "summary": "首个生产型，1956年12月开始交付；装T56-A-9涡桨和三叶螺旋桨，部分飞机改装为C-130D雪橇型。已从美军和多数军用用户退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c-130b",
+      "designation": "C-130B",
+      "designationEn": "C-130B Hercules",
+      "year": "1959",
+      "status": "in-service",
+      "summary": "1959年5月进入美国空军服役；增加中央翼段油箱、四叶螺旋桨和更高的液压系统压力。美军已退役，但截至2025年土耳其等国仍有B型在使用。",
+      "sourceIds": ["f1", "f13"]
+    },
+    {
+      "id": "c-130e",
+      "designation": "C-130E",
+      "designationEn": "C-130E Hercules",
+      "year": "1962",
+      "status": "in-service",
+      "summary": "1962年8月服役的增程型，带翼下外挂油箱和T56-A-7A发动机，并改进结构、航电和最大重量。美军已退役，但截至2025年土耳其等国仍有E型在役。",
+      "sourceIds": ["f1", "f13"]
+    },
+    {
+      "id": "c-130h",
+      "designation": "C-130H",
+      "designationEn": "C-130H Hercules",
+      "year": "1964",
+      "status": "in-service",
+      "summary": "1964年6月引入，换装T56-A-15发动机、重新设计外翼并更新航电。美国空军正以C-130J替换，但截至2025—2026年仍有多国大量使用，并通过延寿和现代化升级继续服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ac-130a",
+      "designation": "AC-130A",
+      "designationEn": "AC-130A Spectre",
+      "year": "1967",
+      "status": "retired",
+      "summary": "越南战争期间以C-130A改装的炮艇机，1967年9月部署南越，共完成19架改装；开创AC-130侧射火力支援系列，1995年退役。",
+      "sourceIds": ["f11"]
+    },
+    {
+      "id": "c-130j",
+      "designation": "C-130J",
+      "designationEn": "C-130J Super Hercules",
+      "year": "1996",
+      "status": "in-service",
+      "aircraftId": "c-130j",
+      "summary": "1996年4月5日首飞，1999年开始交付；换装AE 2100D3涡桨、六叶复合材料螺旋桨和全玻璃化数字座舱，机组减至3人。生产线仍在玛丽埃塔运行，截至2026年10月全球机队超过570架。",
+      "sourceIds": ["f2", "f3", "f4", "f12"]
+    },
+    {
+      "id": "c-130j-30",
+      "designation": "C-130J-30",
+      "designationEn": "C-130J-30 Super Hercules",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "C-130J的机身加长4.6米型，英国皇家空军编号Hercules C4，1999年开始交付；可载128名乘客、92名伞兵或8个463L托盘，最大许可载荷44,000 lb。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "wc-130j",
+      "designation": "WC-130J",
+      "designationEn": "WC-130J Weatherbird",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "气象侦察型“飓风猎人”，1999年9月30日交付首架，隶属美国空军预备役第53气象侦察中队，用于穿越热带风暴和飓风采集气象数据。",
+      "sourceIds": ["f10"]
+    },
+    {
+      "id": "kc-130j",
+      "designation": "KC-130J",
+      "designationEn": "KC-130J Super Hercules",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "美国海军陆战队的空中加油/运输型，2000年6月首飞，2004年4月接收首架，2005年2月达到初始作战能力；可同时为直升机、倾转旋翼机和战术飞机加油。",
+      "sourceIds": ["f8"]
+    },
+    {
+      "id": "hc-130j",
+      "designation": "HC-130J",
+      "designationEn": "HC-130J Combat King II",
+      "year": "2010",
+      "status": "in-service",
+      "summary": "美国空军战斗搜救型，2010年7月29日首飞，2013年4月25日达到初始作战能力；用于人员搜索回收，可空中受油并为救援直升机和倾转旋翼机加油。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "mc-130j",
+      "designation": "MC-130J",
+      "designationEn": "MC-130J Commando II",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "美国空军特种作战司令部专用型，2011年4月20日首飞、同年9月开始交付，2012年12月达到初始作战能力，2025年1月14日交付最后一架生产型；执行特种作战运输、渗透和空中加油任务。",
+      "sourceIds": ["f7"]
+    },
+    {
+      "id": "ac-130j",
+      "designation": "AC-130J",
+      "designationEn": "AC-130J Ghostrider",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "基于MC-130J的炮艇机，2014年1月31日首飞，2015年7月交付，2017年9月30日达到初始作战能力；装备30毫米机炮、105毫米榴弹炮和精确制导弹药，执行近距离空中支援。",
+      "sourceIds": ["f5", "f11"]
+    },
+    {
+      "id": "e-130j",
+      "designation": "E-130J",
+      "designationEn": "E-130J Phoenix II",
+      "year": "2026",
+      "status": "testing",
+      "summary": "美国海军以C-130J-30为基础的下一代TACAMO战略通信中继机，2026年10月15日接收首架测试机，将逐步替换E-6B“水星”。",
+      "sourceIds": ["f9"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed C-130 Hercules",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Lockheed Martin C-130J Super Hercules",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_C-130J_Super_Hercules",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "C-130J Super Hercules",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/c130.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Ready for work",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/1999/08/ready-for-work/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "AC-130J Ghostrider",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/ac-130j/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f6",
+      "title": "HC-130J Combat King II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/hc-130j/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "MC-130J Commando II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/mc-130j/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f8",
+      "title": "KC-130J Multi-Role Tanker",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/kc-130j-multi-role-tanker/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f9",
+      "title": "Navy accepts first C-130J-30 for next-generation TACAMO fleet, modernizing airborne strategic communications",
+      "publisher": "DVIDS",
+      "url": "https://www.dvidshub.net/news/577080/navy-accepts-first-c-130j-30-next-generation-tacamo-fleet-modernizing-airborne-strategic-communications",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f10",
+      "title": "WC-130J Weatherbird",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/wc-130j/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f11",
+      "title": "Lockheed AC-130",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_AC-130",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f12",
+      "title": "U.S. Navy receives C-130J-30 Super Hercules to become future TACAMO platform, E-130J Phoenix II",
+      "publisher": "Lockheed Martin",
+      "url": "https://lockheedmartin.gcs-web.com/news-releases/news-release-details/us-navy-receives-c-130j-30-super-hercules-become-future-tacamo",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f13",
+      "title": "Turkish military cargo plane crashes in Georgia",
+      "publisher": "Xinhua",
+      "url": "http://www.china.org.cn/world/Off_the_Wire/2025-11/11/content_118172222.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

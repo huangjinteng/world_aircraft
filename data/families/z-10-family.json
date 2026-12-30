@@ -1,0 +1,80 @@
+{
+  "id": "z-10-family",
+  "name": { "zh": "直-10“霹雳火”系列", "en": "Changhe Z-10 family" },
+  "aliases": ["Z-10", "直-10", "武直-10", "WZ-10"],
+  "summary": "中国首型专用武装直升机家族，从 2003 年首飞的基本型发展为换装 WZ-9C 发动机的改进型与 Z-10ME 出口型。",
+  "timeline": [
+    {
+      "id": "z-10-prototype",
+      "designation": "Z-10 原型机",
+      "designationEn": "Z-10 prototype",
+      "year": "2003",
+      "status": "prototype",
+      "summary": "2003 年 4 月 29 日首飞。早期原型布局并不统一：部分采用涵道尾桨或其他尾桨构型，机炮与光电转塔的安装位置也有差异。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "z-10h",
+      "designation": "Z-10H",
+      "designationEn": "Z-10H pre-production",
+      "status": "prototype",
+      "summary": "预生产型，使用普惠加拿大 PT6C-76 涡轴发动机；后续量产型因发动机来源受限改用国产 WZ-9 系列。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "z-10",
+      "designation": "Z-10",
+      "designationEn": "Z-10",
+      "year": "2009",
+      "status": "in-service",
+      "aircraftId": "z-10",
+      "summary": "量产基本型，2009 年前后开始交付，换装国产 WZ-9 发动机，奠定后续改进型的机体与武器布局。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "z-10k",
+      "designation": "Z-10K",
+      "designationEn": "Z-10K",
+      "status": "in-service",
+      "summary": "应空军空降兵部队要求从标准型改装的型号，主要承担空中突击与支援任务。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "z-10-upgrade",
+      "designation": "Z-10 升级型",
+      "designationEn": "Z-10 upgrade (2018/2020)",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "2018 年起加装陶瓷/石墨烯复合装甲与导弹逼近告警系统；2020 年起换装 1,200 kW 的 WZ-9C、上排气喷管与新型数据链武器。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "z-10me-01",
+      "designation": "Z-10ME-01",
+      "designationEn": "Z-10ME (2018)",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "出口型升级方案，2018 年珠海航展公开；采用 WZ-9C、加大弹药箱、进气过滤、红外抑制喷管、附加装甲与桅顶毫米波火控雷达选项。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "z-10me-02",
+      "designation": "Z-10ME-02",
+      "designationEn": "Z-10ME (2021)",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "2021 年出现的第二种出口型配置，采用多面相控阵雷达面板、综合光电对抗与定向红外对抗系统；2023 年起交付巴基斯坦。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Changhe Z-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

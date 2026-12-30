@@ -1,0 +1,203 @@
+{
+  "id": "gj-11",
+  "familyId": "gj-11-family",
+  "name": {
+    "zh": "攻击-11（GJ-11“玄龙”）",
+    "en": "Hongdu GJ-11 (Sharp Sword / Xuanlong)",
+    "aliases": ["攻击-11", "GJ-11", "利剑", "Sharp Sword", "玄龙", "Xuanlong"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "hongdu", "role": "prime", "note": "总装与生产；沈阳飞机设计研究所负责总体设计" },
+    { "id": "shenyang-aircraft", "role": "designer", "note": "沈阳飞机设计研究所（601 所）承担总体设计" },
+    { "id": "avic", "role": "partner", "note": "AVIC 601-S 隐身无人作战飞机计划的牵头单位" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2013-11-21",
+  "introduced": "2025-11",
+  "summary": "中国研制的无尾飞翼布局隐身无人作战飞机，前身是 2013 年首飞的“利剑”验证机，2019 年以攻击-11（GJ-11）公开，2025 年公布代号“玄龙”并宣布入列；可执行精确打击、压制敌防空和侦察任务，并可与有人机编队协同。",
+  "overview": [
+    {
+      "text": "“利剑”无人作战飞机项目于 2009 年启动，由沈阳飞机设计研究所（601 所）与洪都航空工业集团在 AVIC 601-S 计划下研制；首架验证机于 2012 年 12 月 13 日开始地面测试，2013 年 11 月 21 日首飞。2019 年国庆阅兵中，改进后的型号以攻击-11（GJ-11）名称公开，换装隐身化尾喷口；2025 年 11 月，人民空军公布其代号“玄龙”和入列消息，2026 年 11 月央视报道其首次实弹攻击并首发命中。",
+      "sourceIds": ["s1", "s2", "s3", "s6"]
+    },
+    {
+      "text": "GJ-11 采用无尾飞翼布局、背部进气和单台涡扇发动机，机翼与机身融合，尾部作隐身修形；机头配小型雷达罩、光电瞄准系统和数据链，设有两个内置弹舱和锯齿状舱门。该机定位为“忠诚僚机”，可与歼-20、歼-16 等有人机协同。海军型攻击-21（GJ-21/GJ-11J）增加折叠机翼、拦阻钩和弹射杆，2026 年 10 月在 076 型两栖攻击舰“四川”舰上完成首次弹射起飞和拦阻着舰。",
+      "sourceIds": ["s1", "s5", "s6"]
+    },
+    {
+      "text": "公开信息有限：官方未公布 GJ-11 的完整尺寸、重量、速度、升限、航程和武器清单，上述部分字段参考了“利剑”验证机数据和第三方估算。公开规格表列出两个内置弹舱的总载弹量约 2,000 kg，但未给出具体武器型号。第三方防务媒体估计其最大起飞重量约 10 吨、最大速度约 0.8–0.9 马赫、实用升限约 1.2 万米、航程 4,000–5,000 公里、作战半径约 2,000 公里；英国 Janes 等机构仍将部分状态的 GJ-11 描述为试验/评估阶段，实际作战能力和装备规模尚待官方确认。",
+      "sourceIds": ["s1", "s2", "s3", "s4", "s7"]
+    }
+  ],
+  "tags": ["隐身无人机", "飞翼布局", "无人作战飞机", "攻击-11", "GJ-11", "利剑", "玄龙", "UCAV"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "无人作战飞机，机上无乘员；地面站操控人员不计入机上乘员" },
+    "passengers": { "typical": 0, "max": 0, "note": "无旅客座位" },
+    "notes": "机载系统自主/遥控飞行，可与有人机编队协同。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 12.2, "unit": "m", "basis": "reported", "note": "公开数据多来自“利剑”验证机；另有长约 10–11 m 的估计。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.4, "unit": "m", "basis": "reported", "note": "另有翼展约 14 m 的说法；官方未公布 GJ-11 量产型完整尺寸。", "sourceIds": ["s1"] },
+    "height": { "value": 2.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 10000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "第三方防务媒体估算约 10 吨；官方未公布。",
+      "sourceIds": ["s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1000,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "公开估计约 0.8–0.9 Mach（约 980–1,100 km/h），另有 621 mph（约 1,000 km/h）说法；官方未公布。",
+      "sourceIds": ["s4"]
+    },
+    "range": {
+      "value": 4000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "公开估计 4,000–5,000 公里、续航超过 6 小时；官方未公布。",
+      "sourceIds": ["s4"]
+    },
+    "combatRadius": {
+      "value": 2000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "公开估计约 2,000 公里；官方未公布。",
+      "sourceIds": ["s4"]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "公开估计约 12,000 米（约 39,000–41,000 英尺）；官方未公布。",
+      "sourceIds": ["s4"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供 GJ-11 的数值化飞行包线，且速度和升限多为第三方估算；此处仅作参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "未公开型号涡扇发动机（贵州制造；Janes 估计为 WS-13 系列）",
+      "type": "涡扇发动机",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "公开资料未披露具体飞控体制；无尾飞翼布局，通过分裂式襟翼与机翼内侧襟翼控制",
+    "features": ["无尾飞翼布局", "分裂式襟翼差动控制", "内置弹舱与隐身修形"],
+    "note": "公开影像显示机翼后缘采用分裂式襟翼和内侧襟翼，未见传统垂尾/平尾。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，前起落架为双轮；按飞翼隐身构型应为可收放设计，但公开资料未详细说明收放机构。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/gj-11/hero.jpg",
+      "width": 1600,
+      "height": 814,
+      "alt": "珠海航展室内展台展出的攻击-11 隐身无人作战飞机",
+      "caption": "珠海航展上展出的攻击-11（GJ-11）无人机，机头与飞翼布局清晰可见。",
+      "author": "Infinty 0",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GJ-11_at_Airshow_China_Zhuhai_2021.jpg",
+      "sourceTitle": "File:GJ-11 at Airshow China Zhuhai 2021.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/gj-11/photo-2.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "2022 年北京展览馆“奋进新时代”主题成就展室外展出的攻击-11 无人机",
+      "caption": "2022 年 10 月在北京展览馆“奋进新时代”主题成就展室外展出的攻击-11，前方为展品说明牌。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gongji-11_20221020.jpg",
+      "sourceTitle": "File:Gongji-11 20221020.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hongdu GJ-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_GJ-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "人民空军，大大方方展示“新家伙”",
+      "publisher": "光明网（转载央视新闻）",
+      "url": "https://m.gmw.cn/2026-11/09/content_1304584346.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "视频丨攻击-11首次实弹攻击，首发命中！细节揭秘",
+      "publisher": "央视新闻",
+      "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=15541623673614157824&source=50006&sub_source=50006_001",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "攻击-21才上舰 “玄龙”代号就跟进 陆隐身无人机跨军种网路成形",
+      "publisher": "中时新闻网",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20261109003883-260409?chdtv",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "China carries out GJ-21 drone take-off, landing from first Type 076 warship: state media",
+      "publisher": "South China Morning Post",
+      "url": "https://amp.scmp.com/news/china/military/article/3372726/china-carries-out-gj-21-drone-take-landing-first-type-076-warship-state-media",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "攻击-11",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%94%BB%E5%87%BB-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s7",
+      "title": "New details emerge on China's GJ-11 stealth UAV",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/new-details-emerge-on-chinas-gj-11-stealth-uav",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

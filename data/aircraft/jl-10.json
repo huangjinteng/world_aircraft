@@ -1,0 +1,230 @@
+{
+  "id": "jl-10",
+  "familyId": "jl-10-family",
+  "name": {
+    "zh": "教-10（JL-10）",
+    "en": "Hongdu JL-10 (L-15 Falcon)",
+    "aliases": ["教-10", "JL-10", "L-15", "L-15A", "L-15B", "猎鹰", "Falcon"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "hongdu", "role": "prime", "note": "研制的洪都航空工业集团，负责设计、总装与试飞" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2006-03-13",
+  "introduced": "2019",
+  "summary": "洪都航空工业集团研制的双发超音速高级教练机，解放军空军型号为教-10（JL-10），出口型称 L-15“猎鹰”；采用三轴四余度数字电传飞控，兼具高级教练、战斗入门训练和轻型攻击能力。",
+  "overview": [
+    {
+      "text": "L-15“猎鹰”由洪都航空工业集团于 2000 年前后启动研制，俄罗斯雅克夫列夫设计局以技术顾问身份参与；原型机于 2005 年完成，2006 年 3 月 13 日首飞。该机按“一机多型”思路分为亚音速高级教练（AJT）和超音速战斗入门训练（LIFT）两种状态，解放军空军将其命名为教-10（JL-10），2019 年开始用于 LIFT 训练；海军航空兵型教-10H 于 2018 年前后交付。",
+      "sourceIds": ["s1", "s6"]
+    },
+    {
+      "text": "L-15 采用串列双座、双发、大边条翼和翼身融合布局，配三轴四余度数字电传飞控、基于开放式数据总线的综合航电和玻璃座舱。LIFT 状态最大起飞重量 11,650 kg，最大平飞速度 1,200 km/h，最大爬升率 200 m/s，升限 16,000 m，最大航程 2,600 km，最大可控迎角超过 30°。L-15A/L-15AW 为亚音速 AJT，有 7 个外挂点；L-15B 为超音速轻型战斗/攻击型，装两台 AI-222K-25F 加力涡扇发动机，外挂点增至 9 个并配 PESA 雷达，公开资料称其最大速度 Mach 1.4。",
+      "sourceIds": ["s1", "s2", "s3", "s6", "s8"]
+    },
+    {
+      "text": "出口方面，赞比亚于 2014 年订购 6 架 L-15Z，2016–2017 年交付；阿联酋于 2022 年宣布采购 12 架 L-15，并保留 36 架增购选项，2025 年其“骑士”飞行表演队换装 L-15E 并在迪拜航展完成首次表演，2026 年 12 月 L-15E 首次在珠海航展亮相。2026 年公开报道显示，教-10 已参与黄岩岛附近战备巡逻，并出现挂载实弹的画面，表明该机除训练外还可承担战备值班与轻型作战任务；解放军具体装备数量和型别细节未完全公开。",
+      "sourceIds": ["s1", "s4", "s5", "s7"]
+    }
+  ],
+  "tags": ["高级教练机", "战斗入门训练", "L-15", "教-10", "JL-10", "洪都", "advanced jet trainer", "LIFT"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "串列双座，前座学员、后座教员" },
+    "passengers": { "typical": 0, "max": 0, "note": "教练机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 12.4, "unit": "m", "basis": "reported", "note": "以 L-15B 公开数据为参考；中文资料另有 12.27 m 的说法。", "sourceIds": ["s1", "s8"] },
+    "wingspan": { "value": 9.4, "unit": "m", "basis": "reported", "note": "中文资料另有 9.48 m 的说法。", "sourceIds": ["s1", "s8"] },
+    "height": { "value": 4.7, "unit": "m", "basis": "reported", "note": "中文资料另有 4.81 m 的说法。", "sourceIds": ["s1", "s8"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 11650,
+      "unit": "kg",
+      "basis": "official",
+      "note": "AVIC 公布的 LIFT 状态最大起飞重量；AJT 状态为 10,400 kg。",
+      "sourceIds": ["s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1200,
+      "unit": "km/h",
+      "basis": "official",
+      "note": "AVIC 公布的 LIFT 状态最大平飞速度；L-15B 轻型攻击型公开资料称最大速度 Mach 1.4。",
+      "sourceIds": ["s2"]
+    },
+    "rateOfClimb": {
+      "value": 200,
+      "unit": "m/s",
+      "basis": "official",
+      "note": "LIFT 状态最大爬升率；AJT 状态为 90 m/s。",
+      "sourceIds": ["s2"]
+    },
+    "range": {
+      "value": 2600,
+      "unit": "km",
+      "basis": "official",
+      "note": "LIFT 状态最大航程。",
+      "sourceIds": ["s2"]
+    },
+    "serviceCeiling": {
+      "value": 16000,
+      "unit": "m",
+      "basis": "official",
+      "note": "LIFT 状态升限；AJT 状态为 13,000 m。",
+      "sourceIds": ["s2"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大平飞速度、最大爬升率和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ivchenko-Progress AI-222K-25F",
+      "type": "带加力燃烧室的涡扇发动机",
+      "thrustAfterburner": {
+        "value": 41.19,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台加力推力约 9,260 lbf；早期原型机采用无加力的 DV-2 涡扇发动机，L-15A 使用 AI-222-25。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "三轴四余度数字式电传操纵系统",
+    "features": ["三轴四余度数字电传", "大边条翼与翼身融合布局", "最大可控迎角大于 30°"],
+    "note": "总设计师张弘在公开采访中称，L-15 的飞控系统是中国第一种完全独立自主设计的三轴四余度电传飞控系统。",
+    "sourceIds": ["s2", "s3", "s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；前起落架为单轮单元，主起落架为两组轮单元。",
+    "sourceIds": ["s2", "s8"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/jl-10/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2024 年珠海航展上静态展示的教-10（JL-10）高级教练机",
+      "caption": "2024 年 11 月珠海航展上静态展示的教-10（JL-10），机头、串列双座座舱与大边条翼清晰可见。",
+      "author": "Z3144228",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hongdu_JL-10_in_Zhuhai_airshow_2024.jpg",
+      "sourceTitle": "File:Hongdu JL-10 in Zhuhai airshow 2024.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/jl-10/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2025 年长春航空展上静态展示的教-10，前方陈列有机载武器",
+      "caption": "2025 年空军航空开放活动（长春航空展）上静态展示的教-10，前方陈列着航空炸弹、火箭弹和挂架等展品。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JL-10_at_China%27s_Air_Force_Aviation_Open_Activity_20250921.jpg",
+      "sourceTitle": "File:JL-10 at China's Air Force Aviation Open Activity 20250921.jpg"
+    },
+    {
+      "id": "plan-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/jl-10/plan-view.png",
+      "width": 1600,
+      "height": 2080,
+      "alt": "L-15 系列俯视外形线图，可见双座座舱、大边条翼与翼尖挂架",
+      "caption": "L-15“猎鹰”俯视外形线图（Henrickson 绘制，2007 年）；绘制对象为 L-15 系列，并非教-10 实机照片。",
+      "author": "Henrickson",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hongdu_L-15_top_view_2.jpg",
+      "sourceTitle": "File:Hongdu L-15 top view 2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hongdu JL-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_JL-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "L15高级教练机（战斗机产品页）",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com.cn/sycd/ywly/jyhkyfw/zdj/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "猎鹰L15高级教练机",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.com.cn/c/2015-08-05/527207.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "中国航空工业集团高端航空装备亮相2025迪拜航展",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com.cn/c/2025-11-18/635315.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "China-made L-15 jets on show in Marrakech, with recent appearances lifting trainer onto global stage: expert",
+      "publisher": "China Military / Global Times",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16492850.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "教练-10",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%95%99%E7%BB%83-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s7",
+      "title": "深追踪丨从一架教练机看中国航展背后的“大产业”",
+      "publisher": "中央广电总台国际在线",
+      "url": "https://news.cri.cn/2026-12-11/4ec01b72-9e01-4458-8525-5e80c92e005b.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "Hongdu L-15B Combat Trainer",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/hongdu-l-15b-combat-trainer/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

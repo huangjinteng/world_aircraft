@@ -1,0 +1,231 @@
+{
+  "id": "p-8a",
+  "familyId": "p-8-family",
+  "name": {
+    "zh": "P-8A“海神”",
+    "en": "Boeing P-8A Poseidon",
+    "aliases": ["P-8A", "P-8", "Poseidon", "海神", "P-8A Poseidon"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2009-04-25",
+  "introduced": "2013-11-29",
+  "summary": "美国海军基于波音737-800ERX研制的喷气式海上巡逻机，承担反潜、反水面、情报监视侦察和搜救任务；装备AN/APY-10雷达、声呐浮标、Mk 54鱼雷和AGM-84“鱼叉”导弹。2009年首飞，2013年达到初始作战能力；2026年4月“增量3第2批次”达到初始作战能力，全球交付已超过178架。",
+  "overview": [
+    {
+      "text": "P-8A“海神”是美国海军P-3C的替代机型，由波音737-800ERX改装。2004年5月波音赢得多任务海上飞机（MMA）计划，2009年4月25日首飞，2013年11月29日达到初始作战能力。与民用737相比，P-8A加强了机体，采用737-900机翼和斜削翼尖，在机翼后方设置内部武器舱，并强化低空与较剧烈机动能力；装2台CFM56-7B27A发动机，每台配180 kVA发电机。",
+      "sourceIds": ["s1", "s3", "s8"]
+    },
+    {
+      "text": "P-8A的主要任务为反潜战、反水面战、情报监视侦察和搜救。任务系统包括雷神AN/APY-10多任务水面搜索雷达、AN/ALQ-240电子支援措施、AN/APS-154先进机载传感器、声呐浮标、光电/红外传感器和数据融合软件；美海军型取消了磁异常探测设备，印度P-8I则按需求保留。该机可投放并监听129枚A型声呐浮标，通过数据链与航母编队、其他P-8A及MQ-4C“海神之子”无人机协同；机身背部设硬管受油口而非受油探管，依赖KC-135、KC-46等加油机，并装6个辅助油箱。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    {
+      "text": "2026年4月，美海军宣布P-8A“增量3第2批次”（Inc 3 Blk 2）达到初始作战能力；该构型增加新机体支架、雷达罩、天线、传感器和线路，换装新作战系统，提高计算能力与安全架构，并加入宽带卫星通信、反潜信号情报和航迹管理系统。2026年7月，波音称全球已交付178架P-8、累计飞行超过73万小时；澳大利亚于2026年5月接收第14架，德国于2026年12月接收第5架、完成首批5架（共订购8架）。印度已接收12架P-8I，并在2026年2月批准增购6架；美国海军截至2025年10月已接收136架，加拿大14架和新加坡4架仍在订单中。",
+      "sourceIds": ["s1", "s4", "s5"]
+    }
+  ],
+  "tags": ["海上巡逻机", "反潜战", "反水面战", "ISR", "P-8A", "Poseidon", "海神", "声呐浮标"],
+  "occupancy": {
+    "crew": {
+      "min": 9,
+      "max": 9,
+      "note": "飞行机组2人、任务机组7人，共9人（美海军公开数据）；机头两侧另有2个观察员大窗。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位；后舱为任务工作站。"
+    },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 39.47, "unit": "m", "basis": "reported", "note": "129 ft 5 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 37.64, "unit": "m", "basis": "reported", "note": "123 ft 6 in。", "sourceIds": ["s1"] },
+    "height": { "value": 12.83, "unit": "m", "basis": "reported", "note": "42 ft 1 in。", "sourceIds": ["s1"] },
+    "notes": "采用737-900加强机翼和斜削翼尖，机翼后方设内部武器舱。"
+  },
+  "weights": {
+    "empty": { "value": 62730, "unit": "kg", "basis": "reported", "note": "138,300 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 85820, "unit": "kg", "basis": "reported", "note": "189,200 lb。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 907, "unit": "km/h", "basis": "reported", "note": "564 mph（490 kn）。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 815, "unit": "km/h", "basis": "reported", "note": "509 mph（440 kn）。", "sourceIds": ["s1"] },
+    "combatRadius": {
+      "value": 2225,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,200 nmi，反潜任务含4小时在站。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 8300, "unit": "km", "basis": "reported", "note": "4,500 nmi。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12500, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"] },
+    "notes": "装6个辅助油箱；采用机身背部硬管受油口，依赖KC-135/KC-46等加油机。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度、战斗半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International CFM56-7B27A",
+      "type": "涡轮风扇发动机",
+      "thrustDry": {
+        "value": 121,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台27,300 lbf；每台配180 kVA发电机，高于民用737的90 kVA。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "基于波音737 Next Generation的常规液压机械式飞行操纵，配自动驾驶",
+    "features": [
+      "增大允许坡度角",
+      "自动油门响应更快",
+      "低空飞行时取消部分音响警告",
+      "飞行控制与告警系统针对海上低空任务调整"
+    ],
+    "notes": "P-8A沿用737 NG的飞行操纵架构，未采用电传飞控；任务系统包括AN/APY-10雷达、AN/ALQ-240电子支援措施、AN/APS-154先进机载传感器、声呐浮标和光电/红外传感器。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；无舰载拦阻钩，采用陆基/岸基起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5670,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "澳大利亚空军公开数据为最大武器载荷5,670 kg（12,700 lb）；维基百科规格栏另列19,800 lb（约9,000 kg）的“Capacity”，两项口径不同。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "hardpoints": 6,
+    "internalStations": 5,
+    "weapons": [
+      {
+        "weaponId": "agm-84-harpoon",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "AGM-84D/L“鱼叉”反舰导弹；美国、印度、澳大利亚等用户已实弹发射，内部弹舱和外部挂点均可挂载。",
+        "sourceIds": ["s1", "s6"]
+      },
+      {
+        "weaponId": "agm-158c-lrasm",
+        "roles": ["anti-ship"],
+        "integration": "tested",
+        "note": "2026年澳大利亚皇家空军P-8A在“环太平洋2026”等演习中发射并命中目标；美海军P-8A的正式集成状态尚未确认。",
+        "sourceIds": ["s1", "s7"]
+      }
+    ],
+    "notes": "P-8A共11个挂点（5个内部弹舱挂点、6个外部挂点）。主要反潜武器为Mk 54轻型鱼雷，可由内部弹舱投放，或通过HAAWC高空反潜武器投放组件从约9,100米高度投放；还可携带水雷、深水炸弹、声呐浮标及AGM-84H/K SLAM-ER等。",
+    "sourceIds": ["s1", "s6", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/p-8a/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "美国海军 P-8A“波塞冬”巡逻机放下起落架准备降落，机翼下可见挂梁",
+      "caption": "美国海军 P-8A“波塞冬”巡逻机（尾号 169327）在冲绳嘉手纳空军基地最终进近（2019 年 4 月 1 日）",
+      "author": "Balon Greyjoy",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190401_P-8_Poseidon_Tail_169327_Kadena_AB-115.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "torpedo-drop",
+      "type": "photo",
+      "src": "/media/aircraft/p-8a/torpedo-drop.jpg",
+      "width": 1600,
+      "height": 1196,
+      "alt": "P-8A“波塞冬”巡逻机在海面上空投放带减速伞的 Mk 46 反潜鱼雷",
+      "caption": "美国海军第 16 巡逻机中队（VP-16）的 P-8A“波塞冬”投放 Mk 46 反潜鱼雷（2013 年）",
+      "author": "U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-8A_Poseidon_of_VP-16_dropping_torpedo_in_2013.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing P-8 Poseidon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "P-8 Poseidon",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/patrol-early-warning-and-battle-management/p-8-poseidon.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "P-8A Poseidon Multi-mission Maritime Aircraft (MMA)",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=724&Article=2166300",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Germany completes first Poseidon aircraft delivery batch",
+      "publisher": "IN Defence",
+      "url": "https://indefencemag.com/germany-completes-first-poseidon-aircraft-delivery-batch/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "P-8A Poseidon Reaches IOC with Increment 3 Block 2 Modifications",
+      "publisher": "Seapower Magazine (Naval Air Systems Command release)",
+      "url": "https://seapowermagazine.org/p-8a-poseidon-reaches-ioc-with-increment-3-block-2-modifications/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "A47 – Boeing Poseidon",
+      "publisher": "Royal Australian Air Force",
+      "url": "https://www.airforce.gov.au/sites/default/files/2023-02/A47%e2%80%93%20Boeing%20Poseidon%20%e2%80%93%20pp572-575.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Air Force modernises air-launched strike",
+      "publisher": "Australian Department of Defence",
+      "url": "https://www.defence.gov.au/news-events/releases/2026-09-11/air-force-modernises-air-launched-strike",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "Navy's P-8A Aircraft Program reaches Initial Operational Capability",
+      "publisher": "Naval Air Systems Command",
+      "url": "https://www.navair.navy.mil/node/20591",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,295 @@
+{
+  "id": "b-52h",
+  "familyId": "b-52-family",
+  "name": {
+    "zh": "B-52H“同温层堡垒”",
+    "en": "Boeing B-52H Stratofortress",
+    "aliases": ["B-52H", "B-52", "同温层堡垒", "Stratofortress", "BUFF"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "设计、生产与持续升级主承包商" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1961-03-06",
+  "introduced": "1961-05",
+  "summary": "B-52家族的最终量产型，也是目前唯一在役型号；以8台TF33涡扇发动机、远航程和约31.8吨混合载弹量执行核常兼备的远程打击任务。美国空军计划通过换装F130发动机和AN/APQ-188有源相控阵雷达，将其升级为B-52J并服役至2050年代。",
+  "overview": [
+    {
+      "text": "B-52源于1940年代末美国空军对远程核轰炸机的需求，1951年波音获得生产合同。B-52H于1961年3月6日首飞、同年5月交付，是最后一个量产型，共生产102架；整个B-52系列在1952—1962年间累计生产744架。B-52H长期承担战略核威慑任务，2010年起全部转隶空军全球打击司令部。2026年美国空军公开数据为库存76架，计划服役至2050年代。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    {
+      "text": "该机采用后掠翼、8台翼下吊舱涡扇发动机和自行车式起落架，乘员5人；机长48.5米、翼展56.4米，最大起飞重量约221吨。两个内部弹舱加2个翼下挂点可携约31.8吨混合弹药。B-52H不具备超音速能力，但载弹量大、航程远，不空中加油时公开航程约1.4万千米，适合防区外发射巡航导弹和执行长时间巡逻。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-52H的核任务目前以AGM-86B空射巡航导弹为主，B61-7、B83-1重力炸弹已不再列入授权挂载。常规任务可使用JDAM、JSOW、JASSM等武器；2026年10月公开报道称B-52H最多可携20枚JASSM，美空军正考虑为B-52H集成AGM-158C LRASM，GBU-39小直径炸弹则仍处于计划阶段。",
+      "sourceIds": ["s1", "s5", "s6", "s7"]
+    },
+    {
+      "text": "现代化计划分为发动机与雷达两条主线：CERP以8台罗尔斯·罗伊斯F130涡扇替换TF33，RMP以AN/APQ-188有源相控阵雷达替换AN/APQ-166，并更新座舱显示、发电与液压系统，两者完成后形成B-52J。2025年12月8日，装新雷达的B-52完成首飞；2026年11月30日，首架CERP试验机抵达波音圣安东尼奥工厂。B-52J计划2033年前后具备初始作战能力，发动机项目生产决定预计在2028年前后。",
+      "sourceIds": ["s3", "s4"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-52H", "同温层堡垒", "B-52J", "空射巡航导弹", "核常兼备", "bomber"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "飞行员、副驾驶、武器系统官、领航员、电子战官" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "早期型号曾设尾炮手，B-52H尾炮塔撤装后为5人制。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 48.5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 56.4, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 12.4, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 370, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 83250, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 221323, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1050,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约650 mph；实际速度随高度、挂载与任务剖面变化",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 819,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约509 mph",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 14200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "不空中加油的任务航程，约8,800 mi；波音官网同样给出8,800 mi",
+      "sourceIds": ["s1", "s2"]
+    },
+    "ferryRange": { "value": 16327, "unit": "km", "basis": "reported", "note": "约10,145 mi", "sourceIds": ["s1"] },
+    "combatRadius": {
+      "value": 7210,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开资料常引用的最大作战半径；随载弹量、航线和加油方案变化",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 15000, "unit": "m", "basis": "reported", "note": "50,000 ft；满载时实际可达高度受限", "sourceIds": ["s1", "s2"] },
+    "rateOfClimb": { "value": 31.85, "unit": "m/s", "basis": "reported", "note": "约6,270 ft/min", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.31, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 586, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 8,
+      "designation": "Pratt & Whitney TF33-P-3/103",
+      "type": "涡扇发动机（无加力）",
+      "thrustDry": { "value": 76, "unit": "kN", "basis": "reported", "note": "单台约17,000 lbf", "sourceIds": ["s1", "s2"] },
+      "notes": "B-52J计划以8台罗尔斯·罗伊斯F130涡扇替换，F130衍生自BR725，单台约17,000 lbf。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械飞控，配稳定性增补系统（SAS）与自动飞行控制系统",
+    "features": [
+      "可调水平安定面（stabilator）",
+      "每侧6个扰流片/扰流副翼，G/H型无独立副翼",
+      "方向舵与升降舵弦长较小，操纵权限有限",
+      "B-52J计划更新飞控与数字化座舱显示"
+    ],
+    "notes": "B-52依靠可调平尾和扰流片补偿方向舵、升降舵的操纵权限限制；B-52J的现代化将更新飞控并采用新显示器。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "wheelConfig": "自行车式纵列主起落架＋翼尖辅助轮",
+    "notes": "主起落架可向左右偏转约20°，用于侧风起降；翼尖辅助轮收放以保持翼面气动外形。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 31751,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约70,000 lb混合弹药，包含内部弹舱与2个翼下挂点；实际载弹量受燃油和挂载构型限制。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "hardpoints": 2,
+    "internalStations": 16,
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 lb级通用炸弹，B-52H常规弹药的基础型号。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-31-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "2,000 lb级GPS/惯性制导炸弹，可内挂或外挂。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-38-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 lb级JDAM，1760内部弹舱升级后可大量内挂。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-154-jsow",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "防区外滑翔弹药，B-52系列公开资料列为可用武器。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-158-jassm",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "JASSM/JASSM-ER；2026年公开报道称B-52H最多可携20枚。",
+        "sourceIds": ["s1", "s5"]
+      },
+      {
+        "weaponId": "agm-158c-lrasm",
+        "roles": ["anti-ship"],
+        "integration": "planned",
+        "note": "2026年10月公开报道称美空军正计划与洛克希德·马丁签约，为B-52H集成LRASM。",
+        "sourceIds": ["s5"]
+      },
+      {
+        "weaponId": "gbu-39-sdb",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "2026年美国空军年鉴将B-52列为GBU-39小直径炸弹的计划集成平台。",
+        "sourceIds": ["s6"]
+      },
+      {
+        "weaponId": "agm-84-harpoon",
+        "roles": ["anti-ship"],
+        "integration": "unconfirmed",
+        "note": "B-52G时代曾明确改装“鱼叉”反舰导弹；B-52H的公开任务说明仍提及反舰/布雷能力，但近年未见挂载或发射记录，现役是否保留该能力未获权威确认。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "B-52H的两个内部弹舱各配1部8联装旋转发射器（共16个内部挂位），使用弹架时可携更多常规炸弹；2个翼下挂点用于外挂。其核任务目前仅使用AGM-86B空射巡航导弹（W80-1弹头，不在本武器目录白名单内），B61-7/B83-1重力炸弹已不再列入授权挂载。尾炮塔（1×20 mm M61）已于1991年后撤装。B-52J将更新挂架和航电，并计划服役至2050年代。",
+    "sourceIds": ["s1", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-52h/hero.jpg",
+      "width": 1600,
+      "height": 949,
+      "alt": "B-52H“同温层堡垒”在波斯湾上空飞行",
+      "caption": "2019年5月，前沿部署的B-52H“同温层堡垒”在波斯湾上空飞行，准备与卡塔尔空军“幻影”2000及美军F-35A编队。",
+      "author": "Senior Airman Keifer Bowes / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Boeing_B-52H_Stratofortress_in_flight_over_the_Persian_Gulf_(190521-F-XN348-9173).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b-52h/3view.png",
+      "width": 1600,
+      "height": 1633,
+      "alt": "B-52H“同温层堡垒”三视图线图（俯视、侧视与正视）",
+      "caption": "B-52H“同温层堡垒”三视图线图，可见后掠翼、8台翼下涡扇发动机与自行车式起落架布局。",
+      "author": "Brendan Matsuyama",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-52H_Stratofortress_3-view_line_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "static-display",
+      "type": "photo",
+      "src": "/media/aircraft/b-52h/static-display.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "米诺特空军基地静态展示的B-52H及其前方陈列的弹药",
+      "caption": "北达科他州米诺特空军基地静态展示的B-52H与地面陈列的弹药。",
+      "author": "Airman 1st Class JT Armstrong / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-52H_static_display.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing B-52 Stratofortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "B-52",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/theboeingcompany/us/en/defense/fighters-and-bombers/b-52.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Air Force Signs $2 Billion Deal to Re-Engine Two B-52s for Testing",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-2-billion-deal-re-engine-b-52s-testing/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Boeing begins B-52 engine upgrade to keep US bomber flying through 2050s",
+      "publisher": "Interesting Engineering",
+      "url": "https://interestingengineering.com/military/b-52-engine-swap-for-modernization",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "美俄为何改装“爷爷辈”轰炸机",
+      "publisher": "中国青年网（转载环球时报）",
+      "url": "https://mil.youth.cn/201208wzlb/202610/t20261020_16923491.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "2026 USAF Almanac: Weapons & Platforms",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/2026/06/Almanac2026_Weapons-Platforms-1.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "United States nuclear weapons, 2026",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/premium/2026-03/united-states-nuclear-weapons-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

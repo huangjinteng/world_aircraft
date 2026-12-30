@@ -1,0 +1,268 @@
+{
+  "id": "b-1b",
+  "familyId": "b-1-family",
+  "name": {
+    "zh": "B-1B“枪骑兵”",
+    "en": "Rockwell B-1B Lancer",
+    "aliases": ["B-1B", "B-1", "枪骑兵", "Lancer", "Bone"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "rockwell-international", "role": "prime", "note": "B-1项目原由北美罗克韦尔/罗克韦尔国际研制生产；其防务业务1996年并入波音" },
+    { "id": "boeing", "role": "partner", "note": "1996年收购罗克韦尔国际防务部门后承接B-1机队支持，现为波音" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1984-10-18",
+  "introduced": "1986-10-01",
+  "summary": "美国空军唯一的超音速可变后掠翼重型轰炸机，以低空突防和强大的常规弹药挂载能力见长。B-1B的核任务已于1990年代取消，现役44架（2026年4月公开数据）计划保留至2037年，与B-21形成过渡衔接。",
+  "overview": [
+    {
+      "text": "B-1源于1960年代美国空军对“B-52的载弹量与航程＋B-58的超音速”的需求，1970年北美罗克韦尔中标。B-1A于1974年12月23日首飞，最大速度可达Mach 2.2；1977年因成本、隐身技术路线和空射巡航导弹的发展而取消。1981年里根政府重启项目，改为降低最大速度、强化低空突防与电子战的B-1B；首架B-1B于1984年10月18日首飞，1986年10月1日达到初始作战能力，100架于1988年交付完毕。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-1B采用翼身融合布局、可变后掠翼（15°—67.5°）、4台F101-GE-102加力涡扇发动机和十字形尾翼，乘员4人。机长约45米、全后掠时翼展约24米（全展约42米），最大起飞重量约216吨；3个内部弹舱可携约34吨弹药，另有6个外部挂点。与B-1A相比，B-1B改用固定进气道并简化进气系统，以牺牲高空高速性能为代价降低雷达反射截面，突出低空Mach 0.9级突防能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-1B在1990年代转为常规任务，1994年取消核任务，2011年完成新START条约相关改装，现已不具备核武器能力。可携JDAM、JSOW、JASSM和LRASM等武器；2018年4月B-1B在叙利亚行动中发射19枚JASSM，LRASM于2018年完成试射并经早期作战能力认证，B-1B成为首个LRASM平台。2019年扩展前弹舱并使用外部挂点后，载弹数可由24枚提高到40枚（含外挂）。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "截至2026年4月，美空军公开数据为44架B-1B（2025年资料曾为45架，差异与封存机召回和统计时点有关）。美空军原计划在2030年代初退役B-1B，2026年调整为保留至2037年，并在2027—2031财年投入约3.42亿美元用于现代化。首架作战型B-21计划2027年部署埃尔斯沃思空军基地，怀特曼基地为第二个部署点。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-1B", "枪骑兵", "超音速", "可变后掠翼", "JASSM", "LRASM", "bomber"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "机长、飞行员、进攻系统官、防御系统官" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-1A时代采用整体式座舱逃逸舱，B-1B改为四具弹射座椅。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 45, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": {
+      "value": 42,
+      "unit": "m",
+      "basis": "reported",
+      "note": "全展状态；全后掠（67.5°）时约24米",
+      "sourceIds": ["s1"]
+    },
+    "height": { "value": 10, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 181, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 87090, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 216364, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1335,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空约Mach 1.25；低空约1,126 km/h（Mach 0.92）",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 9400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "约5,100 nmi；带16,800 kg武器时约7,600 km",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "60,000 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 28.84, "unit": "m/s", "basis": "reported", "note": "约5,678 ft/min", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.38, "unit": "ratio", "basis": "reported", "note": "按最大起飞重量计算", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 820, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric F101-GE-102",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 77.4, "unit": "kN", "basis": "reported", "note": "单台约17,390 lbf", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 136.9, "unit": "kN", "basis": "reported", "note": "单台约30,780 lbf", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械液压主飞控，配稳定控制增稳系统（SCAS）与结构模态控制系统（SMCS）",
+    "features": [
+      "可变后掠翼（15°—67.5°）与增升装置",
+      "前机身小翼和下部方向舵参与结构模态控制",
+      "机械液压作动，配合增稳/自动飞行控制"
+    ],
+    "notes": "B-1B未采用全权限数字电传飞控，主飞控以机械液压为基础，SCAS和SMCS负责增稳、阵风/结构模态抑制；公开资料对具体余度描述不一。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架；前起落架舱门处设有辅助动力装置的地面控制接口，便于快速启动。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 34019,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "波音官网数据：内部弹舱75,000 lb（34,019 kg）；另有6个外部挂点，官方称可再挂50,000 lb（22,679 kg），但受最大起飞重量与任务构型限制，常规任务通常以内挂为主。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "hardpoints": 6,
+    "internalStations": 24,
+    "weapons": [
+      {
+        "weaponId": "agm-158-jassm",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "JASSM/JASSM-ER；2018年4月在叙利亚行动中发射19枚。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "agm-158c-lrasm",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "2018年完成试射并形成早期作战能力，B-1B是首个LRASM平台。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "agm-154-jsow",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "防区外滑翔弹药，B-1B公开规格表列为可用武器。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-31-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "2,000 lb级JDAM，阿富汗和伊拉克战争期间大量使用。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-38-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 lb级JDAM；可配合旋转发射器和多联挂架使用。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 lb级通用炸弹；B-1B常规弹药基础型号。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-39-sdb",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "2026年美国空军年鉴将B-1列为GBU-39小直径炸弹的计划集成平台，尚未列装。",
+        "sourceIds": ["s5"]
+      }
+    ],
+    "notes": "B-1B的3个内部弹舱共24个内部挂位（每舱1部8联装旋转发射器），另有6个外部挂点。B-1B已无核任务能力：核武器挂架和布线在1990年代至2011年间移除，并接受新START条约核查。B-1B是美空军常规载弹量最大的轰炸机，可混合携带精确制导与无制导武器。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-1b/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "B-1B“枪骑兵”在太平洋上空飞行",
+      "caption": "2022年6月，第34远征轰炸机中队的B-1B“枪骑兵”在轰炸机特遣队任务中飞越太平洋。",
+      "author": "Master Sgt. Nicholas Priest / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_B-1B_Lancer_over_the_Pacific_Ocean.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/b-1b/cockpit.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "B-1B“枪骑兵”座舱内部，可见飞行仪表与操纵台",
+      "caption": "2009年内利斯空军基地航空展上展出的B-1B座舱（85-0061号机）。",
+      "author": "Jkotto",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B1_Cockpit.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b-1b/3view.png",
+      "width": 846,
+      "height": 987,
+      "alt": "B-1轰炸机三视图与外形尺寸线图",
+      "caption": "B-1轰炸机三视图与外形尺寸图，选自美军技术规程 TO 00-105E-9（B-1系列通用图，未单独标注B-1B）。",
+      "author": "U.S. Government",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rockwell_B-1_Lancer_dimensions_from_TO_00-105E-9.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Rockwell B-1 Lancer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "B-1 Lancer",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/theboeingcompany/us/en/defense/fighters-and-bombers/b-1-lancer.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Air Force Plans to Keep B-1s Through 2037, Fly B-2s Longer",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-plans-to-fly-b-1s-b-2s-through-2037/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Lockheed Martin's Long Range Anti-Ship Missile Scores Again In U.S. Air Force B-1B Flight",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2018-05-23-Lockheed-Martins-Long-Range-Anti-Ship-Missile-Scores-Again-in-U-S-Air-Force-B-1B-Flight",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "2026 USAF Almanac: Weapons & Platforms",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/2026/06/Almanac2026_Weapons-Platforms-1.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Pilot Report: B-1B",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/0686bone/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

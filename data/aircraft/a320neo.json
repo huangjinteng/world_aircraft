@@ -1,0 +1,331 @@
+{
+  "id": "a320neo",
+  "familyId": "a320-family",
+  "name": {
+    "zh": "空中客车 A320neo",
+    "en": "Airbus A320neo",
+    "aliases": [
+      "A320neo",
+      "A320 NEO",
+      "A320neo 新发动机选项型",
+      "Airbus A320neo"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "fr",
+    "de",
+    "es",
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "airbus",
+      "role": "prime",
+      "note": "研制、总装与客户支持；A320 系列为法国、德国、西班牙、英国合作的欧洲跨国项目"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2014-09-25",
+  "introduced": "2016-01-25",
+  "summary": "空中客车 A320 家族的新发动机选项（neo）基线型号，换装 LEAP-1A 或 PW1100G 涡扇并标配鲨鳍小翼，2014 年首飞、2016 年由汉莎航空投入运营，是 160 座级单通道干线客机的主力。",
+  "overview": [
+    {
+      "text": "A320neo 于 2010 年 12 月 1 日启动，2014 年 9 月 25 日首飞，2015 年 11 月 24 日取得 EASA 与 FAA 联合型号合格证；汉莎航空于 2016 年 1 月 20 日接收首架，并于 1 月 25 日在法兰克福—慕尼黑航线上投入商业运营。原 A320 系列随后改称 A320ceo（当前发动机选项）。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "该机沿用 A320 的 37.57 m 机身与 35.80 m 翼展，换装 CFM LEAP-1A 或 Pratt & Whitney PW1100G-JM 高涵道比涡扇，并标配鲨鳍小翼；与 A320ceo 相比，空客称燃油消耗可降低约 15%，每座最多降低约 20%。典型两舱布局 165 座，单舱高密度最多 194 座，航程约 6,300 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "A320 家族是全球首个采用全数字电传飞控和侧杆操纵的民航客机家族，A320neo 延续了该架构及飞行包线保护。机身主结构以铝合金为主，尾翼等采用复合材料，起落架为前三点式可收放。",
+      "sourceIds": [
+        "s3",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "text": "截至 2026 年 11 月，A320neo 家族累计获得 12,495 架订单、交付 4,924 架，其中 4,893 架在役；A320 家族在 2026 年 5 月成为首个订单突破 2 万架的民航客机项目。空客于 2026 年公布 STEP4 改进，包括将 APU 进气口移至机身上方的 Cobra Duct、增强防腐与客舱地板、新飞控律和电传动方向舵等，并将分阶段应用于 A320neo、A321neo 与 A321XLR。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "窄体客机",
+    "单通道客机",
+    "A320neo",
+    "空中客车",
+    "LEAP-1A",
+    "PW1100G",
+    "narrow-body"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "双人制飞行机组"
+    },
+    "passengers": {
+      "typical": 165,
+      "max": 194,
+      "note": "典型两舱 165 座，空客现行页面给出两舱 150–180 座区间；单舱高密度最多 194 座，另有按 680 mm 座椅间距可达 195 座的说法。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 37.57,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 35.8,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含鲨鳍小翼；A320 家族通用翼展。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 11.76,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "机身横截面与 A320ceo 相同，客舱宽约 3.7 m。"
+  },
+  "weights": {
+    "empty": {
+      "value": 44300,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "按系列规格表最大零油重量 64.3 t 减最大商载 20 t 推算的典型使用空重，随构型与设备变化。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 79000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "79 t；具体依取证构型与发动机构型而定。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 20000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "系列规格表所列最大商载，含旅客、行李与货物。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "volume": {
+      "value": 37,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "货舱容积（无附加中央油箱配置）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 876,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "最大使用速度 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 833,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航 Mach 0.78；按 35,000 ft 标准大气换算约 833 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 6300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "A320neo 条目列 6,300 km；系列规格表按 165 座列 6,500 km、150 座列 6,850 km，口径不同。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12131,
+      "unit": "m",
+      "basis": "reported",
+      "note": "39,800 ft；系列规格表列 39,100–39,800 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "速度按 Mach 数换算，实际值随高度、重量与温度变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International LEAP-1A 或 Pratt & Whitney PW1100G-JM",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 120.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "A320neo 最大起飞推力约 27,120 lbf；LEAP-1A26 为 120.6 kN，PW1127G-JM 为 120.4 kN，另有 LEAP-1A24/1A29、PW1124G1/1129G 等推力选型。",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "全数字电传飞控（full digital fly-by-wire），侧杆操纵",
+    "features": [
+      "数字电传操纵与侧杆",
+      "飞行包线保护",
+      "A320 家族为全球首款采用全数字电传的民航客机"
+    ],
+    "note": "A320neo 延续 A320 家族的电传飞控架构；A320 系列自 1988 年投入使用起即引入数字电传与包线保护。",
+    "sourceIds": [
+      "s3",
+      "s5",
+      "s6"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "可收放前三点式起落架。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/a320neo/hero.jpg",
+      "alt": "汉莎航空 A320neo（D-AINC）在法兰克福机场",
+      "caption": "汉莎航空 A320neo（D-AINC）在法兰克福机场",
+      "author": "tjdarmstadt",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A320neo_(D-AINC)_at_Frankfurt_Airport.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "first-flight",
+      "type": "photo",
+      "src": "/media/aircraft/a320neo/first-flight.jpg",
+      "alt": "空客 A320neo 首飞后着陆",
+      "caption": "空客 A320neo 首飞后着陆（2014 年 9 月）",
+      "author": "Don-vip",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A320neo_landing_after_first_flight.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Airbus A320neo family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A320neo_family",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "A320neo",
+      "publisher": "Airbus",
+      "url": "https://www.aircraft.airbus.com/en/aircraft/a320-family/a320neo",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Airbus A320 family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A320_family",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "Type Certificate Data Sheet for Airbus A318 – A319 – A320 – A321",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/documents/type-certificates/aircraft-cs-25-cs-22-cs-23-cs-vla-cs-lsa/easaa064",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Safety innovation #1: Fly-by-wire (FBW)",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/stories/2022-06-safety-innovation-1-fly-by-wire-fbw",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "40 years of A320 Family innovation",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/stories/2024-03-40-years-of-a320-family-innovation",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

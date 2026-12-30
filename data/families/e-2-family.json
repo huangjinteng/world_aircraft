@@ -1,0 +1,173 @@
+{
+  "id": "e-2-family",
+  "name": { "zh": "E-2“鹰眼”预警机系列", "en": "Grumman / Northrop Grumman E-2 Hawkeye family" },
+  "aliases": ["E-2", "Hawkeye", "鹰眼", "Hummer", "Advanced Hawkeye", "W2F-1"],
+  "summary": "美国舰载固定翼预警机家族，从1960年首飞的E-2A发展至E-2C各批次和Hawkeye 2000，再到2007年首飞的E-2D“先进鹰眼”；以AN/APY-9雷达、协同交战能力和NIFC-CA网络承担航母编队的预警、指挥引导和火控级跟踪。E-2自1960年以来连续生产，是生产持续时间最长的舰载机之一；2026年4月美海军接收第70架E-2D，Block II升级完成关键设计评审。",
+  "timeline": [
+    {
+      "id": "e-2a",
+      "designation": "E-2A",
+      "designationEn": "E-2A Hawkeye",
+      "year": "1960",
+      "status": "retired",
+      "summary": "首型生产型（原编号W2F-1），1960年10月21日首飞，1961年4月19日全状态机首飞，1964年1月服役；共59架。因航电舱散热和可靠性问题，一度全机队停飞，49架后来改装为E-2B，其余退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "e-2b",
+      "designation": "E-2B",
+      "designationEn": "E-2B Hawkeye",
+      "year": "1969",
+      "status": "retired",
+      "summary": "由E-2A改装，换装Litton L-304数字计算机和改进航电，并加高外侧垂尾；1969年2月20日首飞，共约50架，后逐步退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "e-2c",
+      "designation": "E-2C",
+      "designationEn": "E-2C Hawkeye",
+      "year": "1971",
+      "status": "in-service",
+      "summary": "1971年1月20日原型首飞，1972年9月23日生产型首飞，1973年服役；初始Group 0共55架，后续发展出Group I、Group II和Hawkeye 2000，并出口埃及、法国、日本、新加坡、以色列和中国台湾等用户。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "e-2c-group-i",
+      "designation": "E-2C Group I",
+      "designationEn": "E-2C Group I",
+      "year": "1981",
+      "status": "retired",
+      "summary": "1981年8月服役，换装AN/APS-139雷达和T56-A-427发动机，新造18架；后有12架升级为Group II标准。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-2c-group-ii",
+      "designation": "E-2C Group II",
+      "designationEn": "E-2C Group II",
+      "year": "1992",
+      "status": "in-service",
+      "summary": "1992年6月服役，换装AN/APS-145雷达，共交付50架（含12架由Group I升级）；目前仍在部分出口用户服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-2t",
+      "designation": "E-2T",
+      "designationEn": "E-2T Hawkeye (Taiwan)",
+      "year": "1995",
+      "status": "retired",
+      "summary": "中国台湾1995年接收4架，电子设备相当于E-2C Group II；2008年后分批升级为E-2K标准。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-2c-hawkeye-2000",
+      "designation": "E-2C Hawkeye 2000",
+      "designationEn": "E-2C Hawkeye 2000",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "换装新型任务计算机、先进控制显示台、协同交战能力（CEC）和卫星通信；2003年随“尼米兹”号航母首次部署并参加伊拉克自由行动，埃及、法国、日本等用户使用该标准。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-2k",
+      "designation": "E-2K",
+      "designationEn": "E-2K Hawkeye (Taiwan)",
+      "year": "2006",
+      "status": "in-service",
+      "summary": "中国台湾2006年接收2架新建E-2K，另4架E-2T于2011—2013年分批完成升级，共6架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "e-2d",
+      "designation": "E-2D“先进鹰眼”",
+      "designationEn": "E-2D Advanced Hawkeye",
+      "year": "2007",
+      "status": "in-service",
+      "aircraftId": "e-2d",
+      "summary": "2007年8月首飞，2014年10月达到初始作战能力，2015年3月首次随航母部署；装AN/APY-9雷达、玻璃座舱和空中受油系统。2026年4月美海军接收第70架；日本已接收12架、另有6架计划2029年前交付，法国订购3架、计划2027年交付。",
+      "sourceIds": ["f1", "f5", "f8"]
+    },
+    {
+      "id": "e-2d-block-ii",
+      "designation": "E-2D Block II",
+      "designationEn": "E-2D Advanced Hawkeye Block II",
+      "year": "2026",
+      "status": "planned",
+      "summary": "2026年8月完成关键设计评审，采用开放任务系统、现代化座舱、更高计算能力和增强网络安全；计划2030年前交付，2026年7月美海军授予3架Block II飞机合同。",
+      "sourceIds": ["f6", "f7", "f9"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Grumman E-2 Hawkeye",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_E-2_Hawkeye",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Airborne Command & Control Community Marks 60th Anniversary of its First Maiden Flight",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/2389482/airborne-commandcontrol-community-marks-60th-anniversary-of-first-e-2-flight/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "50 Years Since First Flight, E-2C Legacy Continues",
+      "publisher": "Naval Aviation News (U.S. Navy)",
+      "url": "https://navalaviationnews.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=59&ModuleId=75509&Article=3238551",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "E-2B Hawkeye",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/e-2b.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Northrop Grumman's E-2D Advanced Hawkeye Strengthens Mission Readiness for Global Forces",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/e-2d/northrop-grummans-e-2d-advanced-hawkeye-strengthens-mission-readiness-for-global-forces",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Northrop Grumman Delivers E-2D Advanced Hawkeye's Most Significant Upgrade in Platform History",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/e-2d/northrop-grumman-delivers-e-2d-advanced-hawkeye-significant-platform-upgrade",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "E-2D Block II Clears Critical Design Review, Accelerating Next-Generation Command and Control To The Fleet",
+      "publisher": "U.S. Navy (PMA-231), via DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/572543",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "E-2D Advanced Hawkeye Aircraft (E-2D AHE) Modernized Selected Acquisition Report (FY2027 PB)",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Selected_Acquisition_Reports/PB_2027_MSARs/E-2D_AHE_MSAR_FY2027_PBv3.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "Contracts for July 22, 2026",
+      "publisher": "U.S. Department of War",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4552684/contracts-for-july-22-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

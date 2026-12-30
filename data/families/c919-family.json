@@ -1,0 +1,103 @@
+{
+  "id": "c919-family",
+  "name": { "zh": "C919 系列", "en": "COMAC C919 family" },
+  "aliases": ["C919", "中国商飞 C919", "C919 家族"],
+  "summary": "中国商飞首款单通道干线客机家族，以 2017 年首飞的 C919 为基线，发展出 STD/ER 两种重量型别，并正在推进 C919-600 高高原缩短型和 C919-800 加长型。",
+  "timeline": [
+    {
+      "id": "c919",
+      "designation": "C919（STD）",
+      "designationEn": "COMAC C919 STD",
+      "year": "2017",
+      "status": "in-service",
+      "aircraftId": "c919",
+      "summary": "家族基线型，2015 年 11 月下线、2017 年 5 月 5 日首飞，2022 年 9 月 29 日取得 CAAC 型号合格证，2022 年 12 月交付东航，2023 年 5 月 28 日投入商业运营；采用 LEAP-1C28 发动机，标准航程 4,075 km。截至 2025 年 11 月累计交付 26 架、在 30 余条航线运营，2026 年 1 月 EASA 确认开展验证试飞，2026 年 12 月 C919 家族在珠海航展获 210 架订单。",
+      "sourceIds": ["f1", "f2", "f4", "f5", "f6"]
+    },
+    {
+      "id": "c919-er",
+      "designation": "C919 ER",
+      "designationEn": "COMAC C919 Extended Range",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "延程型，提高最大起飞重量、最大着陆重量和最大滑行重量，采用 LEAP-1C30/1C30B1 发动机，航程增至 5,555 km、最大起飞重量 78.9 吨；国航是已确认的主要用户，其首架 C919 即为 ER 型，2024 年 8 月 28 日交付。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "c919-600",
+      "designation": "C919-600（高高原缩短型）",
+      "designationEn": "COMAC C919-600",
+      "year": "2026",
+      "status": "testing",
+      "summary": "缩短机身、减轻重量并增强高原适应性，与西藏航空联合研制；2026 年 1 月总装下线，7 月 29 日首飞，典型布局 140–160 座，目标是覆盖包括稻城亚丁在内的中国高高原机场。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "c919-800",
+      "designation": "C919-800（加长型）",
+      "designationEn": "COMAC C919-800",
+      "year": "2026",
+      "status": "planned",
+      "summary": "加长机身型，最大布局 200–240 座，计划 2030 年前投入服务；2026 年 7 月中国商飞与中国东航签署联合开发协议。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Comac C919",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comac_C919",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "C919",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/products/ca/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "First plateau version aircraft of C919 completes maiden flight",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202607/31/t20260731_7405788.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "COMAC attends Dubai Airshow: C919 and C909 debut in Middle East",
+      "publisher": "COMAC",
+      "url": "http://english.comac.cc/news/latest/202511/18/t20251118_7404857.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "COMAC secures orders for 220 jets at Zhuhai Airshow",
+      "publisher": "China Daily",
+      "url": "https://global.chinadaily.com.cn/a/202612/07/WS6b165775e4b03ebf851a0bb6.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Órgão regulador de segurança aérea da Europa faz voos teste com jatos da chinesa Comac",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/pt/negocio/433LDPJK6NLNBLLIZOEBTRYBY4-2026-01-15/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "国航、南航接收首架C919飞机",
+      "publisher": "COMAC",
+      "url": "http://www.comac.cc/xwzx/gsxw/202408/28/t20240828_7391353.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "j-10-family",
+  "name": { "zh": "歼-10“猛龙”系列", "en": "Chengdu J-10 family" },
+  "aliases": ["J-10", "歼-10", "猛龙", "Vigorous Dragon", "Firebird"],
+  "summary": "中国首款自主研制的第三代单发鸭式多用途战斗机家族，自 1998 年歼-10 首飞后历经歼-10A/S、歼-10B 发展到歼-10C/CE，并衍生推力矢量验证机、表演机和电子战改型研究。",
+  "timeline": [
+    {
+      "id": "j-10",
+      "designation": "J-10",
+      "designationEn": "Chengdu J-10",
+      "year": "1998",
+      "status": "prototype",
+      "summary": "1998 年 3 月 23 日首飞，2004 年设计定型，2006 年成建制装备部队，2007 年由官方媒体正式公开；实现了中国军用飞机从第二代向第三代的跨越。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "j-10a",
+      "designation": "J-10A",
+      "designationEn": "J-10A",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "首个量产单座型；2003 年起交付部队试用，2004 年设计定型，2006 年形成作战能力；出口编号为 F-10A/FC-20。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "j-10s",
+      "designation": "J-10S",
+      "designationEn": "J-10S",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "歼-10A 的同型双座教练/多用途型，2003 年 12 月首飞，2005 年初完成飞行测试；用于飞行员改装训练和作战编队指挥。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "j-10b",
+      "designation": "J-10B",
+      "designationEn": "J-10B",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "深度改进型，2008 年 12 月首飞；改用 DSI 进气道并换装相控阵雷达（公开报道对其为无源或有源体制说法不一），同步升级航电与电子战能力。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "j-10c",
+      "designation": "J-10C",
+      "designationEn": "J-10C",
+      "year": "2013",
+      "status": "in-service",
+      "aircraftId": "j-10c",
+      "summary": "2013 年 12 月 26 日首飞，2015 年开始批量生产；换装国产有源相控阵雷达和 WS-10B，整合 PL-15 等武器，2017 年 7 月阅兵首次公开，2018 年 4 月 16 日起担负战斗值班。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "j-10b-tvc",
+      "designation": "J-10B 推力矢量验证机",
+      "designationEn": "J-10B TVC demonstrator",
+      "year": "2018",
+      "status": "prototype",
+      "summary": "基于歼-10B 的推力矢量技术验证机，2018 年 11 月珠海航展首次公开，装 WS-10B 推力矢量发动机，完成“眼镜蛇”、赫伯斯特等过失速机动动作。",
+      "sourceIds": ["f1", "f2", "f5"]
+    },
+    {
+      "id": "j-10ce",
+      "designation": "J-10CE",
+      "designationEn": "J-10CE",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "歼-10C 出口型；2022 年 3 月首批 6 架交付巴基斯坦空军，配装有源相控阵雷达、WS-10B 以及 PL-10E、PL-15E 等外贸武器。",
+      "sourceIds": ["f6", "f7"]
+    },
+    {
+      "id": "j-10cy",
+      "designation": "J-10CY",
+      "designationEn": "J-10CY (aerobatic variant)",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "歼-10C 的表演机改型；2023 年八一飞行表演队换装歼-10C 后在国内首次公开亮相，2026 年 2 月亮相新加坡航展。",
+      "sourceIds": ["f2", "f6"]
+    },
+    {
+      "id": "j-10d",
+      "designation": "J-10D",
+      "designationEn": "J-10D (possible EW variant)",
+      "status": "unknown",
+      "summary": "外界推测的电子战改型，据称采用加高背脊、一体式座舱盖并重新设计机翼；官方未确认编号与状态。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "f2",
+      "title": "“争气机”是这样“炼”成的",
+      "publisher": "科普时报（科技日报社）",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2026-02/27/content_601469.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "俄媒:中国发动机不行 歼10仍依赖俄制发动机(图)",
+      "publisher": "CCTV",
+      "url": "http://news.cctv.com/military/20081128/101465_2.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "英媒详解J-10B先进进气道 称强化电子战力",
+      "publisher": "CCTV",
+      "url": "http://news.cctv.com/military/20090324/103767.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "惊艳亮相",
+      "publisher": "中国国防部 / 解放军报",
+      "url": "http://www.mod.gov.cn/gfbw/wzll/kj/4828833.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Pakistan Air Force inducts 6 Chinese J-10CE jets",
+      "publisher": "China Military (China Daily)",
+      "url": "http://eng.chinamil.com.cn/CHINA_209163/WeaponryEquipment/News_209182/15951799.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

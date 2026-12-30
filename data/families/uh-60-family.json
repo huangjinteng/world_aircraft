@@ -1,0 +1,175 @@
+{
+  "id": "uh-60-family",
+  "name": { "zh": "UH-60“黑鹰”系列", "en": "Sikorsky UH-60 Black Hawk family" },
+  "aliases": ["UH-60", "Black Hawk", "黑鹰", "H-60", "S-70"],
+  "summary": "从 1970 年代 UTTAS 计划发展而来的中型多用途直升机家族，以 UH-60A/L/M 通用型为核心，并衍生出海军 SH-60/MH-60、空军 HH-60 以及特种作战 MH-60 等庞大分支。",
+  "timeline": [
+    {
+      "id": "yuh-60a",
+      "designation": "YUH-60A",
+      "designationEn": "Sikorsky YUH-60A",
+      "year": "1974",
+      "status": "prototype",
+      "summary": "UTTAS 计划原型机，1974 年 10 月 17 日首飞；1976 年赢得与波音-韦尔托 YUH-61A 的竞争。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "uh-60a",
+      "designation": "UH-60A",
+      "designationEn": "UH-60A Black Hawk",
+      "year": "1979",
+      "status": "in-service",
+      "summary": "首个量产型，1978 年 10 月开始交付、1979 年 6 月进入美国陆军服役，取代 UH-1；采用 T700 发动机、四叶主旋翼和抗坠毁设计。美军仍有少量在役，并广泛出口。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "sh-60b",
+      "designation": "SH-60B“海鹰”",
+      "designationEn": "SH-60B Seahawk",
+      "year": "1984",
+      "status": "retired",
+      "summary": "海军 LAMPS III 舰载反潜型，1983 年首架生产型首飞、1984 年服役；2015 年从美国海军退役。配备 APS-124 雷达、声呐浮标、磁异探测与鱼雷/地狱火能力。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "sh-60f",
+      "designation": "SH-60F“海洋鹰”",
+      "designationEn": "SH-60F Oceanhawk",
+      "year": "1989",
+      "status": "retired",
+      "summary": "航母舰载反潜型，1989 年服役，配备 AQS-13F 吊放声呐；2016 年随反潜直升机中队换装 MH-60S 而退役。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "uh-60l",
+      "designation": "UH-60L",
+      "designationEn": "UH-60L Black Hawk",
+      "year": "1989",
+      "status": "in-service",
+      "summary": "1989 年开始生产的改进型，换装 T700-GE-701C 发动机与升级传动，外挂能力提高至 9,000 lb；采用 SH-60B 的自动飞行控制系统。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "hh-60g",
+      "designation": "HH-60G“铺路鹰”",
+      "designationEn": "HH-60G Pave Hawk",
+      "year": "1991",
+      "status": "retired",
+      "summary": "美国空军战斗搜救型，1991 年由 MH-60G 搜救机改名；配备空中加油探管、前视红外、绞盘与舱门枪。最后一批现役机于 2026 年 9 月退役，由 HH-60W 取代。",
+      "sourceIds": ["f3", "f6"]
+    },
+    {
+      "id": "mh-60s",
+      "designation": "MH-60S“骑士鹰”",
+      "designationEn": "MH-60S Knighthawk",
+      "year": "2002",
+      "status": "in-service",
+      "summary": "基于 UH-60L 的舰载多用途型，2002 年 2 月服役；承担垂直补给、搜救、特种作战支持与水雷对抗任务，使用玻璃座舱。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mh-60r",
+      "designation": "MH-60R“海鹰”",
+      "designationEn": "MH-60R Seahawk",
+      "year": "2006",
+      "status": "in-service",
+      "summary": "“海鹰”多任务舰载型，2006 年部署；综合 SH-60B/F 任务系统，装备 APS-153 雷达、AQS-22 低频声呐、反潜鱼雷和地狱火导弹。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "uh-60m",
+      "designation": "UH-60M“黑鹰”",
+      "designationEn": "UH-60M Black Hawk",
+      "year": "2006",
+      "status": "in-service",
+      "aircraftId": "uh-60m",
+      "summary": "2003 年首飞、2006 年交付、2007 年获准全速生产的现役通用型；升级发动机、旋翼、玻璃座舱与导航系统。2025 年美国陆军装备约 931 架，并继续出口。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mh-60m",
+      "designation": "MH-60M",
+      "designationEn": "MH-60M Black Hawk",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "第 160 特种作战航空团的 MH-60M，换装 YT706 发动机、CAAS 玻璃座舱、地形跟随雷达与空中加油探管，可执行突击或 DAP 火力支援任务；2011 年首批交付。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "uh-60v",
+      "designation": "UH-60V",
+      "designationEn": "UH-60V Black Hawk",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "UH-60L 的数字化座舱升级型，2021 年开始交付国民警卫队；美国陆军 2024 年决定结束该升级项目，已交付飞机继续服役。",
+      "sourceIds": ["f4", "f5"]
+    },
+    {
+      "id": "hh-60w",
+      "designation": "HH-60W“绿巨人II”",
+      "designationEn": "HH-60W Jolly Green II",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "基于 UH-60M 的新一代战斗搜救型，2019 年 5 月首飞，2020 年 11 月接收首批两架，2020 年命名为“Jolly Green II”。",
+      "sourceIds": ["f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sikorsky UH-60 Black Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Sikorsky SH-60 Seahawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Sikorsky HH-60 Pave Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_HH-60_Pave_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Army Cancels Key Aviation Programs",
+      "publisher": "National Guard Association of the United States",
+      "url": "https://www.ngaus.org/newsroom/army-cancels-key-aviation-programs",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "UH-60V Black Hawk testing held by 106th Aviation Regiment at Fort McCoy",
+      "publisher": "U.S. Army / DVIDS",
+      "url": "https://www.dvidshub.net/image/7392074/uh-60v-black-hawk-testing-held-106th-aviation-regiment-fort-mccoy",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "So Long, Pave Hawk: Air Force's HH-60G Combat Rescue Helicopter Completes Final Flight",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/so-long-pave-hawk-air-forces-hh-60g-combat-rescue-helicopter-completes-final-flight/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Two new MH-60M Black Hawks delivered to 160th SOAR",
+      "publisher": "HeliHub.com",
+      "url": "https://www.helihub.com/2011/02/17/two-new-mh-60m-black-hawks-delivered-to-160th-soar/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

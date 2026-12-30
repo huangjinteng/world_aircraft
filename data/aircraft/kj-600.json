@@ -1,0 +1,259 @@
+{
+  "id": "kj-600",
+  "familyId": "kj-600-family",
+  "name": {
+    "zh": "空警-600",
+    "en": "Xi'an KJ-600",
+    "aliases": ["KJ-600", "KongJing-600", "空警600", "哪吒"]
+  },
+  "categoryId": "special",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "avic",
+      "role": "prime",
+      "note": "中国航空工业集团；官方未发布完整承包商清单。公开报道称其第一飞机设计研究院（一飞院）负责总体设计，维基百科将西安飞机工业集团列为制造方。"
+    },
+    {
+      "id": "xian-aircraft",
+      "role": "manufacturer",
+      "note": "公开资料列为制造/生产方；与主承包商的官方分工口径尚待确认。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2020-08-29",
+  "introduced": "2025",
+  "summary": "中国首型舰载固定翼预警机，采用上单翼、四垂尾、可折叠机翼与背负式圆盘雷达罩；2020年首飞，2025年随福建舰公开并完成电磁弹射起飞与着舰训练，为航母编队提供远程预警、海空态势与指挥引导。",
+  "overview": [
+    {
+      "text": "空警-600是中国首型舰载固定翼预警机，其前身JZY-01是以运-7改装的技术验证机；空警-600采用专为舰载起降设计的布局。项目由航空工业第一飞机设计研究院（一飞院）负责总体设计，2025年央视报道采访了该院研制团队；公开资料将西安飞机工业集团列为制造方。该机于2020年8月29日在陕西阎良首飞，2025年9月3日九三阅兵首次公开，9月22日海军公布其在福建舰上完成首次电磁弹射起飞与着舰训练，11月5日福建舰正式入列。",
+      "sourceIds": ["s1", "s2", "s3", "s4", "s7"]
+    },
+    {
+      "text": "该机采用大展弦比上单平直翼、四垂尾、可扇形折叠机翼和背负式圆盘雷达罩，公开资料称罩内装有源相控阵雷达并采用机械旋转扫描，具体型号与性能未获官方公布；装两台涡桨-6C涡桨发动机；采用电传飞控，控制律针对双发同向旋转造成的气流不对称进行了修正。前三点式起落架经过加强，尾部装有Y形拦阻尾钩，以满足舰面弹射起飞和拦阻着舰的高过载。央视2025年报道提到，研制团队因其机头、发动机短舱、折叠机翼、四垂尾和圆盘雷达罩的造型，给它起了“哪吒”的昵称。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "空警-600主要承担航母编队的预警探测、指挥引导、目标指示、作战协同、通信中继和搜索引导任务，央视称其为航母编队的“海空司令部”。到2026年，公开资料称至少已有6架原型或预生产机建成，量产可能已经开始；2026年12月该机参加了第十六届中国航展。",
+      "sourceIds": ["s1", "s5", "s6"]
+    }
+  ],
+  "tags": ["舰载预警机", "空中预警", "AEW&C", "航空母舰", "电磁弹射", "空警-600", "哪吒"],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 6,
+      "note": "维基百科所列5–6人；具体乘员编组与任务分工未见官方详细说明。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，机内为任务舱。"
+    },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 18.14,
+      "unit": "m",
+      "basis": "reported",
+      "note": "维基百科所引公开规格，未经官方确认。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 25,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机翼展开状态；机翼可折叠。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "height": {
+      "value": 5.72,
+      "unit": "m",
+      "basis": "reported",
+      "note": "维基百科所引公开规格，未经官方确认。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "公开规格来自维基百科，机翼可折叠以适应航母机库高度限制。"
+  },
+  "weights": {
+    "empty": {
+      "value": 25401,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科列为56,000磅，未经官方确认。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 30481,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科将30,481公斤列为总重（gross weight）；是否等同于最大起飞重量未见官方说明。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "公开重量数据可能为估算或汇总值，未经中国官方确认。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 693,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "维基百科所引公开规格，未经官方确认。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 1250,
+      "unit": "km",
+      "basis": "reported",
+      "note": "维基百科所引公开规格，未经官方确认。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 2800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "维基百科所引转场航程。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 15000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "维基百科所引公开规格，未经官方确认。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "性能数据均为维基百科汇总的公开规格，可能与实际使用限制存在差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅据最大速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "株洲涡桨-6C（FWJ-6C）",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 3805,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台功率，维基百科公开数据。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "配6叶恒速可逆螺旋桨；央视报道称该机使用具备抗腐蚀能力的舰载型发动机，以满足舰上起降和复飞要求。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（fly-by-wire）",
+    "features": [
+      "电传飞控替代传统机械操纵",
+      "控制律针对双发同向旋转造成的气流不对称自动修正",
+      "控制律经飞行员参与11轮次评估优化"
+    ],
+    "notes": "据央视2025年对航空工业一飞院研制团队的采访；公开资料未披露飞控余度等级。",
+    "sourceIds": ["s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；为满足舰面弹射起飞与着舰拦阻，前起落架和主起落架均作加强，尾部装有Y形拦阻尾钩，前起落架与发动机短舱相连。",
+    "sourceIds": ["s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kj-600/hero.jpg",
+      "width": 1600,
+      "height": 505,
+      "alt": "停放在福建舰甲板上的空警-600 舰载预警机",
+      "caption": "2025 年 11 月福建舰甲板上的空警-600，机背圆盘雷达罩清晰可见，背景可见一架歼-15 舰载战斗机（视频截图）。",
+      "author": "中国新闻社",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KJ-600_flight.jpg",
+      "sourceTitle": "File:KJ-600 flight.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/kj-600/photo-2.jpg",
+      "width": 1600,
+      "height": 926,
+      "alt": "机翼处于折叠状态的空警-600 舰载预警机（机号 7103）",
+      "caption": "空警-600（机号 7103）画面，机翼处于折叠状态；画面取自中国新闻社发布的视频。",
+      "author": "中国新闻社",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KJ-600_folding.jpg",
+      "sourceTitle": "File:KJ-600 folding.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an KJ-600",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_KJ-600",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393539357"
+    },
+    {
+      "id": "s2",
+      "title": "视频丨“哪吒”！福建舰舰载机空警-600为何得此昵称？",
+      "publisher": "央视新闻",
+      "url": "https://military.cctv.com/2025/11/09/ARTIkMyjQSuEEaQv8MB4ZI6M251109.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "三型航母舰载机已从福建舰完成弹射起飞和着舰训练",
+      "publisher": "中国日报网",
+      "url": "https://cn.chinadaily.com.cn/a/202509/22/WS68d12821a310f07257749fbd.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "March-past of China's V-Day parade begins with flag-guarding echelon flying over Tian'anmen Square",
+      "publisher": "China Daily",
+      "url": "https://global.chinadaily.com.cn/a/202509/03/WS68b79e92a3108622abc9e991_25.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "在福建舰弹射意味着什么？详解空警-600硬核战力",
+      "publisher": "央视新闻",
+      "url": "https://military.cctv.com/2025/09/29/ARTIcyRBOEdxP3mXmdzYwnBo250929.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "向海图强 体系制胜——从第十六届中国航展看人民海军体系建设发展",
+      "publisher": "中国军网-解放军报",
+      "url": "https://military.cctv.com/2026/12/12/ARTIBWDRX7fX65tz8cDVf7FW261212.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "空警-600",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E8%AD%A6-600",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "95751934"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

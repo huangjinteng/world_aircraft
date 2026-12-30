@@ -1,0 +1,228 @@
+{
+  "id": "f-15-family",
+  "name": { "zh": "F-15“鹰”系列", "en": "McDonnell Douglas / Boeing F-15 Eagle family" },
+  "aliases": ["F-15", "Eagle", "鹰", "Strike Eagle", "攻击鹰"],
+  "summary": "F-15 家族从 F-15A/B 制空型起步，经 F-15C/D、F-15E 多用途打击型，发展出 F-15I/S/K/SG 等出口改型和采用数字电传、AESA 与 EPAWSS 的先进鹰（F-15SA/QA/EX/IA）；F-15EX 是当前为美国空军量产的最新成员。",
+  "timeline": [
+    {
+      "id": "f-15a",
+      "designation": "F-15A",
+      "designationEn": "F-15A Eagle",
+      "year": "1972",
+      "status": "retired",
+      "summary": "单座全天候制空型，1972 年 7 月 27 日首飞，1974 年 11 月交付，1975 年达到初始作战能力；共生产 384 架，已从美国空军退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-15b",
+      "designation": "F-15B",
+      "designationEn": "F-15B Eagle",
+      "year": "1973",
+      "status": "retired",
+      "summary": "双座教练/战斗型（原称 TF-15A），1973 年首飞；共生产 61 架，已退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-15c",
+      "designation": "F-15C",
+      "designationEn": "F-15C Eagle",
+      "year": "1979",
+      "status": "in-service",
+      "summary": "改进的单座制空型，1979 年 2 月 26 日首飞，1979 年达到初始作战能力；1979–1985 年生产 483 架，部分飞机换装 APG-63(V)3 有源相控阵雷达，仍在美军和盟国服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-15d",
+      "designation": "F-15D",
+      "designationEn": "F-15D Eagle",
+      "year": "1979",
+      "status": "in-service",
+      "summary": "双座战斗/教练型，1979 年服役；共生产 92 架，以色列将其用于对地打击任务。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-15j",
+      "designation": "F-15J",
+      "designationEn": "Mitsubishi F-15J Eagle",
+      "year": "1981",
+      "status": "in-service",
+      "summary": "日本航空自卫队许可生产型，1981 年首飞并开始交付；三菱重工生产 139 架，另有 2 架美国制造，现正进行 AESA 雷达等升级。",
+      "sourceIds": ["f1", "f8"]
+    },
+    {
+      "id": "f-15dj",
+      "designation": "F-15DJ",
+      "designationEn": "Mitsubishi F-15DJ Eagle",
+      "year": "1981",
+      "status": "in-service",
+      "summary": "日本双座型，1981–1997 年共生产 37 架（12 架美国制造、25 架日本许可生产）。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-15e",
+      "designation": "F-15E",
+      "designationEn": "F-15E Strike Eagle",
+      "year": "1986",
+      "status": "in-service",
+      "summary": "双座全天候多用途打击型，1986 年 12 月 11 日首飞，1988 年开始交付，1989 年达到初始作战能力；共生产 236 架，是 F-15I/S/K/SG 及先进鹰的基础。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-15s",
+      "designation": "F-15S",
+      "designationEn": "F-15S Strike Eagle",
+      "year": "1996",
+      "status": "in-service",
+      "summary": "沙特 F-15E 出口型，1996–1998 年生产 72 架；现正升级为 F-15SR 标准。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-15i",
+      "designation": "F-15I“Ra'am”",
+      "designationEn": "F-15I Ra'am",
+      "year": "1997",
+      "status": "in-service",
+      "summary": "以色列 F-15E 改型“Ra'am”（雷霆），1997 年开始交付；共 25 架，采用以色列电子战系统。",
+      "sourceIds": ["f2", "f7"]
+    },
+    {
+      "id": "f-15k",
+      "designation": "F-15K“Slam Eagle”",
+      "designationEn": "F-15K Slam Eagle",
+      "year": "2005",
+      "status": "in-service",
+      "summary": "韩国 F-15E 改型“猛击鹰”，2005 年首飞并开始交付；第二批换装 F100-PW-229 发动机，2022 年批准 AESA 雷达和 EPAWSS 升级。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-15sg",
+      "designation": "F-15SG",
+      "designationEn": "F-15SG Strike Eagle",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "新加坡 F-15E 改型（原称 F-15T/F-15F），2005 年选定，2008 年首机下线，2009 年开始交付；共 40 架。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-15se-silent-eagle",
+      "designation": "F-15SE“沉默鹰”",
+      "designationEn": "Boeing F-15SE Silent Eagle",
+      "year": "2009",
+      "status": "cancelled",
+      "summary": "波音 2009 年公布的隐身化改型方案，采用保形武器舱、外倾垂尾等设计；未获订单，未投产。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-15sa",
+      "designation": "F-15SA",
+      "designationEn": "F-15SA Advanced Eagle",
+      "year": "2013",
+      "status": "in-service",
+      "summary": "沙特“先进鹰”，2013 年首飞，共 84 架；采用 APG-63(V)3 AESA、DEWS、数字电传，是 F-15EX 的基础。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "f-15cx",
+      "designation": "F-15CX",
+      "designationEn": "F-15CX (proposed single-seat variant)",
+      "year": "2019",
+      "status": "cancelled",
+      "summary": "基于 F-15EX 的单座方案，与双座 EX 能力相当；因单座 F-15 已停产、需额外启动成本而未采购。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "f-15qa",
+      "designation": "F-15QA“Ababil”",
+      "designationEn": "F-15QA Ababil",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "卡塔尔“先进鹰”，2020 年首飞；采用 APG-82(V)1 AESA、DEWS、ADCP II 和大屏座舱，订购 36 架、计划增至 48 架。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "f-15ex",
+      "designation": "F-15EX“鹰II”",
+      "designationEn": "F-15EX Eagle II",
+      "year": "2021",
+      "status": "in-service",
+      "aircraftId": "f-15ex",
+      "summary": "美国空军现役最新量产型，基于 F-15QA；2021 年 2 月 2 日首飞，2024 年 7 月达到初始作战能力；采用 APG-82(V)1、EPAWSS、数字电传，2025–2026 年交付受罢工和供应链影响。",
+      "sourceIds": ["f3", "f4", "f5", "f6"]
+    },
+    {
+      "id": "f-15ia",
+      "designation": "F-15IA",
+      "designationEn": "F-15IA (Israeli Advanced Eagle)",
+      "year": "2025",
+      "status": "planned",
+      "summary": "以色列“先进鹰”，基于 F-15EX；2025 年 12 月签署 25 架合同（另有 25 架选择权），2026 年公开报道称订单增至 50 架，尚未交付。",
+      "sourceIds": ["f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "McDonnell Douglas F-15 Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "McDonnell Douglas F-15E Strike Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Boeing F-15EX Eagle II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F-15EX_Eagle_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "F-15EX",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/fighters-and-bombers/f-15ex-eagle",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "FY2024 F-15EX Eagle II",
+      "publisher": "Director, Operational Test and Evaluation",
+      "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2024/af/2024f-15ex.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "F-15EX Eagle II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-15ex/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "Thunder due in 1997",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/archive/1997/11/thunder-due-in-1997/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "F-15J 戦闘機",
+      "publisher": "Mitsubishi Heavy Industries",
+      "url": "https://www.mhi.com/jp/business/products-services/space-defense/defense-aircraft/f-15j-jet-fighter",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

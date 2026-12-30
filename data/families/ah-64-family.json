@@ -1,0 +1,124 @@
+{
+  "id": "ah-64-family",
+  "name": { "zh": "AH-64“阿帕奇”系列", "en": "Boeing AH-64 Apache family" },
+  "aliases": ["AH-64", "Apache", "阿帕奇", "阿帕奇系列"],
+  "summary": "从 YAH-64 验证机起步、由 AH-64A 发展到 AH-64E 的美国重型攻击直升机家族，以串列双座、30 毫米机炮和四挂点布局为核心，长期是西方规模最大的专用武装直升机系列之一。",
+  "timeline": [
+    {
+      "id": "yah-64",
+      "designation": "YAH-64",
+      "designationEn": "Hughes YAH-64",
+      "year": "1975",
+      "status": "prototype",
+      "summary": "AAH 计划验证机，1975 年 9 月 30 日首飞；1976 年击败贝尔 YAH-63 获选，为 AH-64A 的气动布局、旋翼与武器系统奠定基础。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ah-64a",
+      "designation": "AH-64A",
+      "designationEn": "AH-64A Apache",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "首个量产型，1984 年开始交付美国陆军，1986 年形成初始作战能力；串列双座、T700 发动机、30 毫米 M230 机炮与 4 个翼下挂点，可挂 16 枚地狱火。美军最后一架 AH-64A 于 2012 年退役，但部分出口用户仍在使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ah-64b",
+      "designation": "AH-64B",
+      "designationEn": "AH-64B (proposed upgrade)",
+      "year": "1991",
+      "status": "cancelled",
+      "summary": "1991 年提出的 A 型升级方案，计划改进旋翼、GPS 与导航通信；1992 年取消，部分改进后来通过其他升级实施。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ah-64c",
+      "designation": "AH-64C",
+      "designationEn": "AH-64C (proposed upgrade)",
+      "year": "1991",
+      "status": "cancelled",
+      "summary": "1991 年提出、1993 年放弃的过渡方案，保留 D 型大部分升级但不含桅顶雷达和新型发动机；最终统一采用 AH-64D 编号。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ah-64d",
+      "designation": "AH-64D“长弓阿帕奇”",
+      "designationEn": "AH-64D Apache Longbow",
+      "year": "1992",
+      "status": "in-service",
+      "summary": "1992 年原型首飞、1997 年交付；加装 AN/APG-78 毫米波火控雷达、玻璃座舱与升级发动机，Block II 增加数字通信。美国陆军约 160 架、多个出口用户仍在使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "wah-64",
+      "designation": "WAH-64 / Apache AH Mk.1",
+      "designationEn": "AgustaWestland Apache",
+      "year": "2001",
+      "status": "retired",
+      "summary": "英国按许可生产的 AH-64D 改型，换装罗尔斯·罗伊斯发动机和折叠旋翼，2001 年开始交付，2024 年 3 月退役，由 50 架 AH-64E 取代。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "ah-64e",
+      "designation": "AH-64E“阿帕奇卫士”",
+      "designationEn": "AH-64E Apache Guardian",
+      "year": "2008",
+      "status": "in-service",
+      "aircraftId": "ah-64e",
+      "summary": "由 AH-64D Block III 发展而来，2008 年首飞、2012 年改名 AH-64E；2011 年开始交付，2013 年达到初始作战能力。换装 T700-GE-701D、复合旋翼、开放式航电与无人机协同能力，目前仍在生产并出口多国。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "ah-64f",
+      "designation": "AH-64F",
+      "designationEn": "AH-64F (proposed upgrade)",
+      "year": "2014",
+      "status": "cancelled",
+      "summary": "2014 年提出的概念性升级方案，设想换装 3,000 shp 级新发动机、可收放起落架、增升短翼与可偏转尾桨；2016 年美国陆军决定不推进，转而集中投资未来垂直起降（FVL）项目。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ah-64e-compound",
+      "designation": "AH-64E Block 2 Compound",
+      "designationEn": "Compound Apache",
+      "year": "2018",
+      "status": "testing",
+      "summary": "波音自 2018 年起试飞的复合式技术验证机，增加固定翼与推进螺旋桨；2019 年完成 30% 缩比模型风洞试验，未进入量产。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing AH-64 Apache",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Latest Apache benefits from canceled program",
+      "publisher": "Aviation International News",
+      "url": "https://www.ainonline.com/aviation-news/defense/2008-07-15/latest-apache-benefits-canceled-program",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "AH-64 Apache",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/ah-64-apache",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "The AH-64E Apache: It's powerful and sophisticated, but is it still relevant?",
+      "publisher": "Forces News",
+      "url": "https://www.forcesnews.com/services/army/ah-64e-apache-its-powerful-and-sophisticated-it-still-relevant",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

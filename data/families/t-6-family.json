@@ -1,0 +1,158 @@
+{
+  "id": "t-6-family",
+  "name": { "zh": "T-6“得克萨斯人”II 系列", "en": "Beechcraft T-6 Texan II family" },
+  "aliases": ["T-6", "Texan II", "AT-6 Wolverine", "得克萨斯人II", "哈佛II"],
+  "summary": "德事隆航空（原比奇/雷神飞机）以皮拉图斯 PC-9 为基础发展的单发涡桨教练机家族；T-6A/B/C 构成基础教练机系列，AT-6B/E 等承担武器训练与轻攻击任务，并衍生出 CT-156、T-6TH、T-6JP 等出口型。",
+  "timeline": [
+    {
+      "id": "pc-9",
+      "designation": "PC-9",
+      "designationEn": "Pilatus PC-9",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "瑞士皮拉图斯研制的单发涡桨教练机，1984 年 5 月 7 日首飞，是 T-6 的源流机型。比奇经授权在其基础上为美国 JPATS 计划改型，形成 T-6A。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "t-6a",
+      "designation": "T-6A",
+      "designationEn": "T-6A Texan II",
+      "year": "1998",
+      "status": "in-service",
+      "aircraftId": "t-6a",
+      "summary": "美军 JPATS 计划选定的基础教练机，首架量产型于 1998 年 7 月 15 日首飞，2001 年进入服役，取代 T-37B 与 T-34C。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ct-156-harvard-ii",
+      "designation": "CT-156“哈佛”II",
+      "designationEn": "CT-156 Harvard II",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "面向加拿大北约飞行训练（NFTC）计划的 T-6A 改型，2000 年起交付，在穆斯乔的第 2 加拿大部队飞行训练学校使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-6a-nta",
+      "designation": "T-6A NTA",
+      "designationEn": "T-6A NTA Texan II",
+      "status": "in-service",
+      "summary": "希腊空军的武装型 T-6A，共 20 架；可挂火箭发射巢、机炮吊舱、副油箱与炸弹，兼具基础训练与武器训练能力。NTA 意为 New Trainer Aircraft。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-6b",
+      "designation": "T-6B",
+      "designationEn": "T-6B Texan II",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "T-6A 的航电升级型，配数字化玻璃座舱、平显、6 个多功能显示器和 HOTAS；2009 年 9 月首批两架交付美国海军，2010 年在惠廷飞行场达到初始作战能力。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "at-6b",
+      "designation": "AT-6B“狼獾”",
+      "designationEn": "AT-6B Wolverine",
+      "year": "2009",
+      "status": "prototype",
+      "summary": "T-6B 的初始武装型，用于初级武器训练或轻攻击；换装 1,600 shp 的 PT6A-68D 发动机并加强结构。首架 AT-6B（AT-1）于 2009 年 7 月 27 日首飞。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-6c",
+      "designation": "T-6C",
+      "designationEn": "T-6C Texan II",
+      "year": "2010",
+      "status": "in-service",
+      "summary": "在 T-6B 基础上增加翼下挂点的出口型，2010 年起交付摩洛哥；后续出口至墨西哥、新西兰、英国、泰国、越南等国。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-6d",
+      "designation": "T-6D",
+      "designationEn": "T-6D Texan II",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "基于 T-6B/C 的美国陆军型，用于作战支援、试飞、通用运输与伴飞任务；2015 年 6 月交付首批 4 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "at-6e",
+      "designation": "AT-6E“狼獾”",
+      "designationEn": "AT-6E Wolverine",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "AT-6 的批量生产武装型，用于初级武器训练或轻攻击；2021 年 2 月交付美国空军试验，2022 年 7 月获得美军型号合格证，2023 年转交美国海军试飞员学校使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-6th",
+      "designation": "T-6TH",
+      "designationEn": "T-6TH Texan II",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "泰国皇家空军使用的 T-6C 改型，2020 年订购 12 架，2022–2023 年起交付；泰国当地编号为 B.F.22。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "at-6th",
+      "designation": "AT-6TH“狼獾”",
+      "designationEn": "AT-6TH Wolverine",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "泰国皇家空军使用的 AT-6E 改型，2021 年订购 8 架；2025 年 9 月进入第 411 中队服役，承担轻攻击与训练任务。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "t-6jp",
+      "designation": "T-6JP",
+      "designationEn": "T-6JP Texan II",
+      "year": "2024",
+      "status": "planned",
+      "summary": "日本航空自卫队为替换富士 T-7 教练机而选定的 T-6 改型；2024 年完成选型，2025 年 12 月签署首批 2 架合同，交付预计从 2029 年开始。",
+      "sourceIds": ["f1", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Beechcraft T-6 Texan II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beechcraft_T-6_Texan_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Pilatus PC-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pilatus_PC-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "T-6A Texan II",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104548/t-6a-texan-ii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "History of the AT-6TH Aircraft: A High-Performance Aviation Asset",
+      "publisher": "Thairath",
+      "url": "https://en.thairath.co.th/news/society/2910830",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "T-6 Texan II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/t-6/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "f-35a",
+  "familyId": "f-35-family",
+  "name": {
+    "zh": "F-35A“闪电II”",
+    "en": "Lockheed Martin F-35A Lightning II",
+    "aliases": ["F-35A", "Lightning II", "闪电II", "JSF", "联合攻击战斗机"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime", "note": "总承包商，负责系统集成与总装" },
+    { "id": "lockheed-martin-skunk-works", "role": "designer", "note": "先进项目部门，主导 JSF 方案与 X-35 验证机设计" },
+    { "id": "northrop-grumman", "role": "partner", "note": "机体与任务系统合作方" },
+    { "id": "bae-systems", "role": "partner", "note": "机体与电子系统合作方" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2006-12-15",
+  "introduced": "2016-08-02",
+  "summary": "美国空军主导的第五代单发隐身多用途战斗机，常规起降型；由联合攻击战斗机（JSF）计划发展而来，强调传感器融合、网络化作战与低可探测性。",
+  "overview": [
+    {
+      "text": "F-35A 源自 1990 年代的 JSF 计划，洛克希德·马丁的 X-35A 验证机于 2000 年 10 月 24 日首飞，并在与波音 X-32 的竞争中胜出。首架 F-35A（AA-1）于 2006 年 12 月 15 日首飞，2016 年 8 月 2 日美国空军宣布其达到初始作战能力。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "作为三种构型中最轻的常规起降型，F-35A 具备 9g 过载能力，采用单发 F135 发动机、内置弹舱和以 AN/APG-81 有源相控阵雷达、EOTS、DAS 及头盔显示系统为核心的传感器融合架构。左侧翼根内装一门 25 mm GAU-22/A 机炮，是其区别于 B/C 型的标志之一。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "F-35A 的最大起飞重量约 31.8 吨（70,000 lb 级），内油约 8,278 千克，武器载荷约 8,165 千克，主要执行制空、对地打击、压制与侦察任务。2023 年 10 月，美国空军宣布 F-35A 获得 B61-12 核炸弹挂载认证；2025 年，Block 4 升级因技术不确定性和发动机升级延误被公开报道为将缩减并推迟，TR-3 构型飞机在 2024 年 7 月恢复交付后继续分批升级。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "常规起降", "内置机炮", "多用途", "stealth", "fifth-generation"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 15.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 42.7, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 13290, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 31751, "unit": "kg", "basis": "reported", "note": "70,000 lb 级；部分资料列出 29,900 kg 的较低值。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1976, "unit": "km/h", "basis": "reported", "note": "高空 Mach 1.6；海平面约 Mach 1.06（1,296 km/h）。", "sourceIds": ["s1"] },
+    "range": { "value": 2222, "unit": "km", "basis": "reported", "note": "1,200 nmi 以上；另有资料列出 1,500 nmi（2,800 km）的最大航程，口径因任务构型而异。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1239, "unit": "km", "basis": "reported", "note": "669 nmi，内部燃油、对地攻击任务。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.87, "unit": "ratio", "basis": "reported", "note": "满内油状态；50% 内油时约 1.07。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 526, "unit": "kg/m²", "basis": "reported", "note": "按 gross weight（约 22,471 kg）折算。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney F135-PW-100",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 125, "unit": "kN", "basis": "reported", "sourceIds": ["s1", "s4"] },
+      "thrustAfterburner": { "value": 191, "unit": "kN", "basis": "reported", "note": "洛克希德·马丁产品卡标 25,000 lb 干推 / 40,000 lb 加力（约 111/178 kN）。", "sourceIds": ["s1", "s4", "s2"] },
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "全权限数字电传飞控",
+    "features": ["静不稳定气动布局", "数字电传飞控", "综合飞行/推进控制", "大迎角控制"],
+    "note": "F-35 采用放宽静稳定性设计和全权限电传控制，飞控与发动机、武器系统高度综合。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；配应急拦阻钩，但为单次使用设计，不同于 F-35C 的舰载拦阻钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 8165, "unit": "kg", "basis": "reported", "note": "18,000 lb 总武器载荷；隐身构型仅用内部弹舱，非隐身任务可使用 6 个翼下挂点。", "sourceIds": ["s1"] },
+    "hardpoints": 6,
+    "internalStations": 4,
+    "gun": "1× 25 mm GAU-22/A 四管机炮，内置，约 182 发",
+    "weapons": [
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "integrated", "note": "内置弹舱两个内侧挂点可挂 AIM-120；外挂构型可增至 8 枚。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9x-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼尖挂点。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-31-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "2,000 lb 级 JDAM，内置弹舱外侧挂点。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-38-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-39-sdb", "roles": ["air-to-ground"], "integration": "integrated", "note": "每站最多 4 枚。", "sourceIds": ["s1"] },
+      { "weaponId": "b61-12", "roles": ["air-to-ground"], "integration": "integrated", "note": "2023 年获准携带，仅核任务构型。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-158-jassm", "roles": ["air-to-ground"], "integration": "planned", "note": "Block 4 外挂集成项目，公开资料称仍在试验/集成阶段。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-88g-aargm", "roles": ["anti-radiation"], "integration": "planned", "note": "计划由 F-35A 内置携带。", "sourceIds": ["s1"] }
+    ],
+    "notes": "隐身构型以内部弹舱为主；4 个弹舱挂点之外，翼下 6 个外挂点可在非隐身任务中使用。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "f-35a-flight",
+      "type": "photo",
+      "src": "/media/aircraft/f-35a/hero.jpg",
+      "width": 1600,
+      "height": 1148,
+      "alt": "F-35A 战斗机在空中飞行，机头朝左下方",
+      "caption": "美国空军第 58 战斗机中队的 F-35A 在佛罗里达州西北海岸上空执行空中加油任务（2013 年 5 月）。",
+      "author": "U.S. Air Force / Master Sgt. Donald R. Allen",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-35a-b61-12-bay",
+      "type": "detail",
+      "src": "/media/aircraft/f-35a/photo-2.jpg",
+      "width": 1600,
+      "height": 1236,
+      "alt": "F-35A 打开内置弹舱，舱内挂有两枚 B61-12 核炸弹",
+      "caption": "F-35A 在飞行中打开内置弹舱，舱内挂载两枚 B61-12 核炸弹（2021 年 12 月）。",
+      "author": "Los Alamos National Laboratory",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-35A_with_2_B61-12_bombs.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-35a-three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-35a/3view.png",
+      "width": 1600,
+      "height": 1128,
+      "alt": "F-35A 三视图线图，展示俯视、正视和侧视",
+      "caption": "F-35A 三视图线图，由美国联合攻击战斗机项目办公室公开的正面、侧面与俯视图像整理而成。",
+      "author": "www.jsf.mil；矢量整理：The High Fin Sperm Whale",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-35A_Lightning_II_3-view_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed Martin F-35 Lightning II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-35A Lightning II Product Card",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/fg15-1280_001_f-35a_pc_final.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "F-35 Lightning II",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-35.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Pratt & Whitney F135",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_F135",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "kj-500-family",
+  "name": { "zh": "空警-500系列", "en": "KJ-500 family" },
+  "aliases": ["KJ-500", "KongJing-500", "空警-500", "空警-500A"],
+  "summary": "以运-9为平台的中型预警机家族，由采用“平衡木”雷达的空警-200发展而来；空警-500换装固定三面有源相控阵雷达，后续发展出增加受油能力的空警-500A和海军型空警-500H，是中国人民解放军空军和海军航空兵的重要中型预警指挥平台。",
+  "timeline": [
+    {
+      "id": "kj-200",
+      "designation": "空警-200（高新-5号）",
+      "designationEn": "Shaanxi KJ-200 (Y-8W)",
+      "year": "2005",
+      "status": "in-service",
+      "summary": "以运-8为平台的第二代中型预警机，采用双阵面“平衡木”有源相控阵雷达；2005年首飞，2007年服役，是空警-500的前身。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "kj-500",
+      "designation": "空警-500",
+      "designationEn": "Shaanxi KJ-500 (Y-9W)",
+      "year": "2013",
+      "status": "in-service",
+      "aircraftId": "kj-500",
+      "summary": "以运-9为平台的第三代中型预警机，机背固定雷达罩内装三面有源相控阵天线，实现360°覆盖；2013年首飞，2015年开始服役并在同年九三阅兵中首次公开。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "kj-500h",
+      "designation": "空警-500H",
+      "designationEn": "KJ-500H naval variant",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "海军航空兵型，针对海上使用环境改进；公开资料称其2015年起交付，2019年国庆70周年阅兵中首次集体亮相。",
+      "sourceIds": ["f1", "f4", "f6"]
+    },
+    {
+      "id": "kj-500a",
+      "designation": "空警-500A",
+      "designationEn": "KJ-500A",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "增加机头受油探管的改进型，2018年4月开始试飞，2020年末开始服役，2022年珠海航展首次公开；2025年央视报道其升级三面有源相控阵雷达并可探测隐身目标，同年参加九三阅兵；2026年公开报道显示其已在空军重大演训中独立承担预警指挥任务。",
+      "sourceIds": ["f1", "f3", "f5", "f8"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Shaanxi KJ-500",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_KJ-500",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1388661774"
+    },
+    {
+      "id": "f2",
+      "title": "Shaanxi KJ-200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_KJ-200",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1374596433"
+    },
+    {
+      "id": "f3",
+      "title": "实现360°无死角探测 看空警-500A如何决胜千里",
+      "publisher": "央视新闻",
+      "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=15352650307132558194",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "China's PLA grows its fleet of AEW&C aircraft",
+      "publisher": "Asian Military Review",
+      "url": "https://www.asianmilitaryreview.com/2025/12/chinas-pla-grows-its-fleet-of-aewc-aircraft-foc/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "March-past of China's V-Day parade begins with flag-guarding echelon flying over Tian'anmen Square",
+      "publisher": "China Daily",
+      "url": "https://global.chinadaily.com.cn/a/202509/03/WS68b79e92a3108622abc9e991_25.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "新鲜出炉！国庆阅兵中的这些“首次亮相”很硬核",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/2019jg70znyb/2019-10/01/content_9642128_4.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华网",
+      "url": "http://www.xinhuanet.com//mil/2015-09/06/c_128198674_2.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "罕见公开！关键词：体系秒杀",
+      "publisher": "央视军事",
+      "url": "https://military.cctv.com/2026/08/02/ARTIN4mkchxyxmgMLVfI3kAO260802.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

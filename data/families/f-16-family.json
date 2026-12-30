@@ -1,0 +1,166 @@
+{
+  "id": "f-16-family",
+  "name": { "zh": "F-16“战隼”系列", "en": "General Dynamics / Lockheed Martin F-16 Fighting Falcon family" },
+  "aliases": ["F-16", "Fighting Falcon", "战隼", "Viper", "蝰蛇"],
+  "summary": "F-16 家族从轻型战斗机验证机 YF-16 发展而来，F-16A/B、C/D 构成冷战后期至今的主力，F-16E/F Block 60、F-16V 和 Block 70/72 持续引入 AESA、先进座舱与增程能力，2026 年又出现面向美国空军的 F-16G 方案。",
+  "timeline": [
+    {
+      "id": "yf-16",
+      "designation": "YF-16",
+      "designationEn": "General Dynamics YF-16",
+      "year": "1974",
+      "status": "prototype",
+      "summary": "轻型战斗机（LWF）计划验证机，1974 年 2 月 2 日首飞；在竞争中胜出后发展为 F-16A/B。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16a",
+      "designation": "F-16A",
+      "designationEn": "F-16A Fighting Falcon",
+      "year": "1976",
+      "status": "in-service",
+      "summary": "单座初始生产型，1976 年首飞，1979 年开始交付美国空军；Block 15 是最多产的亚型，后期接受 MLU 升级。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16b",
+      "designation": "F-16B",
+      "designationEn": "F-16B Fighting Falcon",
+      "year": "1977",
+      "status": "in-service",
+      "summary": "双座教练/战斗型，1977 年首飞；与 F-16A 共用机体和系统。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16xl",
+      "designation": "F-16XL",
+      "designationEn": "General Dynamics F-16XL",
+      "year": "1982",
+      "status": "cancelled",
+      "summary": "基于 F-16 的超音速巡航/打击验证机，1982 年首飞；在 F-15E 竞争中落败，后交由 NASA 用于研究。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16c",
+      "designation": "F-16C",
+      "designationEn": "F-16C Fighting Falcon",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "单座改进型，1984 年首飞的 Block 25 起换装 APG-68 雷达并强化全天候/超视距能力；后续 Block 30/32、40/42、50/52 持续升级。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16d",
+      "designation": "F-16D",
+      "designationEn": "F-16D Fighting Falcon",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "双座型，与 F-16C 同步发展，1984 年起交付。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16e-f-block-60",
+      "designation": "F-16E/F Block 60",
+      "designationEn": "F-16E/F Block 60 Desert Falcon",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "阿联酋投资的 Block 60 型，2003 年首飞；装 APG-80 AESA、F110-GE-132 发动机和保形油箱，单座 F-16E/双座 F-16F。",
+      "sourceIds": ["f2", "f7"]
+    },
+    {
+      "id": "f-16i-sufa",
+      "designation": "F-16I“Sufa”",
+      "designationEn": "F-16I Sufa",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "以色列 F-16I“Sufa”（风暴），基于 Block 52+，2003 年首飞，2004 年起交付；共订购 102 架，集成以色列电子战和武器。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "f-16v",
+      "designation": "F-16V“蝰蛇”",
+      "designationEn": "F-16V Viper",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "F-16V“蝰蛇”升级包，换装 APG-83 AESA、新任务计算机和座舱；2015 年 10 月首飞，既可新造也可改装，台湾的升级于 2024 年完成。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-16c-block-70",
+      "designation": "F-16C Block 70/72",
+      "designationEn": "F-16C/D Block 70/72 Viper",
+      "year": "2023",
+      "status": "in-service",
+      "aircraftId": "f-16c-block-70",
+      "summary": "最新量产型 Block 70/72，2023 年 1 月 24 日首飞，2024 年 3 月首批交付巴林；巴林、斯洛伐克、台湾等用户，2026 年秘鲁确认 24 架订单。",
+      "sourceIds": ["f2", "f3", "f4", "f5", "f6"]
+    },
+    {
+      "id": "f-16g",
+      "designation": "F-16G",
+      "designationEn": "F-16G (proposed advanced variant)",
+      "year": "2026",
+      "status": "planned",
+      "summary": "2026 年 9 月公开报道美国空军考虑采购的新型 F-16G，拟装 IVEWS 电子战系统、保形油箱、IRST 等，能力高于 F-16V。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "General Dynamics F-16 Fighting Falcon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "General Dynamics F-16 Fighting Falcon variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "F-16 Fighting Falcon",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-16.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "F-16 Block 70/72 Product Card",
+      "publisher": "Lockheed Martin",
+      "url": "https://lockheedmartin.com/content/dam/lockheed-martin/aero/documents/F-16/Jan20_Product%20Card%20F-16%20Block%207072%20media.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Lockheed Martin Announces Successful First Flight of F-16 Block 70 Aircraft",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2023-01-24-Lockheed-Martin-Announces-Successful-First-Flight-of-F-16-Block-70-Aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Peru Advances F-16 Block 70 Program with 24-Aircraft Fleet",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2026-12-08-Peru-Advances-F-16-Block-70-Program-with-24-Aircraft-Fleet",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "Lockheed Martin Enters New Era of Advanced F-16 Capability With Successful F-16 Block 60 First Flight",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2003-12-06-Lockheed-Martin-Enters-New-Era-of-Advanced-F-16-Capability-With-Successful-F-16-Block-60-First-Flight",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "b-1-family",
+  "name": { "zh": "B-1“枪骑兵”系列", "en": "Rockwell B-1 Lancer family" },
+  "aliases": ["B-1", "Lancer", "枪骑兵", "Bone"],
+  "summary": "以超音速低空突防为初衷的可变后掠翼轰炸机家族：B-1A原型在1977年取消，B-1B量产型在1990年代转为常规任务并服役至今，2004年的B-1R区域轰炸机方案则未进入实施。",
+  "timeline": [
+    {
+      "id": "b-1a",
+      "designation": "B-1A",
+      "designationEn": "Rockwell B-1A",
+      "year": "1974",
+      "status": "cancelled",
+      "summary": "1974年12月23日首飞，共4架原型，采用可变进气道，最大速度可达Mach 2.2；1977年因成本、隐身技术路线和AGM-86巡航导弹的发展而取消，未量产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-1b",
+      "designation": "B-1B",
+      "designationEn": "Rockwell B-1B Lancer",
+      "year": "1984",
+      "status": "in-service",
+      "aircraftId": "b-1b",
+      "summary": "1984年10月18日首飞，1986年10月1日达到初始作战能力，100架于1988年交付完毕；核任务1994年取消，转为常规轰炸机。2026年4月美空军公开数据为44架，计划保留至2037年。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "b-1r",
+      "designation": "B-1R",
+      "designationEn": "B-1R (proposed regional bomber)",
+      "year": "2004",
+      "status": "cancelled",
+      "summary": "2004年提出的B-1B升级方案，设想换装F119发动机、加装有源相控阵雷达并携AIM-120等空空导弹，最大速度目标Mach 2.2；该方案未进入实施。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Rockwell B-1 Lancer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "B-1 Lancer",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/theboeingcompany/us/en/defense/fighters-and-bombers/b-1-lancer.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Air Force Plans to Keep B-1s Through 2037, Fly B-2s Longer",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-plans-to-fly-b-1s-b-2s-through-2037/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

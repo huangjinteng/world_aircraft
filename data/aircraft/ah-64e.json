@@ -1,0 +1,234 @@
+{
+  "id": "ah-64e",
+  "familyId": "ah-64-family",
+  "name": {
+    "zh": "AH-64E“阿帕奇卫士”",
+    "en": "Boeing AH-64E Apache Guardian",
+    "aliases": ["AH-64E", "Apache Guardian", "阿帕奇卫士", "AH-64E 阿帕奇"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "波音防务、空间与安全部门为现役主制造商；AH-64 系列原由休斯、麦克唐纳·道格拉斯研制"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2008-06",
+  "introduced": "2013-11",
+  "summary": "AH-64 系列的重型攻击直升机数字化改进型，以升级发动机、复合旋翼、开放式航电和无人机协同能力为核心，是 2020 年代美国陆军及多个盟国的主力武装直升机。",
+  "overview": [
+    {
+      "text": "AH-64E 原名 AH-64D Block III，2008 年首飞，2012 年正式改为现名；2011 年 11 月开始交付，2013 年 11 月达到初始作战能力。它延续串列双座、四叶主旋翼、30 毫米机炮和四个翼下挂点的总体布局，重点升级 T700-GE-701D 发动机、传动系统、复合旋翼桨叶与开放式航电架构。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "该型具备联合战术信息分发、有人-无人协同和更完善的数字化座舱，可在昼夜与复杂天气下执行侦察、反装甲和近距支援任务。截至 2024 年 3 月，阿帕奇系列已向美国及 18 个国际用户交付逾 2,700 架；2025 年 1 月美国陆军装备约 750 架，其中约 590 架为 AH-64E，波兰、澳大利亚、以色列等国仍有订单。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "AH-64E 在 2020 年代继续升级，AGM-179 JAGM 联合空地导弹完成集成与作战试验并开始取代部分地狱火，美国陆军的阿帕奇项目继续围绕网络化、无人协同和远程弹药投入。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "AH-64E", "阿帕奇", "阿帕奇卫士", "Apache Guardian", "attack helicopter"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "串列双座：前座副驾驶/炮手，后座飞行员" },
+    "passengers": { "typical": 0, "max": 0, "note": "无旅客或兵员座位；短翼挂点可固定人员执行应急输送" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 17.73, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 14.63, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "height": { "value": 3.87, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "机身长 15.06 m；主旋翼四叶、尾桨四叶，旋翼直径 48 ft。"
+  },
+  "weights": {
+    "empty": { "value": 5165, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 10433, "unit": "kg", "basis": "reported", "note": "23,000 lb；美国陆军 AH-64E 最大毛重", "sourceIds": ["s1", "s3"] },
+    "notes": "主任务重量约 8,006 kg（17,650 lb）；不同批次与挂载构型会有差异。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 293,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "158 kn；AH-64E 的公开资料多沿用 AH-64 系列该值",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 265, "unit": "km/h", "basis": "reported", "note": "143 kn", "sourceIds": ["s1"] },
+    "range": { "value": 476, "unit": "km", "basis": "reported", "note": "257 nmi，带长弓雷达桅杆", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 480, "unit": "km", "basis": "reported", "note": "260 nmi 作战范围", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 1896, "unit": "km", "basis": "reported", "note": "1,024 nmi", "sourceIds": ["s1"] },
+    "serviceCeiling": {
+      "value": 6100,
+      "unit": "m",
+      "basis": "reported",
+      "note": "20,000 ft；另有 6,400 m（21,000 ft）说法",
+      "sourceIds": ["s1"]
+    },
+    "rateOfClimb": {
+      "value": 14.2,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "波音公布 2,800+ ft/min（约 853 m/min）；早期 AH-64A/D 资料约 1,775 ft/min（9 m/s）",
+      "sourceIds": ["s1", "s3"]
+    },
+    "notes": "最大速度、巡航速度、航程与升限主要取自 AH-64A/D 通用规格，AH-64E 的公开资料多沿用相同数值；Boeing 列最大爬升率 2,800+ ft/min。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric T700-GE-701D",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1500,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约 2,000 shp；AH-64A/D 使用的 T700-GE-701C 约 1,409 kW（1,890 shp）",
+        "sourceIds": ["s1", "s3"]
+      },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（fly-by-wire），配自动稳定与增稳",
+    "features": ["数字电传操纵", "串列双座双套独立操纵", "自动稳定与增稳", "头盔瞄准与武器联动"],
+    "notes": "Block III 升级引入电传飞控；前后座乘员均可独立驾驶飞机和实施武器攻击。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "后三点式：两具主起落架各单轮，尾部一具尾轮",
+    "notes": "不可收放；起落架、座椅与燃油系统按抗坠毁要求设计。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "官方未公布统一的最大外挂重量；按 4 个挂点的典型满载组合（16 枚地狱火或 4 个 19 联装 Hydra 70 火箭巢）估算。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "gun": "1× 30 mm M230 链式机炮（1,200 发）",
+    "weapons": [
+      {
+        "weaponId": "agm-114-hellfire",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "典型挂载 16 枚（每挂点 4 枚）；包括激光、毫米波与多用途战斗部型别。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-179-jagm",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "美国陆军在 AH-64E 上完成 JAGM 的初始作战试验与鉴定并具备全能力，已进入批量采购，用于替代部分地狱火。",
+        "sourceIds": ["s4"]
+      },
+      {
+        "weaponId": "hydra-70",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "4 个挂点可挂 19 联装 M261 火箭巢；APKWS 制导型亦在 AH-64 上使用。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "另有 AIM-92“毒刺”自卫导弹（部分出口型翼尖挂架）、AGM-65“小牛”、Spike NLOS 等挂载方案，均未列入本目录。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ah-64e/hero.jpg",
+      "width": 1600,
+      "height": 709,
+      "alt": "在美国陆军国家训练中心起飞的 AH-64E“阿帕奇卫士”攻击直升机",
+      "caption": "美国陆军第25步兵师第25航空团第1营的 AH-64E（机号 53），2014 年 5 月在加州欧文堡国家训练中心进行训练。",
+      "author": "US Army",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AH-64E_Apache-Guardian-0006.jpg",
+      "sourceTitle": "File:AH-64E Apache-Guardian-0006.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ah-64e/photo-2.jpg",
+      "width": 1600,
+      "height": 1169,
+      "alt": "在山地上空迎头飞行的 AH-64E 攻击直升机",
+      "caption": "美国陆军第16战斗航空旅第229航空团第1营的 AH-64E，2012 年 10 月在华盛顿州亚基马训练中心飞行。",
+      "author": "Capt. Jesse Paulsboe / U.S. Army",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AH-64E_Apache_of_16th_CAB_in_flight_at_Yakima_Training_Center_in_2012.jpg",
+      "sourceTitle": "File:AH-64E Apache of 16th CAB in flight at Yakima Training Center in 2012.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/ah-64e/photo-3.png",
+      "width": 574,
+      "height": 385,
+      "alt": "AH-64 攻击直升机的三视图线图",
+      "caption": "AH-64 三视图线图（美国陆军训练手册），为 AH-64 系列通用外形，并非 AH-64E 专属图纸。",
+      "author": "U.S. Army",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_AH-64_Apache_3-view_line_drawing.png",
+      "sourceTitle": "File:McDonnell Douglas AH-64 Apache 3-view line drawing.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing AH-64 Apache",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Latest Apache benefits from canceled program",
+      "publisher": "Aviation International News",
+      "url": "https://www.ainonline.com/aviation-news/defense/2008-07-15/latest-apache-benefits-canceled-program",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "AH-64 Apache",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/ah-64-apache",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "JAGM Selected Acquisition Report (FY2022)",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Selected_Acquisition_Reports/FY_2022_SARS/JAGM_SAR_DEC_2022_CAO_2023-04-10_FINAL.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "AH-64D Longbow Block III (lots 1-6)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/ah-64d-3.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

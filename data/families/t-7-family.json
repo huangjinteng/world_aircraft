@@ -1,0 +1,124 @@
+{
+  "id": "t-7-family",
+  "name": { "zh": "T-7“红鹰”系列", "en": "Boeing–Saab T-7 Red Hawk family" },
+  "aliases": ["T-7", "Red Hawk", "红鹰", "T-X", "eT-7A"],
+  "summary": "波音与萨博为美国空军 T-X 计划研制的教练机家族，2018 年胜出后发展出 T-7A；围绕 T-7A 还提出 Block 10、海军型 T-7B、日本 T-7AJ、英国 FJT、F/T-7X 与 F-7 等方案，但截至 2026 年底仅 T-7A 进入低速初始生产。",
+  "timeline": [
+    {
+      "id": "btx-1",
+      "designation": "BTX-1",
+      "designationEn": "Boeing BTX-1 prototype",
+      "year": "2016",
+      "status": "prototype",
+      "summary": "T-X 竞标阶段制造的两架验证机（N381TX、N382TX），其中 N381TX 于 2016 年 12 月 20 日首飞；用于验证气动构型、数字工程流程与训练系统概念。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-7a",
+      "designation": "T-7A“红鹰”",
+      "designationEn": "T-7A Red Hawk",
+      "year": "2016",
+      "status": "testing",
+      "aircraftId": "t-7a",
+      "summary": "美国空军 T-X 计划优胜机型，2018 年 9 月获选；生产构型于 2023 年 6 月首飞，首架交付训练部队的飞机于 2025 年 12 月抵达第 12 飞行训练联队，2026 年 5 月获批低速初始生产，预计 2027 年达到初始作战能力。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "t-7a-block-10",
+      "designation": "T-7A Block 10",
+      "designationEn": "T-7A Block 10",
+      "year": "2024",
+      "status": "planned",
+      "summary": "向美国空军提出的升级方案，包含多项航电与安全系统改进，作为后续能力增长基线。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-7b",
+      "designation": "T-7B",
+      "designationEn": "T-7B (US Navy TSA proposal)",
+      "year": "2021",
+      "status": "planned",
+      "summary": "面向美国海军“战术替代机”（Tactical Surrogate Aircraft）计划的方案，潜在采购约 64 架，用于假想敌与支援训练。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-7-ujts",
+      "designation": "T-7 UJTS",
+      "designationEn": "T-7 UJTS (US Navy Undergraduate Jet Training System)",
+      "year": "2021",
+      "status": "cancelled",
+      "summary": "面向美国海军初级喷气训练系统、拟替换 T-45 的舰载教练机方案，不具备航母起降能力，潜在订单 145 架；波音于 2026 年 6 月退出竞标。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-7aj",
+      "designation": "T-7AJ",
+      "designationEn": "T-7AJ (Japan)",
+      "year": "2024",
+      "status": "planned",
+      "summary": "日本航空自卫队为替换川崎 T-4 而考虑的 T-7 本地化生产型，潜在需求约 200 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-7-fjt",
+      "designation": "T-7 FJT",
+      "designationEn": "T-7 FJT (UK Fast Jet Trainer)",
+      "year": "2025",
+      "status": "planned",
+      "summary": "面向英国皇家空军快速喷气教练机（FJT）竞标、拟替换“霍克”的方案；2025 年波音、萨博与 BAE 系统公司联合推介，潜在需求约 60 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-t-7x",
+      "designation": "F/T-7X",
+      "designationEn": "F/T-7X",
+      "year": "2021",
+      "status": "planned",
+      "summary": "面向美国空军“先进战术教练机”计划的攻击/战术训练改型，潜在需求 100–400 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-7",
+      "designation": "F-7",
+      "designationEn": "F-7 light combat aircraft",
+      "year": "2023",
+      "status": "planned",
+      "summary": "在 T-7 基础上发展轻型战斗机的方案；2023 年美国空军曾评估将 T-7 改为武装轻型攻击机，波音也计划向 F-5、“阿尔法喷气”等用户推销。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing–Saab T-7 Red Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing%E2%80%93Saab_T-7_Red_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "T-7A Red Hawk fact sheet (2025)",
+      "publisher": "United States Air Force, Air Education and Training Command",
+      "url": "https://www.aetc.af.mil/Portals/88/Documents/Fact%20Sheets/T-7%20Fact%20Sheet%202025.pdf?ver=S0vTLw3yAE6mBTYZ6V2ywQ%3D%3D",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "T-7 Red Hawk Moves into Production with $219M Contract to Boeing",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/t-7-red-hawk-production-boeing-contract/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "GAO: T-7 Delays Push Full-Rate Production Decision Back Two Years",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/gao-t-7-delays-push-full-rate-production-decision-back-two-years/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

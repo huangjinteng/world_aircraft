@@ -1,0 +1,221 @@
+{
+  "id": "z-20-family",
+  "name": { "zh": "直-20（Z-20）系列", "en": "Harbin Z-20 helicopter family" },
+  "aliases": ["直-20", "Z-20", "直20", "Harbin Z-20"],
+  "summary": "中国 10 吨级中型通用直升机家族。2013 年首飞、2019 年公开亮相并入役，随后发展出舰载通用型 Z-20J、舰载反潜型 Z-20F、突击型 Z-20T 和空军 Z-20K/KA/KS 等构型，并衍生出直-21 重型武装直升机。",
+  "timeline": [
+    {
+      "id": "z-20",
+      "designation": "直-20（基本型）",
+      "designationEn": "Harbin Z-20 (tactical utility variant)",
+      "year": "2013",
+      "status": "in-service",
+      "aircraftId": "z-20",
+      "summary": "10 吨级战术通用运输型；2013 年 12 月 23 日在哈尔滨首飞，2019 年 10 月 1 日在国庆 70 周年阅兵首次公开亮相并确认服役，同年 10 月还亮相第五届天津直博会。采用五叶主旋翼、数字电传飞控和不可收放后三点式起落架，具备高原、高寒和全天候使用能力。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5", "f6"]
+    },
+    {
+      "id": "z-20f",
+      "designation": "直-20F（舰载反潜型）",
+      "designationEn": "Z-20F naval anti-submarine variant",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "舰载反潜型。据中文维基百科等资料，海军型 2015 年开始研制、2018 年试飞成功；2022 年 4 月央视画面首次公开其在 055 型驱逐舰上的起降，2026 年 11 月首次在中国航展公开亮相。可执行航空反潜和远程目标指示，搭载鱼雷等武器，并配有吊放声呐、声呐浮标和磁异常探测等设备。",
+      "sourceIds": ["f2", "f9", "f10"]
+    },
+    {
+      "id": "z-20ks",
+      "designation": "直-20KS（搜救/战斗搜救型）",
+      "designationEn": "Z-20KS search and rescue variant",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "空军型基础上的搜救/战斗搜救型，可执行战场搜救与战术救援。2023 年 7 月在解放军驻港部队航空开放日首次公开展示，配光电转塔、探照灯和搜救绞盘等任务设备。",
+      "sourceIds": ["f2", "f15"]
+    },
+    {
+      "id": "z-20j",
+      "designation": "直-20J（舰载通用型）",
+      "designationEn": "Z-20J naval utility variant",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "海军舰载通用/运输型，2024 年 11 月首次在第十五届中国航展公开亮相（3 架）；起落架加长加宽，尾梁和旋翼可折叠，可挂机枪吊舱、火箭弹和空对地导弹。2026 年 7 月官方报道显示，其已在 071 型船坞登陆舰和 075 型两栖攻击舰上参加两栖演练。",
+      "sourceIds": ["f2", "f3", "f7", "f8"]
+    },
+    {
+      "id": "z-20ka",
+      "designation": "直-20KA（空军空突型）",
+      "designationEn": "Z-20KA air assault variant",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "空军空降兵的空突/多用途型，在直-20K 基础上加装短翼挂架，可挂反坦克导弹和火箭弹巢，并可靠吊挂特种突击车。2024 年 2 月央视节目公开介绍其可超低空突防、全域全时出动；2025 年 9 月在长春航空展室外静展区展示。",
+      "sourceIds": ["f2", "f12", "f17"]
+    },
+    {
+      "id": "z-21",
+      "designation": "直-21（重型武装直升机）",
+      "designationEn": "Harbin Z-21",
+      "year": "2024",
+      "status": "prototype",
+      "summary": "基于直-20旋翼和尾部布局研制的重型武装直升机，采用串列双座布局。2024 年 3 月首次在公开影像中出现，仍处于原型试飞阶段，正式编号、武器配置和服役时间尚未获官方确认。",
+      "sourceIds": ["f1", "f14"]
+    },
+    {
+      "id": "z-20t",
+      "designation": "直-20T（陆军突击型）",
+      "designationEn": "Z-20T assault variant",
+      "year": "2025",
+      "status": "in-service",
+      "summary": "陆军突击型，在直-20 基础上加装武器、火控、稳瞄和防护设备。2025 年 9 月 3 日首次在阅兵式公开亮相，同年 10 月首次参加第七届天津直博会并进行飞行表演。机身两侧短翼共 4 个重型挂点，单侧可承重 400 kg 以上，综合载弹量超过 1.5 吨，可挂空空/空地导弹和火箭发射巢；机头光电转塔、向上排气和复合装甲是其显著特征。",
+      "sourceIds": ["f3", "f11", "f16"]
+    },
+    {
+      "id": "z-20k",
+      "designation": "直-20K（空军运输型）",
+      "designationEn": "Z-20K airborne transport variant",
+      "year": "2026",
+      "status": "in-service",
+      "summary": "空军运输型（K），主要装备空降兵，可执行人员物资运输、战场搜救等任务。2026 年 9 月随中国空军四型主战装备参加第二届埃及航展，为该型首次在国外航展公开展示。",
+      "sourceIds": ["f1", "f2", "f13"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Harbin Z-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1389448875"
+    },
+    {
+      "id": "f2",
+      "title": "直-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "95472741"
+    },
+    {
+      "id": "f3",
+      "title": "一机多型！它们见证中国战机系列化发展 - 中国航展30年",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com/c/2026-12-01/650022.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "2019年多用途直升机直20公开亮相",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com.cn/c/2026-04-03/642356.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "直-20，中国军队的又一款明星装备",
+      "publisher": "中国青年报",
+      "url": "http://zqb.cyol.com/html/2014-02/07/nw.D110000zgqnb_20140207_1-09.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Z-20 helicopter confirmed in Chinese military service",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/CHINA_209163/TopStories_209189/9641983.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "Z-20J helicopters join amphibious landing drills on Type 071, 075 ships, signaling enhanced combat capability",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16476466.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "舰载型！首次公开亮相→",
+      "publisher": "光明网（转自科技日报/央视军事）",
+      "url": "https://m.gmw.cn/2024-11/09/content_1303892282.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f9",
+      "title": "“直-20家族”再添新成员 直-20F首次公开亮相！",
+      "publisher": "央视网",
+      "url": "https://military.cctv.com/2026/11/29/ARTIFX8SN1PCPpUqwbfZrb6P261129.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f10",
+      "title": "Chinese navy shows off new anti-submarine helicopter",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/military/article/3175297/chinese-navy-shows-new-anti-submarine-helicopter",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f11",
+      "title": "直-20T的“突击进化”有多强",
+      "publisher": "科普时报",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2025-11/28/content_597787.htm?div=0",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f12",
+      "title": "［新闻直播间］翱翔蓝天的中国空军“明星装备” 直-20KA可超低空突防全域全时出动",
+      "publisher": "央视网",
+      "url": "https://tv.cctv.cn/2024/02/17/VIDE5ujqzwc1ou7FaLIOVjZv240217.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f13",
+      "title": "中国空军多型主力战机首次亮相国外航展",
+      "publisher": "解放军报（央视网转载）",
+      "url": "https://military.cctv.com/2026/09/11/ARTIdsi229wRS8BWv5tetHeN260911.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f14",
+      "title": "China’s New Heavy Attack Helicopter Spotted For The First Time (Updated)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/land/chinas-new-heavy-attack-helicopter-spotted-for-the-first-time",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f15",
+      "title": "驻港部队亮出好东西，直-20KS首次公开亮相！",
+      "publisher": "中华网",
+      "url": "https://military.china.com/photo/13004178/20230705/45138622_all.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f16",
+      "title": "直-20T为什么叫突击型直升机？",
+      "publisher": "央广网（转自央视新闻客户端）",
+      "url": "https://news.cnr.cn/native/gd/kx/20251017/t20251017_527398818.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f17",
+      "title": "室外静展区多角度看直20KA",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com/c/2025-09-19/628901.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "mq-9a",
+  "familyId": "mq-9-family",
+  "name": {
+    "zh": "MQ-9A“死神”",
+    "en": "General Atomics MQ-9A Reaper",
+    "aliases": ["MQ-9", "MQ-9A", "Reaper", "Predator B", "死神"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "general-atomics", "role": "prime", "note": "通用原子航空系统公司（GA-ASI）研制与生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2001-02-02",
+  "introduced": "2007-10",
+  "summary": "通用原子公司研制的中空长航时察打一体无人机，以长续航、卫星链路遥控和多模式传感器为核心，可挂载“地狱火”导弹与 500 磅级制导炸弹，长期承担美军及盟国的侦察监视与精确打击任务。",
+  "overview": [
+    {
+      "text": "MQ-9 源于公司自筹的“捕食者 B”（Predator B）计划，验证机 B-001 于 2001 年 2 月 2 日首飞；2002 年两架 YMQ-9 评估机交付美国空军。生产型 2007 年开始服役，当年 5 月第 432 联队组建并开始赴伊拉克、阿富汗执行任务，2007 年 10 月达到初始作战能力。它比 MQ-1“捕食者”更大、载荷更强，可沿用后者的地面控制系统；英国皇家空军于 2025 年 9 月退役其 MQ-9A，由 Protector 接替。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "MQ-9A 采用单发涡桨布局，翼展 20 m、最大起飞重量 4,760 kg、任务载荷约 1,700 kg，7 个挂点中常用的外挂能力约 3,000 lb。机载 AN/DAS-1 MTS-B 光电/红外转塔、Lynx 合成孔径雷达和数据链使其具备持续监视、目标指示与激光照射能力；Block 5 改进电气功率、通信与自动起降，增程型（ER）通过外挂副油箱把续航从约 27 小时提高到约 34 小时。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "截至 2026 年公开报道，持续高强度使用使美军 MQ-9A 机队规模明显下降，美国空军一方面评估更廉价的替代平台，另一方面 GA-ASI 于 2026 年 12 月 15 日宣布重启 MQ-9A 生产线，先恢复 Block 5 生产，再计划转向 Block 10 改进型。此前该机生产线在 2025 年关闭，累计为美国和英国、法国、西班牙、意大利、荷兰等盟国生产 575 架。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["察打一体无人机", "中空长航时", "美国空军", "通用原子", "无人机", "MALE", "UAV"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "机上无乘员；地面控制站通常由飞行员与传感器操作员 2 人操作" },
+    "passengers": { "typical": 0, "max": 0, "note": "无载人能力" },
+    "notes": "由地面控制站视距或卫星链路遥控，Block 5 及后续改进具备自动起降能力；武器使用由地面机组监控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 11, "unit": "m", "basis": "reported", "note": "36 ft 1 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 20, "unit": "m", "basis": "reported", "note": "65 ft 7 in", "sourceIds": ["s1"] },
+    "height": { "value": 3.81, "unit": "m", "basis": "reported", "note": "12 ft 6 in", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 2223, "unit": "kg", "basis": "reported", "note": "4,901 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 4760, "unit": "kg", "basis": "reported", "note": "10,494 lb；MQ-9A ER 约 5,307 kg，后续加强起落架构型可达约 5,300 kg", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 482, "unit": "km/h", "basis": "reported", "note": "约 300 mph/260 kn；GA-ASI 标称 240 KTAS（约 444 km/h）", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 313, "unit": "km/h", "basis": "reported", "note": "169 kn；公开资料另给出 150–170 kn（约 280–310 km/h）巡航范围", "sourceIds": ["s1"] },
+    "range": { "value": 1900, "unit": "km", "basis": "reported", "note": "1,000 nmi（1,200 mi）；MQ-9A ER 约 2,590 km（1,611 mi）", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15420, "unit": "m", "basis": "reported", "note": "50,000 ft；Block 5 公开资料称可升至 45,000 ft，MQ-9B 为 40,000 ft", "sourceIds": ["s1", "s2"] },
+    "notes": "续航约 27 小时（ISR 构型）；MQ-9A ER 提高到约 34 小时；Block 5 约 26 小时。典型作战高度约 25,000 ft。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制或任务剖面。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Honeywell TPE331-10",
+      "type": "涡桨发动机（配 DEEC 数字电子控制）",
+      "power": { "value": 671, "unit": "kW", "basis": "reported", "note": "900 shp；部分资料（含维基百科正文）称 950 shp（约 710 kW）", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "容错飞控系统与三余度航电架构（遥控/自主）",
+    "features": [
+      "地面控制站视距/卫星链路遥控",
+      "容错飞控系统",
+      "三余度航电系统架构",
+      "Block 5 及后续改进具备自动起降能力",
+      "Lynx 雷达、MTS-B 转塔等多传感器融合"
+    ],
+    "notes": "GA-ASI 称 MQ-9A 采用容错飞控系统和三余度航电架构；由飞行员、传感器操作员等地面机组实施任务控制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；Block 5 换装拖臂式主起落架以提高着陆重量，并支持自动起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1361,
+      "unit": "kg",
+      "basis": "official",
+      "note": "GA-ASI 标称外挂载荷 3,000 lb（1,361 kg），全机任务载荷约 3,850 lb（1,746 kg）含内部设备；美国空军/维基百科资料将外挂记为约 1,400 kg，取整口径不同。",
+      "sourceIds": ["s2"]
+    },
+    "hardpoints": 7,
+    "weapons": [
+      {
+        "weaponId": "agm-114-hellfire",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多可挂 8 枚（2020 年软件升级后），典型构型 4 枚；2025 年公开照片显示 6–10 枚多联装挂载。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "gbu-12-paveway-ii",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "500 lb 激光制导炸弹；典型构型与 4 枚“地狱火”混挂。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "gbu-38-jdam",
+        "roles": ["air-to-ground", "land-attack"],
+        "integration": "integrated",
+        "note": "500 lb JDAM；美国空军事实清单另列 GBU-49、GBU-54 等，未收入本目录白名单。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "aim-9x-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "tested",
+        "note": "2017 年 11 月首次击落小型靶机，2018 年公开；后续空对空能力仍在试验中，常态挂载情况未确认。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "7 个挂点中内侧 2 个各 680 kg、中段 2 个各 340 kg、外侧 2 个各 68 kg，中心挂点不常用；可挂副油箱。上表仅列本目录白名单内武器。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mq-9a/hero.jpg",
+      "width": 1600,
+      "height": 1143,
+      "alt": "MQ-9A“死神”无人机在阿富汗上空飞行，起落架放下，机翼下可见弹药",
+      "caption": "2007 年 12 月，MQ-9“死神”无人机在阿富汗执行“持久自由行动”任务后准备降落。",
+      "author": "Staff Sgt. Brian Ferguson / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
+      "sourceTitle": "File:MQ-9 Reaper in flight (2007).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mq-9a/photo-2.jpg",
+      "width": 1600,
+      "height": 892,
+      "alt": "挂载“地狱火”导弹和制导炸弹的 MQ-9“死神”在阿富汗跑道上滑行",
+      "caption": "2007 年 11 月 4 日，满挂弹药的 MQ-9“死神”在阿富汗跑道上滑行，机翼下可见“地狱火”导弹与制导炸弹。",
+      "author": "Staff Sgt. Brian Ferguson / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_taxis.jpg",
+      "sourceTitle": "File:MQ-9 Reaper taxis.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mq-9a/photo-3.jpg",
+      "width": 1280,
+      "height": 850,
+      "alt": "首架进驻克里奇空军基地的 MQ-9“死神”，垂尾上有 42 ATKS 标识",
+      "caption": "2007 年 3 月 13 日，首架进驻内华达州克里奇空军基地的 MQ-9“死神”滑入停机位，垂尾可见第 42 攻击中队（42 ATKS）标识。",
+      "author": "Senior Airman Larry E. Reid Jr. / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_MQ-9_Reaper_at_Creech_AFB_2007.jpg",
+      "sourceTitle": "File:First MQ-9 Reaper at Creech AFB 2007.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "General Atomics MQ-9 Reaper",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MQ-9A Reaper (Predator B)",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/remotely-piloted-aircraft/mq-9a",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "MQ-9 Reaper",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "General Atomics Reopens Legendary MQ-9A Reaper Production Line",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/ga-reopens-legendary-mq-9a-reaper-production-line",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

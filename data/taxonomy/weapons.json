@@ -1,0 +1,1339 @@
+{
+  "weapons": [
+    {
+      "id": "aim-9x-sidewinder",
+      "name": {
+        "zh": "AIM-9X“响尾蛇”近距空空导弹",
+        "en": "AIM-9X Sidewinder",
+        "aliases": ["AIM-9X", "Sidewinder"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["us"],
+      "summary": "AIM-9X 是“响尾蛇”系列的现役主要改型，装备美国及盟国战斗机，用于近距离空战。它采用红外成像导引头和大离轴角发射能力，并可通过 Block II 数据链实现发射后锁定。",
+      "guidance": "红外成像制导；Block II 增加数据链，具备发射后锁定（LOAL）能力。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AIM-9 Sidewinder",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "aim-120-amraam",
+      "name": {
+        "zh": "AIM-120“先进中距空空导弹”",
+        "en": "AIM-120 AMRAAM",
+        "aliases": ["AMRAAM"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["us"],
+      "summary": "AIM-120 AMRAAM 是美国及其盟国广泛使用的超视距空空导弹，以主动雷达末段制导实现“发射后不管”。它可全天候作战，并支持多目标交战。",
+      "guidance": "中段惯性/指令修正，末段主动雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AIM-120 AMRAAM",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-88g-aargm",
+      "name": {
+        "zh": "AGM-88G“先进反辐射制导导弹-增程型”",
+        "en": "AGM-88G AARGM-ER",
+        "aliases": ["AARGM-ER", "AGM-88G"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["anti-radiation"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-88G AARGM-ER 是 AGM-88E AARGM 的增程改进型，主要执行对敌防空雷达的压制与摧毁任务。它沿用 AARGM 的制导系统与战斗部，采用双脉冲固体火箭发动机并改进控制段，以扩大射程并适配 F-35 内埋弹舱。",
+      "guidance": "被动雷达寻的，配合 GPS/INS 中段与毫米波雷达末段制导（沿用 AGM-88E 制导系统）。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AGM-88 HARM",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AGM-88_HARM",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-84-harpoon",
+      "name": {
+        "zh": "AGM-84“鱼叉”反舰导弹",
+        "en": "AGM-84 Harpoon",
+        "aliases": ["Harpoon"]
+      },
+      "kind": "anti-ship-missile",
+      "roles": ["anti-ship"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-84“鱼叉”是美军及盟国广泛装备的空射反舰导弹，可打击水面舰艇。该弹以掠海飞行和主动雷达末段制导为特点，后续 Block II 引入 GPS/INS 以提高精度。",
+      "guidance": "惯性中段 + 主动雷达末段制导；Block II 增加 GPS/INS 导航。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Harpoon (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harpoon_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-158-jassm",
+      "name": {
+        "zh": "AGM-158 JASSM 防区外空射巡航导弹",
+        "en": "AGM-158 JASSM",
+        "aliases": ["JASSM"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-158 JASSM 是美国的隐身防区外空射巡航导弹，用于对高价值陆上目标实施精确打击。该弹采用涡轮喷气发动机，具备低可探测外形和自主末段目标识别能力。",
+      "guidance": "惯性导航 + GPS 修正，末段成像红外制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AGM-158 JASSM",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AGM-158_JASSM",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-158c-lrasm",
+      "name": {
+        "zh": "AGM-158C LRASM 远程反舰导弹",
+        "en": "AGM-158C LRASM",
+        "aliases": ["LRASM"]
+      },
+      "kind": "anti-ship-missile",
+      "roles": ["anti-ship"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-158C LRASM 是美国在 JASSM-ER 基础上研制的远程反舰导弹，可在复杂电磁环境中自主探测并攻击水面舰艇。它采用多模导引头、抗干扰 GPS/INS 和数据链，具备较强的目标识别与抗干扰能力。",
+      "guidance": "抗干扰 GPS/INS 中段，末段融合红外成像、被动射频/ESM 与数据链的多模制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AGM-158C LRASM",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AGM-158C_LRASM",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-154-jsow",
+      "name": {
+        "zh": "AGM-154 联合防区外武器",
+        "en": "AGM-154 JSOW",
+        "aliases": ["JSOW", "Joint Standoff Weapon"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-154 JSOW 是一种无动力滑翔制导炸弹，用于防区外对陆打击。其基本型采用 GPS/INS 制导，JSOW-C 增加红外成像末段导引头，可攻击加固目标。",
+      "guidance": "GPS/INS 制导；JSOW-C 增加红外成像末段制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AGM-154 Joint Standoff Weapon",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AGM-154_Joint_Standoff_Weapon",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-179-jagm",
+      "name": {
+        "zh": "AGM-179 联合空地导弹",
+        "en": "AGM-179 JAGM",
+        "aliases": ["JAGM"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-179 JAGM 是美国陆军、海军和海军陆战队联合发展的空射空地导弹，用于取代“地狱火”“陶”和“小牛”等型号。它采用激光与毫米波雷达双模导引头，主要打击地面目标，并可由多种空中平台发射。",
+      "guidance": "激光半主动 + 毫米波雷达双模导引头；JAGM-MR 增加红外成像，形成三模导引头。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AGM-179 JAGM",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AGM-179_JAGM",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "agm-114-hellfire",
+      "name": {
+        "zh": "AGM-114“地狱火”空地导弹",
+        "en": "AGM-114 Hellfire",
+        "aliases": ["Hellfire"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["us"],
+      "summary": "AGM-114“地狱火”是美国研制的精确打击导弹，最初用于反装甲，后扩展到无人机对高价值目标的打击。它可由直升机、无人机等多种平台发射，现有激光、毫米波雷达等多种导引方式。",
+      "guidance": "多数型别采用激光半主动制导；AGM-114L“长弓”采用毫米波雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AGM-114 Hellfire",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AGM-114_Hellfire",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "gbu-31-jdam",
+      "name": {
+        "zh": "GBU-31 JDAM 制导炸弹",
+        "en": "GBU-31 JDAM",
+        "aliases": ["GBU-31", "JDAM"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "GBU-31 是 JDAM 系列中的 2,000 磅级型号，由 Mk 84 或 BLU-109 弹体加装 GPS/INS 制导套件而成。它将普通炸弹转化为全天候精确制导弹药，用于打击固定或加固目标。",
+      "guidance": "GPS/INS 组合制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Joint Direct Attack Munition",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "gbu-32-jdam",
+      "name": {
+        "zh": "GBU-32 JDAM 制导炸弹",
+        "en": "GBU-32 JDAM",
+        "aliases": ["GBU-32", "JDAM"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "GBU-32 是 JDAM 系列中的 1,000 磅级型号，以 Mk 83 弹体加装 GPS/INS 制导套件而成。它具备全天候精确打击能力，供美国空军、海军和海军陆战队使用。",
+      "guidance": "GPS/INS 组合制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Joint Direct Attack Munition",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "gbu-38-jdam",
+      "name": {
+        "zh": "GBU-38 JDAM 制导炸弹",
+        "en": "GBU-38 JDAM",
+        "aliases": ["GBU-38", "JDAM"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "GBU-38 是 JDAM 系列中的 500 磅级型号，使用 Mk 82、BLU-111 等弹体加装 GPS/INS 制导套件。它用于全天候精确轰炸，供美国空军、海军和海军陆战队使用。",
+      "guidance": "GPS/INS 组合制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Joint Direct Attack Munition",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "gbu-39-sdb",
+      "name": {
+        "zh": "GBU-39 小直径炸弹",
+        "en": "GBU-39 Small Diameter Bomb",
+        "aliases": ["SDB", "GBU-39 SDB"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "GBU-39 小直径炸弹（SDB I）是一种轻量滑翔制导炸弹，用于攻击燃料库、掩体等固定目标。它采用 GPS 辅助惯性制导，战斗机可一次携带多枚以提高打击数量。",
+      "guidance": "GPS/INS 制导（SDB I）。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "GBU-39 Small Diameter Bomb",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/GBU-39_Small_Diameter_Bomb",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "gbu-57-mop",
+      "name": {
+        "zh": "GBU-57 巨型钻地弹",
+        "en": "GBU-57A/B MOP",
+        "aliases": ["MOP", "Massive Ordnance Penetrator"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "GBU-57 MOP 是美国空军装备的巨型钻地炸弹，用于摧毁深埋或加固目标。它由 BLU-127 弹体和 GPS/INS 制导组件组成，因体积和重量巨大，主要由 B-2 和 B-21 等战略轰炸机携带。",
+      "guidance": "GPS/INS 制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "GBU-57A/B MOP",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/GBU-57A/B_MOP",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "gbu-12-paveway-ii",
+      "name": {
+        "zh": "GBU-12“铺路”II 激光制导炸弹",
+        "en": "GBU-12 Paveway II",
+        "aliases": ["GBU-12", "Paveway II"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["us"],
+      "summary": "GBU-12 是“铺路”II 系列中的 500 磅级激光制导炸弹，由 Mk 82 弹体加装激光导引头和制导尾翼组件而成。它由机载或地面激光照射引导，用于精确打击点目标，常用于近距空中支援。",
+      "guidance": "激光半主动制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Paveway",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paveway",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "b61-12",
+      "name": {
+        "zh": "B61-12 核炸弹",
+        "en": "B61-12 nuclear bomb",
+        "aliases": ["B61", "B61 Mod 12"]
+      },
+      "kind": "other",
+      "roles": ["land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "B61-12 是美国 B61 系列热核重力炸弹的重要改进型，采用可变当量和多种引信选项。它配备新型制导尾翼组件，是美军唯一在役的战术核武器，供 F-35A、F-15E、F-16 等机型投放。",
+      "guidance": "B61-12 配新型制导尾翼组件（TKA）；B61 系列为可变当量重力炸弹。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "B61 nuclear bomb",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/B61_nuclear_bomb",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "b83-1",
+      "name": {
+        "zh": "B83-1 核炸弹",
+        "en": "B83-1 nuclear bomb",
+        "aliases": ["B83"]
+      },
+      "kind": "other",
+      "roles": ["land-attack"],
+      "originCountryIds": ["us"],
+      "summary": "B83 是美国于 1970 年代末研制、1983 年服役的可变当量热核炸弹，目前仍作为“持久储备”的一部分保留。该弹为无制导自由落体武器，自 2011 年 B53 退役后一直是美国库存中当量最大的核炸弹。",
+      "guidance": "无制导（自由落体）。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "B83 nuclear bomb",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/B83_nuclear_bomb",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "mk-82",
+      "name": {
+        "zh": "Mk 82 通用炸弹",
+        "en": "Mark 82 bomb",
+        "aliases": ["Mk 82", "Mk-82"]
+      },
+      "kind": "unguided-bomb",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["us"],
+      "summary": "Mk 82 是美国 Mark 80 系列的 500 磅级低阻通用炸弹，通常装填 Tritonal 炸药。它可自由落体投放，也可加装激光、GPS/INS 等制导套件，广泛用于对地攻击。",
+      "guidance": "无制导（自由落体）；可加装激光或 GPS/INS 等制导套件。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Mark 82 bomb",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark_82_bomb",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "hydra-70",
+      "name": {
+        "zh": "Hydra 70 火箭弹",
+        "en": "Hydra 70",
+        "aliases": ["Hydra-70", "2.75 英寸火箭弹"]
+      },
+      "kind": "rocket",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["us"],
+      "summary": "Hydra 70 是美国研制的 2.75 英寸（70 毫米）尾翼稳定火箭弹，主要执行空对地任务。它可配装多种战斗部，并可通过 APKWS 等套件改装为精确制导弹药。",
+      "guidance": "无制导火箭弹；可加装 APKWS 等精确制导套件。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Hydra 70",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hydra_70",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-73",
+      "name": {
+        "zh": "R-73 近距空空导弹",
+        "en": "R-73",
+        "aliases": ["AA-11 Archer"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["ru"],
+      "summary": "R-73 是苏联/俄罗斯研制的近距红外制导空空导弹，装备 MiG-29、Su-27 等战斗机。它具备较高的离轴发射能力，可与头盔瞄准具配合使用。",
+      "guidance": "红外寻的制导，配合头盔瞄准具可进行大离轴角发射。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-73 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-73_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-77-1",
+      "name": {
+        "zh": "R-77-1 中距空空导弹",
+        "en": "R-77-1",
+        "aliases": ["RVV-SD", "AA-12 Adder"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["ru"],
+      "summary": "R-77-1 是 R-77 主动雷达制导中距空空导弹的改进型，出口型号称为 RVV-SD。与基本型相比，它提高了射程并增加了发射重量，用于超视距空战。",
+      "guidance": "中段惯性/指令修正，末段主动雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-77",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-77",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-27",
+      "name": {
+        "zh": "R-27 中距空空导弹",
+        "en": "R-27",
+        "aliases": ["AA-10 Alamo"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["ru"],
+      "summary": "R-27 是苏联/俄罗斯研制的中距空空导弹，装备 MiG-29、Su-27、Su-30、Su-35 等战斗机。该系列按导引头分为半主动雷达制导和红外制导两大类型，并有增程型。",
+      "guidance": "按型别采用半主动雷达制导（R-27R/ER）或红外制导（R-27T/ET）。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-27 (air-to-air missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-27_(air-to-air_missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-31",
+      "name": {
+        "zh": "Kh-31 超音速空射导弹",
+        "en": "Kh-31",
+        "aliases": ["AS-17 Krypton"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["anti-ship", "anti-radiation", "air-to-ground"],
+      "originCountryIds": ["ru"],
+      "summary": "Kh-31 是苏联/俄罗斯研制的超音速空射导弹，采用冲压发动机推进。Kh-31A 为反舰型，采用主动雷达导引头；Kh-31P 为反辐射型，采用被动雷达导引头。",
+      "guidance": "Kh-31A 采用主动雷达末段导引；Kh-31P 采用被动雷达寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-31",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-31",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-59",
+      "name": {
+        "zh": "Kh-59 空射巡航导弹",
+        "en": "Kh-59",
+        "aliases": ["AS-13 Kingbolt", "Kh-59 Ovod"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack", "anti-ship"],
+      "originCountryIds": ["ru"],
+      "summary": "Kh-59 是俄罗斯的空射巡航导弹，采用两级固体燃料发动机，主要用于对陆攻击。Kh-59M 改进型换装涡扇发动机并增大战斗部，Kh-59MK 则为反舰型。",
+      "guidance": "惯性中段 + 电视末段制导；Kh-59MK 采用主动雷达导引头，改进型可换装电视/红外成像导引头。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-59",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-59",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-101",
+      "name": {
+        "zh": "Kh-101 空射巡航导弹",
+        "en": "Kh-101",
+        "aliases": ["AS-23A Kodiak"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["ru"],
+      "summary": "Kh-101 是俄罗斯的隐身空射巡航导弹，由图-95MS、图-160 等战略轰炸机携带，用于远程对陆打击。它采用常规战斗部，并配有诱饵投放器等自卫措施。",
+      "guidance": "升级型采用 Otblesk-U 光学制导系统，可将实时地形图像与存储数据比对；并配备 L-504 干扰弹投放器。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-101",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-101",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-102",
+      "name": {
+        "zh": "Kh-102 核空射巡航导弹",
+        "en": "Kh-102",
+        "aliases": ["AS-23B Kodiak"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["ru"],
+      "summary": "Kh-102 是 Kh-101 的核战斗部型，与 Kh-101 同属俄罗斯新一代空射隐身巡航导弹。它由战略轰炸机携带，承担核威慑与远程打击任务。",
+      "guidance": "与 Kh-101 同源的制导系统。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-101",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-101",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-555",
+      "name": {
+        "zh": "Kh-555 空射巡航导弹",
+        "en": "Kh-555",
+        "aliases": ["AS-22 Kluge"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["ru"],
+      "summary": "Kh-555 是 Kh-55 的常规战斗部改进型，采用改进的制导系统和战斗部，由图-95MS 等轰炸机携带。它于 2004 年服役，主要用于对陆精确打击。",
+      "guidance": "惯性制导 + 地形匹配（Kh-55 系列），Kh-555 采用改进的制导系统。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-55",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-55",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "fab-500",
+      "name": {
+        "zh": "FAB-500 航空炸弹",
+        "en": "FAB-500",
+        "aliases": ["ФАБ-500"]
+      },
+      "kind": "unguided-bomb",
+      "roles": ["air-to-ground"],
+      "originCountryIds": ["ru"],
+      "summary": "FAB-500 是苏联/俄罗斯的 500 千克级通用高爆航空炸弹系列，自 1931 年起发展。最新型号可加装 UMPK 滑翔套件，获得卫星制导和防区外打击能力。",
+      "guidance": "无制导（自由落体）；可加装 UMPK 滑翔/卫星制导套件。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "FAB-500",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/FAB-500",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "9k121-vikhr",
+      "name": {
+        "zh": "9K121“旋风”反坦克导弹",
+        "en": "9K121 Vikhr",
+        "aliases": ["Vikhr", "AT-16 Scallion"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["ru"],
+      "summary": "9K121“旋风”是苏联/俄罗斯的激光驾束反坦克导弹，可由卡-50、卡-52 武装直升机和苏-25T 攻击机发射。它主要用于打击装甲目标。",
+      "guidance": "激光驾束制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "9K121 Vikhr",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/9K121_Vikhr",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "igla-s",
+      "name": {
+        "zh": "Igla-S 便携式防空导弹",
+        "en": "9K338 Igla-S",
+        "aliases": ["SA-24 Grinch", "Igla-S"]
+      },
+      "kind": "other",
+      "roles": ["other"],
+      "originCountryIds": ["ru"],
+      "summary": "Igla-S（9K338）是 Igla 系列便携式防空导弹的最新改进型，2004 年服役。它采用红外寻的制导，用于单兵防空，可攻击低空飞机和直升机。",
+      "guidance": "被动红外寻的制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "9K38 Igla",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/9K38_Igla",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "s-8",
+      "name": {
+        "zh": "S-8 航空火箭弹",
+        "en": "S-8",
+        "aliases": ["S-8 rocket"]
+      },
+      "kind": "rocket",
+      "roles": ["air-to-ground"],
+      "originCountryIds": ["ru"],
+      "summary": "S-8 是苏联研制的 80 毫米航空火箭弹，1970 年代开始发展，用于战斗轰炸机和直升机对地攻击。它装备俄罗斯空天军及多个出口用户。",
+      "guidance": "无制导火箭弹。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "S-8 (rocket)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S-8_(rocket)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-25",
+      "name": {
+        "zh": "Kh-25 空地导弹",
+        "en": "Kh-25",
+        "aliases": ["AS-10 Karen", "Kh-25M"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["air-to-ground", "anti-radiation", "close-air-support"],
+      "originCountryIds": ["ru"],
+      "summary": "Kh-25 是苏联/俄罗斯的轻型空地导弹家族，采用模块化制导方式。Kh-25ML 为激光制导型，Kh-25MR 为无线电指令制导型，Kh-25MP 为反辐射型。",
+      "guidance": "模块化制导：Kh-25ML 激光半主动、Kh-25MR 无线电指令、Kh-25MP 被动雷达寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-25",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-25",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "pl-10",
+      "name": {
+        "zh": "PL-10 近距空空导弹",
+        "en": "PL-10",
+        "aliases": ["霹雳-10", "PL-10E"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["cn"],
+      "summary": "PL-10 是中国研制的短程红外制导空空导弹，主要用于近距格斗。它采用红外成像导引头，具备大离轴角发射能力，并出现换装小型主动雷达导引头的改型。",
+      "guidance": "红外成像制导；另有换装小型主动雷达导引头的改型。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "PL-10",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PL-10",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "pl-12",
+      "name": {
+        "zh": "PL-12 中距空空导弹",
+        "en": "PL-12",
+        "aliases": ["霹雳-12", "SD-10"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["cn"],
+      "summary": "PL-12 是中国主动雷达制导的超视距空空导弹，2005 年进入解放军空军服役。它采用数据链中段制导和主动雷达末段制导，出口型号为 SD-10。",
+      "guidance": "数据链中段制导 + 主动雷达末段制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "PL-12",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PL-12",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "pl-15",
+      "name": {
+        "zh": "PL-15 远程空空导弹",
+        "en": "PL-15",
+        "aliases": ["霹雳-15"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["cn"],
+      "summary": "PL-15 是中国研制的中远程主动雷达制导空空导弹，装备解放军空军和海军航空兵。它采用小型有源相控阵雷达导引头，具备主动和被动工作模式，抗干扰能力较强。",
+      "guidance": "小型有源相控阵雷达制导，具备主动/被动工作模式。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "PL-15",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PL-15",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "pl-17",
+      "name": {
+        "zh": "PL-17 超远程空空导弹",
+        "en": "PL-17",
+        "aliases": ["PL-20", "CH-AA-12 Auger"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["cn"],
+      "summary": "PL-17 是中国研制的超远程主动雷达制导空空导弹，主要用于打击加油机、预警机等高价值空中目标。导弹弹体较大，公开报道认为其射程约 400 公里，可由歼-16、苏-30MKK 和苏-35 等战机携带。",
+      "guidance": "主动雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "PL-17",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PL-17",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "yj-91",
+      "name": {
+        "zh": "YJ-91 反辐射导弹",
+        "en": "YJ-91",
+        "aliases": ["鹰击-91"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["anti-radiation", "anti-ship"],
+      "originCountryIds": ["cn"],
+      "summary": "YJ-91 是中国在 Kh-31P 基础上研制的空射反辐射导弹，用于攻击敌方雷达等辐射源。其反舰型 YJ-91A 则用于打击水面舰艇。",
+      "guidance": "被动雷达寻的制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "YJ-91",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/YJ-91",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "ld-10",
+      "name": {
+        "zh": "LD-10 反辐射导弹",
+        "en": "LD-10",
+        "aliases": ["LD-10 ARM"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["anti-radiation"],
+      "originCountryIds": ["cn"],
+      "summary": "LD-10 是以 SD-10（PL-12 出口型）为基础发展的中国空射反辐射导弹，用于压制和摧毁敌方雷达。它与 PL-12 系列同源，属于反辐射作战用途的改型。",
+      "guidance": "被动雷达寻的制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "PL-12",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PL-12",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kd-88",
+      "name": {
+        "zh": "KD-88 空地导弹",
+        "en": "KD-88",
+        "aliases": ["空地-88", "TL-7"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["cn"],
+      "summary": "KD-88 是中国洪都航空工业集团研制的防区外对陆攻击导弹，由 YJ-83 发展而来。它采用电视/CCD 末段导引头，KD-88A 改用红外成像导引头，出口型号称为 TL-7。",
+      "guidance": "电视/CCD 末段制导（KD-88A 为红外成像导引头）。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "KD-88",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/KD-88",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "yj-12",
+      "name": {
+        "zh": "YJ-12 超音速反舰导弹",
+        "en": "YJ-12",
+        "aliases": ["鹰击-12"]
+      },
+      "kind": "anti-ship-missile",
+      "roles": ["anti-ship"],
+      "originCountryIds": ["cn"],
+      "summary": "YJ-12 是中国研制的超音速反舰导弹，可由空中、陆上和舰艇平台发射。公开资料称其采用北斗卫星导航与主动雷达末段制导，出口型号为 CM-302。",
+      "guidance": "北斗卫星导航中段 + 主动雷达末段制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "YJ-12",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/YJ-12",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kd-20",
+      "name": {
+        "zh": "KD-20 空射巡航导弹",
+        "en": "KD-20",
+        "aliases": ["空地-20", "CJ-10K"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["cn"],
+      "summary": "KD-20 是中国空射对陆巡航导弹，属于 CJ-10 系列的空射型号，主要由轰-6系列轰炸机携带。公开资料对 KD-20 的对应关系存在不同说法，空射型 CJ-10K 与反舰型 YJ-100 均有来源称为 KD-20。",
+      "guidance": "惯性导航 + 卫星导航 + 地形匹配（CJ-10 系列），末段可能采用景象匹配。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "CJ-10 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/CJ-10_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "yj-83k",
+      "name": {
+        "zh": "YJ-83K 空射反舰导弹",
+        "en": "YJ-83K",
+        "aliases": ["鹰击-83K", "C-802AK"]
+      },
+      "kind": "anti-ship-missile",
+      "roles": ["anti-ship"],
+      "originCountryIds": ["cn"],
+      "summary": "YJ-83K 是 YJ-83 反舰导弹的空射型，装备解放军海军航空兵和空军。它采用涡轮喷气发动机和主动雷达末段制导，是解放军空射反舰作战的标配武器之一。",
+      "guidance": "惯性中段 + 主动雷达末段制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "YJ-83",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/YJ-83",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "ls-6",
+      "name": {
+        "zh": "LS-6 雷石制导滑翔炸弹",
+        "en": "LS-6",
+        "aliases": ["雷石-6", "LS-6 glide bomb"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack"],
+      "originCountryIds": ["cn"],
+      "summary": "LS-6 是中国航空工业集团下属洛阳光电技术发展中心研制的雷石（LS）系列卫星制导滑翔炸弹，2006 年在珠海航展首次公开。它通过制导模块和滑翔翼套件，将普通炸弹改装为防区外精确制导弹药。",
+      "guidance": "惯性/卫星组合制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "LS PGB",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/LS_PGB",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "akd-10",
+      "name": {
+        "zh": "AKD-10 空射反坦克导弹",
+        "en": "AKD-10",
+        "aliases": ["空地-10"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["cn"],
+      "summary": "AKD-10 是中国研制的空射反坦克导弹，主要装备武装直升机。早期型号采用激光半主动制导，后期型号可能改用毫米波雷达导引头；改进型 BA-21 据报采用毫米波/激光半主动双模导引头。",
+      "guidance": "早期型激光半主动制导，后期型可能采用毫米波雷达；BA-21 为毫米波/激光半主动双模。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AKD-10",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AKD-10",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "ty-90",
+      "name": {
+        "zh": "TY-90 直升机空空导弹",
+        "en": "TY-90",
+        "aliases": ["天燕-90", "CH-SA-13"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["cn"],
+      "summary": "TY-90（天燕-90）是中国专门为武装直升机空战研制的空对空导弹。它采用红外寻的制导，主要用于直升机之间的空战，并发展了双波段和红外成像导引头等改进型。",
+      "guidance": "红外寻的制导；改进型采用红外/紫外双波段或红外成像导引头。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "TY-90",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/TY-90",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "meteor",
+      "name": {
+        "zh": "“流星”超视距空空导弹",
+        "en": "Meteor",
+        "aliases": ["Meteor BVRAAM"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["gb", "fr", "de", "it", "es", "se"],
+      "summary": "“流星”是 MBDA 研制的欧洲超视距主动雷达制导空空导弹，2003 年至 2018 年完成研制。它采用固体燃料冲压发动机，可在远距离上持续机动，并具备多目标交战能力。",
+      "guidance": "主动雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Meteor (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Meteor_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "mica",
+      "name": {
+        "zh": "“米卡”中近距空空导弹",
+        "en": "MICA",
+        "aliases": ["MICA RF", "MICA IR"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["fr"],
+      "summary": "MICA 是法国研制的中近距空空导弹，有主动雷达制导的 MICA RF 和红外成像制导的 MICA IR 两种型别。它采用推力矢量控制，具备较强的机动能力和对抗措施能力。",
+      "guidance": "MICA RF 为主动雷达制导，MICA IR 为红外成像制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "MICA (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/MICA_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "scalp-eg",
+      "name": {
+        "zh": "SCALP-EG 空射巡航导弹",
+        "en": "SCALP-EG",
+        "aliases": ["Storm Shadow"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["fr"],
+      "summary": "SCALP-EG 是法国对“风暴之影”空射巡航导弹的称呼，由 MBDA 生产，用于远程精确对陆打击。该弹具有低可探测外形，采用地形匹配中段制导和红外成像末段制导。",
+      "guidance": "惯性/地形匹配（TERCOM）中段，末段红外成像制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Storm Shadow",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Storm_Shadow",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "aasm-hammer",
+      "name": {
+        "zh": "AASM“铁锤”模块化制导炸弹",
+        "en": "AASM Hammer",
+        "aliases": ["Armement Air-Sol Modulaire", "AASM"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "land-attack", "close-air-support"],
+      "originCountryIds": ["fr"],
+      "summary": "AASM“铁锤”是法国研制的模块化空对地制导武器，由制导组件、增程尾翼套件和 125 至 1,000 千克级炸弹组成。它用于近距空中支援和纵深打击，可选 GPS/INS、红外成像或激光制导型别。",
+      "guidance": "基础型 GPS/INS 制导，另有红外成像和激光半主动制导型别。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Armement Air-Sol Modulaire",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Armement_Air-Sol_Modulaire",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "exocet-am39",
+      "name": {
+        "zh": "AM39“飞鱼”空射反舰导弹",
+        "en": "AM39 Exocet",
+        "aliases": ["Exocet AM39", "飞鱼"]
+      },
+      "kind": "anti-ship-missile",
+      "roles": ["anti-ship"],
+      "originCountryIds": ["fr"],
+      "summary": "AM39“飞鱼”是法国“飞鱼”系列的空射反舰导弹，可由战斗机、海上巡逻机和直升机携带。它以掠海飞行和主动雷达末段制导为特点，是装备范围较广的反舰武器。",
+      "guidance": "惯性中段 + 主动雷达末段制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Exocet",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exocet",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "iris-t",
+      "name": {
+        "zh": "IRIS-T 红外制导空空导弹",
+        "en": "IRIS-T",
+        "aliases": ["AIM-2000"]
+      },
+      "kind": "air-to-air-missile",
+      "roles": ["air-to-air"],
+      "originCountryIds": ["de"],
+      "summary": "IRIS-T 是德国主导研制的短程红外制导空空导弹，也被称为 AIM-2000。它主要用于近距空战，并在此基础上发展了地面发射的 IRIS-T SLS 和 IRIS-T SLM 等防空型号。",
+      "guidance": "红外制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "IRIS-T",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/IRIS-T",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "brimstone",
+      "name": {
+        "zh": "“硫磺石”空地导弹",
+        "en": "Brimstone",
+        "aliases": ["Brimstone missile"]
+      },
+      "kind": "air-to-ground-missile",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["gb"],
+      "summary": "“硫磺石”是 MBDA UK 为英国皇家空军研制的空地导弹，最初用于攻击装甲集群，并可由地面或空中平台发射。它采用毫米波主动雷达制导，后续双模型增加激光制导。",
+      "guidance": "毫米波主动雷达制导；双模型增加激光半主动制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Brimstone (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brimstone_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "paveway-iv",
+      "name": {
+        "zh": "“铺路”IV 双模制导炸弹",
+        "en": "Paveway IV",
+        "aliases": ["Paveway IV"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["gb"],
+      "summary": "Paveway IV 是英国雷神公司研制的双模制导炸弹，基于 Mk 82 弹体并采用 GPS/INS 与激光制导。它是“铺路”系列的最新发展型，装备英国皇家空军，并已在 F-35 上完成投放试验。",
+      "guidance": "GPS/INS + 激光半主动双模制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Paveway IV",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paveway_IV",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "storm-shadow",
+      "name": {
+        "zh": "“风暴之影”空射巡航导弹",
+        "en": "Storm Shadow",
+        "aliases": ["SCALP-EG"]
+      },
+      "kind": "cruise-missile",
+      "roles": ["land-attack"],
+      "originCountryIds": ["gb", "fr"],
+      "summary": "“风暴之影”是英法联合研制的低可探测远程空射巡航导弹，由 MBDA 生产。它采用地形匹配中段制导和红外成像末段制导，用于打击高价值固定目标；法国称之为 SCALP-EG。",
+      "guidance": "惯性/地形匹配（TERCOM）中段，末段红外成像制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Storm Shadow",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Storm_Shadow",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "mam-l",
+      "name": {
+        "zh": "MAM-L 智能微型炸弹",
+        "en": "MAM-L",
+        "aliases": ["MAM-L Smart Micro Munition"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["tr"],
+      "summary": "MAM-L 是土耳其 Roketsan 研制的智能微型弹药，主要供无人机和轻型攻击机使用，可打击静止和移动目标。它采用惯性导航与激光半主动制导，并发展了红外成像导引头的 MAM-L IIR 型。",
+      "guidance": "惯性导航 + 激光半主动制导；MAM-L IIR 改用红外成像导引头。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Mini Akıllı Mühimmat",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mini_Ak%C4%B1ll%C4%B1_M%C3%BChimmat",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        },
+        {
+          "id": "w2",
+          "title": "MAM-L Smart Micro Munition",
+          "publisher": "Roketsan",
+          "url": "https://www.roketsan.com.tr/en/solutions/products/air-systems/mam-l/",
+          "accessedAt": "2026-12-30",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "mam-c",
+      "name": {
+        "zh": "MAM-C 智能微型炸弹",
+        "en": "MAM-C",
+        "aliases": ["MAM-C Smart Micro Munition"]
+      },
+      "kind": "guided-bomb",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["tr"],
+      "summary": "MAM-C 是 Roketsan 智能微型弹药（MAM）家族中的轻型型号，主要装备无人机和轻型攻击机，用于攻击人员、车辆等地面目标。它采用惯性测量单元与激光半主动导引头。",
+      "guidance": "惯性测量单元 + 激光半主动导引头。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Mini Akıllı Mühimmat",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mini_Ak%C4%B1ll%C4%B1_M%C3%BChimmat",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        },
+        {
+          "id": "w2",
+          "title": "MAM-C Smart Micro Munition",
+          "publisher": "Roketsan",
+          "url": "https://www.roketsan.com.tr/en/solutions/products/air-systems/mam-c/",
+          "accessedAt": "2026-12-30",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "cirit",
+      "name": {
+        "zh": "Cirit 70 毫米激光制导火箭弹",
+        "en": "Cirit",
+        "aliases": ["CIRIT", "Roketsan Cirit"]
+      },
+      "kind": "rocket",
+      "roles": ["air-to-ground", "close-air-support"],
+      "originCountryIds": ["tr"],
+      "summary": "Cirit 是土耳其 Roketsan 研制的 70 毫米激光制导火箭弹，主要为武装直升机提供低成本精确打击能力。它用于攻击轻型装甲、无装甲车辆和人员等目标。",
+      "guidance": "激光半主动制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Roketsan Cirit",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roketsan_Cirit",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        },
+        {
+          "id": "w2",
+          "title": "CIRIT",
+          "publisher": "Roketsan",
+          "url": "https://www.roketsan.com.tr/en/solutions/products/land-systems/cirit/",
+          "accessedAt": "2026-12-30",
+          "type": "official"
+        }
+      ]
+    }
+  ]
+}

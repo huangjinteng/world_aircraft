@@ -1,0 +1,156 @@
+{
+  "id": "a400m-family",
+  "name": { "zh": "A400M“阿特拉斯”系列", "en": "Airbus A400M Atlas family" },
+  "aliases": ["A400M", "Atlas", "阿特拉斯", "Grizzly"],
+  "summary": "欧洲七国联合研制的四发涡桨军用运输机家族，研制型称Grizzly，生产型为A400M-180 Atlas；已出口马来西亚、哈萨克斯坦和印度尼西亚，2026年德国又批准增购16架战术构型。截至2026年10月交付141架、剩余37架订单，并持续发展消防和多任务系统等能力。",
+  "timeline": [
+    {
+      "id": "a400m-grizzly",
+      "designation": "A400M Grizzly",
+      "designationEn": "A400M Grizzly (development aircraft)",
+      "year": "2009",
+      "status": "prototype",
+      "summary": "研制与试验批次，共5架原型/试验机，第6架取消；2009年12月11日在塞维利亚首飞，用于发动机、航电、加油和空投等试验。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a400m-180-atlas",
+      "designation": "A400M-180 Atlas",
+      "designationEn": "A400M-180 Atlas",
+      "year": "2013",
+      "status": "in-service",
+      "aircraftId": "a400m",
+      "summary": "生产型，2013年3月获EASA型号合格证，2013年8月首架交付法国空军；总装和交付位于西班牙塞维利亚，最大商载37吨。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "a400m-180-malaysia",
+      "designation": "A400M-180（马来西亚）",
+      "designationEn": "A400M-180 (Malaysia)",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "马来西亚2005年订购4架，2015年3月接收首架，成为首个非欧洲运营国。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a400m-180-tactical",
+      "designation": "A400M-180（战术增强标准）",
+      "designationEn": "A400M-180 tactical baseline",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "2016年起交付的战术增强标准，增加驾驶舱装甲和防御辅助子系统（DASS），并具备空中受油能力；法国在2016年6月接收首架具备完整战术能力的A400M。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a400m-180-kazakhstan",
+      "designation": "A400M-180（哈萨克斯坦）",
+      "designationEn": "A400M-180 (Kazakhstan)",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "哈萨克斯坦2021年订购2架；首架2024年12月交付，第二架2026年11月交付，成为第9个运营国。",
+      "sourceIds": ["f5", "f8"]
+    },
+    {
+      "id": "a400m-180-indonesia",
+      "designation": "A400M-180（印度尼西亚）",
+      "designationEn": "A400M-180 (Indonesia)",
+      "year": "2025",
+      "status": "in-service",
+      "summary": "印度尼西亚2021年订购2架；首架2025年11月3日交付，第二架2026年3月交付。2025年11月印尼政府表示正考虑再增购4架。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "a400m-pms",
+      "designation": "A400M 并行任务系统（PMS）",
+      "designationEn": "A400M Parallel Mission System",
+      "year": "2026",
+      "status": "planned",
+      "summary": "2026年6月法国成为并行任务系统升级的首个客户，由OCCAR代表法国军备总局授标；首架改装计划2027年，试飞计划2028年，初始作战能力预计在本十年末，重点为情报、监视和侦察任务。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a400m-firefighting-kit",
+      "designation": "A400M 消防套件（滚装）",
+      "designationEn": "A400M roll-on/roll-off firefighting kit",
+      "year": "2026",
+      "status": "testing",
+      "summary": "空客研制的滚装灭火套件，2026年7月法国空军A400M首次以该套件执行灭火任务；套件可快速加装或撤除，仍处于能力开发与推广阶段。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a400m-180-germany",
+      "designation": "A400M-180（德国战术增购批次）",
+      "designationEn": "A400M-180 (additional German tactical batch)",
+      "year": "2026",
+      "status": "planned",
+      "summary": "2026年11月13日德国联邦议院预算委员会批准增购16架战术构型，以替换最早16架仅适合后勤运输的飞机；合同尚未签订，若执行，按当前年产约8架计算可增加约两年生产任务。",
+      "sourceIds": ["f4", "f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Airbus A400M Atlas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "A400M",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/products-services/defence/military-aircraft/a400m",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "El 'A400M', preparado para grandes misiones",
+      "publisher": "Ministerio de Defensa de España",
+      "url": "https://www.defensa.gob.es/comun/slider/2021/08/210823-a400m-grandes-misiones.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Germany approves budget to replace 16 older A400Ms with new aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/germany-approves-budget-to-replace-16-older-a400ms-with-new-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Kazakhstan welcomes its first A400M",
+      "publisher": "Shephard",
+      "url": "https://shephardmedia.com/news/air-warfare/kazakhstan-welcomes-its-first-a400m/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Alemanha dá passo decisivo para comprar mais 16 Airbus A400M e prolongar produção",
+      "publisher": "AIRWAY",
+      "url": "https://www.airway.com.br/alemanha-da-passo-decisivo-para-comprar-mais-16-airbus-a400-m-e-prolongar-producao/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Airbus delivers first A400M to Indonesia",
+      "publisher": "Airbus Defence and Space",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2025-11-airbus-delivers-first-a400m-to-indonesia",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "Kazakhstan Receives Second Airbus A400M",
+      "publisher": "Asian Defence Journal",
+      "url": "https://adj.com.my/news/2026/11/06/kazakhstan-receives-second-airbus-a400m/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

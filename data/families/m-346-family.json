@@ -1,0 +1,175 @@
+{
+  "id": "m-346-family",
+  "name": { "zh": "M-346“大师”系列", "en": "Leonardo M-346 Master family" },
+  "aliases": ["M-346", "Master", "T-346A", "M-346FA", "M-346LFFA"],
+  "summary": "意大利莱昂纳多（原阿莱尼亚·阿埃尔马基）研制的双发高级喷气教练机家族，源自与雅克夫列夫合作的 Yak/AEM-130；含 M-346 基型、T-346A 军用编号、M-346FT/FA 战斗教练/攻击型、M-346LFFA 演示机、Block 20 升级，以及面向美国、奥地利、印度尼西亚等国的衍生方案。",
+  "timeline": [
+    {
+      "id": "m-346",
+      "designation": "M-346",
+      "designationEn": "M-346 Master",
+      "year": "2004",
+      "status": "in-service",
+      "aircraftId": "m-346",
+      "summary": "基础型高级喷气教练机，2004 年 7 月 15 日首飞，2011 年 6 月获得意大利军方型号合格证，2015 年 9 月开始在意大利空军承担训练课程。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "t-346a",
+      "designation": "T-346A",
+      "designationEn": "T-346A (Italian military designation)",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "意大利军方自 2012 年起使用的 M-346 军用编号。意大利空军至 2025 年有 22 架在役，2024 年 12 月又订购 20 架（含 5 架训练型与 15 架供“三色箭”表演队使用的 T-346 PAN）。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "m-346lca",
+      "designation": "M-346LCA",
+      "designationEn": "M-346 Light Combat Aircraft",
+      "year": "2015",
+      "status": "cancelled",
+      "summary": "2015 年向波兰提出的轻型作战型方案，用于替换苏-22；该名称后来不再使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "m-346ft",
+      "designation": "M-346FT",
+      "designationEn": "M-346 Fighter Trainer",
+      "year": "2016",
+      "status": "planned",
+      "summary": "2016 年推出的战斗教练型，可在训练与作战任务间切换；增加战术数据链和武器使用能力，但未对机体硬件做重大改动。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "m-346fa",
+      "designation": "M-346FA",
+      "designationEn": "M-346 Fighter Attack",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "2017 年 6 月公布的轻型多用途攻击型，配 Grifo-M346 雷达、7 个挂点、3,000 kg 外挂能力与降低雷达特征的措施；土库曼斯坦采购 4 架，尼日利亚首批 3 架于 2026 年 7 月通过验收。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "m-346lffa",
+      "designation": "M-346LFFA",
+      "designationEn": "M-346 Light Fighter Family of Aircraft demonstrator",
+      "year": "2020",
+      "status": "testing",
+      "summary": "莱昂纳多轻型战斗机家族（Light Fighter Family of Aircraft）演示机，2020 年 7 月 13 日以完整构型首飞；设 7 个挂点，翼尖挂 AIM-9M 模型弹，并加装新机头天线与 DASS 自卫系统。该系列此前的市场名称包括 M-346FA。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "m-346-block-20",
+      "designation": "M-346 Block 20",
+      "designationEn": "M-346 T/F Block 20",
+      "year": "2024",
+      "status": "planned",
+      "summary": "2024 年 7 月启动的能力提升标准，分为 M-346 T Block 20（教练型）与 M-346 F Block 20（作战型）；升级核心航电、导航/识别、任务设备、地面训练系统，F 型增加有源相控阵雷达、Link 16 和新座舱显示。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "m-346n-its",
+      "designation": "M-346N ITS",
+      "designationEn": "M-346N Integrated Training System",
+      "year": "2024",
+      "status": "planned",
+      "summary": "面向美国海军初级喷气训练系统（UJTS）的舰载教练机方案，莱昂纳多与德事隆航空合作，拟与洛克希德·马丁/KAI 的 TF-50N 等竞争。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-100",
+      "designation": "T-100",
+      "designationEn": "Leonardo T-100",
+      "year": "2016",
+      "status": "cancelled",
+      "summary": "莱昂纳多面向美国空军 T-X 计划的型号名称，最终败给波音-萨博的 T-7A。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "m-346fga",
+      "designation": "M-346FGA（尼日利亚）",
+      "designationEn": "M-346FGA (Nigeria)",
+      "year": "2026",
+      "status": "in-service",
+      "summary": "尼日利亚空军采用的战斗攻击型编号，合同涉及 24 架 M-346FA；首批 3 架于 2026 年 7 月通过工厂验收。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "m-346f-block-20-austria",
+      "designation": "M-346F Block 20（奥地利）",
+      "designationEn": "M-346F Block 20 for Austria",
+      "year": "2025",
+      "status": "planned",
+      "summary": "奥地利 2025 年 12 月 17 日签署合同，订购 12 架 M-346F Block 20 多用途飞机，用于防空、对地任务与军事飞行员训练。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "m-346f-block-20-indonesia",
+      "designation": "M-346F Block 20（印度尼西亚）",
+      "designationEn": "M-346F Block 20 for Indonesia",
+      "year": "2026",
+      "status": "planned",
+      "summary": "印度尼西亚 2026 年 7 月 21 日签署合同，订购 12 架 M-346F Block 20 轻型多用途战斗机，交付预计从 2030 年开始。",
+      "sourceIds": ["f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Leonardo M-346",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leonardo_M-346",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "M-346 Master",
+      "publisher": "Leonardo",
+      "url": "https://www.leonardo.com/en/products/m-346",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Leonardo launches M-346 capability enhancement programme leveraging the latest digital technologies",
+      "publisher": "Leonardo",
+      "url": "https://www.leonardo.com/documents/15646808/28947166/ComLDO_M-346+Capability+Enhancement_22_07_2024_ENG.pdf/58424149-90ed-5476-ff04-1c37a1a9edae?version=1.0&t=1721655672399&download=true",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Pierwszy lot M-346LFFA",
+      "publisher": "ZBIAM",
+      "url": "https://zbiam.pl/pierwszy-lot-m-346lffa/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Nigeria accepts first M-346FA light combat aircraft",
+      "publisher": "Jane's",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/nigeria-accepts-first-m-346fa-light-combat-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Leonardo signs contract for 12 M-346 F Block 20 aircraft for Austria",
+      "publisher": "Leonardo",
+      "url": "https://www.leonardo.com/documents/15646808/0/LDO_PressRelease_+M-346+F+Austria+Contract_17_12_2025_ENG.pdf?t=1765959496811",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "Indonesia orders Leonardo light fighters, eyes naval helicopters",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/07/24/indonesia-orders-leonardo-light-fighters-eyes-naval-helicopters/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

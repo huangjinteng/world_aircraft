@@ -1,0 +1,119 @@
+{
+  "id": "tu-160-family",
+  "name": { "zh": "图-160“白天鹅”系列", "en": "Tupolev Tu-160 family" },
+  "aliases": ["Tu-160", "图-160", "图-160M", "图-160M2", "白天鹅", "White Swan", "Blackjack"],
+  "summary": "苏联/俄罗斯的超音速可变后掠翼战略轰炸机家族：Tu-160是苏联最后一型战略轰炸机，Tu-160M及新造Tu-160M2（部分资料称Tu-160M）延续其平台并更新航电、发动机与武器；2020年代恢复新造生产但交付进度缓慢。",
+  "timeline": [
+    {
+      "id": "tu-160",
+      "designation": "Tu-160",
+      "designationEn": "Tupolev Tu-160",
+      "year": "1981",
+      "status": "in-service",
+      "summary": "1981年12月18日首飞、1987年4月服役；1992年停产，苏联时期约生产35架。苏联解体后俄罗斯和乌克兰分别继承机队，俄方1999年从乌克兰购回8架，2000年代初俄军机队约15—17架；现役机正陆续升级为Tu-160M。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tu-160m",
+      "designation": "Tu-160M",
+      "designationEn": "Tupolev Tu-160M",
+      "year": "2014",
+      "status": "in-service",
+      "aircraftId": "tu-160m",
+      "summary": "2014年11月首架换装新雷达和航电的改装机首飞、12月交付；2020年11月换装NK-32-02发动机的全面现代化型首飞。2025年12月17日俄国防部宣布再接收2架Tu-160M；公开资料对现役总数的估计约15—18架，部分处于维修或升级状态。图波列夫公司称该型沿用原气动外形但建立在全新工艺基础上。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f6", "f7"]
+    },
+    {
+      "id": "tu-160m2",
+      "designation": "Tu-160M2",
+      "designationEn": "Tupolev Tu-160M2",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "新造深度现代化型，常称Tu-160M2；2022年1月12日首架新造机在喀山首飞。此后交付多次延期，2025年12月又接收2架Tu-160M；俄官方多将新造机统称Tu-160M，公开报道中的型号称谓和数量口径不一。",
+      "sourceIds": ["f1", "f4", "f5", "f6"]
+    },
+    {
+      "id": "tu-160sk",
+      "designation": "Tu-160SK",
+      "designationEn": "Tupolev Tu-160SK",
+      "year": "1994",
+      "status": "cancelled",
+      "summary": "1994年新加坡航展以模型展出的商用/卫星发射改型，设想在机腹挂载“Burlak”空射航天器；未进入制造。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tu-160pp",
+      "designation": "Tu-160PP",
+      "designationEn": "Tupolev Tu-160PP (proposed electronic warfare variant)",
+      "status": "cancelled",
+      "summary": "拟用于远距离电子压制/干扰的改型方案，公开资料未给出启动年份；未进入实施。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tu-160p",
+      "designation": "Tu-160P / Tu-161",
+      "designationEn": "Tupolev Tu-160P (proposed escort fighter)",
+      "status": "cancelled",
+      "summary": "拟作为远程护航截击机的方案（亦称Tu-161）；公开资料仅见方案描述，未制造。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-160",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "The fully modernized Tu-160M missile carrier bomber performs its first flight with new engines",
+      "publisher": "Tupolev",
+      "url": "https://tupolev.ru/en/press/news/2020/the-fully-modernized-tu-160m-missile-carrier-bomber-performs-its-first-flight-with-new-engines-/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "俄图-160M战略轰炸机换装新型发动机后成功首飞",
+      "publisher": "新华社",
+      "url": "https://www.xinhuanet.com/world/2020-11/04/c_1126696403.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "Delayed Tu-160M deliveries continue with two handed over in 2025",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/russia-tu-160m-bombers-2025-deliveries/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Russia delivers two Tu-160M strategic bombers",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/russia-delivers-tu-160m-strategic-bombers",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Russia Promised 50 New Tu-160M Bombers in 2015. Ten Years Later It Has Delivered Two, and Its Whole Fleet Is 15",
+      "publisher": "19FortyFive",
+      "url": "https://www.19fortyfive.com/2026/07/russia-promised-50-new-tu-160m-bombers-in-2015-ten-years-later-it-has-delivered-two-and-its-whole-fleet-is-15/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Russia’s Tu-160 missile carrier remains world’s best supersonic aircraft — Tupolev CEO",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2202521",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

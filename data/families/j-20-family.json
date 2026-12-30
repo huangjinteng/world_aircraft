@@ -1,0 +1,83 @@
+{
+  "id": "j-20-family",
+  "name": { "zh": "歼-20 系列", "en": "Chengdu J-20 family" },
+  "aliases": ["J-20", "J-20A", "J-20S", "威龙", "Mighty Dragon"],
+  "summary": "从 1990 年代末 J-XX 计划发展而来的重型隐身战斗机家族，在 J-20 基线型之后扩展出单座改进型 J-20A 和双座型 J-20S，形成兼顾制空、对面打击与有人-无人协同的系列。",
+  "timeline": [
+    {
+      "id": "j-xx",
+      "designation": "J-XX / Project 718",
+      "designationEn": "J-XX (Project 718)",
+      "year": "2008",
+      "status": "prototype",
+      "summary": "1990 年代末启动的下一代战斗机计划；2008 年空军支持成都飞机公司的 Project 718 方案，该方案最终发展为歼-20。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "j-20-prototype",
+      "designation": "J-20 原型机（2001 号）",
+      "designationEn": "J-20 prototype (No. 2001)",
+      "year": "2011",
+      "status": "prototype",
+      "summary": "2011 年 1 月 11 日首飞，2016 年 11 月珠海航展首次公开；2001 至 2016 号等多架原型机在进气道、垂尾、传感器和空中受油探管等方面逐步改进。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "j-20",
+      "designation": "J-20",
+      "designationEn": "J-20",
+      "year": "2017",
+      "status": "in-service",
+      "aircraftId": "j-20",
+      "summary": "重型双发隐身制空战斗机基线型；2017 年起服役，2019 年后换装国产 WS-10C，2018 年 2 月起编入作战部队，是歼-20 系列的数量主体。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "j-20s",
+      "designation": "J-20S",
+      "designationEn": "J-20S",
+      "year": "2021",
+      "status": "in-service",
+      "aircraftId": "j-20s",
+      "summary": "世界首型双座隐身战斗机；2021 年 11 月开始试飞，2024 年 11 月珠海航展公开，2025 年 9 月阅兵首次以实机亮相，强调有人-无人协同与战术指挥。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "j-20a",
+      "designation": "J-20A",
+      "designationEn": "J-20A",
+      "year": "2022",
+      "status": "in-service",
+      "aircraftId": "j-20a",
+      "summary": "单座改进型；2022 年 12 月改进原型机首飞，采用加高背脊、修形机头和优化进气道并换装 WS-15，2025 年 9 月 3 日阅兵首次公开亮相。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Chengdu J-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393203708"
+    },
+    {
+      "id": "f2",
+      "title": "Sky's no limit",
+      "publisher": "China Daily",
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/70/rss/channel/www/columns/y38633/stories/WS68b8e805a3108622abc9ec46.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "Details of upgraded J-20A, J-20S stealth aircraft unveiled by official media amid 15th anniv. of J-20's maiden flight",
+      "publisher": "China Military (Global Times)",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16436849.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

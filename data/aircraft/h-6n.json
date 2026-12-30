@@ -1,0 +1,264 @@
+{
+  "id": "h-6n",
+  "familyId": "h-6-family",
+  "name": {
+    "zh": "轰-6N“雷神”",
+    "en": "Xi'an H-6N strategic bomber",
+    "aliases": ["轰-6N", "H-6N", "雷神", "Leishen", "Thunder God"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "xian-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2016",
+  "introduced": "2018",
+  "summary": "轰-6家族具备空中受油能力的远程战略轰炸机，2019年国庆阅兵首次公开；取消机腹弹舱、改为半埋式重载挂点，可挂载空射弹道导弹和巡航导弹，是空基核力量的核心平台。",
+  "overview": [
+    {
+      "text": "H-6N原型机于2016年底首飞（公开报道），外界推测2018年前后开始服役；2019年10月1日国庆70周年阅兵首次公开亮相。",
+      "sourceIds": ["s9", "s3", "s1"]
+    },
+    {
+      "text": "结构上取消机腹弹舱，改为半埋式重载挂点，用于挂载大型空射弹道导弹；保留6个翼下挂架，可携带长剑-20（KD-20）等巡航导弹。2019年阅兵中H-6N挂载4枚长剑-20。",
+      "sourceIds": ["s2", "s6", "s8"]
+    },
+    {
+      "text": "2025年9月3日阅兵首次公开展示由H-6N机腹挂载的JL-1（惊雷-1）空基远程弹道导弹；央视称其补全中国“三位一体”战略核力量。英文维基及美国科学家联合会资料称H-6N是中国唯一被赋予核武器的军用飞机。",
+      "sourceIds": ["s5", "s1"]
+    },
+    {
+      "text": "2025年阅兵中3架H-6N、3架H-6K、3架H-6J同场受阅；2026年6月官方宣传片首次公开运油-20为H-6N空中加油。央视专家称H-6N最大航程可达上万公里（可能含受油），具体数值未公开。",
+      "sourceIds": ["s4", "s7", "s8"]
+    }
+  ],
+  "tags": ["战略轰炸机", "轰-6N", "雷神", "空中受油", "空射弹道导弹", "核威慑", "bomber"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "公开资料多称4人，亦有3人说法；官方未公布编制" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "机组编制与H-6K相近；机头加装空中受油探管。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 34.8, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 33, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 10.36, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 165, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "上述为轰-6/H-6N平台公开尺寸；H-6N机头增加受油探管，机腹结构重新设计。"
+  },
+  "weights": {
+    "empty": { "value": 37200, "unit": "kg", "basis": "estimated", "note": "按H-6K空重估算；H-6N结构改装与设备增加，实际空重未公开。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 95000, "unit": "kg", "basis": "estimated", "note": "按H-6平台公开最大起飞重量估算；H-6N实际值未公开。", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "机腹弹舱取消，改为半埋式重载挂点，无货运任务。",
+      "sourceIds": ["s8"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1050,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按H-6K平台估算。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 768,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按H-6K平台估算，约Mach 0.75。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 10000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "央视专家2026年称最大航程可达上万公里，可能含一次空中受油；H-6K公开航程为8,000 km，H-6N具体构型未公开。",
+      "sourceIds": ["s8"]
+    },
+    "combatRadius": {
+      "value": 3500,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按H-6K公开作战半径估算；空中受油后可进一步延伸，具体数值未公开。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 12800,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按H-6K平台估算。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供H-6N的完整飞行包线；此处仅由平台速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Soloviev D-30KP-2",
+      "type": "俄制中低涵道比涡扇发动机",
+      "thrustDry": { "value": 118, "unit": "kN", "basis": "reported", "note": "约12,000 kgf；按H-6K平台公开数据。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "模拟式飞行控制系统（按H-6K平台公开资料，保留机械操纵接口）",
+    "features": ["模拟式飞控/自动驾驶辅助", "玻璃化座舱", "空中受油探管"],
+    "notes": "H-6N飞控细目未公开，此处按H-6K的公开描述记录；空中受油相关操纵/系统细节未公开。",
+    "sourceIds": ["s10", "s8"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式、可收放；H-6N取消机尾自卫炮塔。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "H-6K公开最大载弹量为12—15吨；H-6N具体数值未公开，按同平台12吨估算。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 6,
+    "weapons": [
+      {
+        "weaponId": "kd-20",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "2019年国庆阅兵中H-6N挂载4枚长剑-20（KD-20）公开亮相；目录使用kd-20条目。",
+        "sourceIds": ["s6", "s2"]
+      }
+    ],
+    "notes": "除6个翼下挂架外，机腹另有1个半埋式重载挂点；公开资料称可携带KD-63、JL-1空射弹道导弹（2025年阅兵首次公开），这些弹种未列入当前武器目录，未在weapons中新建。",
+    "sourceIds": ["s5", "s1", "s8"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/h-6n/hero.jpg",
+      "width": 1600,
+      "height": 1079,
+      "alt": "从东海飞往日本海途中的轰-6N 轰炸机（机号 55334）",
+      "caption": "2024 年 11 月 29 日日本防卫省统合幕僚监部公布的轰-6N 轰炸机照片，该机当时正从东海飞往日本海（机号 55334）。",
+      "author": "日本防卫省 / 日本航空自卫队",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLA_H-6N_55334_2024-11-29.jpg",
+      "sourceTitle": "File:PLA H-6N 55334 2024-11-29.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/h-6n/photo-2.jpg",
+      "width": 1600,
+      "height": 1037,
+      "alt": "飞越宫古海峡的轰-6N 轰炸机",
+      "caption": "2024 年 11 月 30 日日本防卫省统合幕僚监部公布的宫古海峡上空轰-6N 轰炸机照片。",
+      "author": "日本防卫省 / 日本航空自卫队",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_H-6N_2024-11-30.jpg",
+      "sourceTitle": "File:PLAAF H-6N 2024-11-30.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an H-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_H-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "轰-6",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BD%B0-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "首次亮相！这些空中梯队的装备 闪亮登场",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/zt/2019nzt/qzzhrmghgcl70znyb/ybfz/kztd/9642114.html?big=fan",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "阅兵专号｜轰炸机梯队：战神展翼 换羽高飞",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.mil.cn/zt/2025nzt/fhzjhsshhp/ybfz_251632/kztd_251636/16407668.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "“惊雷-1”补全我国“三位一体”战略核力量",
+      "publisher": "央视网（光明网转载）",
+      "url": "https://m.gmw.cn/2025-12/28/content_1304282104.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "轰-6N现身 剑指美第七舰队及关岛",
+      "publisher": "中时新闻网",
+      "url": "https://www.chinatimes.com/realtimenews/20191003000140-261701?chdtv",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Official PLA Y-20 promo video debuts rare footage of H-6N aerial refueling, surface-to-air missile loading",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16470438.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "“不怕‘六爷’挂得多，就怕‘六爷’挂一颗”，轰-6N挂惊雷-1引关注",
+      "publisher": "央视新闻（搜狐转载）",
+      "url": "https://www.sohu.com/a/1060440985_255783",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s9",
+      "title": "一周军评：首次亮相战略巡航的中国核轰炸机，开始扇动翅膀",
+      "publisher": "观察者网",
+      "url": "https://www.163.com/dy/article/JIAK78T0051481US.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s10",
+      "title": "轰6，凤凰涅槃",
+      "publisher": "航空知识",
+      "url": "https://m.163.com/dy/article/ICK9UNIL051284IN.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

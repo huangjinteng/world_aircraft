@@ -1,0 +1,113 @@
+{
+  "id": "c-17-family",
+  "name": { "zh": "C-17“环球霸王III”系列", "en": "Boeing C-17 Globemaster III family" },
+  "aliases": ["C-17", "Globemaster III", "环球霸王", "环球霸王III"],
+  "summary": "以AMST计划的YC-15验证机为基础发展的重型战略运输机家族；量产型仅有C-17A，2001年起批次引入增程能力，C-17B、KC-17和民用BC-17X均未投产。生产线2015年关闭，2025—2026年波音与美国空军评估重启生产，尚未作出决定。",
+  "timeline": [
+    {
+      "id": "yc-15",
+      "designation": "YC-15",
+      "designationEn": "McDonnell Douglas YC-15",
+      "year": "1975",
+      "status": "prototype",
+      "summary": "AMST计划验证机，1975年8月26日首飞；两架原型验证了超临界翼、外吹双缝襟翼和短距起降能力，虽未量产，但基本设计被放大发展为C-17。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c-17a",
+      "designation": "C-17A",
+      "designationEn": "C-17A Globemaster III",
+      "year": "1991",
+      "status": "in-service",
+      "aircraftId": "c-17a",
+      "summary": "1991年9月15日首飞，1995年1月17日开始服役；累计生产279架，长滩工厂2015年停产，最后一批库存机至2019年交付印度空军。2026年1月美国空军仍有219架在役；2025—2026年波音与美国空军评估重启生产线，尚无决定。",
+      "sourceIds": ["f2", "f3", "f6"]
+    },
+    {
+      "id": "c-17a-er",
+      "designation": "C-17A ER",
+      "designationEn": "C-17A Extended Range",
+      "year": "2001",
+      "status": "in-service",
+      "summary": "自2001年Block 13批次起在中央翼盒增设密封油箱的增程型，波音非正式称为C-17 ER；在载重约73吨时航程由约2,400 nmi提高到2,800 nmi。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "c-17b",
+      "designation": "C-17B",
+      "designationEn": "C-17B (proposed tactical airlifter)",
+      "year": "2007",
+      "status": "cancelled",
+      "summary": "2007年向美军提出的短距起降战术运输型方案，设想采用双缝襟翼、机身中央增加主起落架和更大推力发动机，以适配未来战斗系统车辆；未获采购，未投产。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "kc-17",
+      "designation": "KC-17",
+      "designationEn": "KC-17 (proposed tanker variant)",
+      "year": "1996",
+      "status": "cancelled",
+      "summary": "麦克唐纳·道格拉斯1996年公布的C-17货运/空中加油型方案，曾被视为潜在出口型号；未获启动，未投产。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "md-17-bc-17x",
+      "designation": "MD-17 / BC-17X",
+      "designationEn": "MD-17 / BC-17X (proposed civil freighter)",
+      "year": "1997",
+      "status": "cancelled",
+      "summary": "面向美国民用后备航空队（CRAF）的民用货运衍生型，最初称MD-17，1997年麦道并入波音后改称BC-17X；未投产。",
+      "sourceIds": ["f2", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "McDonnell Douglas YC-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_YC-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Boeing C-17 Globemaster III",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "C-17 Globemaster",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/tankers-and-transports/c-17-globemaster.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "MDC reveals KC-17 cargo/tanker details",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/1996/09/mdc-reveals-kc-17-cargo-tanker-details/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Boeing 'close' to launching BC-17",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/2007/05/boeing-close-to-launching-bc-17/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "USAF Assessing Feasibility Of Restarting C-17 Production As Part Of Its Future Airlift Vision",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/usaf-assessing-feasibility-of-restarting-c-17-production-as-part-of-its-future-airlift-vision",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

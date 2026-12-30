@@ -1,0 +1,213 @@
+{
+  "id": "rafale-family",
+  "name": { "zh": "“阵风”系列", "en": "Dassault Rafale family" },
+  "aliases": ["Rafale", "阵风", "Rafale family"],
+  "summary": "法国达索从 Rafale A 验证机发展而来的双发鸭式多用途战斗机家族；C/B/M 三型服役，F1 至 F4 标准逐步引入，F5 在研，并衍生出 DM/EM、DH/EH、DQ/EQ 等出口型。",
+  "timeline": [
+    {
+      "id": "rafale-a",
+      "designation": "Rafale A",
+      "designationEn": "Rafale A technology demonstrator",
+      "year": "1986",
+      "status": "retired",
+      "summary": "技术验证机，1986 年 7 月 4 日首飞；最初装通用电气 F404，1990 年换装 M88 后实现不开加力超音速飞行。1994 年 1 月退役，共飞行 867 架次。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-c",
+      "designation": "Rafale C",
+      "designationEn": "Rafale C",
+      "year": "1991",
+      "status": "in-service",
+      "aircraftId": "rafale-c",
+      "summary": "单座空军型；1991 年 5 月 19 日首飞。首架作战型单座机于 2005 年 6 月交付，F2 标准于 2006 年形成初始作战能力。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "rafale-m",
+      "designation": "Rafale M",
+      "designationEn": "Rafale M",
+      "year": "1991",
+      "status": "in-service",
+      "summary": "舰载单座型；1991 年 12 月 12 日首飞，加强起落架并加装尾钩与内置登机梯，空重比 C 型约增加 500 kg。2001 年随第 12F 中队服役，2004 年 6 月具备作战能力。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-b",
+      "designation": "Rafale B",
+      "designationEn": "Rafale B",
+      "year": "1993",
+      "status": "in-service",
+      "summary": "双座空军型；首架 B01 于 1993 年 4 月 30 日首飞。法军最初计划 B 型约占机队的 60%，用于对地打击与侦察任务。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-n",
+      "designation": "Rafale N / BM",
+      "designationEn": "Rafale N (proposed naval two-seater)",
+      "year": "2004",
+      "status": "cancelled",
+      "summary": "原称 Rafale BM，是计划中的双座舰载型，仅以导弹为主要武器；因预算限制于 2004 年取消。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-f1",
+      "designation": "Rafale F1 标准",
+      "designationEn": "Rafale F1 standard",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "F1 标准以空战拦截为主，不具备对地武器能力；2004 年随法国海军“阵风”M 达到作战能力。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-f2",
+      "designation": "Rafale F2 标准",
+      "designationEn": "Rafale F2 standard",
+      "year": "2006",
+      "status": "in-service",
+      "summary": "F2 标准增加对地攻击能力；首架 F2 标准的“阵风”M 于 2006 年 5 月交付法国海军。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-f3",
+      "designation": "Rafale F3 标准",
+      "designationEn": "Rafale F3 standard",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "F3 标准自 2008 年起交付，增加 ASMP-A 核打击能力和 AREOS 侦察吊舱使用能力。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-f3-r",
+      "designation": "Rafale F3-R 标准",
+      "designationEn": "Rafale F3-R standard",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "F3-R 标准集成“流星”远程空空导弹等能力，2018 年通过法国武器装备总署（DGA）鉴定。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "rafale-f4",
+      "designation": "Rafale F4 标准",
+      "designationEn": "Rafale F4 standard",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "F4 标准于 2017 年启动研制，重点提升雷达与传感器、头盔显示、通信和网络战能力；首架 F4.1 于 2023 年 3 月交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-f5",
+      "designation": "Rafale F5 标准",
+      "designationEn": "Rafale F5 standard",
+      "year": "2025",
+      "status": "planned",
+      "summary": "规划中的 F5 标准，拟换装推力更大的 M88 发动机、RBE2 XG 雷达和 ASN4G 高超音速核导弹，并协同无人作战飞机；达索于 2025 年 3 月公布路线图。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "rafale-dm-em",
+      "designation": "Rafale DM / EM",
+      "designationEn": "Rafale DM/EM (Egypt)",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "埃及出口型，双座 DM 与单座 EM；2015 年埃及订购 24 架，成为“阵风”首个出口客户。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-dq-eq",
+      "designation": "Rafale DQ / EQ",
+      "designationEn": "Rafale DQ/EQ (Qatar)",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "卡塔尔出口型，双座 DQ 与单座 EQ；2015 年订购 24 架，2019 年起交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-dh-eh",
+      "designation": "Rafale DH / EH",
+      "designationEn": "Rafale DH/EH (India)",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "印度出口型，双座 DH 与单座 EH；2016 年订购 36 架，2020 年起交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-dg-eg",
+      "designation": "Rafale DG / EG",
+      "designationEn": "Rafale DG/EG (Greece)",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "希腊出口型，双座 DG 与单座 EG；2021 年订购 18 架（含二手与全新飞机），2022 年起交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-du-eu",
+      "designation": "Rafale DU / EU",
+      "designationEn": "Rafale DU/EU (United Arab Emirates)",
+      "year": "2021",
+      "status": "testing",
+      "summary": "阿联酋出口型，双座 DU 与单座 EU；2021 年订购 80 架，首架 F4 构型于 2025 年 1 月公开，首批计划 2026 年底交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "rafale-di-ei",
+      "designation": "Rafale DI / EI",
+      "designationEn": "Rafale DI/EI (Indonesia)",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "印度尼西亚出口型；2022 年起分阶段订购 42 架，2026 年 1 月接收首批 3 架，至 2026 年 9 月已接收 6 架。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "rafale-mh",
+      "designation": "Rafale MH",
+      "designationEn": "Rafale MH (Indian Navy)",
+      "year": "2025",
+      "status": "planned",
+      "summary": "印度海军型，为“阵风”M 的 STOBAR 改装型，适配印度航母与印度武器系统；2025 年订购 26 架，计划 2028 年起交付。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Dassault Rafale",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Rafale specifications and performance data",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/defense/rafale/specifications-and-performance-data/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Rafale F3-R standard qualified by the DGA",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/group/press/press-kits/rafale-f3-r-standard-qualified-dga/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Dassault chief Trappier outlines roadmap for F5-standard Rafale",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/dassault-chief-trappier-outlines-roadmap-for-f5-standard-rafale/162075.article",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Indonesia to receive 18 more Rafale jets in stages through 2029",
+      "publisher": "Antara News",
+      "url": "https://en.antaranews.com/news/432383/indonesia-to-receive-18-more-rafale-jets-in-stages-through-2029",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "f-35b",
+  "familyId": "f-35-family",
+  "name": {
+    "zh": "F-35B“闪电II”",
+    "en": "Lockheed Martin F-35B Lightning II",
+    "aliases": ["F-35B", "Lightning II", "闪电II", "STOVL", "垂直起降型"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime", "note": "总承包商，负责系统集成与总装" },
+    { "id": "lockheed-martin-skunk-works", "role": "designer", "note": "先进项目部门，主导 JSF 方案与 X-35 验证机设计" },
+    { "id": "northrop-grumman", "role": "partner", "note": "机体与任务系统合作方" },
+    { "id": "bae-systems", "role": "partner", "note": "机体与电子系统合作方" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2008-06-11",
+  "introduced": "2015-07-31",
+  "summary": "F-35 家族中具备短距起飞/垂直降落（STOVL）能力的构型，是首型兼具超音速与隐身能力的 STOVL 战斗机，可在两栖攻击舰、航母、前沿简易跑道和硬化场地起降。",
+  "overview": [
+    {
+      "text": "F-35B 是 JSF 计划的 STOVL 型。洛克希德·马丁的 X-35B 验证机于 2001 年 7 月 20 日完成短距起飞、超音速飞行和垂直降落；首架 F-35B 于 2008 年 6 月 11 日首飞，美国海军陆战队于 2015 年 7 月 31 日宣布初始作战能力。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该型用 F135-PW-600 发动机驱动轴驱动升力风扇，配合三轴承旋转喷管和翼下滚转喷管实现垂直起降。升力风扇占用前机身空间，使内油降至约 6,123 千克，最大起飞重量约 27.2 吨，过载限制 7g。F-35B 无内置机炮，可在机腹中线挂载含 GAU-22/A 的炮舱。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "F-35B 可在两栖攻击舰、航母、前沿简易跑道和硬化场地起降，主要用户包括美国海军陆战队、英国、意大利和日本。2025 年 3 月，F-35B 完成 LRASM 首次集成飞行试验；2025 年英国在首笔 48 架 F-35B 订单之外宣布增购 12 架 F-35A 和 15 架 F-35B，首批 48 架 F-35B 于 2026 年完成交付。",
+      "sourceIds": ["s1", "s3", "s5"]
+    }
+  ],
+  "tags": ["隐身", "第五代战斗机", "短距起飞垂直降落", "STOVL", "升力风扇", "两栖攻击舰", "stealth"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 15.6, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 42.7, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 14729, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 27216, "unit": "kg", "basis": "reported", "note": "60,000 lb 级。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1976, "unit": "km/h", "basis": "reported", "note": "高空 Mach 1.6；海平面约 Mach 1.06。", "sourceIds": ["s1"] },
+    "range": { "value": 1667, "unit": "km", "basis": "reported", "note": "900 nmi 以上，内部燃油。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 935, "unit": "km", "basis": "reported", "note": "505 nmi，内部燃油。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.90, "unit": "ratio", "basis": "reported", "note": "满内油状态；50% 内油时约 1.04。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney F135-PW-600",
+      "type": "带加力涡扇发动机，配轴驱动升力风扇",
+      "thrustDry": { "value": 120, "unit": "kN", "basis": "reported", "sourceIds": ["s1", "s4"] },
+      "thrustAfterburner": { "value": 182, "unit": "kN", "basis": "reported", "note": "垂直升力模式约 181 kN（40,650 lbf）；洛克希德·马丁产品卡另列 26,000 lb 干推 / 38,000 lb 加力 / 40,500 lb 垂直，数据口径有差异。", "sourceIds": ["s1", "s4", "s2"] },
+      "notes": "F135-PW-600 通过低涡轴驱动升力风扇，并以三轴承旋转喷管和翼下滚转喷管实现 STOVL。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "全权限数字电传飞控",
+    "features": ["静不稳定气动布局", "数字电传飞控", "轴驱动升力风扇（SDLF）", "三轴承旋转喷管（3BSM）", "翼下滚转喷管与 STOVL 模式转换"],
+    "note": "F-35B 在常规飞行与垂直飞行之间转换时，飞控、升力风扇、旋转喷管和发动机推力协同工作。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；无拦阻钩，座舱内的 STOVL/HOOK 控制用于正常飞行与垂直飞行模式转换。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 6804, "unit": "kg", "basis": "reported", "note": "15,000 lb 武器载荷；低于 A/C 的 18,000 lb，主要受升力风扇和内油空间限制。", "sourceIds": ["s1"] },
+    "hardpoints": 6,
+    "internalStations": 4,
+    "gun": "无内置机炮；可选装 Terma 多用炮舱（内置 1× 25 mm GAU-22/A，220 发），挂于机腹中线",
+    "weapons": [
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "integrated", "note": "内置弹舱内侧挂点，必要时可外挂。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9x-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼尖挂点。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-32-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "1,000 lb 级 JDAM；B 型内置外侧挂点额定约 1,500 lb，不宜挂 2,000 lb 级 GBU-31。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-38-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-39-sdb", "roles": ["air-to-ground"], "integration": "integrated", "note": "每站最多 3 枚；Block 4 计划增至 4 枚。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-158-jassm", "roles": ["air-to-ground"], "integration": "tested", "note": "Block 4 外挂集成，2024–2025 年进行飞行试验，尚未形成全面作战能力。", "sourceIds": ["s1", "s5"] },
+      { "weaponId": "agm-158c-lrasm", "roles": ["anti-ship", "land-attack"], "integration": "tested", "note": "2025 年 3 月完成 F-35B 首次 LRASM 集成飞行试验。", "sourceIds": ["s1", "s5"] }
+    ],
+    "notes": "内置弹舱外侧挂点额定约 1,500 lb，A/C 型为 2,500 lb；B 型为此牺牲了部分内油和载荷能力。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-35b/hero.jpg",
+      "width": 6420,
+      "height": 3611,
+      "alt": "F-35B 战斗机在“出云”号护卫舰上空垂直降落，升力风扇舱盖打开",
+      "caption": "美国海军陆战队 F-35B 于 2021 年首次在日本“出云”号上进行垂直降落",
+      "author": "Lance Cpl. Tyler Harmon / U.S. Marine Corps",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Marine_Corps_F-35B_Lands_on_JS_Izumo._Image_17_of_35.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-35b/photo-2.jpg",
+      "width": 3502,
+      "height": 2334,
+      "alt": "从下方拍摄的 F-35B 战斗机，升力风扇舱盖与起落架可见",
+      "caption": "F-35B 在 2022 年英国皇家国际航空纹身会（RIAT）上进行飞行展示",
+      "author": "Airwolfhound (Tim Felce)",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-35B_(52298634688).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-35b/three-view.png",
+      "width": 1115,
+      "height": 786,
+      "alt": "F-35B“闪电 II”三视图",
+      "caption": "F-35B“闪电 II”三视图",
+      "author": "The High Fin Sperm Whale（基于 www.jsf.mil 资料）",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-35B_three-view.PNG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cutaway",
+      "type": "cutaway",
+      "src": "/media/aircraft/f-35b/cutaway.jpg",
+      "width": 942,
+      "height": 660,
+      "alt": "F-35B 剖视图，可见升力风扇、发动机与内部结构",
+      "caption": "F-35B 剖视图：升力风扇、发动机与内部结构",
+      "author": "Brig. Gen. Charles R. Davis / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-35B_Lightning_II_cutaway_with_liftfan.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed Martin F-35 Lightning II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-35B Lightning II Product Card",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.f35.com/content/dam/lockheed-martin/aero/f35/documents/fg15-1280_002_f-35b_pc.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "F-35 Lightning II",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-35.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Pratt & Whitney F135",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_F135",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "LRASM Performs Flight Test in F-35 Integration Test Series",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2025-3-4-lrasm-performs-flight-test-in-f-35-integration-test-series",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

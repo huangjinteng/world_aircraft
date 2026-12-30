@@ -1,0 +1,147 @@
+{
+  "id": "jl-10-family",
+  "name": { "zh": "教-10 / L-15“猎鹰”系列", "en": "Hongdu JL-10 / L-15 Falcon family" },
+  "aliases": ["L-15", "JL-10", "教-10", "猎鹰", "Falcon"],
+  "summary": "以洪都 L-15 高级教练机为起点，发展出 AJT（L-15A/L-15AW）、LIFT 与轻型攻击（L-15B）、出口型（L-15Z、L-15E）以及解放军型号（教-10/JL-10、教-10H）等系列；2025 年后出现双垂尾的舰载教练机 JL-15。",
+  "timeline": [
+    {
+      "id": "l-15",
+      "designation": "L-15（原型机 / AJT 基本型）",
+      "designationEn": "Hongdu L-15 (AJT)",
+      "year": "2006",
+      "status": "in-service",
+      "summary": "2006 年 3 月 13 日首飞的双发超音速高级教练机，采用大边条翼、翼身融合布局和三轴四余度数字电传飞控；最初按亚音速 AJT 与超音速 LIFT 两种状态规划。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "l-15a",
+      "designation": "L-15A / L-15AW",
+      "designationEn": "Hongdu L-15A / L-15AW",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "亚音速高级教练型，装两台 AI-222-25 无加力涡扇发动机，设 7 个外挂点；L-15AW 为后来用于出口和轻型攻击的命名。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "l-15z",
+      "designation": "L-15Z",
+      "designationEn": "Hongdu L-15Z",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "赞比亚空军的高级战斗教练型，2014 年订购 6 架，2016–2017 年交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "l-15b",
+      "designation": "L-15B",
+      "designationEn": "Hongdu L-15B",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "超音速轻型战斗/攻击教练型，2017 年 12 月 21 日首飞；装 AI-222K-25F 加力涡扇发动机，外挂点增至 9 个，配 PESA 雷达，公开资料称最大速度 Mach 1.4。",
+      "sourceIds": ["f1", "f8"]
+    },
+    {
+      "id": "jl-10",
+      "designation": "教-10（JL-10）",
+      "designationEn": "Hongdu JL-10",
+      "year": "2019",
+      "status": "in-service",
+      "aircraftId": "jl-10",
+      "summary": "解放军空军型号，用于战斗入门训练（LIFT）；PLAAF 自 2019 年开始使用，2026 年公开报道显示其参加备战巡逻并可挂载实弹。",
+      "sourceIds": ["f1", "f2", "f5"]
+    },
+    {
+      "id": "jl-10h",
+      "designation": "教-10H（JL-10H）",
+      "designationEn": "JL-10H",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "海军航空兵型，2018 年前后交付，用于海军飞行学员的高级训练和战术基础改装。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "l-15e",
+      "designation": "L-15E",
+      "designationEn": "Hongdu L-15E",
+      "year": "2025",
+      "status": "in-service",
+      "summary": "阿联酋出口型；阿联酋 2022 年宣布采购 12 架并保留 36 架增购选项，2025 年“骑士”飞行表演队换装 L-15E 并在迪拜航展首次表演，2026 年 12 月首次在珠海航展亮相。",
+      "sourceIds": ["f1", "f4", "f6"]
+    },
+    {
+      "id": "jl-15",
+      "designation": "JL-15（舰载教练机）",
+      "designationEn": "Hongdu JL-15",
+      "year": "2025",
+      "status": "testing",
+      "summary": "双垂尾、拦阻钩和加强起落架的舰载教练机，2025 年 10 月被观察到试飞，2026 年 12 月珠海航展期间正式公开 JL-15 编号；其定位与双垂尾布局类似舰载高级教练机。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Hongdu JL-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_JL-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "L15高级教练机（战斗机产品页）",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com.cn/sycd/ywly/jyhkyfw/zdj/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "猎鹰L15高级教练机",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.com.cn/c/2015-08-05/527207.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "中国航空工业集团高端航空装备亮相2025迪拜航展",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com.cn/c/2025-11-18/635315.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "China-made L-15 jets on show in Marrakech, with recent appearances lifting trainer onto global stage: expert",
+      "publisher": "China Military / Global Times",
+      "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16492850.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "深追踪丨从一架教练机看中国航展背后的“大产业”",
+      "publisher": "中央广电总台国际在线",
+      "url": "https://news.cri.cn/2026-12-11/4ec01b72-9e01-4458-8525-5e80c92e005b.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "教练-10",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%95%99%E7%BB%83-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f8",
+      "title": "Hongdu L-15B Combat Trainer",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/hongdu-l-15b-combat-trainer/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

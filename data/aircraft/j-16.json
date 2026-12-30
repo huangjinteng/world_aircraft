@@ -1,0 +1,240 @@
+{
+  "id": "j-16",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-16",
+    "en": "Shenyang J-16",
+    "aliases": ["J-16", "歼16", "潜龙", "Qianlong", "Flanker-N"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2011-10",
+  "introduced": "2015",
+  "summary": "中国空军装备的双座双发重型多用途战斗机，在歼-11BS 与苏-30MKK 的使用经验基础上发展，兼具制空、对地/对海精确打击和防空压制能力。2011年首飞、2015年服役，配有源相控阵雷达和国产 WS-10 系列发动机，是侧卫家族中载弹量较大的现代改型之一。",
+  "overview": [
+    {
+      "text": "歼-16 由沈阳飞机工业集团在歼-11BS 双座型和苏-30MKK 的使用经验基础上研制，2011年10月首飞，2015年进入空军服役，2017年在建军90周年阅兵中首次公开。其定位是接替歼轰-7等机型，承担制空、对地/对海精确打击以及防空压制等任务。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用串列双座布局，装两台国产 WS-10 系列加力涡扇发动机，换装有源相控阵雷达、头盔显示系统和综合航电，机体复合材料比例提高，并局部使用雷达吸波涂层。全机有12个外挂点，公开资料通常给出约12吨的最大载弹量，可挂霹雳-10、霹雳-12、霹雳-15、霹雳-17等空空导弹，以及鹰击-12、鹰击-83K、鹰击-91、KD-88等对面武器，并配合电子战吊舱执行防空压制。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "歼-16 自2018年起成为沈飞侧卫系列的主要量产型号。根据公开生产批次分析，截至2026年，歼-16 约生产430架、歼-16D 约20架。与电子战型歼-16D 相比，歼-16 保留30毫米机炮、红外搜索跟踪系统和较完整的多用途外挂能力；歼-16D 则拆除机炮和红外搜索跟踪系统，加装电子战吊舱，专职伴随干扰和反辐射打击。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["四代半战斗机", "重型多用途", "双座", "侧卫家族", "有源相控阵雷达", "防空压制", "multirole", "Flanker"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 6.36, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 18700, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 35000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2120,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空约 Mach 2；不同公开资料的数值在 2,100–2,120 km/h 之间",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 3000, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 4000, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17300, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 230, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "早期批次据称使用 WS-10A，后续换装 WS-10B；公开资料给出的加力推力约 135 kN",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（三轴）",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "数字飞控计算机"],
+    "note": "继承自歼-11 系列的数字电传体系；公开资料未披露余度数量和飞控计算机型号。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，陆基型，未装舰载尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料通常称最大载弹量约12吨；维基百科给出的 26,000–31,000 lb 区间折合约 11.8–14.1 吨",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距格斗弹，翼尖和翼下挂架均可使用",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中距主动雷达制导空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "远程空空导弹，歼-16 的主要超视距武器之一",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-17",
+        "roles": ["air-to-air"],
+        "integration": "tested",
+        "note": "公开资料将其列为歼-16 可用武器，并有挂载影像；官方未公布正式型号和作战集成状态",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-12",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "远程超音速反舰导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "空射亚音速反舰导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kd-88",
+        "roles": ["air-to-ground", "land-attack"],
+        "integration": "integrated",
+        "note": "防区外对地攻击导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-ship", "anti-radiation"],
+        "integration": "integrated",
+        "note": "鹰击-91 有反舰和反辐射型别；2026年5月公开影像显示歼-16 在演训中挂载该弹，具体型别未公布",
+        "sourceIds": ["s4"]
+      }
+    ],
+    "notes": "歼-16 注重防区外打击与防空压制，公开影像可见其翼尖电子战吊舱与多种对地/对海武器，具体挂载组合随任务变化。",
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-16/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "歼-16 双座重型战斗机空中飞行，翼下挂载导弹",
+      "caption": "2023 年长春航空展上飞行的歼-16 双座多用途战斗机。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-16_at_CCAS2023_(20230724102737).jpg",
+      "sourceTitle": "File:J-16 at CCAS2023 (20230724102737).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-16/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "两架歼-16 战斗机开加力爬升，尾喷口喷出尾焰",
+      "caption": "两架歼-16 在 2023 年长春航空展上进行加力飞行展示。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_J-16s_using_afterburners_at_CCAS2023_(20230724102606).jpg",
+      "sourceTitle": "File:Two J-16s using afterburners at CCAS2023 (20230724102606).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-16/photo-3.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "歼-16 双座战斗机侧视飞行",
+      "caption": "歼-16 战斗机飞行中（同型机）。",
+      "author": "中华民国国防部",
+      "license": { "name": "GWOIA（政府网站资料开放宣告）", "url": "https://www.mnd.gov.tw/Publish.aspx?p=74608&title=%E7%B6%B2%E7%AB%99%E8%81%B2%E6%98%8E&Types=%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_J-16_-_2.jpg",
+      "sourceTitle": "File:PLAAF J-16 - 2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "“人民空军永远是人民最坚实的后盾”——新华社记者专访空警-500、歼-16、轰-6K、运油-20A、歼-20飞行员",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20250922/2f088183b83f46aa86347d8f9144bea8/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Chinese air force deploying recently unveiled J-16D in combat training",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/chinese-air-force-deploying-recently-unveiled-j-16d-in-combat-training",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Chinese Navy, Anti-Ship Bombers Stage Against Balikatan Drills",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/05/chinese-navy-anti-ship-bombers-stage-against-balikatan-drills/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

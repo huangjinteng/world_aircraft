@@ -1,0 +1,187 @@
+{
+  "id": "kc-46a",
+  "familyId": "kc-46-family",
+  "name": {
+    "zh": "KC-46A“飞马”",
+    "en": "Boeing KC-46A Pegasus",
+    "aliases": ["KC-46A", "KC-46", "Pegasus", "飞马", "767-2C"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2015-09-25",
+  "introduced": "2019-01-10",
+  "summary": "波音基于767研制的美国空军多用途加油/运输机，可同时执行硬管、软管-锥套加油以及货运、客运和医疗后送任务；2019年1月交付首架。2026年11月已向美空军交付116架，但仍受遥控视觉系统、硬管等一级缺陷困扰，后续75架扩编合同须待缺陷解决后签署。",
+  "overview": [
+    {
+      "text": "KC-46A源自美国空军KC-X加油机计划。2000年代初基于波音767的KC-767A租购方案因腐败调查和争议而取消后，空军于2007年重新招标；波音以767-200ER机身、767-300F机翼和货舱门、767-400ER襟翼的混合方案参与，2011年2月中标，型号定为KC-46A。2014年12月28日767-2C验证机首飞，2015年9月25日全状态KC-46A首飞，2019年1月10日交付首架；2021年获准有限作战使用，2022年9月获准一般作战使用，2025年6月首次投入实战。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "KC-46A装2台PW4062发动机，最大载油96,297千克，其中可转移燃油94,198千克；可同时使用机尾硬管、机身中线软管和翼下WARP软管吊舱加油，硬管最大输油速率约1,200加仑/分钟、软管约400加仑/分钟。机尾由机头后方两个遥控视觉操作站（AROS）通过多光谱相机引导，替代传统尾部观察窗。该机可载18个463L托盘、最多29,000千克货物，或58名乘客（应急114人），医疗后送时载54名伤员（24副担架）；自卫系统包括LAIRCM、雷达告警接收机、通信中继和核/生/化防护。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "截至2026年11月，波音已向美空军交付116架、日本6架、以色列2架；2026年11月24日美空军授予第13批15架合同（约28.2亿美元），使KC-46在产或在役合同总数达到203架。美空军计划通过后续批次再采购最多75架，把机队扩大到约263架，但在硬管和遥控视觉系统等一级缺陷解决前不会签署。RVS 2.0于2026年6月完成第一阶段飞行试验，计划2027年底至2028年开始改装；目前除A-10外，KC-46已获准在战斗环境中为受油机加油。2026年公开报道显示机队任务可出动率约50%，低于90%的目标，GAO同年6月也指出加油机维护与可用性不足。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["空中加油", "战略运输", "多用途加油机", "KC-46A", "Pegasus", "飞马", "aerial refueling"],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 15,
+      "note": "基本机组3人（2名飞行员、1名加油操作员）；后部设15个固定乘员座椅，可容纳医疗后送等额外机组。"
+    },
+    "passengers": {
+      "typical": 58,
+      "max": 114,
+      "note": "FAA认证的客运构型可载58人；应急/突发情况下最多可载114人。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 50.5, "unit": "m", "basis": "reported", "note": "165 ft 6 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 48.1, "unit": "m", "basis": "reported", "note": "157 ft 8 in。", "sourceIds": ["s1"] },
+    "height": { "value": 15.9, "unit": "m", "basis": "reported", "note": "52 ft 1 in。", "sourceIds": ["s1"] },
+    "notes": "机体结合767-200ER机身与767-300F机翼、起落架、货舱门和地板；不同来源因基准型不同在尺寸上略有差异。"
+  },
+  "weights": {
+    "empty": { "value": 82377, "unit": "kg", "basis": "reported", "note": "181,610 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 188240, "unit": "kg", "basis": "reported", "note": "415,000 lb。", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 29000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "65,000 lb，18个463L托盘位；客运构型可载58人（应急114人），医疗后送可载54名伤员（24副担架）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "KC-46A为多用途加油/运输机，最大载油96,297千克；货运、客运和医疗后送构型通过可更换舱内地板设备和座椅实现。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 914, "unit": "km/h", "basis": "reported", "note": "570 mph（500 kn）。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 851, "unit": "km/h", "basis": "reported", "note": "530 mph（460 kn）。", "sourceIds": ["s1"] },
+    "range": {
+      "value": 11830,
+      "unit": "km",
+      "basis": "reported",
+      "note": "6,385 nmi；空中加油后可达全球范围。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 12200,
+      "unit": "m",
+      "basis": "reported",
+      "note": "40,100 ft；《Air & Space Forces》列为43,000 ft（约13,100 m）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "载荷与航程随加油/货运构型、燃油量和是否空中受油而变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney PW4062",
+      "type": "涡轮风扇发动机",
+      "thrustDry": { "value": 280, "unit": "kN", "basis": "reported", "note": "单台约62,000 lbf。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式飞行操纵系统（非电传飞控），配自动驾驶和机动特性增强系统（MCAS）",
+    "features": [
+      "液压飞行操纵",
+      "基于787的玻璃座舱（4块大屏）",
+      "MCAS采用双余度迎角传感器，并在飞行员施加驾驶杆输入时自动断开",
+      "配自动油门与自动驾驶"
+    ],
+    "notes": "KC-46A的MCAS与737 MAX的同名系统设计不同；飞机未采用电传飞控，波音称其保留在整个飞行包线内规避威胁的机动能力。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；机身前部起落架附近设有可收放登机梯，便于地面快速登机。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kc-46a/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "波音 KC-46A“飞马”加油机在佩恩机场滑行，机身上有 U.S. AIR FORCE 字样",
+      "caption": "波音 KC-46A“飞马”加油机（767-2LKC 构型，N842BA）在佩恩机场（2016 年 10 月）",
+      "author": "Masahiro Takagi",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USAF,_Boeing_KC-46A_Pegasus_(767-2LKC),_16-46005_(30184297120).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "refueling",
+      "type": "photo",
+      "src": "/media/aircraft/kc-46a/refueling-f-35.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "KC-46A“飞马”加油机伸出加油桁杆，为 F-35 战斗机进行空中加油",
+      "caption": "KC-46A“飞马”在加利福尼亚上空为 F-35 进行空中加油（2019 年 1 月 22 日，首次与第五代战斗机对接）",
+      "author": "Ethan Wagner / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KC-46_refuels_F-35_20190122.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing KC-46 Pegasus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_KC-46_Pegasus",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "KC-46 Pegasus",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/kc-46/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Air Force Gives Boeing $2.8B Contract for More KC-46s, as Price Rises",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-boeing-2-8b-contract-more-kc-46s/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Boeing's KC-46 Program completes first phase of Remote Vision System 2.0 flight testing",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/features/2026/06/boeing-s-kc-46-program-completes-first-phase-of-remote-vision-system",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "KC-46 Pegasus",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/tankers-and-transports/kc-46-pegasus",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

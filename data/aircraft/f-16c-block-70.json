@@ -1,0 +1,220 @@
+{
+  "id": "f-16c-block-70",
+  "familyId": "f-16-family",
+  "name": {
+    "zh": "F-16C Block 70/72",
+    "en": "Lockheed Martin F-16C Block 70/72 Viper",
+    "aliases": ["F-16C Block 70", "F-16C Block 72", "F-16V", "Viper", "蝰蛇"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime", "note": "当前生产与系统集成方" },
+    { "id": "general-dynamics", "role": "designer", "note": "F-16 的原始设计方；通用动力航空部门后并入洛克希德·马丁" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2023-01-24",
+  "introduced": "2024-03",
+  "summary": "F-16 家族最新量产型，换装 APG-83 AESA、先进座舱和新型电子战系统，Block 70/72 分别配 GE F110-GE-129 与 P&W F100-PW-229 发动机，主要面向出口用户。",
+  "overview": [
+    {
+      "text": "F-16C/D Block 70/72 是 F-16 家族最新量产型，基于 F-16V 升级包发展；Block 70 使用 GE F110-GE-129，Block 72 使用 P&W F100-PW-229。首架 Block 70 于 2023 年 1 月 24 日在格林维尔首飞，2024 年 3 月首批 3 架飞赴巴林，巴林成为首个用户。",
+      "sourceIds": ["s1", "s2", "s5", "s7"]
+    },
+    {
+      "text": "该型换装 AN/APG-83 AESA 雷达、新型任务计算机、中央座舱显示器、Sniper 瞄准吊舱和 Legion-ES IRST，保留 9g 过载、M61A1 机炮和 9 个主要外挂点；结构寿命提高到 12,000 小时，可选保形油箱，并集成自动地面防撞系统（Auto GCAS）。空重约 9,207 千克，最大起飞重量 21,772 千克。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "继巴林之后，斯洛伐克于 2024 年 7 月接收首批两架；台湾订购的 66 架中，首批两架于 2026 年 10 月 2 日抵达志航基地，交付进度晚于原计划；秘鲁于 2026 年 12 月确认采购 24 架 Block 70。",
+      "sourceIds": ["s2", "s6", "s8"]
+    }
+  ],
+  "tags": ["第四代战斗机", "多用途", "AESA雷达", "保形油箱", "F-16V", "4th generation"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 15.027, "unit": "m", "basis": "official", "sourceIds": ["s4"] },
+    "wingspan": { "value": 9.449, "unit": "m", "basis": "official", "note": "干净构型；带翼尖挂架时部分资料列约 9.96 m。", "sourceIds": ["s4"] },
+    "height": { "value": 5.09, "unit": "m", "basis": "official", "sourceIds": ["s4"] },
+    "wingArea": { "value": 27.87, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 9207, "unit": "kg", "basis": "official", "note": "20,300 lb；部分资料按带保形油箱构型列约 9,842 kg。", "sourceIds": ["s4"] },
+    "maxTakeoff": { "value": 21772, "unit": "kg", "basis": "official", "note": "48,000 lb。", "sourceIds": ["s4"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2175, "unit": "km/h", "basis": "reported", "note": "Mach 2.05（约 1,176 kn）；洛克希德·马丁产品卡称 1,500 mph（Mach 2+），数值口径更高。", "sourceIds": ["s1", "s4"] },
+    "combatRadius": { "value": 546, "unit": "km", "basis": "reported", "note": "295 nmi，挂 4 枚 1,000 lb 炸弹的高-低-高任务；为 Block 50/52 公开值，Block 70 带保形油箱时可增加。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 4217, "unit": "km", "basis": "reported", "note": "2,277 nmi，挂 3 个副油箱；Block 70 带保形油箱时更远。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15240, "unit": "m", "basis": "reported", "note": "50,000 ft。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.095, "unit": "ratio", "basis": "reported", "note": "Block 50/52 公开值；50% 内油时约 1.24。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 431, "unit": "kg/m²", "basis": "reported", "note": "88.3 lb/ft²；Block 50/52 公开值。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "General Electric F110-GE-129（Block 70）",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 76.3, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 131, "unit": "kN", "basis": "reported", "note": "官方产品卡以约 29,000 lb（约 13,000 kgf）推力级概括。", "sourceIds": ["s1", "s4"] },
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney F100-PW-229（Block 72）",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 79.2, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 129.7, "unit": "kN", "basis": "reported", "note": "按 F-16 编号惯例，Block 72 使用 P&W 发动机；具体客户选型可能不同。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控",
+    "features": ["四余度数字电传飞控", "放宽静稳定性", "无机械备份", "迎角与过载自动限制"],
+    "note": "F-16 是首型采用全电传、放宽静稳定性设计的量产战斗机；Block 70/72 延续该架构并换装新型任务计算机。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；可收放，机腹下方配尾钩，供应急跑道拦阻使用。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 7711, "unit": "kg", "basis": "reported", "note": "17,000 lb；实际载荷随挂点、保形油箱和任务构型变化。", "sourceIds": ["s1"] },
+    "hardpoints": 9,
+    "gun": "1× 20 mm M61A1 Vulcan 六管机炮，约 500 发",
+    "weapons": [
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "integrated", "note": "翼下挂点，超视距空战。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9x-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼尖挂点。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-84-harpoon", "roles": ["anti-ship"], "integration": "integrated", "note": "反舰构型；部分用户未采购。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-158-jassm", "roles": ["air-to-ground", "land-attack"], "integration": "integrated", "note": "防区外对地打击武器。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-154-jsow", "roles": ["air-to-ground"], "integration": "integrated", "note": "滑翔制导炸弹。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-31-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "2,000 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-32-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "1,000 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-38-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级 JDAM。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-39-sdb", "roles": ["air-to-ground"], "integration": "integrated", "note": "小直径炸弹，可多联挂载。", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-12-paveway-ii", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级激光制导炸弹。", "sourceIds": ["s1"] },
+      { "weaponId": "mk-82", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级常规炸弹。", "sourceIds": ["s1"] }
+    ],
+    "notes": "9 个主要挂点（2 个翼尖、6 个翼下、1 个机腹中线）；另有 2 个机腹吊舱/传感器挂点，部分资料将全机挂点合计为 11 个。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "f-16c-demo",
+      "type": "photo",
+      "src": "/media/aircraft/f-16c-block-70/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "F-16C 演示机在空中作大机动飞行，发动机尾焰明亮",
+      "caption": "美国空军太平洋空军 F-16 演示队的 F-16C Block 50P（92-3894）在日本小松基地进行机动飞行（2019 年 9 月）。",
+      "author": "Cp9asngf",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_F-16C_USAF_92-3894_PACAF_F-16_Demo_Team_RJNK.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-16c-chile",
+      "type": "photo",
+      "src": "/media/aircraft/f-16c-block-70/photo-2.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "智利空军 F-16C 在航展停机坪上静态展示",
+      "caption": "智利空军 F-16C Block 50M 在 FIDAE 2024 航展上静态展示；Block 70/72 沿用 F-16C 单座外形，内部换装 AN/APG-83 AESA 雷达与新航电。",
+      "author": "TheReaper2033",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-16C_Block_50M_de_la_Fuerza_aerea_de_Chile.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "f-16c-three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-16c-block-70/3view.png",
+      "width": 1600,
+      "height": 1064,
+      "alt": "F-16 战斗机三视图线图，含俯视、正视和侧视",
+      "caption": "F-16 三视图线图（美国空军公开图）；Block 70/72 的气动外形与之基本相同。",
+      "author": "U.S. Air Force（来源 af.mil）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Dynamics_F-16_Fighting_Falcon_3-view_line_drawing.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "General Dynamics F-16 Fighting Falcon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "General Dynamics F-16 Fighting Falcon variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "F-16 Fighting Falcon",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-16.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "F-16 Block 70/72 Product Card",
+      "publisher": "Lockheed Martin",
+      "url": "https://lockheedmartin.com/content/dam/lockheed-martin/aero/documents/F-16/Jan20_Product%20Card%20F-16%20Block%207072%20media.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Lockheed Martin Announces Successful First Flight of F-16 Block 70 Aircraft",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2023-01-24-Lockheed-Martin-Announces-Successful-First-Flight-of-F-16-Block-70-Aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Peru Advances F-16 Block 70 Program with 24-Aircraft Fleet",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2026-12-08-Peru-Advances-F-16-Block-70-Program-with-24-Aircraft-Fleet",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "F-16 Block 70 Jets Set Off on Historic Ferry Flight to Bahrain: A New Era in Air Defense",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2024-3-6-F-16-Block-70-Jets-Set-Off-on-Historic-Ferry-Flight-to-Bahrain-A-New-Era-in-Air-Defense",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "Taiwan receives 2 long-delayed US F-16Vs and awaits additional fighter jets",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/taiwan-us-f16-china-dfc9f692c46d9c87052d246540663147",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

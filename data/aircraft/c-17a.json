@@ -1,0 +1,205 @@
+{
+  "id": "c-17a",
+  "familyId": "c-17-family",
+  "name": {
+    "zh": "C-17A“环球霸王III”",
+    "en": "Boeing C-17A Globemaster III",
+    "aliases": ["C-17", "C-17A", "Globemaster III", "环球霸王III", "环球霸王", "Moose"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "原由麦克唐纳·道格拉斯研制，1997年麦道并入波音后由波音继续生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1991-09-15",
+  "introduced": "1995-01-17",
+  "summary": "美国空军重型战略运输机，以77.5吨商载、大尺寸货舱和可在短距、未铺装跑道起降著称；累计生产279架，2015年停产，2026年美国空军仍有219架在役，并正在评估重启生产线的可行性。",
+  "overview": [
+    {
+      "text": "C-17源自1970年代美国空军先进中程短距起降运输机（AMST）计划的YC-15验证机。1981年麦道在C-X计划中胜出，1991年9月15日首飞，1995年1月17日开始服役。1997年麦道并入波音后由波音继续生产；长滩工厂于2015年停产，累计生产279架，最后一批库存机至2019年交付印度空军。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "C-17采用上单翼、T形尾翼、四台普惠F117-PW-100涡扇发动机和后部大货舱门，最大商载77,519千克，货舱可容纳18个463L托盘或M1主战坦克等超尺寸装备；也可空投102名伞兵、运载134名士兵（加装侧壁座椅），或布置36副担架执行医疗后送。3人制机组（正副驾驶和装载员）配合可翻转的货舱地板与后货桥，使飞机能在约1,067米长、27米宽的跑道起降，并具备未铺装跑道起降能力。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "飞控采用电子电传（EFCS）为主、机械飞控（MFCS）备份的混合架构，以异构余度兼顾灵活性与抗损性；自动飞行控制系统与主飞控综合。起落架为前三点式共14轮，前起落架双轮，左右主起落架各6轮；主起落架收起时旋转90度进入机身两侧整流罩。飞机约8%的结构使用复合材料，主要用于次结构和操纵面。",
+      "sourceIds": ["s1", "s4", "s5"]
+    },
+    {
+      "text": "截至2026年1月，美国空军保有219架C-17；英国、加拿大、澳大利亚、印度、卡塔尔、阿联酋、科威特以及北约战略空运能力（SAC）重型空运联队等也在使用。美国空军计划自2038年起采购下一代重型运输机（NGAL）以接替C-17和C-5，但现役C-17的规划服役期延续到2070年代。2025年以来，波音与美国空军持续评估重启C-17生产线的可行性，以填补新旧平台交替期的运力缺口；截至2026年9月尚未作出决定。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "C-17", "环球霸王III", "波音", "短距起降", "strategic airlift", "outsize cargo"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "正、副驾驶和装载员各1名" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座位；货舱可布置侧壁座椅或担架用于人员运输和医疗后送" },
+    "troops": { "typical": 102, "max": 134, "note": "可空投102名伞兵；加装托盘化座椅和侧壁座椅可运载134名士兵" },
+    "notes": "医疗构型可载36副担架及54名轻伤员和医护人员；后部货桥可用于空投和车辆装卸。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 53, "unit": "m", "basis": "reported", "note": "约174 ft", "sourceIds": ["s1"] },
+    "wingspan": { "value": 51.755, "unit": "m", "basis": "reported", "note": "169 ft 9.6 in；部分资料取51.76 m", "sourceIds": ["s1"] },
+    "height": { "value": 16.79, "unit": "m", "basis": "reported", "note": "55 ft 1 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 350, "unit": "m²", "basis": "reported", "note": "约3,800 sq ft", "sourceIds": ["s1"] },
+    "notes": "尺寸为C-17A生产型数据。"
+  },
+  "weights": {
+    "empty": { "value": 128140, "unit": "kg", "basis": "reported", "note": "282,500 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 265352, "unit": "kg", "basis": "reported", "note": "585,000 lb", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 77519,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "170,900 lb，分配于18个463L托盘或托盘与车辆混装；可运载M1主战坦克等超尺寸装备。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "货舱长26.82 m、宽5.48 m、高3.76 m；后部货桥装卸，货舱地板可翻转以适配托盘滚动或平地板车辆装载。",
+    "sourceIds": ["s1"]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 830,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开规格通常给出巡航450 kn（830 km/h，Mach 0.74–0.79）；最大速度常按Mach 0.77记，具体值随高度和构型变化。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 830, "unit": "km/h", "basis": "reported", "note": "450 kn，Mach 0.74–0.79", "sourceIds": ["s1"] },
+    "range": {
+      "value": 4480,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载重71,214 kg（157,000 lb）时约2,420 nmi；早期批次航程较短。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 11540, "unit": "km", "basis": "reported", "note": "6,230 nmi，空载转场", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 14000, "unit": "m", "basis": "reported", "note": "45,000 ft", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.277, "unit": "ratio", "basis": "reported", "note": "最小推力重量比", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 730, "unit": "kg/m²", "basis": "reported", "note": "约150 lb/sq ft", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney F117-PW-100",
+      "type": "涡扇发动机，带反推力装置",
+      "thrustDry": {
+        "value": 179.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约40,400 lbf；由商用PW2040派生",
+        "sourceIds": ["s1"]
+      },
+      "notes": "反推力装置可将气流向前上方偏转，降低起降时吸入跑道杂物的风险，并可在低速滑行时实现倒车。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "电子电传飞控（EFCS）为主，机械飞控（MFCS）备份",
+    "features": ["数字电传飞控", "机械飞控备份", "电传与机械异构余度", "自动飞行控制系统与主飞控综合"],
+    "notes": "C-17将现代电传系统的灵活性与传统机械系统的冗余可靠性结合，以应对不同失效模式。",
+    "sourceIds": ["s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架2轮，主起落架左右各1组、每组6轮，共12个主轮",
+    "notes": "共14轮；主起落架可旋转90度收入机身两侧整流罩，适应未铺装跑道。",
+    "sourceIds": ["s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-17a/hero.jpg",
+      "width": 1600,
+      "height": 1247,
+      "alt": "C-17A“环球霸王III”从费尔福德皇家国际航空展示会起飞",
+      "caption": "2017年7月17日，加拿大皇家空军C-17A（177703）从英国费尔福德皇家国际航空展示会起飞。",
+      "author": "Adrian Pingstone (Arpingstone)",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_C-17_Globemaster_III_departs_RIAT_Fairford_on_17July2017_arp.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/c-17a/cockpit.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "C-17A驾驶舱内的澳大利亚空军学员与美军教官",
+      "caption": "2014年6月，澳大利亚空军第36中队的C-17A学员在美国空军先进空运战术训练中心教官指导下进行飞行训练。",
+      "author": "Senior Airman Patrick P. Evenson / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_of_a_RAAF_C-17_Globemaster_in_2014.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/c-17a/3view.png",
+      "width": 1600,
+      "height": 2230,
+      "alt": "C-17A“环球霸王III”三视图线图",
+      "caption": "C-17A“环球霸王III”三视图线图，选自美国空军C-17A飞行手册（TO 1C-17A-1）。",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_C-17A_Globemaster_III_3-view_line_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing C-17 Globemaster III",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C-17 Globemaster",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/tankers-and-transports/c-17-globemaster.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "USAF Assessing Feasibility Of Restarting C-17 Production As Part Of Its Future Airlift Vision",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/usaf-assessing-feasibility-of-restarting-c-17-production-as-part-of-its-future-airlift-vision",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "C-17 flight control system overview",
+      "publisher": "IEEE",
+      "url": "https://ieeexplore.ieee.org/document/220501",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "图说C-17“环球霸王III”运输机",
+      "publisher": "中国军网",
+      "url": "http://photo.81.cn/jqsj/2015-12/03/content_6798792_30.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

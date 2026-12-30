@@ -1,0 +1,149 @@
+{
+  "id": "mi-8-family",
+  "name": { "zh": "Mi-8/Mi-17 系列", "en": "Mil Mi-8/Mi-17 family" },
+  "aliases": ["Mi-8", "Mi-17", "米-8", "米-17", "Hip", "河马"],
+  "summary": "从苏联 Mi-8 发展而来的中型双发运输直升机家族，延伸出 Mi-8MT/Mi-17、Mi-8AMT/Mi-171、Mi-171A2 和 Mi-171A3 等大量军民改型，是全球产量最大、用户最广的直升机系列。",
+  "timeline": [
+    {
+      "id": "v-8",
+      "designation": "V-8",
+      "designationEn": "Mil V-8",
+      "year": "1961",
+      "status": "prototype",
+      "summary": "Mi-8 的单发原型机，1961 年 6 月首飞；1962 年双发 V-8A 首飞，1964 年完成联合试验后投产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-8t",
+      "designation": "Mi-8T",
+      "designationEn": "Mi-8T Hip-C",
+      "year": "1965",
+      "status": "in-service",
+      "summary": "首个量产型，1965 年开始生产、1967 年进入苏联空军；装 TV2-117 发动机，可载 24 名士兵，可挂火箭巢与机枪。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-8mt",
+      "designation": "Mi-8MT / Mi-17",
+      "designationEn": "Mi-8MT Hip-H",
+      "year": "1975",
+      "status": "in-service",
+      "aircraftId": "mi-17",
+      "summary": "Mi-8MT（出口名 Mi-17）换装 TV3-117MT 发动机与新型旋翼/传动，1975 年首飞；尾桨改至左舷，俄军称 Mi-8MT。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mi-8amt",
+      "designation": "Mi-8AMT / Mi-171",
+      "designationEn": "Mi-8AMT",
+      "year": "1991",
+      "status": "in-service",
+      "summary": "Mi-8AMT（出口名 Mi-171）由乌兰乌德生产，1991 年起制造，在 Mi-8MTV 基础上改进；可配 VK-2500 发动机。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mi-8amtsh",
+      "designation": "Mi-8AMTSh / Mi-171Sh",
+      "designationEn": "Mi-8AMTSh",
+      "year": "2010",
+      "status": "in-service",
+      "summary": "武装运输型，装有改进导航/瞄准系统、6 个外挂点与主动防御系统；2010 年 12 月首批交付俄空军。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mi-8mtv-5",
+      "designation": "Mi-8MTV-5 / Mi-17V-5",
+      "designationEn": "Mi-8MTV-5",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "改用尾舱门跳板与“海豚鼻”机头，换装 TV3-117VM，俄军自 2012 年开始接收；出口型最多可载 36 名士兵，货舱 23 m³。",
+      "sourceIds": ["f2", "f3"]
+    },
+    {
+      "id": "mi-171a2",
+      "designation": "Mi-171A2",
+      "designationEn": "Mi-171A2",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "Mi-171 的深度现代化型，2014 年 11 月首飞，2020 年前后陆续取得印度、哥伦比亚、韩国、越南等国型号认可；换装 VK-2500PS-03 发动机、复合材料旋翼与玻璃座舱。",
+      "sourceIds": ["f2", "f4"]
+    },
+    {
+      "id": "mi-171a3",
+      "designation": "Mi-171A3",
+      "designationEn": "Mi-171A3",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "面向海上钻井平台运输的型号，2019 年首次公开；2026 年 6 月首批 3 架交付 Gazprom。",
+      "sourceIds": ["f2", "f5"]
+    },
+    {
+      "id": "mi-8amtsh-vn",
+      "designation": "Mi-8AMTSh-VN“Sapsan”",
+      "designationEn": "Mi-8AMTSh-VN Sapsan",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "特种部队火力支援型，装光电转塔、装甲和制导武器，2021 年 12 月首批交付。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mi-8mtv-5m",
+      "designation": "Mi-8MTV-5M",
+      "designationEn": "Mi-8MTV-5M",
+      "year": "2025",
+      "status": "in-service",
+      "summary": "换装新型自动驾驶仪与被动干扰系统，2025 年开始交付俄军；北方舰队于 2025 年接收首批。",
+      "sourceIds": ["f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mil Mi-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-17",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Mi-17V-5",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/military-transport-assault-transport-and-multipurpose-helicopters/mi-17v-5/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Russian Helicopters Mi-171A2 Completes First Flight",
+      "publisher": "Aviation International News",
+      "url": "https://www.ainonline.com/aviation-news/business-aviation/2014-11-25/russian-helicopters-mi-171a2-completes-first-flight",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Офшорный вертолет Ми-171А3: вдали от берегов",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/news/ofshornyy-vertolet-mi-171a3-vdali-ot-beregov/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "ВС России получили новые Ми-8",
+      "publisher": "Lenta.ru",
+      "url": "https://lenta.ru/news/2025/11/20/vs-rossii-poluchili-novye-mi-8/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

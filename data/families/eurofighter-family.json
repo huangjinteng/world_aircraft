@@ -1,0 +1,177 @@
+{
+  "id": "eurofighter-family",
+  "name": { "zh": "欧洲战斗机“台风”系列", "en": "Eurofighter Typhoon family" },
+  "aliases": ["Eurofighter", "Typhoon", "台风", "EF-2000", "EF2000"],
+  "summary": "由英国、德国、意大利和西班牙联合发展的欧洲战斗机家族；从 EAP 验证机和 DA 研制机起步，按 Tranche 1 至 Tranche 5 分批升级，并获沙特、奥地利、阿曼、科威特、卡塔尔和土耳其等国订单。",
+  "timeline": [
+    {
+      "id": "eap",
+      "designation": "EAP",
+      "designationEn": "British Aerospace EAP",
+      "year": "1986",
+      "status": "retired",
+      "summary": "英国宇航自筹资金研制的试验机，1986 年 8 月 8 日首飞；用于验证数字电传飞控、放宽静稳定性、复合材料与高机动气动布局。1991 年 5 月停飞，共飞行 259 架次。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "da-prototypes",
+      "designation": "DA1–DA7 研制型",
+      "designationEn": "Development Aircraft DA1–DA7",
+      "year": "1994",
+      "status": "prototype",
+      "summary": "七架研制型飞机分别承担操纵性与发动机、包线扩展与飞控、武器系统、雷达/航电、双座与结构等试飞任务。DA1 于 1994 年 3 月 27 日首飞，DA2 于同年 4 月 6 日首飞；DA6 于 2002 年 11 月因双发失效坠毁。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "ipa",
+      "designation": "IPA1–IPA8 仪器化生产飞机",
+      "designationEn": "Instrumented Production Aircraft IPA1–IPA8",
+      "year": "2002",
+      "status": "prototype",
+      "summary": "8 架生产标准、加装遥测设备的仪器化飞机，用于 DASS、对空/对地武器、E-Scan 雷达等系统的后续研发。IPA1（首架双座生产型）于 2002 年 4 月 15 日首飞。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "eurofighter-typhoon",
+      "designation": "“台风”量产型",
+      "designationEn": "Eurofighter Typhoon",
+      "year": "2003",
+      "status": "in-service",
+      "aircraftId": "eurofighter-typhoon",
+      "summary": "量产型“台风”于 2003 年 8 月进入服役；采用双发鸭式三角翼布局、四余度数字电传飞控和持续升级的航电武器系统，并按 Tranche 1 至 Tranche 5 分批改进。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tranche-1",
+      "designation": "Tranche 1",
+      "designationEn": "Tranche 1",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "首批生产型，2000 年起生产，2003 年 8 月进入服役；主要承担防空任务，后经 Retrofit 2 升级至 Block 5 标准。英国将其单座型称为 F2、双座型称为 T1/T1A。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "tranche-2",
+      "designation": "Tranche 2",
+      "designationEn": "Tranche 2",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "换装新任务计算机并引入 PIRATE 红外搜索跟踪系统的批次，2008 年起交付；通过 Block 8/10/15/20 等软件标准逐步增加 AIM-120C-5、IRIS-T、Meteor、Storm Shadow、Brimstone 等武器能力。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "tranche-3a",
+      "designation": "Tranche 3A",
+      "designationEn": "Tranche 3A",
+      "year": "2013",
+      "status": "in-service",
+      "summary": "2013 年首飞，引入保形油箱、光纤电缆和计算机升级，并为 EOC 4 预留能力；出口科威特与卡塔尔的飞机换装有源相控阵的 Captor-E Mk0 雷达。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "tranche-3b",
+      "designation": "Tranche 3B",
+      "designationEn": "Tranche 3B",
+      "year": "2010",
+      "status": "cancelled",
+      "summary": "在 Tranche 3A 基础上进一步升级的批次计划，2010 年前后因预算与需求调整而取消，未进入生产。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "tranche-4",
+      "designation": "Tranche 4",
+      "designationEn": "Tranche 4",
+      "year": "2026",
+      "status": "testing",
+      "summary": "配备 Captor-E/ECRS 有源相控阵雷达和升级航电的批次。德国 2020 年订购 38 架（Quadriga），西班牙、意大利和土耳其也先后订购；首架德国 Tranche 4 于 2026 年 7 月 15 日首飞，首批计划 2026 年底交付。",
+      "sourceIds": ["f2", "f3", "f5"]
+    },
+    {
+      "id": "tranche-5",
+      "designation": "Tranche 5",
+      "designationEn": "Tranche 5",
+      "year": "2025",
+      "status": "planned",
+      "summary": "最新生产标准规划，采用新计算架构、更强机载计算机、开放软件结构和新式大屏座舱，并支持后续武器集成。德国于 2025 年 10 月订购 20 架，计划 2030 年代交付。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "typhoon-ek",
+      "designation": "Typhoon EK",
+      "designationEn": "Eurofighter EK (Elektronischer Kampf)",
+      "year": "2023",
+      "status": "planned",
+      "summary": "德国电子战/压制敌防空改型，2023 年 11 月获德国联邦议院预算委员会批准；计划改装 15 架，配萨博 Arexis 电子战系统和 AGM-88E AARGM 反辐射导弹。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "export-captor-e",
+      "designation": "Tranche 3A 出口型（科威特/卡塔尔）",
+      "designationEn": "Tranche 3A export variants (Kuwait/Qatar)",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "科威特与卡塔尔订购的 Tranche 3A 出口型，是首批在量产阶段即装 Captor-E Mk0 有源相控阵雷达的“台风”；科威特订购 28 架，卡塔尔订购 24 架，2019 年后陆续交付。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "tranche-4-turkiye",
+      "designation": "Tranche 4（土耳其）",
+      "designationEn": "Tranche 4 for Türkiye",
+      "year": "2025",
+      "status": "planned",
+      "summary": "土耳其于 2025 年 10 月签署协议订购 20 架 Tranche 4，并保留另 20 架选择权；该国成为“台风”第十个客户。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "navalised-typhoon",
+      "designation": "舰载型“台风”（方案）",
+      "designationEn": "Navalised Typhoon (proposal)",
+      "year": "2001",
+      "status": "cancelled",
+      "summary": "为英国未来航母提出的舰载改型研究，2001 年被英国国防部排除；2011 年英国宇航曾展示面向印度海军的 STOBAR 模型，但未获订单。",
+      "sourceIds": ["f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Eurofighter Typhoon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Eurofighter Typhoon variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Eurofighter",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/products-services/defence/military-aircraft/eurofighter",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "British Aerospace EAP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Aerospace_EAP",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "First German Eurofighter Quadriga completes maiden flight, preparing for delivery to Luftwaffe",
+      "publisher": "Aviacionline",
+      "url": "https://www.aviacionline.com/english/defence/europe/first-german-eurofighter-quadriga-completes-maiden-flight-preparing-for-delivery-to-luftwaffe_a6a5793553a30ac85ceb0bc2c",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

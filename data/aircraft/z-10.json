@@ -1,0 +1,172 @@
+{
+  "id": "z-10",
+  "familyId": "z-10-family",
+  "name": {
+    "zh": "直-10“霹雳火”",
+    "en": "Changhe Z-10",
+    "aliases": ["Z-10", "直-10", "武直-10", "WZ-10", "霹雳火", "Fierce Thunderbolt"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "changhe-aircraft", "role": "prime", "note": "昌河飞机工业集团总装生产；602 所与卡莫夫参与设计" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2003-04-29",
+  "introduced": "2009",
+  "summary": "中国首型专用中型武装直升机，采用串列双座、窄机身与四挂点布局，主要执行反装甲、近距火力支援任务，并具备有限空战能力。",
+  "overview": [
+    {
+      "text": "直-10 是中国航空工业为陆军航空兵研制的约 6 吨级专用武装直升机。项目在 1990 年代启动，早期方案由卡莫夫提供初步设计，昌河飞机工业集团与 602 所完成后续设计与原型制造。2003 年 4 月 29 日首飞，2009 年前后开始交付部队。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机采用串列双座、五片主旋翼与四片尾桨，机身截面近似菱形，并应用雷达吸波材料与复合材料。武装包括机首 23 毫米链炮、四个机翼挂点和最多 16 枚反坦克导弹的挂载能力；改进型换装 WZ-9C 发动机，并增加装甲、导弹逼近告警与红外抑制措施。巴基斯坦自 2023 年起接收 Z-10ME 出口型。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "反坦克", "串列双座", "直-10", "Z-10"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "前座飞行员、后座武器系统操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "专用武装直升机，无旅客或兵员座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 14.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 13, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.85, "unit": "m", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": { "value": 7200, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开资料另列正常起飞重量约 5,540 kg；不同批次与挂载状态下数值有差异。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 300, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 230, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": {
+      "value": 800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "内部燃油航程；部分公开资料把 800–1,120 km 列为作战范围。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 6400, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 12, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "WZ-9C",
+      "type": "涡轴发动机",
+      "power": { "value": 1200, "unit": "kW", "basis": "reported", "note": "早期批次使用 WZ-9/WZ-9A，单台约 957–1,000 kW。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（HOCAS 手握杆系）",
+    "features": ["串列双座数字化座舱", "平视显示器与头盔瞄准具", "武器与传感器随头瞄联动", "综合告警与对抗系统"],
+    "note": "两名乘员均有完整飞行仪表，可互为备份；具体飞控余度未公开。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "后三点轮式：主起落架单轮，尾轮固定式",
+    "notes": "不可收放的后三点布局，主起落架位于前后座舱之间的承力框下方。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "4 个机翼挂点的有用载荷；每个挂点最多可挂 4 枚导弹。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "gun": "1× 23 mm PX-10A 链式机炮（可换装其他口径机炮）",
+    "weapons": [
+      {
+        "weaponId": "akd-10",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "可挂载 AKD-10/BA-7 激光制导反坦克导弹；后期型号据报具备毫米波导引型。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "ty-90",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "每个挂点最多可挂 4 枚 TY-90 专用直升机空空导弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "公开资料还列有 HJ-8/HJ-9、AKD-9、AKD-21、CM-502KG 导弹、制导炸弹、57/70/90 毫米火箭巢与电子战吊舱；当前武器目录只收录了 AKD-10 与 TY-90。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/z-10/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "中国人民革命军事博物馆展出的直-10“霹雳火”武装直升机（LH90003）",
+      "caption": "2017 年在中国人民革命军事博物馆展出的直-10“霹雳火”武装直升机（LH90003）。",
+      "author": "Tyg728",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WZ-10_at_Military_Museum_of_the_Chinese_People%27s_Revolution.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/z-10/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2025 年空军航空开放活动（长春）上静态展示的直-10K 武装直升机",
+      "caption": "2025 年空军航空开放活动（长春航空展）上静态展示的直-10K（直-10 的空军型），可见机翼挂载的火箭发射巢与导弹。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-10K_at_China%27s_Air_Force_Aviation_Open_Activity_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/z-10/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "珠海航展上展出的直-10 配套武器：70 毫米火箭弹、AKD-9 与 AKD-10 空地导弹",
+      "caption": "2024 年珠海航展上展出的直-10 机载武器，包括 70 毫米航空火箭弹、AKD-9 与 AKD-10 空地导弹。",
+      "author": "Z3144228",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Changhe_Z-10_helicopter_armament.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Changhe Z-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "中国“红色树梢杀手” 性能媲美阿帕奇",
+      "publisher": "央视网 / 人民网",
+      "url": "http://news.cctv.com/china/20071219/107358_3.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

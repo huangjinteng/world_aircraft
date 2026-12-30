@@ -1,0 +1,47 @@
+{
+  "name": "world-aircraft-atlas",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "世界飞机大全 — 一架飞机一个技术档案的静态资料库",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm data:prepare && vite",
+    "build": "pnpm data:prepare && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "data:validate": "tsx scripts/validate-data.ts",
+    "data:prepare": "tsx scripts/prepare-data.ts",
+    "data:new": "tsx scripts/new-aircraft.ts",
+    "data:export-csv": "pnpm data:prepare && tsx scripts/export-csv.ts",
+    "media:download": "tsx scripts/download-media.ts",
+    "test": "pnpm data:prepare && vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "pnpm build && playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

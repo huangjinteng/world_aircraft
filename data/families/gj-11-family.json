@@ -1,0 +1,70 @@
+{
+  "id": "gj-11-family",
+  "name": { "zh": "攻击-11（利剑）系列", "en": "Hongdu GJ-11 (Sharp Sword) family" },
+  "aliases": ["GJ-11", "攻击-11", "利剑", "Sharp Sword", "玄龙", "Xuanlong", "GJ-21", "攻击-21"],
+  "summary": "从 2009 年启动、2013 年首飞的“利剑”隐身无人作战飞机验证机发展而来的飞翼布局家族；2019 年以攻击-11（GJ-11）公开，2025 年公布代号“玄龙”并入列，海军型攻击-21（GJ-21/GJ-11J）已开展舰上起降试验。",
+  "timeline": [
+    {
+      "id": "sharp-sword",
+      "designation": "“利剑”验证机",
+      "designationEn": "Sharp Sword demonstrator",
+      "year": "2013",
+      "status": "prototype",
+      "summary": "AVIC 601-S 计划下的隐身无人作战飞机验证机，2009 年启动，2012 年 12 月 13 日开始地面测试，2013 年 11 月 21 日完成约 20 分钟首飞；用于验证飞翼布局、隐身进气道、内置弹舱和自主飞行技术。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "gj-11",
+      "designation": "攻击-11（GJ-11）",
+      "designationEn": "Hongdu GJ-11",
+      "year": "2019",
+      "status": "in-service",
+      "aircraftId": "gj-11",
+      "summary": "2019 年国庆阅兵首次公开的改进型，换装隐身化尾喷口，可执行精确打击、压制敌防空和侦察任务，并作为“忠诚僚机”与歼-20、歼-16 协同；2025 年 11 月公布代号“玄龙”并宣布入列，2026 年 11 月首次实弹攻击。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "gj-21",
+      "designation": "攻击-21（GJ-21 / GJ-11J）",
+      "designationEn": "Hongdu GJ-21",
+      "year": "2025",
+      "status": "testing",
+      "summary": "海军舰载型，增加折叠机翼、拦阻钩和弹射杆；2025 年 11 月原型机被拍到试飞，2026 年 10 月在 076 型两栖攻击舰“四川”舰上完成首次弹射起飞和拦阻着舰，同月编号被官方确认。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Hongdu GJ-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_GJ-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "人民空军，大大方方展示“新家伙”",
+      "publisher": "光明网（转载央视新闻）",
+      "url": "https://m.gmw.cn/2026-11/09/content_1304584346.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "视频丨攻击-11首次实弹攻击，首发命中！细节揭秘",
+      "publisher": "央视新闻",
+      "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=15541623673614157824&source=50006&sub_source=50006_001",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "China carries out GJ-21 drone take-off, landing from first Type 076 warship: state media",
+      "publisher": "South China Morning Post",
+      "url": "https://amp.scmp.com/news/china/military/article/3372726/china-carries-out-gj-21-drone-take-landing-first-type-076-warship-state-media",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

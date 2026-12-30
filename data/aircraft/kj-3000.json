@@ -1,0 +1,204 @@
+{
+  "id": "kj-3000",
+  "familyId": "y-20-family",
+  "name": {
+    "zh": "空警-3000（KJ-3000）",
+    "en": "Xi'an KJ-3000 airborne early warning and control aircraft",
+    "aliases": ["KJ-3000", "空警-3000", "KJ-20", "Y-20B AEW"]
+  },
+  "categoryId": "special",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "xian-aircraft", "role": "prime" }
+  ],
+  "status": "testing",
+  "firstFlight": "2024-12-26",
+  "summary": "以运-20B为平台的新一代大型预警机，2024年12月26日在西安阎良首飞；2026年卫星图像显示至少4架，可能开始小批量生产，但正式编号、服役状态与任务系统细节尚未得到官方确认。",
+  "overview": [
+    {
+      "text": "2024年12月26日，新一代大型预警机在西安阎良机场首飞，外界按序列称其为空警-3000（KJ-3000）；平台由进口伊尔-76改为国产运-20B，官方尚未确认正式编号。",
+      "sourceIds": ["s3", "s2"]
+    },
+    {
+      "text": "2026年10月公开卫星图像显示，至少4架KJ-3000出现在西飞阎良厂区，分析认为可能开始批量生产；也有观点认为它们仍是此前分散的原型机。本档案据此将状态记为测试（testing），未确认正式列装。",
+      "sourceIds": ["s4", "s5", "s6"]
+    },
+    {
+      "text": "公开分析称其采用数字相控阵雷达和共形天线，可提供360度态势感知，并可能针对隐身战机与无人机优化；机头设有受油探管，机背为大型雷达罩，机身增加通信情报、电子侦察和卫星通信天线。上述任务系统细节多来自外界分析，官方未公布。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["预警机", "空中早期预警", "特种任务机", "空警-3000", "KJ-3000", "运-20B", "AEW&C"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 5, "note": "飞行机组按运-20B平台估算；任务系统操作员数量未公开" },
+    "passengers": { "typical": 0, "max": 0, "note": "预警机，无旅客座位" },
+    "notes": "任务舱布置雷达/电子侦察设备，未公布具体编制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 47, "unit": "m", "basis": "estimated", "note": "按运-20B平台估算。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 45, "unit": "m", "basis": "estimated", "note": "按运-20B平台估算。", "sourceIds": ["s1"] },
+    "height": { "value": 15, "unit": "m", "basis": "estimated", "note": "按运-20B平台估算，未计入雷达罩造成的局部增加。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 310, "unit": "m²", "basis": "estimated", "note": "按运-20B平台估算。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 220000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按运-20B平台估算；雷达与任务设备增重未公开。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "预警任务舱与设备占用机身内部空间，不承担货运任务；无公开货运载荷。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 920,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按运-20B平台估算；雷达罩与任务设备会增加阻力。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 7800,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按运-20B平台估算；实际任务航程与留空时间未公开。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 10000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按运-20B平台估算。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 13000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按运-20B平台估算。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供预警机的完整飞行包线；此处仅由平台速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Shenyang WS-20",
+      "type": "国产大涵道比涡扇发动机",
+      "thrustDry": { "value": 140, "unit": "kN", "basis": "reported", "note": "按运-20B公开数据，取140 kN；中文资料有140—160 kN说法。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": ["数字电传操纵", "液压与飞控计算机冗余（公开资料表述）", "全玻璃化座舱与高度集成航电"],
+    "notes": "继承运-20B平台配置；预警机任务系统与飞控的交联情况未公开。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主起落架每侧3组双轮，共12个主轮；前起落架双轮",
+    "notes": "运-20B平台的14轮多支柱布局；预警机未见起落架更改的公开信息。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kj-3000/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "长春航空展静态展示的运-20A 运输机（空警-3000 的载机平台）",
+      "caption": "空警-3000 以运-20B 为载机平台；图为 2025 年空军航空开放活动（长春航空展）静态展示的运-20A 运输机，并非空警-3000 本体。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-20A_at_Changchun_Airshow_20250921.jpg",
+      "sourceTitle": "File:Y-20A at Changchun Airshow 20250921.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/kj-3000/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2016 年珠海航展飞行表演中的运-20 运输机（空警-3000 的载机平台）",
+      "caption": "2016 年珠海航展飞行表演中的运-20 运输机；空警-3000 采用改进的运-20B 平台，画面为同系列载机而非预警机本体。",
+      "author": "Alert5",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-20_at_Airshow_China_2016.jpg",
+      "sourceTitle": "File:Y-20 at Airshow China 2016.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an Y-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_Y-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "运-20",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-20",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "辞旧迎新，大国利器组团亮相",
+      "publisher": "中国新闻网",
+      "url": "http://www.chinanews.com.cn/sh/2025/01-03/10346897.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "China Now Has Not Only KJ-2000s, Resembling russia's A-50s, but Also the Latest KJ-3000s – What Is Known About These Aircraft?",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/news/china_now_has_not_only_kj_2000s_resembling_russias_a_50s_but_also_the_latest_kj_3000s_what_is_known_about_these_aircraft-20189.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "China's next-generation KJ-3000 radar planes may have quietly entered production",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/military/article/3372193/chinas-next-generation-kj-3000-radar-planes-may-have-quietly-entered-production",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Four KJ-3000 Radar Jets At Chinese Factory Point To Serial Production",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/four-kj-3000-radar-jets-at-chinese-factory-point-to-serial-production",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

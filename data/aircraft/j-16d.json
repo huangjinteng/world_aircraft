@@ -1,0 +1,243 @@
+{
+  "id": "j-16d",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-16D",
+    "en": "Shenyang J-16D",
+    "aliases": ["J-16D", "歼16D", "歼-16D 电子战飞机", "J-16 EW variant"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2015-12",
+  "introduced": "2021",
+  "summary": "歼-16 的双座电子战改型，取消机炮和红外搜索跟踪系统，加装翼尖电子支援/干扰吊舱与多具大功率干扰吊舱，主要执行伴随干扰、防空压制和反辐射打击。2015年12月首飞，2021年首次公开并确认服役，是中国空军现役的专用电子战飞机。",
+  "overview": [
+    {
+      "text": "歼-16D 是沈阳飞机工业集团以歼-16 为平台自主研制的双座电子战飞机，型号中的“D”取自“电子”。首架原型机于2015年12月首飞；2021年9月首次在珠海航展公开，同年11月央视报道其投入实战化训练，简氏据此判断该型已正式进入空军服役。中国空军官方将其定位为具备“侦、攻、防一体”综合作战能力的新型电子战飞机。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "与歼-16 相比，歼-16D 最明显的差别是取消机身右侧的30毫米机炮和座舱前的红外搜索跟踪系统，以腾出空间安装电子战设备；机头雷达罩缩短，内装尺寸较小的有源相控阵雷达；翼尖安装电子支援/电子情报吊舱，翼下和进气道下方可挂4具大功率干扰吊舱。外挂点由歼-16 的12个减少为10个，机内电子战系统、任务软件和座舱也相应调整。",
+      "sourceIds": ["s1", "s2", "s4", "s5"]
+    },
+    {
+      "text": "歼-16D 以反辐射导弹为打击重点，公开分析普遍认为其可使用鹰击-91和雷电-10（LD-10）等反辐射导弹，但官方没有公布具体型号，故本档案将这两项集成标为未证实。自卫方面，2026年3月出现其飞行中挂载两枚霹雳-15的影像，此前航展上也有静态挂载；歼-16D 是否保留其他空空导弹能力，尚待更多公开资料。",
+      "sourceIds": ["s5", "s6", "s7"]
+    }
+  ],
+  "tags": ["电子战", "防空压制", "反辐射打击", "双座", "侧卫家族", "歼-16改型", "electronic warfare", "SEAD"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座电子战飞机，后座为任务系统操作员，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "note": "与歼-16 同平台，机头雷达罩略短", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 6.36, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 35000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-16 平台公开最大起飞重量估算；电子战设备会增加空重，实际值未公布",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2120,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按歼-16 公开数据估算；电子战吊舱增加阻力，实际最大速度未公布",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按歼-16 公开航程估算，未计入吊舱阻力带来的航程损失",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 17300,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按歼-16 公开数据估算",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-16D 的数值化飞行包线；此处按歼-16 公开性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "沿用歼-16 的 WS-10 系列；公开资料给出的加力推力约 135 kN",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（三轴）",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "数字飞控计算机"],
+    "note": "沿用歼-16 的飞控体系；电子战任务设备与飞控的交联细节未公开。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，陆基型，未装舰载尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-16 平台公开最大载弹量估算；满挂电子战吊舱时可用挂点和有效载荷减少",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 10,
+    "weapons": [
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "unconfirmed",
+        "note": "公开分析认为鹰击-91是歼-16D 的主要反辐射武器之一，官方未公布具体型号与集成状态",
+        "sourceIds": ["s7"]
+      },
+      {
+        "weaponId": "ld-10",
+        "roles": ["anti-radiation"],
+        "integration": "unconfirmed",
+        "note": "公开分析认为雷电-10可作为歼-16D 的轻型反辐射导弹，官方未确认",
+        "sourceIds": ["s7"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "tested",
+        "note": "2026年3月出现飞行中挂载两枚霹雳-15的影像，此前航展有静态挂载；官方未公布正式集成状态",
+        "sourceIds": ["s6"]
+      }
+    ],
+    "notes": "公开资料称歼-16D 取消30毫米机炮和红外搜索跟踪系统，以安装电子战设备；其外挂以电子干扰/侦察吊舱和反辐射导弹为主，霹雳-15用于自卫。",
+    "sourceIds": ["s1", "s2", "s5", "s6", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-16d/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "歼-16D 双座电子战飞机停放于停机坪，翼尖装有电子战吊舱",
+      "caption": "歼-16D 电子战飞机地面静态展示（同型机）。",
+      "author": "中华民国国防部",
+      "license": { "name": "GWOIA（政府网站资料开放宣告）", "url": "https://www.mnd.gov.tw/Publish.aspx?p=74608&title=%E7%B6%B2%E7%AB%99%E8%81%B2%E6%98%8E&Types=%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-16D.jpg",
+      "sourceTitle": "File:Shenyang J-16D.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-16d/photo-2.jpg",
+      "width": 1600,
+      "height": 853,
+      "alt": "歼-16 系列双座战斗机飞行中",
+      "caption": "歼-16 系列双座战斗机飞行中（原始说明标注为“歼-16 同型机”，用于展示歼-16D 所属系列）。",
+      "author": "中华民国国防部",
+      "license": { "name": "GWOIA（政府网站资料开放宣告）", "url": "https://www.mnd.gov.tw/Publish.aspx?p=74608&title=%E7%B6%B2%E7%AB%99%E8%81%B2%E6%98%8E&Types=%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_J-16_-_1.jpg",
+      "sourceTitle": "File:PLAAF J-16 - 1.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-16d/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "歼-16 系列双座战斗机飞行展示",
+      "caption": "2023 年长春航空展上飞行的歼-16 系列战机；歼-16D 为该系列的电子战改型。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-16_at_CCAS2023_(20230724102737).jpg",
+      "sourceTitle": "File:J-16 at CCAS2023 (20230724102737).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Chinese air force deploying recently unveiled J-16D in combat training",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/chinese-air-force-deploying-recently-unveiled-j-16d-in-combat-training",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "中国空军新闻发言人介绍空军参加第13届中国航展有关情况",
+      "publisher": "中国军网（新华社）",
+      "url": "http://www.81.cn/kj/2021-09/24/content_10093112.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "China to show off its new electronic-attack jet",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2021/09/24/china-to-show-off-its-new-electronic-attack-jet/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "La Chine a mis en service le J-16D, son nouvel avion de guerre électronique",
+      "publisher": "Zone Militaire (Opex360)",
+      "url": "https://www.opex360.com/2021/09/23/la-chine-a-mis-en-service-le-j-16d-son-nouvel-avion-de-guerre-electronique/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "China’s J-16D EW Jet Seen Flying with PL-15 Missiles Possibly for the First Time",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/03/19/china-j-16d-ew-jet-pl-15-aam/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "美媒：歼-16D将在南海有大用 为歼-20保驾护航",
+      "publisher": "新浪军事",
+      "url": "https://news.sina.cn/gn/2015-12-31/detail-ifxncyar6069413.d.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

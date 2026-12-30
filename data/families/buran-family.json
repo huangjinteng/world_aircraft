@@ -1,0 +1,129 @@
+{
+  "id": "buran-family",
+  "name": { "zh": "“暴风雪”航天飞机系列", "en": "Buran-class orbiter family" },
+  "aliases": ["Buran", "Energia-Buran", "暴风雪", "能源-暴风雪", "Buran programme"],
+  "summary": "苏联/俄罗斯 1976–1993 年研制的“能源-暴风雪”可重复使用航天系统轨道器家族，包括喷气动力大气层试验机 OK-GLI、完成唯一一次轨道飞行的暴风雪号（1K1）、接近完工但未发射的 1.02“小鸟”，以及第二系列未完成的 2.01、2.02 和 2.03。",
+  "timeline": [
+    {
+      "id": "ok-gli",
+      "designation": "OK-GLI（BTS-02）",
+      "designationEn": "OK-GLI Buran aerodynamic analogue",
+      "year": "1985",
+      "status": "retired",
+      "summary": "1984 年建造的喷气动力大气层试验机，尾部装 4 台 AL-31 发动机，可自主起飞后关车滑翔着陆。1985 年 11 月 10 日完成首次载人大气飞行；共进行 25 次试飞（维基百科 OK-GLI 条目；Buran programme 与 RussianSpaceWeb 记为 24 次）和 9 次滑行试验；现展于德国施派尔技术博物馆。",
+      "sourceIds": ["f3", "f8"]
+    },
+    {
+      "id": "buran",
+      "designation": "暴风雪号（1K1 / 1.01）",
+      "designationEn": "Buran 1K1",
+      "year": "1988",
+      "status": "retired",
+      "aircraftId": "buran",
+      "summary": "首架轨道飞行器；1988 年 11 月 15 日由能源号发射，无人完成两圈轨道飞行并全自动着陆，是暴风雪系列唯一一次轨道飞行。1993 年计划取消，2002 年 5 月 12 日毁于拜科努尔储存机库坍塌。",
+      "sourceIds": ["f1", "f2", "f8"]
+    },
+    {
+      "id": "ptichka",
+      "designation": "1.02“小鸟”（2K / Ptichka）",
+      "designationEn": "Buran 1.02 (2K, Ptichka)",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "第二架轨道器，1993 年计划取消时完成度约 95–97%，是暴风雪系列中除暴风雪号外最接近完工的一架；原计划 1991 年 12 月首飞，执行与和平号对接等任务，但从未发射；现存拜科努尔。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "buran-2-01",
+      "designation": "2.01（3K）",
+      "designationEn": "Buran 2.01 (3K)",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "第二系列首架，根据暴风雪号飞行经验和 1.02 的建造经验改进机体、热防护、升降副翼扰流板和起落架。原计划 1994 年执行载人试飞；1991 年暂停建造，1993 年取消时完成约 30–50%，现展于叶卡捷琳堡附近的 UMMC 军事汽车博物馆。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "buran-2-02",
+      "designation": "2.02（4K）",
+      "designationEn": "Buran 2.02 (4K)",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "第二系列轨道器，1988 年开始建造；1993 年取消时仅完成约 10–20%，只有带乘员舱的前机身完工，后被部分拆解，部分部件用于莫斯科全俄展览中心的全尺寸模型。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "buran-2-03",
+      "designation": "2.03（5K）",
+      "designationEn": "Buran 2.03 (5K)",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "第二系列轨道器，1993 年计划停止时刚开始建造，已制成的部件随后被拆解，到 1995 年已无留存。",
+      "sourceIds": ["f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Buran (spacecraft)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buran_(spacecraft)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Buran programme",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buran_programme",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "OK-GLI",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OK-GLI",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Ptichka",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ptichka",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "2.01 (Buran-class spacecraft)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2.01_(Buran-class_spacecraft)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "2.02 (Buran-class spacecraft)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2.02_(Buran-class_spacecraft)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f7",
+      "title": "2.03 (Buran-class spacecraft)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2.03_(Buran-class_spacecraft)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f8",
+      "title": "Buran reusable orbiter",
+      "publisher": "RussianSpaceWeb（Anatoly Zak）",
+      "url": "https://russianspaceweb.com/buran.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

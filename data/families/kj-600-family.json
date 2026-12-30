@@ -1,0 +1,97 @@
+{
+  "id": "kj-600-family",
+  "name": { "zh": "空警-600系列", "en": "KJ-600 family" },
+  "aliases": ["KJ-600", "KongJing-600", "空警-600", "哪吒"],
+  "summary": "中国首型舰载固定翼预警机家族，由JZY-01技术验证机发展而来；空警-600于2020年首飞、2025年随福建舰公开并投入舰上使用，后续可能发展舰载运输型等衍生型号。",
+  "timeline": [
+    {
+      "id": "jzy-01",
+      "designation": "JZY-01技术验证机",
+      "designationEn": "JZY-01 (Y-7 AWACS)",
+      "year": "2012",
+      "status": "prototype",
+      "summary": "以运-7改装的舰载固定翼预警技术验证机，采用四垂尾与背负式雷达罩布局，2012年进行陆基试飞，为舰载预警机的研制积累技术基础。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "kj-600-prototype",
+      "designation": "空警-600原型机",
+      "designationEn": "KJ-600 prototype",
+      "year": "2020",
+      "status": "prototype",
+      "summary": "2020年8月29日在陕西阎良首飞；2021年继续试飞，2023年末至少有4–6架原型机参与密集试验。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "kj-600",
+      "designation": "空警-600",
+      "designationEn": "Xi'an KJ-600",
+      "year": "2025",
+      "status": "in-service",
+      "aircraftId": "kj-600",
+      "summary": "舰载预警型；2025年9月3日九三阅兵首次公开，9月22日海军公布其在福建舰完成首次电磁弹射起飞与着舰训练，11月5日福建舰入列；到2026年公开资料称至少6架原型或预生产机已建成，量产可能已开始。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f6"]
+    },
+    {
+      "id": "kj-600-cod",
+      "designation": "空警-600舰载运输改型（COD）",
+      "designationEn": "KJ-600 COD variant",
+      "year": "2025",
+      "status": "unknown",
+      "summary": "据2025年公开报道，基于空警-600的舰载运输（COD）改型可能正在发展，用于航母舰载机联队的货物与人员运输；尚未获得官方确认。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Xi'an KJ-600",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_KJ-600",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393539357"
+    },
+    {
+      "id": "f2",
+      "title": "视频丨“哪吒”！福建舰舰载机空警-600为何得此昵称？",
+      "publisher": "央视新闻",
+      "url": "https://military.cctv.com/2025/11/09/ARTIkMyjQSuEEaQv8MB4ZI6M251109.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "三型航母舰载机已从福建舰完成弹射起飞和着舰训练",
+      "publisher": "中国日报网",
+      "url": "https://cn.chinadaily.com.cn/a/202509/22/WS68d12821a310f07257749fbd.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "March-past of China's V-Day parade begins with flag-guarding echelon flying over Tian'anmen Square",
+      "publisher": "China Daily",
+      "url": "https://global.chinadaily.com.cn/a/202509/03/WS68b79e92a3108622abc9e991_25.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "空警-600",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E8%AD%A6-600",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "95751934"
+    },
+    {
+      "id": "f6",
+      "title": "向海图强 体系制胜——从第十六届中国航展看人民海军体系建设发展",
+      "publisher": "中国军网-解放军报",
+      "url": "https://military.cctv.com/2026/12/12/ARTIBWDRX7fX65tz8cDVf7FW261212.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

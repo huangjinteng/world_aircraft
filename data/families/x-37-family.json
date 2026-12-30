@@ -1,0 +1,62 @@
+{
+  "id": "x-37-family",
+  "name": { "zh": "X-37 系列空天飞行器", "en": "Boeing X-37 family" },
+  "aliases": ["X-37", "X-37A", "X-37B", "OTV", "Orbital Test Vehicle"],
+  "summary": "波音为美国军方研制的可重复使用无人空天飞行器家族：X-37A 完成大气层滑翔试验，X-37B 轨道试验飞行器（OTV）自 2010 年起执行多次长期在轨任务；放大载人型 X-37C 仅停留在方案阶段。",
+  "timeline": [
+    {
+      "id": "x-37a",
+      "designation": "X-37A",
+      "designationEn": "Boeing X-37A",
+      "year": "2006",
+      "status": "prototype",
+      "summary": "NASA 于 1999 年启动的无人可重复使用试验飞行器，2004 年转交 DARPA，后由空军继续发展。A 型用于大气层进场与着陆试验，2005 年完成挂飞，2006 年 4 月 7 日完成首次自由滑翔；未安装轨道飞行推进系统，从未入轨。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "x-37b",
+      "designation": "X-37B（OTV）",
+      "designationEn": "Boeing X-37B Orbital Test Vehicle",
+      "year": "2010",
+      "status": "in-service",
+      "aircraftId": "x-37b",
+      "summary": "美国空军/太空军的轨道试验飞行器，2010 年 4 月 22 日由宇宙神 V 首次发射；两架飞行器已执行多次长期在轨任务，OTV-6 达到 908 天的最长在轨纪录。OTV-7 于 2023 年 12 月由猎鹰重型发射、2025 年 3 月着陆；OTV-8 于 2025 年 8 月 21 日由猎鹰 9 发射，任务包括激光通信与量子惯性传感器试验。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "x-37c",
+      "designation": "X-37C",
+      "designationEn": "Boeing X-37C (proposed)",
+      "year": "2011",
+      "status": "planned",
+      "summary": "波音 2011 年提出的放大版方案，尺寸约为 X-37B 的 165–180%，可在货舱加压舱内搭载最多 6 名航天员，目的之一是参与商业载人运输竞争；未获正式研制计划，截至 2024 年公开资料没有进一步研制消息。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing X-37",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_X-37",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "X-37B",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/space/x37b",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "X-37B Orbital Test Vehicle",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104539/x-37b-orbital-test-vehicle/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

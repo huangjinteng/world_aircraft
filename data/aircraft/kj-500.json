@@ -1,0 +1,293 @@
+{
+  "id": "kj-500",
+  "familyId": "kj-500-family",
+  "name": {
+    "zh": "空警-500",
+    "en": "Shaanxi KJ-500",
+    "aliases": ["KJ-500", "KongJing-500", "空警500", "高新-10号", "GX-10", "千里眼-500"]
+  },
+  "categoryId": "special",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "shaanxi-aircraft",
+      "role": "prime",
+      "note": "以运-9为平台改装；机载预警雷达由中国电子科技集团第三十八研究所研制（据公开资料）。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2013",
+  "introduced": "2015",
+  "summary": "以运-9为平台的中国第三代中型预警指挥机，机背固定雷达罩内装三面相控阵雷达，实现360°覆盖，承担空中警戒、指挥控制与信息中继任务；改进型空警-500A增加空中受油能力并升级雷达。",
+  "overview": [
+    {
+      "text": "空警-500（KJ-500，又称高新-10号、千里眼-500）是中国研制的第三代中型空中预警与指挥控制飞机，由陕西飞机工业集团以运-9运输机为平台改装，机载预警雷达由中国电子科技集团第三十八研究所研制。该机于2013年首飞、2015年进入部队服役，并在2015年9月3日纪念抗战胜利70周年阅兵中首次公开。",
+      "sourceIds": ["s1", "s2", "s5", "s10"]
+    },
+    {
+      "text": "与空警-200采用的双阵面“平衡木”雷达相比，空警-500在机背固定雷达罩内布置三面相控阵雷达天线，实现360°覆盖，不需要机械旋转天线。公开报道称其对空中目标的探测距离约470公里，可同时跟踪60–100批目标；载机为四发涡桨运-9，最大航程约5700公里，续航时间约12小时。公开资料列出的最大起飞重量约77吨、升限约10500米，均非中国官方正式公布的数据。",
+      "sourceIds": ["s1", "s2", "s5", "s10"]
+    },
+    {
+      "text": "空军与海军航空兵均装备该机，海军型称KJ-500H，2025年8月国防部网站发布了其飞行训练画面。改进型KJ-500A于2018年开始试飞、2020年末开始服役，增加机头受油探管，2022年珠海航展首次公开；2025年央视报道称其换装升级版三面有源相控阵雷达，可实现对隐身目标的探测。2025年九三阅兵中KJ-500A与歼-16编队受阅，2026年央视报道显示其已在空军重大演训中独立承担预警指挥任务。",
+      "sourceIds": ["s1", "s3", "s4", "s6", "s9"]
+    },
+    {
+      "text": "2025年6月，巴基斯坦政府宣布计划采购空警-500，表明该机开始受到出口用户的关注。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["空中预警", "预警指挥机", "AEW&C", "运-9平台", "有源相控阵雷达", "空警-500", "空警-500A", "中国空军"],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 24,
+      "note": "4人制飞行机组；公开资料称含任务舱人员合计约24人，实际编组随任务变化。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，后舱为任务舱和轮班休息区。"
+    },
+    "notes": "后舱设有高低床，供长航时任务中轮班休息。",
+    "sourceIds": ["s5", "s8"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 36,
+      "unit": "m",
+      "basis": "reported",
+      "note": "按运-9平台公开数据；另有中文报道称34米。",
+      "sourceIds": ["s5", "s7", "s10"]
+    },
+    "wingspan": {
+      "value": 38,
+      "unit": "m",
+      "basis": "reported",
+      "note": "按运-9平台公开数据；部分英文资料给出40米。",
+      "sourceIds": ["s5", "s7", "s10"]
+    },
+    "height": {
+      "value": 11.3,
+      "unit": "m",
+      "basis": "reported",
+      "note": "按运-9平台公开数据；部分资料为11.5米。",
+      "sourceIds": ["s5", "s7"]
+    },
+    "wingArea": {
+      "value": 121.9,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "按运-9平台数据。",
+      "sourceIds": ["s7"]
+    },
+    "notes": "空警-500沿用运-9机身与机翼布局；公开资料对机长、翼展和高度存在数种略有差异的数值，本档案采用运-9平台公开数据，并在各字段备注差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 40000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Mitchell Institute 列为88,185磅；非中国官方数据。",
+      "sourceIds": ["s5"]
+    },
+    "maxTakeoff": {
+      "value": 77000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "中国公开报道多称77吨；运-9运输型公开数据为65吨，特殊任务型的重量限制未见官方公布。",
+      "sourceIds": ["s2", "s7"]
+    },
+    "notes": "上述重量为公开资料汇总，未经官方确认。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 550,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开资料多将550km/h列为巡航或最大速度；未见更高速度的权威数据。",
+      "sourceIds": ["s2", "s5", "s10"]
+    },
+    "range": {
+      "value": 5700,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开报道所列最大航程；另有资料称为3,078海里。",
+      "sourceIds": ["s1", "s2", "s5", "s10"]
+    },
+    "serviceCeiling": {
+      "value": 10500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "Mitchell Institute 列为34,449英尺，与运-9平台公开升限约10,400米接近；改装后的官方升限未公布。",
+      "sourceIds": ["s5", "s7"]
+    },
+    "notes": "公开资料称最大续航时间约12小时；数据多来自平台数据和公开报道，未经中国官方确认。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅据最大速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "株洲涡桨-6C（WJ-6C / FWJ-6C）",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 3800,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台功率，按运-9平台公开数据。",
+        "sourceIds": ["s7"]
+      },
+      "notes": "配6叶恒速可逆螺旋桨；空警-500沿用运-9的四发涡桨动力。",
+      "sourceIds": ["s2", "s5", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字式双通道自动驾驶仪与助力操纵系统",
+    "features": [
+      "数字式双通道自动驾驶仪",
+      "助力操纵系统",
+      "多功能综合显示与数字化综合航电",
+      "4人制飞行机组可分担长航时任务"
+    ],
+    "notes": "上述描述据公开科普文章对空警-500驾驶舱的介绍；公开资料未明确该机是否采用电传飞控。",
+    "sourceIds": ["s8"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "采用前三点式可收放起落架，沿用运-9平台常规布局；官方未公开空警-500起落架的改装细节。",
+    "sourceIds": ["s7", "s11"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kj-500/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2025 年长春航空展上进行飞行展示的空警-500 预警机",
+      "caption": "2025 年空军航空开放活动（长春航空展）上进行飞行展示的空警-500，机背固定雷达罩清晰可见。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KJ-500_at_Changchun_Airshow_20250921.jpg",
+      "sourceTitle": "File:KJ-500 at Changchun Airshow 20250921.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/kj-500/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2016 年珠海航展前在珠海金湾机场上空进近的空警-500",
+      "caption": "2016 年珠海航展前在珠海金湾机场上空进近的空警-500，起落架已放下。",
+      "author": "Alert5",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KJ-500.jpg",
+      "sourceTitle": "File:KJ-500.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shaanxi KJ-500",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_KJ-500",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1388661774"
+    },
+    {
+      "id": "s2",
+      "title": "空警-500",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E8%AD%A6-500",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "89421420"
+    },
+    {
+      "id": "s3",
+      "title": "实现360°无死角探测 看空警-500A如何决胜千里",
+      "publisher": "央视新闻",
+      "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=15352650307132558194",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "March-past of China's V-Day parade begins with flag-guarding echelon flying over Tian'anmen Square",
+      "publisher": "China Daily",
+      "url": "https://global.chinadaily.com.cn/a/202509/03/WS68b79e92a3108622abc9e991_25.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "KJ-500 (Y-9W) Technical Data",
+      "publisher": "Mitchell Institute for Aerospace Studies",
+      "url": "https://www.mitchellaerospacepower.org/weapons/kj-500/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "KJ-500H airborne early warning aircraft flies to designated area",
+      "publisher": "China Military Online / Ministry of National Defense",
+      "url": "http://eng.mod.gov.cn/xb/Home/Focus/16403447_3.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Shaanxi Y-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1386441331"
+    },
+    {
+      "id": "s8",
+      "title": "蓝天“千里眼”",
+      "publisher": "搜狐 / 《知识就是力量》",
+      "url": "https://news.sohu.com/a/827114861_135797",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s9",
+      "title": "罕见公开！关键词：体系秒杀",
+      "publisher": "央视军事",
+      "url": "https://military.cctv.com/2026/08/02/ARTIN4mkchxyxmgMLVfI3kAO260802.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s10",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华网",
+      "url": "http://www.xinhuanet.com//mil/2015-09/06/c_128198674_2.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s11",
+      "title": "珠海航展抢先看：“运”系列飞机来了",
+      "publisher": "光明网 / 中国军视网",
+      "url": "https://m.gmw.cn/baijia/2018-11/06/31909917.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

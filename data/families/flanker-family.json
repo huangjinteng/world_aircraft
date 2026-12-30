@@ -1,0 +1,398 @@
+{
+  "id": "flanker-family",
+  "name": { "zh": "苏-27/侧卫系列", "en": "Sukhoi Su-27 Flanker family" },
+  "aliases": ["侧卫", "Flanker", "苏-27系列", "歼-11系列", "歼-15系列", "歼-16系列"],
+  "summary": "以苏联苏-27（T-10S）为基础发展出的重型双发战斗机家族，涵盖苏-30、苏-33、苏-34、苏-35等俄罗斯改型，以及中国歼-11、歼-15、歼-16等衍生型号，是20世纪末以来产量最大、改型最丰富的重型战斗机系列之一。",
+  "timeline": [
+    {
+      "id": "t-10",
+      "designation": "T-10",
+      "designationEn": "Sukhoi T-10",
+      "year": "1977",
+      "status": "prototype",
+      "summary": "苏-27 的首批验证机，1977年5月20日首飞，采用 AL-21 发动机和初始气动布局；因性能未达要求而大幅重新设计，发展为 T-10S。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-27s",
+      "designation": "苏-27S",
+      "designationEn": "Sukhoi Su-27S (Flanker-B)",
+      "year": "1981",
+      "status": "in-service",
+      "summary": "首批生产型单座制空战斗机，采用 T-10S 布局，1981年4月20日首飞，1985年起交付苏联空军，1990年正式服役；10个挂点，主要使用 R-27/R-73，是侧卫家族的基础型号。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-27ub",
+      "designation": "苏-27UB",
+      "designationEn": "Sukhoi Su-27UB (Flanker-C)",
+      "year": "1985",
+      "status": "in-service",
+      "summary": "串列双座战斗教练型，1985年首飞，保留苏-27 的作战能力，用于换装训练，并成为苏-30 系列的发展基础。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-33",
+      "designation": "苏-33（苏-27K）",
+      "designationEn": "Sukhoi Su-33 (Flanker-D)",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "苏-27 的舰载型，1987年8月17日首飞，1998年8月31日正式服役；增装鸭翼、可折叠机翼、加强起落架和尾钩，采用滑跃起飞，共生产约24架，是俄罗斯海军航空兵的现役舰载战斗机。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "su-27m",
+      "designation": "苏-27M（早期苏-35）",
+      "designationEn": "Sukhoi Su-27M / Su-35",
+      "year": "1988",
+      "status": "cancelled",
+      "summary": "1980年代的深度改进型，1988年6月28日首飞，增加鸭翼、N011 雷达和空中受油能力，1992年公开时改称苏-35；因经费不足未量产，仅建造少量原型机和预生产机。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "su-30",
+      "designation": "苏-30（苏-27PU）",
+      "designationEn": "Sukhoi Su-30 / Su-27PU",
+      "year": "1989",
+      "status": "in-service",
+      "summary": "由苏-27UB 发展的双座远程截击/多用途战斗机，1989年12月31日首飞，1996年定名苏-30；俄军仅少量装备，随后发展出两大出口分支。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "su-34",
+      "designation": "苏-34（苏-27IB）",
+      "designationEn": "Sukhoi Su-34 (Fullback)",
+      "year": "1990",
+      "status": "in-service",
+      "summary": "并列双座重型战斗轰炸机，1990年4月13日首飞，2014年正式服役；采用装甲座舱、12个挂点和约12,000–14,000 kg 载弹量，主要执行对地/对海精确打击。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "su-27sk",
+      "designation": "苏-27SK / 苏-27UBK",
+      "designationEn": "Su-27SK / Su-27UBK export variants",
+      "year": "1991",
+      "status": "in-service",
+      "summary": "出口型单座/双座机，1991年起交付中国，中国成为苏-27 的首个出口客户；1996年协议后由沈飞组装为歼-11，另出口越南、埃塞俄比亚、印度尼西亚等国。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-37",
+      "designation": "苏-37",
+      "designationEn": "Sukhoi Su-37",
+      "year": "1996",
+      "status": "prototype",
+      "summary": "由第11架苏-27M 改装的技术验证机，1996年4月2日首飞，测试三维推力矢量、玻璃座舱和 N011M 雷达；仅建造原型，未量产，其技术后来用于苏-30MKI、苏-35S 等型号。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "su-30mki",
+      "designation": "苏-30MKI",
+      "designationEn": "Sukhoi Su-30MKI (Flanker-H)",
+      "year": "1997",
+      "status": "in-service",
+      "summary": "为印度研制的多用途型，1997年7月1日首飞，2002年起交付；采用鸭翼、三维推力矢量 AL-31FP 发动机和 N011M 无源相控阵雷达，衍生出 MKM、MKA、SM 等型号。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "j-11",
+      "designation": "歼-11",
+      "designationEn": "Shenyang J-11",
+      "year": "1998",
+      "status": "in-service",
+      "summary": "沈飞按1996年协议用俄罗斯散件组装的苏-27SK，1998年12月首架完成首飞；中国由此掌握侧卫机体生产，为后续国产化改进奠定基础。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "su-30mkk",
+      "designation": "苏-30MKK",
+      "designationEn": "Sukhoi Su-30MKK (Flanker-G)",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "面向中国的出口型多用途战斗机，1999年首飞，2000年底开始交付；装两台 AL-31F、12个挂点，兼具制空和对地/对海打击能力，歼-16 即在其使用经验基础上发展。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "su-33ub",
+      "designation": "苏-33UB（苏-27KUB）",
+      "designationEn": "Sukhoi Su-33UB / Su-27KUB",
+      "year": "1999",
+      "status": "prototype",
+      "summary": "苏-33 的并列双座舰载教练/战斗型，1999年4月首飞，仅建造一架原型机，未投入量产。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "su-35ub",
+      "designation": "苏-35UB",
+      "designationEn": "Sukhoi Su-35UB",
+      "year": "2000",
+      "status": "prototype",
+      "summary": "双座教练/战斗验证机，2000年8月7日首飞，采用苏-27M 的鸭翼和 AL-31FP 推力矢量发动机，仅建造一架，用作航电试验平台。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "j-11a",
+      "designation": "歼-11A",
+      "designationEn": "Shenyang J-11A",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "在歼-11 基础上改进的国产化批次，2000年前后开始生产，换用改进的 N001V 雷达并具备发射 R-77 的能力；歼-11/歼-11A 合计生产约104–105架。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "su-27sm",
+      "designation": "苏-27SM",
+      "designationEn": "Sukhoi Su-27SM",
+      "year": "2002",
+      "status": "in-service",
+      "summary": "俄罗斯现役苏-27 的现代化升级，2002年12月首飞；换装多功能显示器、改进雷达/火控，可发射 R-77 并增加 Kh-29、Kh-31 等对地武器。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "j-11b",
+      "designation": "歼-11B",
+      "designationEn": "Shenyang J-11B",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "换装国产1493型雷达、综合航电、数字电传和 WS-10 系列发动机的国产化改型，2004年首飞，2007年首批量产机服役；可挂霹雳-12、霹雳-8等武器。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "j-11bs",
+      "designation": "歼-11BS",
+      "designationEn": "Shenyang J-11BS",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "歼-11B 的串列双座型，2007年首飞，2010年起交付空军和海军；换用数字电传飞控，是歼-16 的重要技术基础。",
+      "sourceIds": ["f11"]
+    },
+    {
+      "id": "su-35s",
+      "designation": "苏-35S",
+      "designationEn": "Sukhoi Su-35S (Flanker-M)",
+      "year": "2008",
+      "status": "in-service",
+      "aircraftId": "su-35s",
+      "summary": "苏-27 深度现代化改型 T-10BM 的批产型，2008年2月19日首飞，2014年正式服役；单座，装 AL-41F1S 推力矢量发动机和 Irbis-E 雷达，12个挂点、约8,000 kg 载弹量，目前仍在生产交付。",
+      "sourceIds": ["f5"]
+    },
+    {
+      "id": "j-15",
+      "designation": "歼-15",
+      "designationEn": "Shenyang J-15 (Flanker-X2)",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "沈飞研制的单座重型舰载战斗机，2009年8月31日首飞，2013年交付海军航空兵；采用滑跃起飞、拦阻着舰，加强起落架和机体，配尾钩与折叠机翼。",
+      "sourceIds": ["f7"]
+    },
+    {
+      "id": "j-16",
+      "designation": "歼-16",
+      "designationEn": "Shenyang J-16 (Flanker-N)",
+      "year": "2011",
+      "status": "in-service",
+      "aircraftId": "j-16",
+      "summary": "双座双发重型多用途战斗机，2011年10月首飞，2015年服役；装有源相控阵雷达、国产 WS-10 系列发动机和12个挂点，兼具制空、对海/对地打击和防空压制能力。",
+      "sourceIds": ["f8"]
+    },
+    {
+      "id": "su-30sm",
+      "designation": "苏-30SM",
+      "designationEn": "Sukhoi Su-30SM (Flanker-H)",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "俄军自用的苏-30MKI 系列改型，2012年9月21日首飞，同年开始交付；装备 N011M Bars 雷达和推力矢量发动机，可挂约8,000 kg 武器。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "j-15s",
+      "designation": "歼-15S",
+      "designationEn": "Shenyang J-15S",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "双座舰载型，2012年11月首飞，2022年进入有限服役；可用于训练、多用途打击，并为歼-15D 电子战型提供平台基础。",
+      "sourceIds": ["f7"]
+    },
+    {
+      "id": "j-11d",
+      "designation": "歼-11D",
+      "designationEn": "Shenyang J-11D",
+      "year": "2015",
+      "status": "cancelled",
+      "summary": "换装有源相控阵雷达、WS-10B 发动机和新飞控的改进型，2015–2016年建造三架原型机后项目终止；其航电技术后来用于歼-15 改进型。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "j-16d",
+      "designation": "歼-16D",
+      "designationEn": "Shenyang J-16D",
+      "year": "2015",
+      "status": "in-service",
+      "aircraftId": "j-16d",
+      "summary": "歼-16 的电子战改型，2015年12月首飞，2021年首次公开并确认服役；取消机炮和红外搜索跟踪系统，装翼尖电子战吊舱和大功率干扰吊舱，重点执行伴随干扰、防空压制和反辐射打击。",
+      "sourceIds": ["f8", "f12"]
+    },
+    {
+      "id": "j-15t",
+      "designation": "歼-15T",
+      "designationEn": "Shenyang J-15T",
+      "year": "2016",
+      "status": "in-service",
+      "aircraftId": "j-15t",
+      "summary": "弹射型单座舰载多用途战斗机，2016年7月首飞，2024年公开亮相，2025年9月完成福建舰首次弹射起飞和着舰训练；换装有源相控阵雷达，具备弹滑一体能力。",
+      "sourceIds": ["f7", "f9", "f10"]
+    },
+    {
+      "id": "j-15d",
+      "designation": "歼-15D / 歼-15DH",
+      "designationEn": "Shenyang J-15D / J-15DH",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "双座舰载电子战飞机，2016年10月首飞，2024年公开并投入部署；装翼尖电子战吊舱和翼下/机腹干扰吊舱，适配辽宁舰、山东舰的滑跃起飞，2025年9月官方公开名称为歼-15DH。",
+      "sourceIds": ["f7", "f9"]
+    },
+    {
+      "id": "j-11bg",
+      "designation": "歼-11BG",
+      "designationEn": "Shenyang J-11BG",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "歼-11B 的升级型，2019年起公开，换装浅灰色雷达罩并被认为升级有源相控阵雷达，可兼容霹雳-10、霹雳-15；雷达型号未获官方确认。",
+      "sourceIds": ["f6"]
+    },
+    {
+      "id": "su-30sm2",
+      "designation": "苏-30SM2",
+      "designationEn": "Sukhoi Su-30SM2",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "2020年启动的升级项目，换装苏-35S 的 Irbis-E 雷达和 AL-41F1S 发动机，增强探测与武器能力；已交付俄空天军和海军航空兵。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "su-34m",
+      "designation": "苏-34M",
+      "designationEn": "Sukhoi Su-34M / Su-34NVO",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "现代化升级型，2022年6月起交付俄军，改进光电瞄准、通信与武器兼容性，并扩展电子战和侦察能力。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "j-15dt",
+      "designation": "歼-15DT",
+      "designationEn": "Shenyang J-15DT",
+      "year": "2025",
+      "status": "in-service",
+      "aircraftId": "j-15dt",
+      "summary": "在歼-15D/歼-15DH 基础上发展的弹滑兼容型舰载电子战飞机，2025年9月3日阅兵首次公开，11月随福建舰完成弹射起飞和着舰训练；主要担负编队支援干扰和反辐射打击。",
+      "sourceIds": ["f7", "f9", "f13"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Sukhoi Su-30",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Sukhoi Su-33",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-33",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Sukhoi Su-34",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "Sukhoi Su-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f7",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f8",
+      "title": "Shenyang J-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f9",
+      "title": "阅兵现场丨舰载机梯队：四型舰载机同时公开亮相",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20250903/7936d72ad35c4d94afe8faf48cd4c68e/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f10",
+      "title": "秀我中国丨中国海军三型舰载机在福建舰成功完成起降训练",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/20250922/12df11ebeab64ba2a6d6e442f66449a7/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f11",
+      "title": "俄媒：中国国产俄战机进展大 欲摆脱对俄依赖",
+      "publisher": "环球时报（新浪转载）",
+      "url": "https://news.sina.com.cn/c/2014-02-24/083229548176.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f12",
+      "title": "Chinese air force deploying recently unveiled J-16D in combat training",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/chinese-air-force-deploying-recently-unveiled-j-16d-in-combat-training",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f13",
+      "title": "海军福建舰开展入列后首次海上实兵训练",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20251118/97616c7763fe45ecb9f89f830ebbdcf5/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

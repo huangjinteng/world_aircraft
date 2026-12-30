@@ -1,0 +1,123 @@
+{
+  "id": "ka-50-family",
+  "name": { "zh": "卡-50/卡-52 系列", "en": "Kamov Ka-50/Ka-52 family" },
+  "aliases": ["Ka-50", "Ka-52", "黑鲨", "短吻鳄", "Hokum"],
+  "summary": "以共轴反转双旋翼、单座/双座并列布局和弹射救生为特色的俄罗斯武装直升机家族；Ka-50 仅少量装备，后续 Ka-52 成为俄军主力，并发展出舰载型 Ka-52K 与改进型 Ka-52M。",
+  "timeline": [
+    {
+      "id": "v-80",
+      "designation": "V-80",
+      "designationEn": "Kamov V-80",
+      "year": "1982",
+      "status": "prototype",
+      "summary": "Ka-50 的原型，1982 年 6 月 17 日首飞；采用共轴双旋翼与单座布局，验证了卡莫夫的武装直升机方案。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "ka-50",
+      "designation": "Ka-50“黑鲨”",
+      "designationEn": "Ka-50 Black Shark",
+      "year": "1995",
+      "status": "retired",
+      "summary": "单座型，1995 年正式服役，但仅少量建造，2009 年前后停止量产并逐步退出现役；装备 30 毫米 2A42 机炮、反坦克导弹与 K-37-800 弹射座椅。俄军最终选择双座 Ka-52 作为主力。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "ka-50sh",
+      "designation": "Ka-50Sh / Ka-50N",
+      "designationEn": "Ka-50Sh (night attack)",
+      "year": "1997",
+      "status": "prototype",
+      "summary": "夜间攻击改进型，1997 年 3 月首架 Ka-50Sh 首飞，装 Samshit 红外/电视转塔；未量产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ka-50-2",
+      "designation": "Ka-50-2“Erdogan”",
+      "designationEn": "Ka-50-2 Erdogan",
+      "year": "1997",
+      "status": "cancelled",
+      "summary": "与以色列 IAI 合作研制的串列双座出口型，参加土耳其攻击直升机竞标；最终未中标，未投产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ka-52",
+      "designation": "Ka-52“短吻鳄”",
+      "designationEn": "Ka-52 Alligator",
+      "year": "1997",
+      "status": "in-service",
+      "aircraftId": "ka-52",
+      "summary": "双座并列型，1997 年 6 月 25 日首飞；2011 年 5 月进入俄军服役，保留共轴双旋翼，增加雷达与光电转塔，6 个挂点，可挂 Vikhr/Ataka 反坦克导弹、Igla 空空导弹和 S-8/S-13 火箭。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ka-52k",
+      "designation": "Ka-52K“Katran”",
+      "designationEn": "Ka-52K Katran",
+      "year": "2015",
+      "status": "testing",
+      "summary": "舰载型“Katran”，2015 年 3 月 7 日首飞；采用折叠旋翼与机翼、加强起落架和防腐蚀处理，挂点减至 4 个；截至 2026 年仍处于试验/小批量状态，未见大批量列装。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ka-52e",
+      "designation": "Ka-52E",
+      "designationEn": "Ka-52E (export)",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "出口型，2017 年起交付埃及，埃及共订购 46 架；采用 OES-52 光电系统、Arbalet-52 雷达和 President-S 防御系统，适应高温高湿环境。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "ka-52m",
+      "designation": "Ka-52M",
+      "designationEn": "Ka-52M Super Alligator",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "深度现代化型，2020 年 8 月首飞，2023 年 1 月开始交付；换装 GOES-451M、加强起落架、改进座舱，并可挂 LMUR（产品 305）导弹，俄军计划采购 114 架。",
+      "sourceIds": ["f1", "f3", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Kamov Ka-50",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-50",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Опередивший время. Почему Ка-50 \"Черная акула\" не прижился в войсках",
+      "publisher": "РИА Новости",
+      "url": "https://ria.ru/20260617/vertolet-2099269839.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "Ка-52",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-52",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Ka-52E",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/combat-and-combat-transport-helicopters/ka-52e/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Ka-52",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/content/files/press-rel/Ka-52%20PAS.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

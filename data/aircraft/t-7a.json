@@ -1,0 +1,175 @@
+{
+  "id": "t-7a",
+  "familyId": "t-7-family",
+  "name": {
+    "zh": "T-7A“红鹰”",
+    "en": "Boeing–Saab T-7A Red Hawk",
+    "aliases": ["T-7A", "Red Hawk", "红鹰", "T-X", "eT-7A"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "主承包商，负责前机身、机翼与总装" },
+    { "id": "saab", "role": "partner", "note": "负责后机身及部分子系统，并在美国印第安纳州设厂" }
+  ],
+  "status": "testing",
+  "firstFlight": "2016-12-20",
+  "summary": "波音与萨博为美国空军 T-X 计划研制的串列双座高级喷气教练机，采用数字电传飞控和嵌入式训练系统。截至 2026 年底，首批飞机已交付训练部队，低速初始生产于 2026 年获批，但尚未达到初始作战能力。",
+  "overview": [
+    {
+      "text": "T-7A 源自美国空军 T-X 高级教练机竞标。2018 年 9 月，波音-萨博团队赢得合同，计划采购 351 架飞机与 46 台模拟器，合同选项最多可增至 475 架。两架 BTX-1 验证机中的首架于 2016 年 12 月 20 日首飞；生产构型 T-7A 于 2023 年 6 月首飞。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机为串列双座、单发、双垂尾布局，装一台通用电气 F404 加力涡扇发动机，采用数字电传飞控、开放式航电架构和嵌入式训练系统，强调高过载与大迎角机动训练能力，并可模拟第五代战斗机的座舱与信息环境。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "首架交付训练部队的 T-7（21-7005）于 2025 年 12 月抵达圣安东尼奥-兰道夫联合基地的第 12 飞行训练联队，2026 年 1 月举行正式入列仪式；2026 年 5 月，第 99 飞行训练中队领导成为首批具备 T-7 驾驶资格的空教司令部飞行员。美国空军 2026 年 5 月批准低速初始生产，预计 2027 年达到初始作战能力；同年 7 月美国政府问责局报告称全速生产决策推迟至 2029 年。",
+      "sourceIds": ["s1", "s3", "s4", "s5"]
+    }
+  ],
+  "tags": ["教练机", "高级教练机", "喷气教练机", "T-X", "T-7A", "Red Hawk", "trainer", "jet trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 14.3, "unit": "m", "basis": "reported", "note": "46 ft 11 in；美国空军资料卡列为 46 ft（约 14.0 m）。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.32, "unit": "m", "basis": "reported", "note": "30 ft 7 in。", "sourceIds": ["s1"] },
+    "height": { "value": 4.11, "unit": "m", "basis": "reported", "note": "13 ft 6 in；资料卡另列 13.7 ft（约 4.18 m）。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 8165, "unit": "kg", "basis": "reported", "note": "18,000 lb。公开资料对最大起飞重量口径不一，官方资料卡给出 21,000 lb 的总重，故未单列最大起飞重量。", "sourceIds": ["s1"] },
+    "notes": "维基百科另列 22,000 lb 的设计总重；美国空军资料卡的总重为 21,000 lb（约 9,525 kg），未单列最大起飞重量。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.95,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "美国空军资料卡列为 550 KCAS / Mach 0.95；维基百科等称 Mach 0.975，部分报道称具备超声速能力（约 Mach 1.2），公开口径不一致。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": { "value": 1833, "unit": "km", "basis": "official", "note": "990 nmi。", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": {
+      "value": 9449,
+      "unit": "m",
+      "basis": "official",
+      "note": "美国空军 2025 年资料卡列为 31,000 ft；维基百科与部分媒体列为 45,000–50,000 ft，差异较大。",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "General Electric F404-GE-103",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 48.9, "unit": "kN", "basis": "reported", "note": "约 11,000 lbf；美国空军资料卡列军用推力 12,000 lbf。", "sourceIds": ["s1", "s2"] },
+      "thrustAfterburner": { "value": 76.5, "unit": "kN", "basis": "reported", "note": "约 17,200 lbf；美国空军资料卡列加力推力 17,600–18,000 lbf。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（digital fly-by-wire）",
+    "features": ["数字电传飞控", "高过载与大迎角训练优化", "开放式航电架构", "嵌入式训练系统"],
+    "note": "飞控与航电强调模拟第五代战斗机特性，并支持后续软件升级与任务扩展。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/t-7a/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "T-7A“红鹰”高级教练机飞越爱德华兹空军基地",
+      "caption": "2023 年 11 月，首架 T-7A“红鹰”高级教练机（21-7002）飞越爱德华兹空军基地。",
+      "author": "Bryce Bennett / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-7A_Red_Hawk_over_Edwards_Air_Force_Base.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/t-7a/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "T-7A“红鹰”与 BTX-1 原型机编队飞抵爱德华兹空军基地",
+      "caption": "2024 年 8 月，一架 T-7A“红鹰”与 BTX-1 原型机一同飞抵爱德华兹空军基地，准备开展飞行试验。",
+      "author": "Christian Turner / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-7A_Red_Hawk_and_BTX-1_prototype_aircraft_arrived_at_Edwards_AFB_on_August_21,_2024.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/t-7a/photo-3.jpg",
+      "width": 1600,
+      "height": 1063,
+      "alt": "两架停放在滑行道上的波音 T-X 验证机（N381TX、N382TX）",
+      "caption": "两架波音 T-X 验证机（N381TX、N382TX），T-X 项目后来发展为 T-7A“红鹰”。",
+      "author": "Secretary of the Air Force Public Affairs / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_parked_Boeing_T-Xs_(181005-F-PO640-0021).JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing–Saab T-7 Red Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing%E2%80%93Saab_T-7_Red_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "T-7A Red Hawk fact sheet (2025)",
+      "publisher": "United States Air Force, Air Education and Training Command",
+      "url": "https://www.aetc.af.mil/Portals/88/Documents/Fact%20Sheets/T-7%20Fact%20Sheet%202025.pdf?ver=S0vTLw3yAE6mBTYZ6V2ywQ%3D%3D",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "T-7 Red Hawk Moves into Production with $219M Contract to Boeing",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/t-7-red-hawk-production-boeing-contract/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "AETC holds T-7A Red Hawk official arrival ceremony, marking new era in pilot training",
+      "publisher": "United States Air Force, Air Education and Training Command",
+      "url": "https://www.aetc.af.mil/News/Article-Display/Article/4375183/aetc-holds-t-7a-red-hawk-official-arrival-ceremony-marking-new-era-in-pilot-tra/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "GAO: T-7 Delays Push Full-Rate Production Decision Back Two Years",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/gao-t-7-delays-push-full-rate-production-decision-back-two-years/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

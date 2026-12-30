@@ -1,0 +1,128 @@
+{
+  "id": "tb2-family",
+  "name": { "zh": "TB2 / TB3 无人机系列", "en": "Baykar TB2 and TB3 family" },
+  "aliases": ["Bayraktar TB2", "TB2 family", "Bayraktar TB3", "旗手系列"],
+  "summary": "拜卡公司研制的 TB2 中空长航时察打一体无人机家族，从 2014 年首飞并服役的 TB2 发展到卫星通信型 TB2S、涡轮动力的 TB2T-AI，以及舰载短距起降的 TB3；TB3 的土耳其-意大利联合型 Astore Levante 于 2026 年公开。",
+  "timeline": [
+    {
+      "id": "bayraktar-tb2",
+      "designation": "“旗手”TB2",
+      "designationEn": "Baykar Bayraktar TB2",
+      "year": "2014",
+      "status": "in-service",
+      "aircraftId": "bayraktar-tb2",
+      "summary": "2014 年 4 月 29 日首飞（Baykar 官方回顾；维基百科记为 2014 年 8 月），2014 年进入土耳其武装部队服役，2015 年完成武装化。截至 2026 年 12 月 18 日累计飞行超过 150 万小时，已与 38 个国家签署出口协议；Baykar 官网将基本型分为 TB2-A、TB2-B、TB2-C 和 TB2-D 四个版本。",
+      "sourceIds": ["f1", "f2", "f5", "f6", "f9"]
+    },
+    {
+      "id": "tb2s",
+      "designation": "TB2S",
+      "designationEn": "Bayraktar TB2S",
+      "year": "2020",
+      "status": "testing",
+      "summary": "卫星通信改进型，2020 年 10 月公开，2020 年 12 月 4 日首飞；在机身上加装卫通天线，使控制距离超出基本型 150–300 km 的视距范围，并提高通信抗干扰能力。是否已大批服役，公开资料尚不明确。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tb2t-ai",
+      "designation": "TB2T-AI",
+      "designationEn": "Bayraktar TB2T-AI",
+      "year": "2025",
+      "status": "testing",
+      "summary": "2025 年 2 月由拜卡公开并完成首飞；换装涡轮发动机，采用带翼梢小翼和水平尾翼的新气动布局，配备 3 台 AI 计算机；最大速度约 160 kt，最大升限 30,000 ft，爬升至 30,000 ft 约需 25 分钟，最大起飞重量和载荷能力提高（具体数值未公开）。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tb3",
+      "designation": "TB3",
+      "designationEn": "Baykar Bayraktar TB3",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "舰载短距起降型，2023 年 10 月 27 日首飞；2024 年 11 月 19 日在“阿纳多卢”号两栖攻击舰上完成首次短距起飞和自主着舰；2025 年 9 月进入土耳其陆军服役。翼展 14 m（可折叠）、最大起飞重量约 1,600 kg（Baykar 官方；维基百科记 1,450 kg）、有效载荷 280 kg、续航 24 小时以上；截至 2026 年 12 月 4 日累计飞行超过 10,000 小时、3,275 架次。",
+      "sourceIds": ["f3", "f4", "f8"]
+    },
+    {
+      "id": "astore-levante",
+      "designation": "Astore Levante",
+      "designationEn": "LBA Systems Astore Levante",
+      "year": "2026",
+      "status": "planned",
+      "summary": "拜卡与莱昂纳多合资的 LBA Systems 基于 TB3 发展的土耳其-意大利型，2026 年 7 月 22 日在范堡罗航展公开；换装莱昂纳多传感器、任务系统与地面控制站，意大利空军订购 6 架，首批已开始生产并计划于 2026 年底前交付。",
+      "sourceIds": ["f3", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Baykar Bayraktar TB2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Bayraktar TB2 Armed UAV",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/what-we-do/bayraktar-tb2",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Baykar Bayraktar TB3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB3",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Bayraktar TB3 UCAV",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/what-we-do/bayraktar-tb3",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "History",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/about/history",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Bayraktar TB2, 7 sene önce bugün ilk uçuşunu gerçekleştirdi",
+      "publisher": "SavunmaTR",
+      "url": "https://www.savunmatr.com/bayraktar-tb2-7-sene-once-bugun-ilk-ucusunu-gerceklestirdi/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Baykar and Leonardo Unveil Joint Drone 'Astore Levante'",
+      "publisher": "Anadolu Agency（Ajel 转载）",
+      "url": "https://news-ajel.com/en/technology/baykar-and-leonardo-unveil-joint-drone-astore-levante",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "BAYRAKTAR TB3 EXCEEDS 10,000 FLIGHT HOURS",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/press/bayraktar-tb3-exceeds-10000-flight-hours",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "BAYRAKTAR TB2, THE UCAV OF FIRSTS, SURPASSES 1.5 MILLION FLIGHT HOURS",
+      "publisher": "Baykar",
+      "url": "https://baykartech.com/en/press/bayraktar-tb2-the-ucav-of-firsts-surpasses-15-million-flight-hours",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "eurofighter-typhoon",
+  "familyId": "eurofighter-family",
+  "name": {
+    "zh": "欧洲战斗机“台风”",
+    "en": "Eurofighter Typhoon",
+    "aliases": ["台风", "Typhoon", "Eurofighter", "EF-2000", "EF2000"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["gb", "de", "it", "es"],
+  "organizations": [
+    { "id": "eurofighter", "role": "prime", "note": "英、德、意、西四国联合体，负责项目管理与总装协调" },
+    { "id": "airbus-defence-and-space", "role": "partner", "note": "德国与西班牙机体、总装及升级工作" },
+    { "id": "bae-systems", "role": "partner", "note": "英国机体、总装与部分系统" },
+    { "id": "leonardo", "role": "partner", "note": "意大利机体、总装与部分机载系统" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1994-03-27",
+  "introduced": "2003-08-04",
+  "summary": "由英国、德国、意大利和西班牙联合研制的双发鸭式三角翼多用途战斗机，以超视距空战、高机动性和持续升级的航电武器体系为核心。除四个伙伴国外，还获沙特、奥地利、阿曼、科威特、卡塔尔、土耳其等国订单，是欧洲规模最大的战斗机合作项目。",
+  "overview": [
+    {
+      "text": "“台风”源于 1980 年代的“未来欧洲战斗机”计划。法国 1985 年退出联合研制后，英、德、意、西继续推进；英国宇航 EAP 验证机于 1986 年 8 月首飞，为气动与飞控技术奠定基础。首架研制型 DA1 于 1994 年 3 月首飞，生产型于 2003 年 8 月开始服役。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用无尾三角翼加鸭翼布局、放宽静稳定性与四余度数字电传飞控，强调“无忧虑”操纵；两台 EJ200 加力涡扇发动机提供 1.15 左右的推重比。航电方面配备 CAPTOR 系列雷达、PIRATE 红外搜索跟踪系统和“禁卫兵”防御辅助系统，并持续升级为有源相控阵雷达。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "生产按 Tranche 1 至 Tranche 4 分批推进，Tranche 4 已进入生产，Tranche 5 已获德国 20 架订单并计划 2030 年代交付。据空客资料，德国空军装备 138 架、另有 38 架 Tranche 4 在生产中；英国、意大利、西班牙以及沙特、奥地利、阿曼、科威特、卡塔尔等国也使用该机。",
+      "sourceIds": ["s2", "s3"]
+    }
+  ],
+  "tags": ["战斗机", "多用途战斗机", "鸭式三角翼", "电传飞控", "台风", "Eurofighter", "Typhoon", "fighter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 2, "note": "单座作战型与双座教练/作战型；双座型仍具备作战能力。" },
+    "passengers": { "typical": 0, "max": 0, "note": "战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 15.96, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.95, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.28, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 51.2, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 11000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 23500, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2495,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "11 km 高度约 Mach 2.35；海平面约 1,530 km/h（Mach 1.25），另有资料称可超音速巡航（Mach 1.5）。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 2900, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 3790, "unit": "km", "basis": "reported", "note": "带 3 个副油箱。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1389, "unit": "km", "basis": "reported", "note": "对地攻击“高-低-高”剖面；另有“低-低-低”约 601 km 的说法。", "sourceIds": ["s1"] },
+    "serviceCeiling": {
+      "value": 16765,
+      "unit": "m",
+      "basis": "reported",
+      "note": "公开资料另列最大飞行高度约 20,000 m。",
+      "sourceIds": ["s1"]
+    },
+    "rateOfClimb": { "value": 315, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.15, "unit": "ratio", "basis": "reported", "note": "截击构型。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 312, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Eurojet EJ200",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 60, "unit": "kN", "basis": "reported", "note": "约 13,500 lbf。", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 90, "unit": "kN", "basis": "reported", "note": "约 20,200 lbf。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控",
+    "features": ["无尾三角翼加鸭翼", "放宽静稳定性", "四余度数字电传飞控", "无忧虑操纵（carefree handling）"],
+    "note": "飞控系统限制飞机不超出允许机动包线，并保持良好的大迎角操纵品质。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，配机身减速板。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料称全机挂点可挂载 9,000 kg 以上载荷；典型多用途构型含 4 枚 AMRAAM、2 枚 IRIS-T、4 枚 Paveway IV、2 个副油箱与瞄准吊舱。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 13,
+    "gun": "1× 27 mm Mauser BK-27 转膛机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "meteor",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "Tranche 2 Block 15 起集成，英国“百夫长”升级进一步扩展使用。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "iris-t",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "aim-120-amraam",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "brimstone",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "英国“百夫长”升级中集成，用于精确对地打击。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "storm-shadow",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "英国“百夫长”升级中集成。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "paveway-iv",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "不同批次与出口型的武器配置差异较大；Tranche 1 早期批次以防空为主，对地与多用途能力随后续批次和升级逐步形成。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "typhoon-riat-2016",
+      "type": "photo",
+      "src": "/media/aircraft/eurofighter-typhoon/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "台风战斗机进行展示飞行，机翼下挂满导弹与副油箱",
+      "caption": "台风 FGR4 演示机（ZK356，由 BAE Systems 用作演示机）在 2016 年英国皇家国际航空纹身会（RIAT）上展示全武器挂载。",
+      "author": "Alan Wilson",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurofighter_Typhoon_FGR.4_%27ZK356%27_(35359259191).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "typhoon-landing",
+      "type": "photo",
+      "src": "/media/aircraft/eurofighter-typhoon/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "意大利空军台风 S 放下起落架、打开减速板着陆",
+      "caption": "意大利空军台风 S（MM7286/36-02）在里沃托托机场着陆，减速板已打开（2015 年 9 月）。",
+      "author": "Gian Marco Anzellotti",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurofighter_EF-2000_Typhoon_S_MM7286_-_36-02_(cn_IS018)_Landing_@_LIPI_with_aerobrake_displaced_(21467992094).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "typhoon-line-drawing",
+      "type": "orthographic",
+      "src": "/media/aircraft/eurofighter-typhoon/3view.png",
+      "width": 1600,
+      "height": 960,
+      "alt": "台风战斗机四视图线图，含俯视、仰视、侧视和正视",
+      "caption": "台风战斗机四视图线图（俯视、仰视、侧视、正视），红色部分为外挂武器示意。",
+      "author": "Inductiveload",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurofighter_Typhoon_line_drawing.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Eurofighter Typhoon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Eurofighter Typhoon variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Eurofighter",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/products-services/defence/military-aircraft/eurofighter",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

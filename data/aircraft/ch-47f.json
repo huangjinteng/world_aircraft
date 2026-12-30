@@ -1,0 +1,247 @@
+{
+  "id": "ch-47f",
+  "familyId": "ch-47-family",
+  "name": {
+    "zh": "CH-47F“支奴干”",
+    "en": "Boeing CH-47F Chinook",
+    "aliases": ["CH-47F", "Chinook", "支奴干", "CH-47", "H-47"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "波音防务、空间与安全部门生产；CH-47 最初由波音旗下的 Vertol 研制"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2001",
+  "introduced": "2007-08",
+  "summary": "CH-47 系列现役的重型运输直升机，采用纵列双旋翼布局和 T55-GA-714A 发动机，具备 10 吨级舱内/外挂载荷能力，可在高温高原、舰船甲板等环境执行运输、救援与特种作战支援任务，是西方最重型的量产运输直升机之一。",
+  "overview": [
+    {
+      "text": "CH-47F 是 CH-47D 的深度升级型，2001 年原型首飞，2006 年 10 月首架生产型首飞，2007 年开始交付美国陆军。它采用新型整体机加机身、T55-GA-714A 发动机、CAAS 玻璃座舱和 DAFCS 数字飞控，最大总重 50,000 lb（22,680 kg），可载 33 名士兵或 24 副担架。",
+      "sourceIds": ["s1", "s3", "s6"]
+    },
+    {
+      "text": "Block II 升级加强机身与传动、重新设计燃油系统并引入 APAS，最大起飞重量提高至 54,000 lb（24,494 kg）；2024 年 7 月首架 Block II 交付美国陆军，2026 年 10 月首批 4 架交付第 4 步兵师。2025 年美国陆军约装备 465 架 CH-47F，Block I 与 Block II 将在一段时间内并行使用。",
+      "sourceIds": ["s1", "s4", "s7", "s8"]
+    },
+    {
+      "text": "CH-47F 已被澳大利亚、加拿大、印度、新加坡、荷兰、英国、德国等国采用，德国订购 60 架 CH-47F Block II，计划 2027 年起交付。该型通常只在舱门和尾门安装 7.62 毫米机枪自卫，主要任务仍是运输，故本档案不单列武器清单。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["运输直升机", "重型直升机", "纵列双旋翼", "CH-47F", "支奴干", "Chinook", "heavy-lift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员、副驾驶兼机长，以及飞行工程师/装载员" },
+    "troops": {
+      "typical": 33,
+      "max": 55,
+      "note": "典型 33 名全副武装士兵；加装中央座椅最多约 55 名，或 24 副担架加 3 名医护"
+    },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 30.142, "unit": "m", "basis": "reported", "note": "含旋翼", "sourceIds": ["s1"] },
+    "rotorDiameter": {
+      "value": 18.29,
+      "unit": "m",
+      "basis": "reported",
+      "note": "两副纵列三叶旋翼，每副直径 18.29 m（60 ft）",
+      "sourceIds": ["s1"]
+    },
+    "height": { "value": 5.685, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "机身长 15.6 m，机身宽 3.78 m；货舱长 9.29 m、宽 2.29 m、高 1.98 m。"
+  },
+  "weights": {
+    "empty": { "value": 11148, "unit": "kg", "basis": "reported", "note": "24,578 lb", "sourceIds": ["s1", "s6"] },
+    "maxTakeoff": {
+      "value": 22680,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "50,000 lb，CH-47F Block I/基准型；Block II 提高至 24,494 kg（54,000 lb）",
+      "sourceIds": ["s6", "s4"]
+    },
+    "notes": "Block II 强化机身与传动后最大总重增加约 1,814 kg。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 10886,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "24,000 lb；高温高原条件下常用 16,000 lb（7,257 kg）任务载荷。三个外挂吊钩，Block II 外挂能力超过 11 吨",
+      "sourceIds": ["s1", "s6", "s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 315,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "170 kn；波音页面标 302 km/h（170 KTAS），换算口径不同",
+      "sourceIds": ["s1", "s2"]
+    },
+    "cruiseSpeed": {
+      "value": 291,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "157 kn；德国官方资料列巡航 240 km/h（130 kt），为不同巡航/任务状态",
+      "sourceIds": ["s1", "s4"]
+    },
+    "range": { "value": 741, "unit": "km", "basis": "reported", "note": "400 nmi", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 306, "unit": "km", "basis": "reported", "note": "165 nmi", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2252, "unit": "km", "basis": "reported", "note": "1,216 nmi", "sourceIds": ["s1"] },
+    "serviceCeiling": {
+      "value": 6100,
+      "unit": "m",
+      "basis": "reported",
+      "note": "20,000 ft；德国资料标约 6,000 m",
+      "sourceIds": ["s1", "s4"]
+    },
+    "rateOfClimb": { "value": 7.73, "unit": "m/s", "basis": "reported", "note": "1,522 ft/min", "sourceIds": ["s1"] },
+    "notes": "不同批次、外挂构型和温度高度条件下的巡航速度与航程差异较大。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Honeywell T55-GA-714A",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 3529,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "4,733 shp；波音与德国官方页面标 4,777 shp（3,562 kW）",
+        "sourceIds": ["s1", "s2", "s4"]
+      },
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字自动飞行控制系统（DAFCS），保留液压机械主操纵（非全电传）",
+    "features": ["数字自动飞行控制与增稳", "悬停保持与高度保持", "主动并联作动器系统（APAS，Block II）", "纵列双旋翼扭矩协调"],
+    "notes": "CH-47F 未采用全电传主操纵，DAFCS 通过自动控制增强飞行品质；APAS 以电子限位替代固定机械限位，并改进双旋翼扭矩分配。",
+    "sourceIds": ["s1", "s2", "s5"]
+  },
+  "landingGear": {
+    "layout": "other",
+    "retractable": false,
+    "wheelConfig": "四点式：前二后二，均为单轮",
+    "notes": "不可收放的四轮式起落架；可在非铺装场地、舰船甲板等环境起降。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ch-47f/hero.jpg",
+      "width": 1600,
+      "height": 1063,
+      "alt": "巴黎航展上静态展示的 CH-47F“支奴干”重型运输直升机",
+      "caption": "2011 年巴黎航展上静态展示的波音 CH-47F“支奴干”，展板标明型号为 CH-47F。",
+      "author": "Tieum512",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_CH-47F_Le_Bourget_20110624.jpg",
+      "sourceTitle": "File:Boeing CH-47F Le Bourget 20110624.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ch-47f/photo-2.jpg",
+      "width": 1600,
+      "height": 1026,
+      "alt": "飞行中的 CH-47F，机身后部舱门打开",
+      "caption": "美国夏威夷陆军国民警卫队第171航空团第1营的 CH-47F 在博茨瓦纳“南方协定 2012”演习中运送步兵，2012 年 8 月。",
+      "author": "Sgt. Adam Fischman",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_U.S._Army_CH-47F_Chinook_helicopter,_with_the_1st_Battalion,_171st_Aviation_Regiment,_Hawaii_Army_National_Guard,_carries_infantrymen,_with_1st_Battalion,_114th_Infantry_Regiment,_New_Jersey_Army_National_120810-Z-KC506-117.jpg",
+      "sourceTitle": "File:A U.S. Army CH-47F Chinook helicopter, with the 1st Battalion, 171st Aviation Regiment, Hawaii Army National Guard, carries infantrymen, with 1st Battalion, 114th Infantry Regiment, New Jersey Army National 120810-Z-KC506-117.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/ch-47f/photo-3.png",
+      "width": 1600,
+      "height": 1074,
+      "alt": "CH-47 支奴干三视图线图",
+      "caption": "CH-47“支奴干”三视图线图（CH-47 系列通用外形）。",
+      "author": "Jetijones",
+      "license": { "name": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_CH-47_Chinook_3-view_line_drawing.svg",
+      "sourceTitle": "File:Boeing CH-47 Chinook 3-view line drawing.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing CH-47 Chinook",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "H-47 Chinook",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/h-47-chinook",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Boeing's New Combat-Ready CH-47F Chinook Helicopter Fielded to First U.S. Army Unit",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/2007-08-14-Boeings-New-Combat-Ready-CH-47F-Chinook-Helicopter-Fielded-to-First-U-S-Army-Unit",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "CH-47F Chinook: Schwerer Transporthubschrauber",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/luftsysteme-bundeswehr/ch-47",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Army Ponders Chinook Replacement As Upgrades Continue",
+      "publisher": "National Defense Magazine",
+      "url": "https://www.nationaldefensemagazine.org/articles/2011/2/28/2011march-army-ponders-chinook-replacement-as-upgrades-continue",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Army CH-47 Chinook Helicopter",
+      "publisher": "127th Wing, U.S. Air National Guard",
+      "url": "https://www.127wg.ang.af.mil/About-127th-Wing/Fact-Sheets/Article/3694458/army-ch-47-chinook-helicopter/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Boeing Delivers First CH-47F Block II Chinook Aircraft to U.S. Army",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/news-releases-statements?item=131442",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "4th CAB Welcomes Game-Changing Block II Chinooks to Fort Carson",
+      "publisher": "U.S. Army / DVIDS",
+      "url": "https://www.dvidshub.net/news/578954/4th-cab-welcomes-game-changing-block-ii-chinooks-fort-carson",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}
