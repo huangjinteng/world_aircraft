@@ -19,6 +19,7 @@
       "designationEn": "Mikoyan-Gurevich MiG-15",
       "year": "1948",
       "status": "retired",
+      "aircraftId": "mig-15",
       "summary": "1948 年开始交付，装 RD-45F 发动机，1×37 mm 和 2×23 mm 机炮；朝鲜战争初期对 F-86A 形成性能优势。",
       "sourceIds": ["f1", "f2"]
     },
@@ -38,6 +39,7 @@
       "designationEn": "Mikoyan-Gurevich MiG-15UTI",
       "year": "1949",
       "status": "retired",
+      "aircraftId": "mig-15uti",
       "summary": "双座教练型（ST-2），1949 年首飞，装 1 挺 12.7 mm 机枪，广泛出口并长期用作高级教练机。",
       "sourceIds": ["f1"]
     }

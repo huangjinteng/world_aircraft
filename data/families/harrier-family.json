@@ -1,0 +1,123 @@
+{
+  "id": "harrier-family",
+  "name": { "zh": "“鹞”式系列", "en": "Harrier family" },
+  "aliases": ["Harrier", "鹞", "Harrier jump jet", "AV-8B", "Sea Harrier"],
+  "summary": "“鹞”式家族由 Hawker P.1127/Kestrel 验证机发展而来，经第一代 Harrier GR.1/GR.3 与海军 Sea Harrier，发展到英美军合作的第二代 Harrier II（英国 GR.5/7/9 与美国 AV-8B）。英国 Harrier II 于 2011 年退役，美国 AV-8B 则由 F-35B 接替。",
+  "timeline": [
+    {
+      "id": "p-1127",
+      "designation": "Hawker P.1127",
+      "designationEn": "Hawker P.1127",
+      "year": "1960",
+      "status": "retired",
+      "summary": "垂直/短距起降验证机，1960 年 10 月首飞；装 Pegasus 矢量推力涡扇，共 6 架原型，直接发展为 Kestrel 和 Harrier。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "kestrel",
+      "designation": "Hawker Siddeley Kestrel FGA.1",
+      "designationEn": "Hawker Siddeley Kestrel FGA.1",
+      "year": "1964",
+      "status": "retired",
+      "summary": "英、美、西德三边评估用机，1964 年 3 月 7 日首飞，共 9 架；评估结束后 6 架转交美国，改称 XV-6A。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "harrier-gr1",
+      "designation": "Harrier GR.1",
+      "designationEn": "Harrier GR.1",
+      "year": "1967",
+      "status": "retired",
+      "summary": "首型生产型，1967 年 12 月 28 日首飞，1969 年 4 月 1 日进入皇家空军服役；装 Pegasus 6 发动机，是首种实用化垂直/短距起降攻击机。",
+      "sourceIds": ["f4", "f1"]
+    },
+    {
+      "id": "harrier-gr3",
+      "designation": "Harrier GR.3",
+      "designationEn": "Harrier GR.3",
+      "year": "1982",
+      "status": "retired",
+      "summary": "GR.1 的升级型，装 Pegasus 103、机头激光测距器和电子战设备；1982 年福克兰战争中由皇家空军第 1 中队从航母上使用，执行近距空中支援等任务。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "harrier-gr5",
+      "designation": "Harrier GR.5 / AV-8B Harrier II",
+      "designationEn": "Harrier GR.5 / McDonnell Douglas AV-8B Harrier II",
+      "year": "1985",
+      "status": "retired",
+      "summary": "Harrier II 的英国型，1985 年 4 月 30 日首飞、1987 年 7 月服役；共 41 架 GR.5 与 21 架 GR.5A，采用复合材料机身/机翼和更大面积机翼。美国 AV-8B 同属第二代，1983 年首架生产型交付、1985 年进入美国海军陆战队服役。",
+      "sourceIds": ["f2", "f1"]
+    },
+    {
+      "id": "harrier-gr7",
+      "designation": "Harrier GR.7",
+      "designationEn": "Harrier GR.7",
+      "year": "1990",
+      "status": "retired",
+      "summary": "GR.5 的夜间/全天候改进型，1990 年 5 月首飞、8 月服役；加装前视红外、夜视镜、导弹逼近告警系统和电子战设备，所有 GR.7 于 2010 年 7 月退役。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "harrier-gr9",
+      "designation": "Harrier GR.9",
+      "designationEn": "Harrier GR.9",
+      "year": "2003",
+      "status": "retired",
+      "aircraftId": "harrier-gr9",
+      "summary": "GR.7 经 JUMP 升级的航电/武器增强型，2003 年 5 月 30 日首飞，2006 年 9 月达到服役状态，2011 年 3 月随英国 Harrier II 机队退役。",
+      "sourceIds": ["f2", "f5", "f3"]
+    },
+    {
+      "id": "sea-harrier",
+      "designation": "Sea Harrier FRS.1 / FA.2",
+      "designationEn": "British Aerospace Sea Harrier",
+      "year": "1978",
+      "status": "retired",
+      "summary": "皇家海军舰载型，1978 年首飞，1980 年 4 月以 FRS.1 服役，参加 1982 年福克兰战争；FA.2 于 1993 年 4 月 2 日服役，2006 年从英国海军退役，印度海军使用至 2016 年。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Harrier jump jet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harrier_jump_jet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "British Aerospace Harrier II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Aerospace_Harrier_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "British Aerospace Harrier GR9A",
+      "publisher": "Royal Air Force Museum London",
+      "url": "https://www.rafmuseum.org.uk/london/exhibition-items/british-aerospace-harrier-gr9a/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Hawker Siddeley Harrier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "Harrier GR9 takes to the skies",
+      "publisher": "BAE Systems (via GlobalSecurity.org)",
+      "url": "https://www.globalsecurity.org/military/library/news/2003/05/mil-030530-bae-systems01.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

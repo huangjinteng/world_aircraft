@@ -1,0 +1,169 @@
+{
+  "id": "mig-23-family",
+  "name": {
+    "zh": "米格-23 / 米格-27 系列",
+    "en": "Mikoyan-Gurevich MiG-23 / MiG-27 family"
+  },
+  "aliases": ["MiG-23", "MiG-27", "Flogger", "鱼窝", "鞭挞者", "米格-23", "米格-27"],
+  "summary": "米格-23是苏联米高扬-古列维奇设计局研制的单座单发变后掠翼超音速战斗机，1967年原型首飞、1969年投产，发展出截击、战斗轰炸、教练和出口等多种改型；其专用对地攻击分支后来独立为米格-27。家族总产量超过5,000架，曾广泛装备苏联/俄罗斯及数十个出口用户；截至2026年，米格-27已全部退役，米格-23仅剩朝鲜等少数用户保留有限活动。",
+  "timeline": [
+    {
+      "id": "mig-23",
+      "designation": "米格-23（23-11原型／MiG-23S）",
+      "designationEn": "Mikoyan-Gurevich MiG-23 (23-11 prototype / MiG-23S)",
+      "year": "1967",
+      "status": "retired",
+      "summary": "变后掠翼原型23-11于1967年6月10日首飞；首种量产型MiG-23S于1969年5月21日首飞并投产，装R-27-300发动机和S-21火控系统，1970年代起被后续改型取代，现已全部退役。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "mig-23m",
+      "designation": "米格-23M（“鱼窝-B”）",
+      "designationEn": "Mikoyan-Gurevich MiG-23M Flogger-B",
+      "year": "1972",
+      "status": "retired",
+      "summary": "第一种大批量战斗机改型，1972年投产/服役，换装R-29-300发动机、Sapfir-23D下视下射雷达和TP-23红外搜索跟踪系统，可挂R-23中距弹与R-60近距弹；出口型MiG-23MF广泛装备华约及中东用户，现已退役。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "mig-23ml",
+      "designation": "米格-23ML（“鱼窝-G”）",
+      "designationEn": "Mikoyan-Gurevich MiG-23ML Flogger-G",
+      "year": "1975",
+      "status": "retired",
+      "summary": "1975年1月21日原型首飞，装R-35F-300发动机、Sapfir-23ML雷达和TP-23M红外系统；通过减重和结构加强改善机动性，1980年代初被MLD取代，出口型曾装备多个华约国家。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-23mld",
+      "designation": "米格-23MLD（“鱼窝-K”）",
+      "designationEn": "Mikoyan-Gurevich MiG-23MLD Flogger-K",
+      "year": "1982",
+      "status": "retired",
+      "aircraftId": "mig-23mld",
+      "summary": "最终战斗机改型，1982—1985年由560架ML/MLA升级，出口型新造；改进大迎角操纵性并换装Sapfir-23MLA-II雷达，可挂R-24、R-60等。原产国及主要出口用户已退役，2026年公开资料未确认MLD仍在役。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "mig-23bn",
+      "designation": "米格-23BN（“鱼窝-H”）",
+      "designationEn": "Mikoyan-Gurevich MiG-23BN Flogger-H",
+      "year": "1973",
+      "status": "retired",
+      "aircraftId": "mig-23bn",
+      "summary": "米格-23B的改进对地攻击型，1973年起生产至1985年，共624架，换装R-29B-300发动机和第三代机翼；机头改为下倾导航/攻击系统，可挂S-5/S-8火箭弹和FAB-250/500炸弹，主要供出口。除利比亚2024年尚有2架记录外，各用户已退役；2026年未见在役确认。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "mig-23ub",
+      "designation": "米格-23UB（“鱼窝-C”）",
+      "designationEn": "Mikoyan-Gurevich MiG-23UB Flogger-C",
+      "year": "1970",
+      "status": "in-service",
+      "summary": "双座教练型，1970年4月10日首飞，同年在伊尔库茨克投产；保留作战能力并用于改装训练，出口多个用户。多数国家已退役，但朝鲜等国在2026年仍有米格-23ML/UB系列保持活动，具体数量未获单独确认；本条目按有限在役记。",
+      "sourceIds": ["f1", "f9"]
+    },
+    {
+      "id": "mig-27",
+      "designation": "米格-27（MiG-23BM，“鞭挞者-D”）",
+      "designationEn": "Mikoyan MiG-27 Flogger-D",
+      "year": "1975",
+      "status": "retired",
+      "summary": "米格-23对地攻击分支的首个正式批产型，1975年进入苏联空军前线服役；取消截击雷达，装下倾机头和GSh-6-30 30毫米旋转机炮，重点执行低空对地攻击。俄罗斯自1990年代起逐步退役，印度、哈萨克斯坦等最后用户于2019—2023年退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mig-27m",
+      "designation": "米格-27M（“鞭挞者-J”）",
+      "designationEn": "Mikoyan MiG-27M Flogger-J",
+      "year": "1978",
+      "status": "retired",
+      "summary": "米格-27K的成本较低简化型，1978—1983年生产约200架，另有印度许可生产的MiG-27ML约160架；保留GSh-6-30机炮和PrNK-23K导航/攻击系统。印度许可型于2019年12月全部退役，其余用户亦已退役。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mig-27k",
+      "designation": "米格-27K（“鞭挞者-J2”）",
+      "designationEn": "Mikoyan MiG-27K Flogger-J2",
+      "year": "1974",
+      "status": "retired",
+      "aircraftId": "mig-27k",
+      "summary": "苏联最先进的米格-27改型，1974年12月首飞，1976年起生产、1980年7月正式列装；装“Kaira”电视/激光瞄准系统，可挂Kh-25、Kh-29等精确制导弹药，共生产约200架。俄罗斯、乌克兰、白俄罗斯和哈萨克斯坦先后退役，哈萨克斯坦2023年退役最后一批。",
+      "sourceIds": ["f2", "f8"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-23",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan MiG-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Mikoyan-Gurevich MiG-23MLD Flogger-K",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/designation/mig-23mld/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "MiG-23 FLOGGER (MIKOYAN-GUREVICH)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/airdef/mig-23.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "MiG-23 'Flogger'",
+      "publisher": "The World Wars.net",
+      "url": "http://www.theworldwars.net/weapons/entry.php?b=air&m=mig-23",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f6",
+      "title": "Mikoyan-Gurevich MiG-23MS 'Flogger-E'",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/1162493/mikoyan-gurevich-mig-23ms-flogger-e/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "MiG-23BN",
+      "publisher": "National Defence University of Ukraine",
+      "url": "https://nuou.org.ua/en/mig-23bn.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "MiG-27K aircraft",
+      "publisher": "Museum Fund of Ukraine",
+      "url": "https://museum.mincult.gov.ua/en/collections/litak-mih-27k",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "Sistema de defensa aérea de la RPDC: control del espacio aéreo por radar y aviones de combate",
+      "publisher": "Topwar.ru",
+      "url": "https://es.topwar.ru/215843-sistema-pvo-kndr-radiolokacionnye-sredstva-kontrolja-vozdushnogo-prostranstva-i-istrebitelnaja-aviaciya.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

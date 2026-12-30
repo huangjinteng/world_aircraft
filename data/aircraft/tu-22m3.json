@@ -1,0 +1,228 @@
+{
+  "id": "tu-22m3",
+  "familyId": "tu-22m-family",
+  "name": {
+    "zh": "图-22M3“逆火”",
+    "en": "Tupolev Tu-22M3",
+    "aliases": ["Tu-22M3", "图-22M3", "Tu-22M", "Backfire", "Backfire-C", "逆火", "图-22M“逆火”"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "tupolev", "role": "prime", "note": "图波列夫设计局负责总体设计；苏联解体后由图波列夫股份公司（隶属联合航空制造集团）继续支持升级与维护" },
+    { "id": "kazan-aircraft-plant", "role": "manufacturer", "note": "喀山飞机制造厂负责Tu-22M系列批量生产、修理和现代化改装" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1977-06-20",
+  "introduced": "1983",
+  "summary": "图波列夫研制的超音速可变后掠翼远程轰炸机，1977年6月20日首飞，1983年开始服役、1989年3月正式入役，苏联解体后由俄罗斯继续使用。可携带Kh-22重型导弹和常规炸弹，最大载弹量24吨；2012年后加装SVP-24-22等设备，并推进Tu-22M3M深度现代化，至2026年仍是俄远程航空兵的主力机型之一。",
+  "overview": [
+    {
+      "text": "Tu-22M是苏联图波列夫设计局在20世纪60年代研制的超音速可变后掠翼远程导弹轰炸机。虽然沿用了Tu-22的编号并曾在军控谈判中被宣传为Tu-22的改型，但它采用全新的可变后掠翼布局、发动机和航电，并非早期Tu-22的简单改进。Tu-22M0预生产型于1969年首飞，Tu-22M3于1977年6月20日首飞、1978年开始批量生产，1983年投入使用，1989年3月正式入役，1993年停产。图波列夫与喀山飞机制造厂共生产各型Tu-22M约500架，其中Tu-22M3约268架。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "Tu-22M3为四乘员布局，装两台库兹涅佐夫NK-25加力涡扇发动机。机翼可变后掠，全展状态后掠约20°、全后掠约65°，并采用全动平尾。公开资料给出的最大速度为约2,000 km/h（高空，约Mach 1.88），实用升限13,300米，航程约6,800千米，载弹10吨时作战半径约2,500千米，最大载弹量24,000千克；可携带Kh-22反舰/对地导弹以及FAB-250、FAB-500等常规炸弹，尾炮塔装1门23毫米GSh-23机炮。部分俄方资料把最大速度记为2,300 km/h，早期宣传则称可达Mach 2.05，口径不完全一致。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "苏联解体后，Tu-22M的生产设施和在役机队由俄罗斯继承，乌克兰继承的约60架于2006年前依据《努恩-卢格合作减少威胁法案》销毁，俄罗斯成为唯一的在役用户。俄方自2012年前后为Tu-22M3加装SVP-24-22瞄准计算系统；2018年8月图波列夫向喀山厂交付首架深度现代化Tu-22M3M用于地面和飞行试验，首架于2018年12月28日首飞，计划换装NK-32-02发动机、NV-45雷达并更新航电和电子战系统。截至2026年，公开资料对Tu-22M3M的批量交付进度仍有不同说法。",
+      "sourceIds": ["s1", "s2", "s4", "s6"]
+    },
+    {
+      "text": "俄罗斯国防部与塔斯社2025年报道称，远程航空兵继续接收经过升级的作战飞机，Tu-22M3仍为俄军现役主力轰炸机之一。据公开资料，2024年俄罗斯空天军约有57架Tu-22M3（维基百科运营商列表为55架Tu-22M3加1架Tu-22MR）；2025年6月乌克兰“蜘蛛网”行动后，开源信息称至少4架Tu-22M3在别拉亚基地被毁，2026年6月又有一架在伊尔库茨克州训练中坠毁、机组弹射。上述损失和可用数量多来自媒体及开源统计，俄方未逐一确认，实际在役规模仍存在不确定性。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "tags": ["轰炸机", "图-22M3", "逆火", "超音速", "可变后掠翼", "Kh-22", "远程打击", "bomber"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "飞行员、副驾驶、领航员和武器系统操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 42.46, "unit": "m", "basis": "reported", "note": "另有42.4米口径", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 34.28, "unit": "m", "basis": "reported", "note": "全展（后掠20°）；全后掠65°时约23.3米", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 11.05, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 183.6, "unit": "m²", "basis": "reported", "note": "全展状态；全后掠时约175.8平方米", "sourceIds": ["s1"] },
+    "notes": "尺寸为Tu-22M3公开数据；不同后掠角下翼展和翼面积变化明显。"
+  },
+  "weights": {
+    "empty": { "value": 58000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 126000, "unit": "kg", "basis": "reported", "note": "正常起飞重量约112,000千克；火箭助推时最大起飞重量约126,400千克；部分俄方资料给约124,000千克", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1997, "unit": "km/h", "basis": "reported", "note": "9,140米高度约Mach 1.88；俄国防部页面给2,300 km/h，早期宣传称Mach 2.05，口径不一", "sourceIds": ["s1", "s3"] },
+    "range": { "value": 6800, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 7000, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 2500, "unit": "km", "basis": "reported", "note": "载弹10,000千克典型任务；空中加油能力在SALT条约后被拆除", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 13300, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "rateOfClimb": { "value": 15, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 688, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.45, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Kuznetsov NK-25",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": { "value": 247.9, "unit": "kN", "basis": "reported", "note": "单台约55,700 lbf", "sourceIds": ["s1"] },
+      "notes": "现役Tu-22M3装NK-25；深度现代化的Tu-22M3M计划换装与Tu-160M2同源的NK-32-02发动机。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵，配自动飞行控制与增稳系统",
+    "features": ["可变后掠翼（全展约20°、全后掠约65°）", "全动平尾", "四乘员机组", "自动飞行控制与增稳"],
+    "notes": "公开资料未表明Tu-22M3采用电传飞控；2018年启动的Tu-22M3M改装包括更新飞行控制系统和航电。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式可收放；前起落架双轮，主起落架多轮纵列",
+    "notes": "主起落架收入机身两侧整流罩，适应约126吨的最大起飞重量。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 24000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部弹舱、机翼挂架和机身挂点合计；不同挂载方案受挂架和弹舱限制。",
+      "sourceIds": ["s1"]
+    },
+    "weapons": [
+      {
+        "weaponId": "kh-22",
+        "roles": ["anti-ship", "land-attack"],
+        "integration": "integrated",
+        "note": "重型远程反舰/对地导弹，Tu-22M系列的主要武器；公开资料称Tu-22M3可在机身半埋挂点和翼下挂架携带最多3枚Kh-22/Kh-32系列导弹。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "常规250千克航空炸弹；公开资料称最大方案可携69枚FAB-250。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "常规500千克航空炸弹；公开资料称最大方案可携18枚FAB-500。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "gun": "1×23 mm GSh-23 机炮（尾炮塔，遥控）",
+    "notes": "Tu-22M3的武器可置于内部弹舱、机翼和机身挂架；重型导弹构型通常为1个机身半埋挂点加2个翼下挂点。内部旋转发射架可携Kh-15，改装后可用的Kh-32、Kh-47M2“匕首”等未列入本目录武器白名单，故未在weapons中新建条目。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-22m3/in-flight.jpg",
+      "width": 1280,
+      "height": 819,
+      "alt": "灰色涂装的图-22M3 可变后掠翼轰炸机从侧下方飞过，机翼上的红星标志清晰可见",
+      "caption": "俄罗斯空军图-22M3“逆火-C”在莫斯科州茹科夫斯基机场进行飞行表演（2012 年 8 月，俄罗斯空军成立 100 周年纪念活动）。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-22M3.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/tu-22m3/cockpit.jpg",
+      "width": 1280,
+      "height": 814,
+      "alt": "图-22M3 领航员-操作员舱，青绿色仪表板上分布着雷达显示器、开关与控制面板",
+      "caption": "图-22M3 领航员-操作员舱的仪表与控制台，摄于梁赞州佳吉列沃机场（2010 年 9 月）。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_of_Tupolev_Tu-22M3_(10).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "dyagilevo",
+      "type": "photo",
+      "src": "/media/aircraft/tu-22m3/dyagilevo.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "一架白色机头、红色 27 号的图-22M3 轰炸机正在起飞，起落架尚未收起",
+      "caption": "俄罗斯空军图-22M3（机身编号 27）在梁赞州佳吉列沃机场起飞（2011 年）。",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Tupolev_Tu-22M3_Beltyukov.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-22M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Tu-22M3",
+      "publisher": "United Aircraft Corporation (UAC)",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/tu-22m3/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Дальний ракетоносец-бомбардировщик Ту-22М3",
+      "publisher": "Министерство обороны Российской Федерации",
+      "url": "https://structure.mil.ru/structure/forces/air/weapons/aviation/more.htm?id=10370679@morfMilitaryModel",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Tupolev assigned Tu-22M3M for testing",
+      "publisher": "Tupolev PJSC",
+      "url": "https://www.tupolev.ru/en/press/news/2018/tupolev-pjsc-assigned-tu-22m3m-for-testing-/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Russia to upgrade Tu-22M3 strategic bombers in 2018",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/976261",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Russian long-range aircraft upgrading improves weapons accuracy — Defense Ministry",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2063597",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

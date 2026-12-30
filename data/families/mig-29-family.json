@@ -15,13 +15,13 @@
       "sourceIds": ["f1", "f2", "f3"]
     },
     {
-      "id": "mig-29smt",
-      "designation": "MiG-29SMT",
-      "designationEn": "MiG-29SMT (Product 9.17/9.19R)",
-      "year": "1997",
+      "id": "mig-29ub",
+      "designation": "MiG-29UB（产品 9.51，“支点-B”）",
+      "designationEn": "Mikoyan MiG-29UB (Product 9.51) Fulcrum-B",
+      "year": "1981",
       "status": "in-service",
-      "summary": "由 9.12/9.13 机体升级而来的多用途型，1997 年 11 月 29 日首架 SMT 原型首飞；增加背脊油箱、Zhuk-ME 雷达、玻璃座舱和精确对地武器能力，载弹量约 4,500 kg，俄罗斯和塞尔维亚等使用或升级至该标准。",
-      "sourceIds": ["f1", "f6"]
+      "summary": "串列双座战斗教练型，1981 年首飞，保留作战能力；苏联/俄罗斯及多个出口用户使用，部分国家仍有该型在役。",
+      "sourceIds": ["f1"]
     },
     {
       "id": "mig-29k",
@@ -29,7 +29,27 @@
       "designationEn": "Mikoyan MiG-29K (Product 9.31/9.41)",
       "year": "1988",
       "status": "in-service",
+      "aircraftId": "mig-29k",
       "summary": "舰载型，1988 年首飞；苏联解体后项目一度停滞，2004 年印度订购后重启，2009 年起交付印度海军，俄罗斯海军亦采用，2020 年停产。具备折叠翼、尾钩、加强起落架和数字电传飞控，可挂 R-27、R-73、RVV-AE 及反舰/反辐射导弹。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "mig-29smt",
+      "designation": "MiG-29SMT",
+      "designationEn": "MiG-29SMT (Product 9.17/9.19R)",
+      "year": "1997",
+      "status": "in-service",
+      "aircraftId": "mig-29smt",
+      "summary": "由 9.12/9.13 机体升级而来的多用途型，1997 年 11 月 29 日首架 SMT 原型首飞；增加背脊油箱、Zhuk-ME 雷达、玻璃座舱和精确对地武器能力，载弹量约 4,500 kg，俄罗斯和塞尔维亚等使用或升级至该标准。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "mig-29kub",
+      "designation": "MiG-29KUB（产品 9.47，“支点-D”）",
+      "designationEn": "Mikoyan MiG-29KUB (Product 9.47) Fulcrum-D",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "MiG-29K 的串列双座战斗教练型，2007 年 1 月 20 日首飞，具备完整作战能力；印度海军和俄罗斯海军均有使用。",
       "sourceIds": ["f4"]
     },
     {
@@ -38,6 +58,7 @@
       "designationEn": "Mikoyan MiG-35 (Product 9.41SR)",
       "year": "2017",
       "status": "in-service",
+      "aircraftId": "mig-35",
       "summary": "MiG-29M/M2 和 MiG-29K/KUB 的进一步发展，2017 年莫斯科航展首次正式公开，2019 年首批两架量产型进入俄罗斯服役；换装新航电与光电定位系统，量产型采用机械扫描雷达并可选装 AESA，但外销订单有限。",
       "sourceIds": ["f5"]
     }

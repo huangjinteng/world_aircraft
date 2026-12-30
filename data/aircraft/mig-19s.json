@@ -1,0 +1,169 @@
+{
+  "id": "mig-19s",
+  "familyId": "mig-19-family",
+  "name": {
+    "zh": "米格-19S“农夫-C”",
+    "en": "Mikoyan-Gurevich MiG-19S Farmer-C",
+    "aliases": ["MiG-19S", "米格-19S", "Farmer-C", "农夫-C", "S-105"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "mikoyan-gurevich",
+      "role": "prime",
+      "note": "苏联米高扬-古列维奇设计局研制；捷克斯洛伐克按许可生产称S-105，中国在其基础上发展出歼-6系列"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1955",
+  "introduced": "1956",
+  "summary": "米格-19S是米格-19的昼间改进型，换装全动平尾和3门30 mm NR-30机炮，1956年投产。它是苏联首种可平飞超音速的批产战斗机，机动性和加速性好，但航程短；苏联及原华约用户已退役，中国歼-6等衍生型仍有少量使用。",
+  "overview": [
+    {
+      "text": "米格-19是苏联米高扬-古列维奇设计局研制的第二代双发超音速战斗机，SM-9原型于1954年1月5日首飞，1955年6月起交付苏联空军。它采用两台图曼斯基RD-9B发动机、后掠翼和全动平尾，是苏联第一种可在平飞中达到超音速的批产战斗机。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "MiG-19S是系列中最重要的昼间改进型，1956年投产。与早期MiG-19相比，它改用全动平尾（stabilator）并换装3门30 mm NR-30机炮；机翼下有4个挂点，其中2个通常只挂副油箱，另2个可挂250 kg级炸弹或火箭巢。该型继承了米格-19加速性好、盘旋能力强的优点，但作战半径短、双发维护复杂。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "MiG-19S及同系列改型曾装备苏联空军、防空军和华约国家，并出口到中东、亚洲多国；捷克斯洛伐克许可生产型称S-105，中国在其基础上发展出歼-6系列。随着更先进的米格-21等服役，苏联的米格-19已退役；截至2026年，朝鲜等国仍在使用的主要是中国产歼-6，而非苏联原产MiG-19S。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["第二代战斗机", "超音速", "双发", "后掠翼", "米格-19改型", "苏联空军", "Farmer", "冷战"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 12.54, "unit": "m", "basis": "reported", "note": "空速管收起状态；伸出自空速管约14.64 m。美国空军国家博物馆列40 ft 3 in（约12.27 m）。", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 9, "unit": "m", "basis": "reported", "note": "美国空军国家博物馆列30 ft 2 in（约9.19 m）。", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 3.88, "unit": "m", "basis": "reported", "note": "美国空军国家博物馆列12 ft（约3.66 m）。", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 25, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 5172, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 8832, "unit": "kg", "basis": "reported", "note": "带2×760 L副油箱和2具火箭巢；正常起飞重量约7,560 kg。美国空军国家博物馆列最大重量19,096 lb（约8,662 kg）。", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1452, "unit": "km/h", "basis": "reported", "note": "10,000 m高度（约Mach 1.35）。美国空军国家博物馆列903 mph（约1,453 km/h）。", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 1390, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2200, "unit": "km", "basis": "reported", "note": "14,000 m高度、带2×760 L副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17500, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 177.8, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 301.4, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.85, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Tumansky RD-9B",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 25.5, "unit": "kN", "basis": "reported", "note": "约5,700 lbf。", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 31.8, "unit": "kN", "basis": "reported", "note": "约7,100 lbf；美国空军国家博物馆列每台7,165 lbf（约31.9 kN）。", "sourceIds": ["s1", "s2"] },
+      "notes": "双发油耗高、维护复杂，是米格-19航程短的重要原因。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵，配液压助力；全动平尾（stabilator）",
+    "features": ["全动水平尾翼", "机械杆系与液压助力", "后掠翼（约55°）", "无电传飞控"],
+    "notes": "MiG-19S用全动平尾取代早期型的固定平尾加升降舵，改善了超音速操纵性。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 500, "unit": "kg", "basis": "reported", "note": "2个武器挂点各挂1×250 kg炸弹或火箭巢；另2个挂点通常只挂副油箱。美国空军国家博物馆仅列3门机炮。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 4,
+    "gun": "3× 30 mm NR-30 机炮",
+    "weapons": [
+      { "weaponId": "fab-250", "roles": ["air-to-ground"], "integration": "integrated", "note": "2×FAB-250（或250 kg级炸弹）。", "sourceIds": ["s1"] },
+      { "weaponId": "s-5", "roles": ["air-to-ground"], "integration": "integrated", "note": "2×ORO-57K火箭巢，1957年后可挂4具，发射S-5 57 mm无制导火箭。", "sourceIds": ["s1"] }
+    ],
+    "notes": "MiG-19S昼间型未集成R-3/K-13系列空空导弹；米格-19P于1960年前后增加2枚R-3S（K-13A）挂载能力，导弹截击型MiG-19PM则使用4枚K-5M。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-19s/hero.jpg",
+      "width": 1280,
+      "height": 883,
+      "alt": "美国空军国家博物馆馆藏的米格-19S战斗机，越南空军涂装，机号0138",
+      "caption": "米格-19S“农夫-C”战斗机。图中为美国空军国家博物馆馆藏的越南空军涂装实机（机号 0138）。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-19S_Farmer_USAF.jpg",
+      "sourceTitle": "Mikoyan-Gurevich MiG-19S Farmer USAF.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-19s/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "原捷克斯洛伐克空军的米格-19S战斗机（机号0409），银色机身，陈列于美国马奇空军基地博物馆",
+      "caption": "原捷克斯洛伐克空军的米格-19S（机号 0409），现陈列于美国马奇空军基地博物馆。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-19S_%E2%80%980409%E2%80%99_(27022761195).jpg",
+      "sourceTitle": "Mikoyan-Gurevich MiG-19S ‘0409’ (27022761195).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-19s/photo-3.jpg",
+      "width": 1280,
+      "height": 841,
+      "alt": "阿尔巴尼亚空军的米格-19S战斗机退役纪念展品，停在围墙院内",
+      "caption": "原阿尔巴尼亚空军的米格-19S，作为纪念展品保存于地拉那附近的瓦卡尔（Vaqarr）。",
+      "author": "Helmut Kienzle",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003-Kienzle-Dia_(84).jpg",
+      "sourceTitle": "2003-Kienzle-Dia (84).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-19",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mikoyan-Gurevich MiG-19S",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198064/USAFmuseum/mikoyan-gurevich-mig-19s/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

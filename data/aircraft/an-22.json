@@ -1,0 +1,195 @@
+{
+  "id": "an-22",
+  "familyId": "an-22-family",
+  "name": {
+    "zh": "安-22“安泰”",
+    "en": "Antonov An-22 Antei",
+    "aliases": ["An-22", "安-22", "Antei", "Antaeus", "安泰", "Cock"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；1966—1976年在塔什干批量生产"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1965-02-27",
+  "introduced": "1967",
+  "retired": "2025-12",
+  "summary": "安东诺夫研制的四发涡桨重型战略运输机，1965年2月27日首飞、1967年入役，长期是世界上最大的涡桨飞机，并保持涡桨运输机最大货舱纪录，最大商载80吨、可载约290人或150名全副武装伞兵。An-22采用NK-12MA对转桨发动机、上单翼和双垂尾，共生产约68架；苏联解体后机队主要留在俄罗斯，安东诺夫航空的民用机也在2022年受损。俄军2024年停止使用，2025年12月9日最后一架可飞飞机在伊万诺沃试飞时坠毁，截至2026年全型退役。",
+  "overview": [
+    {
+      "text": "1960年代初，苏联空军需要能空运洲际弹道导弹、装甲车辆和超尺寸货物的重型战略运输机；安东诺夫在Model 100/An-20方案基础上研制An-22。1964年8月18日首架原型机出厂，1965年2月27日首飞，同年亮相巴黎航展；1965年6月苏联决定在塔什干批产，1966年1月27日首架批产型首飞，1969年开始交付。共建造约68架，1976年停产。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "An-22采用上单翼、四台NK-12MA涡桨发动机（每台15,000轴马力）驱动八叶对转螺旋桨、双垂尾和机头下方领航员舱。货舱甲板长约33米、可用容积639立方米，最大商载80吨，可载4辆BMD-1或约150名伞兵；后部货门/跳板可在飞行中打开用于空投。主货舱仅部分增压（约0.245巴），机体可在未铺装跑道起降，早期生产型可在飞行中调整轮胎气压，货舱内通常装4台总起重量约10吨的吊车。",
+      "sourceIds": ["s1", "s3", "s6"]
+    },
+    {
+      "text": "An-22在1970年秘鲁地震救援、1973年中东战争、1979年阿富汗战争、1986年切尔诺贝利事故等行动中承担远程空运；苏联解体时大部分飞机留在俄罗斯，乌克兰的少量飞机曾由安东诺夫航空用于商业货运，其中UR-09307于2016年恢复飞行、2022年在戈斯托梅利受损。俄军原计划让An-22服役到2030年代，但乌克兰战争后失去安东诺夫的维护支持；2024年8月报道俄军已停用，最后一架可飞飞机于2025年12月9日在伊万诺沃试飞中坠毁，7人遇难。至2026年该型已全部退役，现存飞机转入博物馆或地面保存。",
+      "sourceIds": ["s1", "s3", "s4", "s5"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "安-22", "AN-22", "涡桨", "安泰", "Antei", "Cock"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 7, "note": "规格表5–6人（双驾驶员、2名工程师、报务员，领航员位于机头下舱）；俄方公开资料称视任务5–7人" },
+    "passengers": { "typical": 28, "max": 29, "note": "规格表给出的少量人员运输容量；正常任务以货物和伞兵为主" },
+    "troops": { "typical": 150, "max": 290, "note": "公开资料：最多290人，或150名全副武装伞兵（携带装备）" },
+    "notes": "货舱可载80,000 kg货物或4辆BMD-1；后部货门与跳板支持空投；主货舱仅部分增压，前部乘员舱完全增压。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "dimensions": {
+    "length": { "value": 57.92, "unit": "m", "basis": "reported", "note": "随雷达罩/机头构型略有差异", "sourceIds": ["s1"] },
+    "wingspan": { "value": 64.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 12.53, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 345, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 114000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 250000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 80000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "volume": { "value": 639, "unit": "m³", "basis": "reported", "note": "货舱甲板长约33 m", "sourceIds": ["s1"] },
+    "notes": "货舱内通常装4台总起重量约10吨的吊车；后部货门可在飞行中打开空投伞兵和装备。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 740, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 560, "unit": "km/h", "basis": "reported", "sourceIds": ["s6"] },
+    "range": { "value": 5000, "unit": "km", "basis": "reported", "note": "最大商载时；最大燃油、45,000 kg载荷时约10,950 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 9100, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 724.6, "unit": "kg/m²", "basis": "reported", "note": "最大起飞重量时", "sourceIds": ["s1"] },
+    "notes": "公开规格；航程随载重和任务剖面变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Kuznetsov NK-12MA",
+      "type": "涡桨发动机",
+      "power": { "value": 15000, "unit": "hp", "basis": "reported", "note": "每台15,000轴马力", "sourceIds": ["s1"] },
+      "notes": "每台驱动一副八叶对转恒速可逆桨距螺旋桨。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，带液压助力",
+    "features": ["副翼、升降舵和方向舵采用常规机械传动与液压助力", "双垂尾布局改善单发失效后的方向操纵性", "未采用电传飞控"],
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式多轮起落架，适应未铺装跑道；早期生产型可在飞行中调整轮胎气压，后期型取消该功能。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-22/hero.jpg",
+      "width": 1200,
+      "height": 803,
+      "alt": "飞行中的安-22 战略运输机，机翼下四台涡桨发动机各驱动一副八叶对转螺旋桨",
+      "caption": "2013 年 5 月，俄罗斯空军的安-22（RA-09341）在飞行中。",
+      "author": "Aleksandr Markin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An-22_RA-09341_(8711049498).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "ramenskoye",
+      "type": "photo",
+      "src": "/media/aircraft/an-22/ramenskoye.jpg",
+      "width": 1200,
+      "height": 798,
+      "alt": "停放在拉缅斯科耶机场的俄罗斯空军安-22A，可见高置机翼、四台涡桨发动机与双垂尾",
+      "caption": "2012 年 8 月，停放在拉缅斯科耶机场的俄罗斯空军安-22A（RA-09342）。",
+      "author": "Toshi Aoki - JP Spotters",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-22A_Antei,_Russia_-_Air_Force_AN2203462.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "front-view",
+      "type": "detail",
+      "src": "/media/aircraft/an-22/front-view.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "安-22 的正面照片，机翼下四台涡桨发动机的八叶对转螺旋桨和双垂尾清晰可见",
+      "caption": "2020 年 7 月，俄罗斯国防部发布的安-22 正面照片。",
+      "author": "Ministry of Defense of Russia (Mil.ru)",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An-22._Front_view.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-22",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-22",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-22",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Antonov An-22: Flying on the world’s largest turboprop",
+      "publisher": "Key.Aero",
+      "url": "https://www.key.aero/article/antonov-22-flying-largest-turboprop",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "There’s Likely No Way Back For Russia’s An-22 Turboprop Heavy Transports After Fatal Crash",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/theres-likely-no-way-back-for-russias-an-22-turboprop-heavy-transports-after-fatal-crash",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Russian Antonov An-22s to be retired",
+      "publisher": "AirForces Monthly (Key.Aero)",
+      "url": "https://www.key.aero/article/russian-antonov-22s-be-retired",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "В. Бенедиктов: в этом году мы завершаем использование самолётов Ан-22",
+      "publisher": "Авиация России (Aviation of Russia)",
+      "url": "https://aviation21.ru/v-benediktov-v-etom-godu-my-zavershaem-ispolzovanie-samolyotov-an-22/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

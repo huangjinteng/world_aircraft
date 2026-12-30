@@ -1,0 +1,173 @@
+{
+  "id": "an-24",
+  "familyId": "an-24-family",
+  "name": {
+    "zh": "安-24",
+    "en": "Antonov An-24",
+    "aliases": ["An-24", "安-24", "Coke"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；在基辅、伊尔库茨克和乌兰乌德生产"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1959-10-29",
+  "introduced": "1962",
+  "summary": "安东诺夫研制的双发涡桨支线客机，1959年10月29日首飞、1962年投入航线，标准载客约50人，是苏联及经互会国家广泛使用的50座级短程客机，总产量超过1,367架（不含中国Y-7）。An-24衍生出An-24T战术运输型，并发展出An-26、An-30、An-32等家族；截至2026年，俄罗斯、乌克兰、哈萨克斯坦及非洲、亚洲多国仍有军用或商业使用，但机队老化、事故和替代机型使规模持续下降。",
+  "overview": [
+    {
+      "text": "An-24于1957年由安东诺夫设计局开始设计，用以替换Il-14，1959年10月29日首飞，1962年10月31日在基辅—赫尔松航线投入客运。它在基辅、伊尔库茨克和乌兰乌德生产，至1970年代末共建造约1,367架；中国按许可证生产并发展了Y-7。其高置翼、双发涡桨布局和较强的简易跑道适应性，使其适合苏联边远地区航线。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "An-24采用两台Ivchenko AI-24系列涡桨发动机和四叶AV-72恒速螺旋桨，最大起飞重量21,000千克，空重13,300千克；标准客运型50座，An-24A为44座，An-24B最多52座。公开规格为最大速度485千米/小时、巡航450千米/小时、航程2,400千米（最大燃油）或约550千米（最大商载）、实用升限8,400米。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "改型包括An-24A（44座，200架）、An-24B（最多52座）、出口型An-24V、在右发短舱内加装约8.8 kN辅助喷气发动机的An-24RV、设机身腹部装载舱门的An-24T战术运输型，以及An-24PRT搜救型等。2023年公开统计仍有约93架在役，主要集中在独联体国家和非洲；俄罗斯2011年曾提出加速退役并一度限制定期航班，后来禁令取消，至2023年仍保留有限商业运行。截至2026年，该型在俄罗斯、哈萨克斯坦、乌克兰及非洲、亚洲多国仍有军用或商业使用，但机队总体老化，规模持续下降。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["支线客机", "涡桨客机", "安-24", "AN-24", "Coke", "短程客机", "regional airliner"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "An-24V规格表机组3人（正副驾驶、随机工程师）；部分改型或远程/军用任务增配领航员、报务员，机组可达4人" },
+    "passengers": { "typical": 50, "max": 52, "note": "标准An-24V为50座；An-24A为44座；An-24B最多52座" },
+    "notes": "客机在机身腹部设行李/货舱；An-24T货运/军用运输型最大商载5,000千克，设机身腹部装载舱门和货舱绞车。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 23.53, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 29.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 8.32, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 74.98, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 13300, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 21000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 5000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "对应An-24T货运/军用运输型；标准客运型的机身腹舱主要用于行李和邮包。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "notes": "An-24T设机身腹部装载舱门、货舱绞车和应急舱口；标准客运型以50座客舱和腹舱行李为主。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 485, "unit": "km/h", "basis": "reported", "note": "6,000 m高度", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 450, "unit": "km/h", "basis": "reported", "note": "6,000 m高度", "sourceIds": ["s1"] },
+    "range": { "value": 2400, "unit": "km", "basis": "reported", "note": "最大燃油时；最大商载时约550 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 8400, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开规格（An-24V）；性能随发动机型号、载重和气温变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ivchenko AI-24A",
+      "type": "涡桨发动机",
+      "power": { "value": 2550, "unit": "hp", "basis": "reported", "note": "每台2,550等效轴马力", "sourceIds": ["s1"] },
+      "notes": "配四叶AV-72恒速螺旋桨，直径3.9 m；An-24V等使用AI-24T系列，An-24RV在右发短舱内加装约8.8 kN辅助喷气发动机。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": ["副翼、升降舵和方向舵采用常规机械传动，部分通道带液压助力", "未采用电传飞控"],
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；适应未铺装跑道和简易机场。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-24/hero.jpg",
+      "width": 2576,
+      "height": 1247,
+      "alt": "停放在乌克兰乌日霍罗德机场的安-24 支线客机，白色机身配蓝色腰线",
+      "caption": "2005 年 5 月，停放在乌克兰乌日霍罗德机场的安-24（UR-COS）。",
+      "author": "Elke Wetzig (Elya)",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonow_an-24.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/an-24/cabin.jpg",
+      "width": 1443,
+      "height": 1160,
+      "alt": "安-24 客舱内景，可见成排的客舱座椅和舱壁隔板",
+      "caption": "1994 年，柬埔寨金边航空（Kampuchea Airlines）安-24 的客舱内景。",
+      "author": "Barang",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_AN24_Interior_-_1994.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/an-24/cockpit.jpg",
+      "width": 1000,
+      "height": 667,
+      "alt": "从驾驶舱后方拍摄的安-24 驾驶舱，前方可见主仪表板、中央操纵台和两名驾驶员",
+      "caption": "安-24 驾驶舱内景，拍摄于停放在乌克兰乌日霍罗德机场的 UR-COS。",
+      "author": "Elke Wetzig",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonow_an24_cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-24",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-24",
+      "publisher": "Antonov",
+      "url": "https://www.antonov.com/en/history/AN-24",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "An-24T",
+      "publisher": "State Museum of Aviation of Ukraine",
+      "url": "https://aviamuseum.com.ua/en/exposition/exposition/kb-antonova/138-an-24t",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

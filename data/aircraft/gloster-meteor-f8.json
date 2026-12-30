@@ -1,0 +1,181 @@
+{
+  "id": "gloster-meteor-f8",
+  "familyId": "meteor-family",
+  "name": {
+    "zh": "格洛斯特“流星”F.8",
+    "en": "Gloster Meteor F.8",
+    "aliases": ["Meteor F.8", "Meteor F8", "Gloster Meteor F8", "流星 F.8", "Meatbox"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["gb"],
+  "organizations": [
+    { "id": "gloster", "role": "prime", "note": "设计方与主制造商；F.8 亦有 Armstrong Whitworth 等按许可生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1948-10-12",
+  "introduced": "1950",
+  "retired": "1957",
+  "summary": "英国格洛斯特研制的第一代单座喷气战斗机“流星”的改进型，1948 年首飞、1950 年起成为皇家空军防空主力。F.8 在朝鲜战争中由澳大利亚空军使用，1957 年退出英国一线，部分改作拖靶和试验机。",
+  "overview": [
+    {
+      "text": "“流星”是英国第一种喷气战斗机，由格洛斯特与弗兰克·惠特尔的公司合作研制。F.9/40 原型机 DG206 于 1943 年 3 月 5 日首飞，F.1 于 1944 年 7 月进入皇家空军第 616 中队服役。F.8 是在 F.4 基础上发展的改进型：机身加长、内油增加、采用马丁-贝克弹射座椅和修改后的尾部；真正的 F.8 原型机 VT150 于 1948 年 10 月 12 日首飞，1950 年起成为皇家空军战斗机司令部主力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F.8 采用平直翼、两台翼上短舱内的德温特涡喷发动机和机头 4 门 20 mm 机炮，翼下可挂 2×1,000 lb 炸弹或 8 枚 RP-3/5 英寸火箭，机腹可带副油箱。皇家澳大利亚空军的 F.8 在 1951–1953 年朝鲜战争中执行战斗轰炸任务；F.8 还出口到澳大利亚、比利时、巴西、丹麦、荷兰、埃及、以色列等国，部分由 Avions Fairey 和 Fokker 按许可生产。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F.8 在 1950–1955 年间是皇家空军防空力量的主体，最后一批一线 F.8 于 1957 年退出，部分飞机改作拖靶或假想敌机使用至 1970 年。马丁-贝克公司长期使用“流星”测试弹射座椅，直到 2020 年代仍有 T.7/F.8 混合构型用于座椅试验。皇家空军博物馆收藏的 WH301 是标准 F.8，1967 年入藏。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["战斗机", "喷气式战斗机", "第一代喷气机", "英国皇家空军", "流星", "Meteor", "Gloster", "冷战"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 13.59, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.33, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.96, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 33, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 4846, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 7121,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科规格表列为 gross weight 7,121 kg（15,700 lb）；不同构型的最大起飞重量略有差异。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 970, "unit": "km/h", "basis": "reported", "note": "约 3,000 m 高度，Mach 0.82。", "sourceIds": ["s1"] },
+    "range": { "value": 970, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 13000, "unit": "m", "basis": "reported", "note": "43,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 36, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.45, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 219, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Derwent 8",
+      "type": "离心式涡轮喷气发动机",
+      "thrustDry": { "value": 16, "unit": "kN", "basis": "reported", "note": "每台 3,600 lbf（约 16 kN）。", "sourceIds": ["s1"] },
+      "notes": "两台发动机安装在机翼中段的短舱内，是第一代喷气战斗机的典型布局。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式飞行操纵（拉杆与钢索混合传动，无动力助力）",
+    "features": ["副翼与升降舵机械操纵并配调整片", "方向舵机械操纵", "标准 F.8 无动力助力飞行操纵", "俯仰/偏航稳定性较差，需持续配平"],
+    "notes": "F.8 沿用“流星”的轻型机械操纵，杆力较轻；动力助力操纵只在个别研究机（如俯卧驾驶试验机）上试验。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；机翼下 2 个挂点可带炸弹或火箭，机腹可带副油箱；F.8 将马丁-贝克弹射座椅列为标准装备。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 907,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2×1,000 lb 炸弹（454 kg×2）；也可用 8×RP-3/5 in 火箭。翼下共 2 个挂点。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 2,
+    "gun": "4× 20 mm Hispano Mk V 机炮（机头）",
+    "weapons": [
+      {
+        "weaponId": "british-500lb-mc",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "F.8 的公开规格多列 2×1,000 lb（454 kg）炸弹或 8×RP-3/5 in 火箭；taxonomy 没有英国 1,000 lb 炸弹与 RP-3 条目。500 lb MC 是否为 F.8 标准挂载未见可靠来源明确说明，故标 unconfirmed，仅作 500 lb 级英国炸弹的占位参考。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "机头 4 门 20 mm 机炮写在 gun 字段；英国 1,000 lb 炸弹和 RP-3 火箭不在 taxonomy 白名单内，故只在文字中说明，未以其他型号替代。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/gloster-meteor-f8/hero.jpg",
+      "width": 1280,
+      "height": 948,
+      "alt": "地勤人员在停机坪上为一架 Gloster Meteor F.8 喷气战斗机做起飞前准备，背景停放着多架同型机",
+      "caption": "地勤人员正在为 Gloster Meteor F.8 做起飞前准备。",
+      "author": "Gilbert-Brooks",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gloster_Meteor_F.8_being_prepared_for_flight.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/gloster-meteor-f8/photo-2.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "英国桑德兰东北航空博物馆（NELSAM）机库内展出的 Gloster Meteor F.8，机头朝右，旁有展板和自行车",
+      "caption": "英国桑德兰东北航空博物馆（NELSAM）收藏的 Gloster Meteor F.8，2015 年 6 月 27 日。",
+      "author": "Ultra7",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gloster_Meteor_F.8,_NELSAM,_27_June_2015_(2).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/gloster-meteor-f8/cockpit.jpg",
+      "width": 768,
+      "height": 1024,
+      "alt": "Gloster Meteor F.8 单座座舱内部，可见座椅、仪表板与瞄准具",
+      "caption": "英国考文垂米德兰航空博物馆展出的 Gloster Meteor F.8 座舱。",
+      "author": "Roland Turner",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gloster_Meteor_F.8_Cockpit_(4746340408).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Gloster Meteor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Gloster Meteor F.8 (WH301) individual history",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/67-A-208-Meteor-F8-WH301.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "mig-25-family",
+  "name": {
+    "zh": "米格-25 / 米格-31 系列",
+    "en": "Mikoyan-Gurevich MiG-25 / MiG-31 family"
+  },
+  "aliases": ["MiG-25", "MiG-31", "Foxbat", "Foxhound", "狐蝠", "猎狐犬", "米格-25", "米格-31"],
+  "summary": "米格-25是苏联为拦截高空高速目标研制的双发截击/侦察机，1964年原型首飞，1970年服役，衍生出P、PD、RB等改型；米格-31在其基础上发展为双座、相控阵雷达的远程截击机，1981年服役。米格-25系列已在全球退役，米格-31经BM/BSM现代化升级后仍是俄罗斯空天军现役装备，MiG-31K还可携带“匕首”高超声速导弹。",
+  "timeline": [
+    {
+      "id": "ye-155r",
+      "designation": "Ye-155R（Ye-155R-1）",
+      "designationEn": "Mikoyan-Gurevich Ye-155R-1",
+      "year": "1964",
+      "status": "prototype",
+      "summary": "侦察原型Ye-155R-1于1964年3月6日首飞，采用固定翼尖副油箱和早期侦察设备；后续发展出MiG-25R/RB系列。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ye-155p",
+      "designation": "Ye-155P（Ye-155P-1）",
+      "designationEn": "Mikoyan-Gurevich Ye-155P-1",
+      "year": "1964",
+      "status": "prototype",
+      "summary": "截击原型Ye-155P-1于1964年9月9日首飞，为MiG-25P截击型奠定基础；1967年7月多莫杰多沃航展首次公开。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-25p",
+      "designation": "米格-25P（“狐蝠-A”）",
+      "designationEn": "Mikoyan-Gurevich MiG-25P Foxbat-A",
+      "year": "1970",
+      "status": "retired",
+      "aircraftId": "mig-25p",
+      "summary": "首种批产截击型，1970年服役，1971—1982年生产460架，装RP-25“闪电”雷达和4枚R-40远程导弹；1980年代被MiG-25PD/PDS取代，已全部退役。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "mig-25pd",
+      "designation": "米格-25PD（“狐蝠-E”）",
+      "designationEn": "Mikoyan-Gurevich MiG-25PD Foxbat-E",
+      "year": "1979",
+      "status": "retired",
+      "summary": "1976年别连科事件后研制的改进截击型，换装Sapfir-25（RP-25M）雷达、红外搜索跟踪系统并增加R-60导弹；1978—1984年生产104架，1979年服役，现有P型多升级为PDS；各用户已退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-25rb",
+      "designation": "米格-25RB（“狐蝠-B”）",
+      "designationEn": "Mikoyan-Gurevich MiG-25RB Foxbat-B",
+      "year": "1970",
+      "status": "retired",
+      "aircraftId": "mig-25rb",
+      "summary": "侦察轰炸型，1970年服役，装侦察相机/电子情报设备与“Peleng”自动轰炸系统，可挂4—8枚FAB-500炸弹；苏联/俄罗斯、哈萨克斯坦、印度、阿尔及利亚、叙利亚等国先后使用，2024年叙利亚剩余飞机被毁后已无确认在役用户（阿尔及利亚可能保留少量可飞飞机）。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "mig-31",
+      "designation": "米格-31（“猎狐犬”）",
+      "designationEn": "Mikoyan MiG-31 Foxhound",
+      "year": "1981",
+      "status": "in-service",
+      "summary": "在MiG-25基础上发展的双座远程截击机，1975年9月16日首飞，1981年进入苏联防空军服役；装N007“闪电”相控阵雷达和R-33导弹，俄罗斯经升级后继续使用，哈萨克斯坦于2023年退役。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "mig-31bm",
+      "designation": "米格-31BM（“猎狐犬”）",
+      "designationEn": "Mikoyan MiG-31BM Foxhound",
+      "year": "2005",
+      "status": "in-service",
+      "aircraftId": "mig-31bm",
+      "summary": "MiG-31B/BS的现代化升级型，2005年9月改装原型机首飞，2008年通过国家试验并获准列装；换装Zaslon-AM雷达和Baget-55-06计算机，可挂R-33S、R-37M、R-77-1、R-73等，俄罗斯持续升级并交付，2024年仍在接收新批次。",
+      "sourceIds": ["f2", "f6"]
+    },
+    {
+      "id": "mig-31k",
+      "designation": "米格-31K（“匕首”载机）",
+      "designationEn": "Mikoyan MiG-31K",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "由MiG-31BM改装的“匕首”（Kh-47M2）高超声速空射弹道导弹载机，拆除部分空空导弹保障设备，2018年公开亮相；至2018年5月已改装约10架，部署于俄罗斯空天军，2022年后用于对乌作战。",
+      "sourceIds": ["f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan MiG-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "MiG-25 FOXBAT (MIKOYAN-GUREVICH)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/airdef/mig-25.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "MiG-31 FOXHOUND (MIKOYAN-GUREVICH)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/airdef/mig-31.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Mikoyan-Gurevich MiG-25",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196331/mikoyan-gurevich-mig-25/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "МиГ-31БМ: птица высокого полёта",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/news/mig-31bm-ptitsa-vysokogo-poleta/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "MiG-25R (\"Foxbat\")",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/1995/10/1095_Oct1995.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

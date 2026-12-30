@@ -1,0 +1,204 @@
+{
+  "id": "mig-15",
+  "familyId": "mig-15-family",
+  "name": {
+    "zh": "米高扬-格列维奇 MiG-15",
+    "en": "Mikoyan-Gurevich MiG-15",
+    "aliases": ["MiG-15", "米格-15", "Fagot", "Fagot-A", "Samolyot SV", "МиГ-15"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [{ "id": "mikoyan-gurevich", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1948-12-31",
+  "introduced": "1949",
+  "summary": "MiG-15 是米高扬-格列维奇设计局研制的后掠翼喷气战斗机，1948 年底首架生产型首飞、1949 年进入苏联空军服役。它装备仿制自 Rolls-Royce Nene 的 RD-45F 发动机，在朝鲜战争中与 F-86 对抗，成为第一代喷气战斗机的代表，苏联及授权生产总量逾 13,000 架；1950 年由 MiG-15bis 接替生产，基础型随后从苏联一线退役。",
+  "overview": [
+    {
+      "text": "1946 年，苏联决定研制一种高空高速截击机，米高扬-格列维奇设计局以 I-310 为代号展开工作。原型机装 Rolls-Royce Nene 发动机，采用 35° 后掠翼、机头进气、高置水平尾翼和座舱后下方集中的机炮，1947 年 12 月 30 日首飞。随后苏联仿制 Nene 生产 RD-45 系列发动机；正式生产型 MiG-15（工厂代号 SV）换装 RD-45F，首架生产型于 1948 年 12 月 31 日首飞。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "MiG-15 是苏联第一种量产的后掠翼喷气战斗机，也是苏联第一种采用增压座舱、弹射座椅和后掠翼的生产型战斗机。基础型装一台 RD-45F 离心式涡喷发动机（约 22.2 kN），机头下方可整体下放的炮架内装有 1 门 37 mm NS-37 和 2 门 23 mm NS-23 机炮；早期型没有液压助力器和自动发动机调节装置，这些缺点在 1950 年的 MiG-15bis 上得到改进。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "MiG-15 于 1949 年进入苏联空军服役，其高空性能、爬升率和火力在朝鲜战争初期给联合国军留下深刻印象。1950 年 11 月起，苏联、中国和朝鲜的 MiG-15 与美国 F-86 在鸭绿江附近的“米格走廊”交战，这是历史上首次喷气式战斗机之间的空战；F-86 在低空和水平盘旋中略占优势，MiG-15 则在高空和爬升性能上更好。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "1950 年换装 VK-1 发动机的 MiG-15bis 取代基础型投产，苏联的生产线到 1953 年前后已转向重新设计的 MiG-17。基础型从苏联一线逐步退役，但大量出口到华约、中国、朝鲜、中东和非洲等用户；英文维基百科称朝鲜人民军空军仍将少量 MiG-15 用作高级教练机，因此本档案的“退役”主要指原产国和绝大多数军用用户的使用状态。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["冷战", "苏联空军", "朝鲜战争", "后掠翼", "喷气式战斗机", "MiG-15", "米格-15", "Fagot"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 10.102, "unit": "m", "basis": "reported", "note": "MiG-15 系列通用尺寸；捷克空军 S-102 资料列 10.04 m。", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 10.085, "unit": "m", "basis": "reported", "note": "捷克空军 S-102 资料列 10.08 m。", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 3.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 20.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "上述为 MiG-15/MiG-15bis 系列通用尺寸；基础型的公开数据通常取整为 10.1 m 左右。"
+  },
+  "weights": {
+    "empty": { "value": 3382, "unit": "kg", "basis": "reported", "note": "捷克国防部 S-102（MiG-15）数据。", "sourceIds": ["s2"] },
+    "maxTakeoff": {
+      "value": 4806,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "捷克国防部 S-102 最大起飞重量；MiG-15bis 为 3,681/5,641 kg，MiG-15UTI 为 3,500/4,850 kg（同表）。",
+      "sourceIds": ["s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1070,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "捷克国防部 S-102（MiG-15）数据；MiG-15bis 为 1,076 km/h，虚拟航空博物馆亦列 1,076 km/h。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "range": { "value": 1600, "unit": "km", "basis": "reported", "note": "捷克国防部 S-102 航程数据（未说明是否含副油箱，可能为带副油箱状态）；MiG-15bis 带副油箱约 2,520 km。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 15200, "unit": "m", "basis": "reported", "note": "捷克国防部 S-102 数据；MiG-15bis 为 15,500 m，虚拟航空博物馆列 16,000 m。", "sourceIds": ["s2", "s3"] },
+    "wingLoading": { "value": 233.3, "unit": "kg/m²", "basis": "calculated", "note": "以最大起飞重量 4,806 kg 和翼面积 20.6 m² 计算。", "sourceIds": ["s2"] },
+    "thrustToWeight": { "value": 0.47, "unit": "ratio", "basis": "calculated", "note": "以 RD-45F 推力 22.2 kN 和最大起飞重量 4,806 kg 计算（g=9.81 m/s²）。", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Klimov RD-45F",
+      "type": "离心式涡轮喷气发动机（Rolls-Royce Nene 的苏联仿制型）",
+      "thrustDry": { "value": 22.2, "unit": "kN", "basis": "reported", "note": "约 2,270 kgf；RD-45F 为 Nene 的苏联生产型。", "sourceIds": ["s2", "s3"] },
+      "notes": "基础型装 RD-45F；1950 年起 MiG-15bis 换装推力 26.5 kN 的 VK-1。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（基础型无液压助力）",
+    "features": ["副翼、升降舵与方向舵机械传动", "早期型无液压助力器", "后掠翼（35°）布局", "无增稳或电传系统"],
+    "notes": "捷克国防部资料指出，早期 MiG-15 除缺少液压助力外，也没有自动发动机调节装置，急剧收放油门可能导致压气机熄火；这些缺点在 MiG-15bis 上得到修正。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主轮收入机翼，前轮可转向",
+    "notes": "前三点式起落架使座舱视野和地面操控优于早期后三点式战斗机，并可在前线简易机场起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "翼下 2 个挂点，可各挂 1 枚 100 kg 级炸弹或一个 250 L 副油箱；基础型通常以副油箱为主。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    "hardpoints": 2,
+    "gun": "1× 37 mm NS-37 机炮（40 发）；2× 23 mm NS-23 机炮（各 80 发）",
+    "weapons": [
+      {
+        "weaponId": "ofab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "翼下挂点可挂 100 kg 级航空炸弹（含 OFAB-100/FAB-100 等）；基础型常见挂载为副油箱，战斗轰炸改型才大量使用炸弹。",
+        "sourceIds": ["s1", "s5"]
+      }
+    ],
+    "notes": "三门口径不同的机炮集中在机头下方可整体下放的炮架中，便于维护和快速更换；主武器为机炮，炸弹挂载能力有限。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-15/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "北京中国人民革命军事博物馆展出的 MiG-15 基础型（王海座机，机号 079）",
+      "caption": "中国人民革命军事博物馆展出的 MiG-15 基础型（志愿军空战英雄王海座机，机号 079，2017 年摄）。",
+      "author": "Tyg728",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-15_-_079.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "lim-1",
+      "type": "photo",
+      "src": "/media/aircraft/mig-15/lim-1.jpg",
+      "width": 1280,
+      "height": 720,
+      "alt": "克拉科夫波兰航空博物馆展出的 Lim-1（波兰许可生产的 MiG-15 基础型，机号 712）",
+      "caption": "波兰航空博物馆的 Lim-1（机号 712）。Lim-1 是波兰按许可生产的 MiG-15 基础型，不同于换装 VK-1 发动机的 MiG-15bis/Lim-2。",
+      "author": "Zala",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lim-1_MLP.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mig-15/three-view.png",
+      "width": 1280,
+      "height": 2028,
+      "alt": "MiG-15 基础型三视线图",
+      "caption": "MiG-15 三视线图（arz 绘；Commons 文件标注为 MiG-15 基础型）。",
+      "author": "arz",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-15_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-15 Fagot",
+      "publisher": "Ministry of Defence of the Czech Republic",
+      "url": "https://lznamest.mo.gov.cz/mig-15-fagot",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Mikoyan/Gurevich MiG-15",
+      "publisher": "Virtual Aircraft Museum",
+      "url": "http://www.aviastar.org/air/russia/mig-15.php",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Mikoyan-Gurevich MiG-15 (Ji-2) FAGOT B",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/mikoyan-gurevich-mig-15-ji-2-fagot-b/nasm_A19860066000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "WSK Lim-1 (lic. Mikojan-Guriewicz MiG-15)",
+      "publisher": "Polish Aviation Museum in Kraków",
+      "url": "https://muzeumlotnictwa.pl/en/eksponaty/wsk-lim-1-lic-mikojan-guriewicz-mig-15-2/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

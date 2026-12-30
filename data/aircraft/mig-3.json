@@ -1,0 +1,206 @@
+{
+  "id": "mig-3",
+  "familyId": "mig-1-family",
+  "name": {
+    "zh": "米高扬-格列维奇 MiG-3",
+    "en": "Mikoyan-Gurevich MiG-3",
+    "aliases": ["MiG-3", "米格-3", "МиГ-3", "MiG-3U"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [{ "id": "mikoyan-gurevich", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1940-10-29",
+  "introduced": "1941",
+  "retired": "1944",
+  "summary": "MiG-3 是 MiG-1 的直接改进型，1940 年 10 月 29 日首飞，1941 年大批量投产。它保留了高空高速截击定位，在卫国战争初期是苏联数量最多的新型战斗机之一，但低空性能和火力不足；1942 年停产，1944 年前后全部退出一线。",
+  "overview": [
+    {
+      "text": "MiG-3 是针对 MiG-1 试飞中暴露的稳定性、视野和操纵问题发展的改型。第 4 架 I-200 原型机于 1940 年 10 月 29 日首飞，主要改动包括发动机前移 100 mm、换用新散热器、在座椅下增加 250 L 燃油箱、外翼上反角增加 1°、座椅加装 8–9 mm 装甲，以及改善座舱后视视野。1940 年 12 月 9 日该机被命名为 MiG-3，首架生产机于同月 20 日完成。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "MiG-3 在 1941 年进入大批量生产，1 月交付 140 架，产量在 6 月达到高峰。1941 年 10 月德军逼近莫斯科后，第 1 工厂和 OKO 东迁，斯大林优先保障 Il-2 的生产，MiG-3 的生产线随之关闭；1942 年初又用库存零件组装了最后约 30 架（另一说 50 架）。总产量各来源统计约 3,170–3,422 架。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "1941 年 6 月 22 日苏德战争爆发时，约 981 架 MiG-3 在苏联空军、防空军和海军航空兵服役，但训练有素的飞行员不足。该型在 7,800 m 高度可达 640 km/h，高空性能优于当时多数对手；东线空战多在中低空进行，其海平面速度仅约 505 km/h，水平机动性、爬升和火力都逊于 Bf 109F，战损率很高。幸存飞机逐步集中到防空军，至 1945 年 1 月 1 日已无飞机留在一线作战部队，本档案因此将退役年份记为 1944 年。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "标准武装为机头的 1 挺 12.7 mm UBS 和 2 挺 7.62 mm ShKAS 机枪，翼下两个挂点可挂 2×100 kg 炸弹或 6×RS-82 火箭。战争期间出现多种武装改装：约 821 架在翼下加装 12.7 mm UBK 机枪吊舱，100 架以 2 挺 UBS 取代 ShKAS，215 架在换装 UBS 的同时可挂 6 枚 RS-82，另有 72 架安装 2 门 20 mm ShVAK 机炮。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "MiG-3 的机动性缺陷主要源于高空截击机的定位：翼载较高、发动机在低空功率不足，且高速时稳定性欠佳。战后留存飞机极少；美国军事航空博物馆的 3457 号机由俄罗斯 Aviarestavratsiya 用多处残骸修复，改用 Allison V-1710 发动机和木制部件，是目前北美唯一的 MiG-3。",
+      "sourceIds": ["s2"]
+    }
+  ],
+  "tags": ["二战", "苏联空军", "活塞式战斗机", "高空截击机", "MiG-3", "米格-3", "World War II", "东线"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.25, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 10.2, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": {
+      "value": 3.3,
+      "unit": "m",
+      "basis": "reported",
+      "note": "维基百科与军事航空博物馆数据；虚拟航空博物馆列 2.65 m，可能采用不同的测量基准。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "wingArea": { "value": 17.44, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "军事航空博物馆列机长 27 ft 1 in（8.25 m）、翼展 33 ft 6 in（10.2 m）。"
+  },
+  "weights": {
+    "empty": { "value": 2699, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2", "s3"] },
+    "maxTakeoff": {
+      "value": 3355,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科与军用博物馆的 7,397 lb 数据；虚拟航空博物馆列起飞重量 3,350 kg。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 640,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "7,800 m 高度；海平面约 505 km/h。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": { "value": 820, "unit": "km", "basis": "reported", "note": "作战航程；军事航空博物馆列 510 mi。", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 12000, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2", "s3"] },
+    "rateOfClimb": { "value": 13, "unit": "m/s", "basis": "reported", "note": "军事航空博物馆列初始爬升率 2,560 ft/min（约 13.0 m/s）。", "sourceIds": ["s2"] },
+    "wingLoading": { "value": 155, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Mikulin AM-35A",
+      "type": "V12 液冷活塞发动机",
+      "power": { "value": 993, "unit": "kW", "basis": "reported", "note": "约 1,332 hp。", "sourceIds": ["s1", "s2"] },
+      "notes": "原装动力为 AM-35A；现存的修复机多改用 Allison V-1710 发动机（军事航空博物馆的 3457 号机即如此）。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式杆索操纵",
+    "features": ["副翼、升降舵与方向舵机械传动", "无增稳或电传系统", "后三点式起落架，主轮液压收放", "高翼载，低空水平机动性不足"],
+    "notes": "试飞显示其高速纵向稳定性不佳、操纵沉重；这些特性与其高空截击机定位共同限制了它在东线低空战斗中的表现。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主轮收入机翼，尾轮可收放",
+    "notes": "起落架较 MiG-1 加强，主轮尺寸增至 650×200 mm。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 220,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "两翼下挂点合计最大外挂 220 kg；可挂 2×100 kg 炸弹、火箭发射装置或喷洒容器。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 2,
+    "gun": "1× 12.7 mm UBS 机枪；2× 7.62 mm ShKAS 机枪（后期部分飞机换装 2× UBS 或 2× 20 mm ShVAK）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "翼下挂点可挂 2×100 kg 级航空炸弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": ["air-to-ground", "air-to-air"],
+        "integration": "integrated",
+        "note": "1941 年有 215 架 MiG-3 在换装 UBS 机枪的同时可挂 6×RS-82 火箭。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "另有约 821 架在翼下加装 2×12.7 mm UBK 机枪吊舱，72 架安装 2×20 mm ShVAK 机炮；这些翼下机枪不是标准配置。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-3/hero.jpg",
+      "width": 1280,
+      "height": 823,
+      "alt": "在莫奇谢机场航空展上滑行的复原 MiG-3 战斗机",
+      "caption": "俄罗斯新西伯利亚州莫奇谢机场航空展上的复原 MiG-3（2011 年摄）。",
+      "author": "Alex Polezhaev",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-3_at_Mochishche.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "monino",
+      "type": "photo",
+      "src": "/media/aircraft/mig-3/monino.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "莫斯科莫尼诺中央空军博物馆内的 MiG-3 全尺寸复制展品（编号 0732）",
+      "caption": "莫尼诺中央空军博物馆展出的 MiG-3 全尺寸复制展品（编号 0732，2016 年摄）。该展品并非原机，仅用于展示 MiG-3 的外形。",
+      "author": "Alf van Beem",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-3_pic1.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mig-3/three-view.png",
+      "width": 1280,
+      "height": 1507,
+      "alt": "MiG-3 三视线图",
+      "caption": "MiG-3 三视线图（Kaboldy 绘）。",
+      "author": "Kaboldy",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-3_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-3",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mikoyan-Gurevich MiG-3",
+      "publisher": "Military Aviation Museum",
+      "url": "https://www.militaryaviationmuseum.org/aircraft/mikoyan-gurevich-mig-3/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Mikoyan/Gurevich MiG-3",
+      "publisher": "Virtual Aircraft Museum",
+      "url": "http://www.aviastar.org/air/russia/mig-3.php",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

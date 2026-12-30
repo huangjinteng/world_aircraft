@@ -1,0 +1,79 @@
+{
+  "id": "mig-9-family",
+  "name": { "zh": "米高扬-格列维奇 MiG-9 系列", "en": "Mikoyan-Gurevich MiG-9 family" },
+  "aliases": ["MiG-9", "米格-9", "I-300", "Fargo", "МиГ-9"],
+  "summary": "苏联第一代喷气式战斗机家族。I-300 原型于 1946 年首飞，MiG-9 于 1946–1948 年生产约 600 架、1948 年进入苏联空军服役，随后很快被 MiG-15 取代；双座教练型和换发、改尾的设计多数停留在原型阶段。",
+  "timeline": [
+    {
+      "id": "i-300",
+      "designation": "I-300（Samolet F）",
+      "designationEn": "Mikoyan-Gurevich I-300",
+      "year": "1946",
+      "status": "prototype",
+      "summary": "1946 年 4 月 24 日首飞，是苏联第一款飞上天的国产涡喷战斗机；装 2 台 RD-20 发动机，首架原型机于同年 7 月 11 日的试飞事故中坠毁。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "mig-9",
+      "designation": "MiG-9",
+      "designationEn": "Mikoyan-Gurevich MiG-9",
+      "year": "1946",
+      "status": "retired",
+      "aircraftId": "mig-9",
+      "summary": "1946 年首架预生产型试飞，1948 年进入苏联空军服役；1946–1948 年生产约 600 架，1948 年停产，1950 年代初从苏联空军退役并被 MiG-15 取代。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "mig-9m",
+      "designation": "MiG-9M（I-308）",
+      "designationEn": "Mikoyan-Gurevich MiG-9M",
+      "year": "1947",
+      "status": "prototype",
+      "summary": "装 RD-21 发动机、增压座舱并重新布置机炮的改进型，1947 年开始试飞（另有 1948 年 2 月首飞之说）；未通过国家试验，未投产。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "mig-9uti",
+      "designation": "MiG-9UTI（I-301T）",
+      "designationEn": "Mikoyan-Gurevich MiG-9UTI",
+      "year": "1947",
+      "status": "prototype",
+      "summary": "串列双座教练型，1947 年首飞，共制造 2 架原型机；后座视野改进后通过国家试验，但因 MiG-15 即将投产而未量产。",
+      "sourceIds": ["f1", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan/Gurevich MiG-9",
+      "publisher": "Virtual Aircraft Museum",
+      "url": "http://www.aviastar.org/air/russia/mig-9.php",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "МиГ-9",
+      "publisher": "Russian Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "МиГ-9",
+      "publisher": "Central Air Force Museum (Monino)",
+      "url": "http://monino.ru/index.sema?a=aviation&doid=20&doshow=1&id=46&sa=item&sh14=1&sh15=1&sh17=1&sh20=1&sh21=1&sh23=1&sh24=1&sh28=1&sh30=1",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

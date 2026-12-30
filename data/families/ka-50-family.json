@@ -19,6 +19,7 @@
       "designationEn": "Ka-50 Black Shark",
       "year": "1995",
       "status": "retired",
+      "aircraftId": "ka-50",
       "summary": "单座型，1995 年正式服役，但仅少量建造，2009 年前后停止量产并逐步退出现役；装备 30 毫米 2A42 机炮、反坦克导弹与 K-37-800 弹射座椅。俄军最终选择双座 Ka-52 作为主力。",
       "sourceIds": ["f1", "f2"]
     },

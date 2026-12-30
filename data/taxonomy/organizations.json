@@ -357,9 +357,11 @@
         "安东诺夫设计局"
       ],
       "countryIds": [
+        "su",
         "ua"
       ],
-      "kind": "company"
+      "kind": "design_bureau",
+      "notes": "1946年成立于新西伯利亚，后迁至基辅；苏联时期为安东诺夫设计局，现为乌克兰安东诺夫公司。"
     },
     {
       "id": "aerospatiale",
@@ -1053,6 +1055,110 @@
         "su"
       ],
       "kind": "design_bureau"
+    },
+    {
+      "id": "lavochkin",
+      "name": {
+        "zh": "拉沃契金",
+        "en": "Lavochkin"
+      },
+      "aliases": [
+        "Lavochkin Design Bureau",
+        "OKB-301",
+        "拉沃契金设计局"
+      ],
+      "countryIds": [
+        "su"
+      ],
+      "kind": "design_bureau",
+      "notes": "苏联战斗机设计局，二战中由拉沃契金、戈尔布诺夫、古德科夫联合设计局发展而来，代表型号包括 La-5、La-7。"
+    },
+    {
+      "id": "petlyakov",
+      "name": {
+        "zh": "彼得利亚科夫",
+        "en": "Petlyakov"
+      },
+      "aliases": [
+        "Petlyakov Design Bureau",
+        "OKB-100",
+        "彼得利亚科夫设计局"
+      ],
+      "countryIds": [
+        "su"
+      ],
+      "kind": "design_bureau",
+      "notes": "苏联设计局，以 Pe-2 俯冲轰炸机和 Pe-8 重型轰炸机著称。"
+    },
+    {
+      "id": "hawker",
+      "name": {
+        "zh": "霍克",
+        "en": "Hawker Aircraft"
+      },
+      "aliases": [
+        "Hawker",
+        "Hawker Siddeley",
+        "霍克飞机公司"
+      ],
+      "countryIds": [
+        "gb"
+      ],
+      "kind": "company",
+      "founded": "1920",
+      "notes": "英国飞机制造商，代表型号包括 Hurricane、Hunter；Hawker Siddeley 时期参与 Harrier 的研制。"
+    },
+    {
+      "id": "avro",
+      "name": {
+        "zh": "阿芙罗",
+        "en": "Avro"
+      },
+      "aliases": [
+        "A.V. Roe and Company",
+        "Avro Aircraft",
+        "阿芙罗飞机公司"
+      ],
+      "countryIds": [
+        "gb"
+      ],
+      "kind": "company",
+      "founded": "1910",
+      "notes": "英国飞机制造商，代表型号包括 Lancaster、Vulcan。"
+    },
+    {
+      "id": "gloster",
+      "name": {
+        "zh": "格洛斯特",
+        "en": "Gloster Aircraft Company"
+      },
+      "aliases": [
+        "Gloster",
+        "格洛斯特飞机公司"
+      ],
+      "countryIds": [
+        "gb"
+      ],
+      "kind": "company",
+      "founded": "1917",
+      "notes": "英国飞机制造商，研制了英国首型喷气战斗机 Meteor。"
+    },
+    {
+      "id": "focke-wulf",
+      "name": {
+        "zh": "福克-沃尔夫",
+        "en": "Focke-Wulf"
+      },
+      "aliases": [
+        "Focke-Wulf Flugzeugbau",
+        "福克沃尔夫"
+      ],
+      "countryIds": [
+        "de"
+      ],
+      "kind": "company",
+      "founded": "1923",
+      "notes": "德国飞机制造商，代表型号包括 Fw 190 和 Ta 152。"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "an-124-family",
-  "name": { "zh": "安-124“鲁斯兰”系列", "en": "Antonov An-124 Ruslan family" },
-  "aliases": ["An-124", "Ruslan", "鲁斯兰", "安-124", "Condor"],
-  "summary": "安东诺夫研制的四发重型战略运输机家族。An-124于1982年首飞、1986年服役，基本型载重150吨；民用An-124-100和An-124-100M-150承担全球超重、超尺寸货物运输。生产线于2014年停止，俄乌冲突后机队规模下降，但截至2026年仍有30余架在用。",
+  "name": { "zh": "安-124 / 安-225 重型运输机系列", "en": "Antonov An-124 Ruslan / An-225 Mriya heavy transport family" },
+  "aliases": ["An-124", "Ruslan", "鲁斯兰", "安-124", "Condor", "An-225", "Mriya", "安-225", "梦想"],
+  "summary": "安东诺夫研制的重型战略运输机家族。安-124于1982年首飞、1986年服役，基本型载重150吨；民用An-124-100和An-124-100M-150承担全球超重、超尺寸货物运输。为运载“暴风雪”航天飞机，安东诺夫在安-124基础上放大发展出六发An-225“梦想”，1988年首飞；唯一完工机体于2022年2月在霍斯托梅尔被毁，按退役记录。安-124生产线于2014年停止，俄乌冲突后机队规模下降，但截至2026年仍有30余架在用。",
   "timeline": [
     {
       "id": "an-124",
@@ -13,6 +13,16 @@
       "aircraftId": "an-124",
       "summary": "1982年12月24日首飞，1986年完成国家试验并开始服役；基本型最大商载150吨、最大起飞重量405吨。",
       "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "an-225",
+      "designation": "An-225",
+      "designationEn": "An-225 Mriya",
+      "year": "1988",
+      "status": "retired",
+      "aircraftId": "an-225",
+      "summary": "安-124的六发重型运输机发展型，为运输“暴风雪”航天飞机和“能源”号火箭部件而研制；1988年12月21日首飞，仅一架完工。唯一完工机体于2022年2月27日在霍斯托梅尔安东诺夫机场的战斗中被毁；第二架机体未完工，截至2026年未恢复适航，按退役记录。",
+      "sourceIds": ["f1", "f7", "f8"]
     },
     {
       "id": "an-124-100",
@@ -90,6 +100,22 @@
       "url": "https://www.combataircraft.com/aircraft/Antonov-An-124-Condor/",
       "accessedAt": "2026-12-30",
       "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "AN-225 \"MRIYA\"",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-225-mriya",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "World's largest cargo plane 'destroyed' during Russian invasion, Ukrainian Foreign Minister says",
+      "publisher": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2022-02-28/world-s-largest-plane-destroyed-in-ukraine-authorities-say/100868428",
+      "accessedAt": "2026-12-30",
+      "type": "news"
     }
   ]
 }

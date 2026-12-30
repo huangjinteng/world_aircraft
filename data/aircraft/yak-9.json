@@ -1,0 +1,216 @@
+{
+  "id": "yak-9",
+  "familyId": "yak-9-family",
+  "name": {
+    "zh": "雅克-9",
+    "en": "Yakovlev Yak-9",
+    "aliases": ["Yak-9", "Як-9", "Frank", "雅克9", "雅克-9"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "yakovlev", "role": "prime", "note": "雅科夫列夫设计局（OKB-115）研制，1942—1948年由多家国营飞机工厂批量生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1942",
+  "introduced": "1942-10",
+  "retired": "1960",
+  "summary": "雅科夫列夫设计局在Yak-7基础上发展的单座活塞式战斗机，1942年投产并在同年10月起交付作战部队，是二战中苏联产量最大的战斗机，1942—1948年共生产16,769架。基本型装M-105PF发动机、20毫米机炮和12.7毫米机枪，可外挂RS-82火箭或FAB-100炸弹；战后继续在多个国家服役至20世纪50年代末至60年代初。",
+  "overview": [
+    {
+      "text": "Yak-9是雅科夫列夫设计局在Yak-7基础上发展的单座下单翼战斗机。利用苏联铝合金供应改善的机会，Yak-9改用金属翼梁等结构以减轻重量，并把节省下来的重量用于增加燃油和加强武器。飞机于1942年投产，同年10月起交付作战部队，在斯大林格勒战役和库尔斯克会战中大量使用。1942—1948年共生产16,769架，其中战时生产14,579架，是二战中苏联产量最大的战斗机。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "基本型装一台克里莫夫M-105PF液冷V12发动机（公开数据约930 kW），武器为1门20毫米ShVAK机炮和1挺12.7毫米UBS机枪；基本型可外挂6枚RS-82火箭或2枚FAB-100炸弹。按任务需要发展出T型（37毫米NS-37机炮）、K型（45毫米NS-45机炮）、D/DD远程型、B型（内置弹舱的歼击轰炸型）、U型（换装VK-107A发动机并改进气动）和P型（战后全金属改进型）等改型，其中T型产量约2,748架。",
+      "sourceIds": ["s1", "s6"]
+    },
+    {
+      "text": "Yak-9除装备苏联空军和国土防空军外，还提供给波兰、保加利亚、南斯拉夫、匈牙利、中国、朝鲜等国，法国“诺曼底-涅曼”团也使用过该机。二战后部分东欧国家使用到20世纪50年代，朝鲜战争初期朝鲜人民军空军仍有Yak-9P参战，最后一批用户至1960年前后退出飞行部队。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "现存Yak-9数量很少。西雅图飞行博物馆收藏的一架Yak-9U是西方唯一公开展示的原品，被涂装为苏联英雄格奥尔基·巴耶夫斯基的座机；莫尼诺的中央空军博物馆也保存有Yak-9U。",
+      "sourceIds": ["s2", "s5"]
+    }
+  ],
+  "tags": ["战斗机", "Yak-9", "雅克-9", "二战", "活塞式战斗机", "苏联空军", "fighter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 8.5, "unit": "m", "basis": "reported", "note": "基本型约8.50米；Yak-9U为8.55米", "sourceIds": ["s1", "s6"] },
+    "wingspan": { "value": 9.74, "unit": "m", "basis": "reported", "note": "多数Yak-9改型为9.74米；部分资料给Yak-9D翼展10.00米", "sourceIds": ["s1"] },
+    "height": { "value": 3.0, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s6"] },
+    "wingArea": { "value": 17.15, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "尺寸为Yak-9基本型/早期生产型公开数据，与Yak-9U略有差异。"
+  },
+  "weights": {
+    "empty": { "value": 2282, "unit": "kg", "basis": "reported", "note": "莫尼诺博物馆给2,282千克；其他资料给2,277千克", "sourceIds": ["s5"] },
+    "maxTakeoff": { "value": 2875, "unit": "kg", "basis": "reported", "note": "正常起飞重量；公开资料另给2,870—2,873千克", "sourceIds": ["s5"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 598, "unit": "km/h", "basis": "reported", "note": "约4,300米高度；莫尼诺博物馆给598 km/h，其他资料给599 km/h；Yak-9U可达约690 km/h", "sourceIds": ["s1", "s5"] },
+    "range": { "value": 1000, "unit": "km", "basis": "reported", "note": "莫尼诺博物馆给1,000 km；部分资料给875 km", "sourceIds": ["s5"] },
+    "serviceCeiling": { "value": 10400, "unit": "m", "basis": "reported", "note": "莫尼诺博物馆数据；部分资料给10,750米", "sourceIds": ["s5"] },
+    "wingLoading": { "value": 168, "unit": "kg/m²", "basis": "calculated", "note": "按正常起飞重量2,875千克与翼面积17.15平方米计算，供参考", "sourceIds": ["s1", "s5"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、实用升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Klimov VK-105PF (M-105PF)",
+      "type": "V12液冷活塞发动机",
+      "power": { "value": 930, "unit": "kW", "basis": "reported", "note": "约1,250 hp；其他资料给1,180 hp（880 kW）或1,260 hp（940 kW），统计口径不一", "sourceIds": ["s1", "s5"] },
+      "notes": "Yak-9U/P换装功率更大的VK-107A（约1,230 kW）；T/K等改型以武器和结构变化为主。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式（钢索/拉杆）操纵",
+    "features": ["单座下单翼布局", "混合结构，金属翼梁", "后三点式起落架", "无液压助力主操纵"],
+    "notes": "二战时期苏联活塞式战斗机的典型操纵布局；具体操纵面配平和调整片设置未在公开资料中详述。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主起落架向外收入机翼",
+    "notes": "尾轮为固定式或部分收放，主轮可收放。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "基本型典型外挂为2枚FAB-100；Yak-9B歼击轰炸型最大炸弹载荷约400千克",
+      "sourceIds": ["s6"]
+    },
+    "gun": "1×20 mm ShVAK 机炮（120发）+ 1×12.7 mm UBS 机枪（200发）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "基本型可在翼下携带2枚FAB-100；Yak-9B在座舱后内置弹舱可携4枚FAB-100。",
+        "sourceIds": ["s6", "s1"]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "基本型可携带6枚RS-82无控火箭弹。",
+        "sourceIds": ["s6"]
+      }
+    ],
+    "notes": "基本型武器以机炮和机枪为主，火箭/炸弹为典型外挂；部分后期改型（如Yak-9T、K、UT）换装更大口径机炮，未在武器目录中单列。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-9/zadorozhny-side.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "室内展出的橄榄绿色雅克-9 活塞式战斗机，机身侧面有白色题字和多颗红星，尾翼为红色五角星",
+      "caption": "莫斯科州瓦季姆·扎多罗日内技术博物馆收藏的雅克-9（据馆方与维基百科标注为基础型雅克-9，2016 年摄）。",
+      "author": "Mike1979 Russia",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-9_side_in_Museum_of_technique_2016-08-16.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "rear-view",
+      "type": "photo",
+      "src": "/media/aircraft/yak-9/zadorozhny-front.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "从右后方拍摄的雅克-9 展机，绿色机身上涂有红星，旁边陈列着军用摩托车",
+      "caption": "扎多罗日内技术博物馆展出的雅克-9 右后方视角（2012 年摄），可见后机身红星与尾翼。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakolev_Yak-9_(ID_unknown)_(8450827273).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "yak-9d-sevastopol-1944",
+      "type": "photo",
+      "src": "/media/aircraft/yak-9/yak-9d-sevastopol-1944.jpg",
+      "width": 1280,
+      "height": 711,
+      "alt": "三架雅克-9D 战斗机在海湾上空编队飞行，近处一架机身上涂有 22 号",
+      "caption": "1944 年 5 月，黑海舰队第 6 近卫歼击航空团的雅克-9D 飞越塞瓦斯托波尔；图中为雅克-9 的远程型 Yak-9D，并非基础型 Yak-9。",
+      "author": "Yevgeny Khaldei",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B8_%D0%AF%D0%BA-9%D0%94_%D0%BD%D0%B0%D0%B4_%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B5%D0%BC_(6).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Yakovlev Yak-9U",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/yakovlev-yak-9u",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "115 лет исполняется со дня рождения выдающегося авиаконструктора Александра Сергеевича Яковлева",
+      "publisher": "ПАО «Яковлев»",
+      "url": "https://yakovlev.ru/press-centre/releases/115-let-ispolnyaetsya-so-dnya-rozhdeniya-vydayushchegosya-aviakonstruktora-aleksandra-sergeevicha-ya/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "雅克-9：苏联歼击机量产之王",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/yw_208727/16490369.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Як-9",
+      "publisher": "Центральный музей Военно-Воздушных Сил (Монино)",
+      "url": "http://monino.ru/index.sema?a=aviation&sa=item&id=8&doshow=1&doid=24&sh24=1&sh28=1&sh14=1&sh15=1&sh16=1&sh19=1&sh20=1&sh21=1&sh30=1&sh23=1",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Yakovlev Yak 9",
+      "publisher": "Pilotfriend",
+      "url": "http://pilotfriend.com/photo_albums/timeline/ww2/2/Yakovlev%20Yak%209.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

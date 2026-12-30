@@ -1,0 +1,113 @@
+{
+  "id": "an-72-family",
+  "name": { "zh": "安-72 / 安-74 短距起降运输机系列", "en": "Antonov An-72 / An-74 STOL transport family" },
+  "aliases": ["An-72", "An-74", "Coaler", "Cheburashka", "安-72", "安-74", "车布拉什卡"],
+  "summary": "安东诺夫研制的双发喷气式短距起降运输机家族，以发动机排气吹过机翼上表面的柯恩达效应增升。安-72于1977年首飞，安-74为极地/高寒改进型，1983年首飞；另发展出安-71预警原型、安-72P巡逻型和安-74TK-300等改型。截至2026年，俄罗斯、哈萨克斯坦、乌克兰、伊朗、埃及等国仍有少量在役，部分早期用户已退役。",
+  "timeline": [
+    {
+      "id": "an-72",
+      "designation": "An-72",
+      "designationEn": "An-72 Coaler",
+      "year": "1977",
+      "status": "in-service",
+      "aircraftId": "an-72",
+      "summary": "1977年8月31日首飞，量产型1985年12月22日首飞、1987年5月开始服役；双发D-36涡扇置于翼上，利用柯恩达效应实现短距起降，可载约10吨或52人。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "an-74",
+      "designation": "An-74",
+      "designationEn": "An-74 Coaler",
+      "year": "1983",
+      "status": "in-service",
+      "aircraftId": "an-74",
+      "summary": "在安-72基础上发展的极地/高寒型，1983年9月29日首飞，1985—2004年生产62架；增大燃油、改进雷达/导航/除冰设备，可选装轮-滑橇起落架，用于北极/南极运输和冰情巡逻。",
+      "sourceIds": ["f1", "f4", "f7"]
+    },
+    {
+      "id": "an-72p",
+      "designation": "An-72P",
+      "designationEn": "An-72P patrol aircraft",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "武装巡逻型，1984年11月29日首飞；带GSh-23L机炮吊舱、火箭巢和炸弹挂架，由俄罗斯联邦安全局边防航空使用，2026年11月公开报道称其可能已恢复实弹训练。",
+      "sourceIds": ["f1", "f2", "f5"]
+    },
+    {
+      "id": "an-71",
+      "designation": "An-71",
+      "designationEn": "An-71 Madcap",
+      "year": "1985",
+      "status": "cancelled",
+      "summary": "基于安-72的预警机原型，1985年7月12日首飞，仅建造3架原型；苏联解体前后因雷达系统等问题取消，未投产。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "an-74tk-300",
+      "designation": "An-74TK-300",
+      "designationEn": "An-74TK-300",
+      "year": "2001",
+      "status": "in-service",
+      "summary": "安-74TK-300换装翼下吊挂发动机，2001年4月20日首飞，后续发展出安-148；安东诺夫航空的An-74TK-300D在2023年重新加入机队，2025年仍有公开飞行记录。",
+      "sourceIds": ["f4", "f6", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-72",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-72",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-72",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-72",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Antonov An-71",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-71",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "AN-74",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-74",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Russia’s Forgotten Soviet-Era Armed Patrol Plane May Be Back in Service",
+      "publisher": "UNITED24 Media",
+      "url": "https://united24media.com/war-in-ukraine/russias-forgotten-soviet-era-armed-patrol-plane-may-be-back-in-service-24518",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Seltene Antonow An-74TK-300D: Was macht der ukrainische Jet-Exot in Leipzig?",
+      "publisher": "Flug Revue",
+      "url": "https://www.flugrevue.de/zivil/was-macht-dieses-seltene-flugzeug-in-leipzig-raritaet-antonow-an-74tk-300d/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Antonov An-74",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-74",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

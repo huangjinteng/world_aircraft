@@ -1,0 +1,121 @@
+{
+  "id": "yak-38-family",
+  "name": { "zh": "雅克-38垂直起降战斗机系列", "en": "Yakovlev Yak-38 family" },
+  "aliases": ["Yak-38", "Yak-38M", "Yak-38U", "Yak-36M", "Forger", "雅克-38"],
+  "summary": "苏联雅科夫列夫设计局研制的垂直/短距起降舰载攻击机家族。在Yak-36技术验证机之后，Yak-38于1971年首飞、1976年服役并生产143架，衍生出双座教练型Yak-38U和改进型Yak-38M；家族主要装备苏联海军“基辅”级载机巡洋舰，1991年停飞封存、2004年正式除役。后继的Yak-141超音速垂直起降战斗机因苏联解体而取消。",
+  "timeline": [
+    {
+      "id": "yak-36",
+      "designation": "雅克-36（技术验证机）",
+      "designationEn": "Yakovlev Yak-36",
+      "year": "1966",
+      "status": "prototype",
+      "summary": "雅科夫列夫研制的陆基垂直/短距起降技术验证机（内部代号“V”），1960年代中期完成悬停和全状态飞行，为Yak-36M/Yak-38的“升力发动机＋升力/巡航发动机”布局奠定基础，未投产。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "yak-36m",
+      "designation": "雅克-36M（预生产型）",
+      "designationEn": "Yakovlev Yak-36M",
+      "year": "1970",
+      "status": "prototype",
+      "summary": "Yak-38的预生产代号，1970年首飞，北约代号Forger。早期原型重量约6,650千克，低于量产型Yak-38约7,370千克，发动机推力也略小；后正式改称Yak-38。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "yak-38",
+      "designation": "雅克-38",
+      "designationEn": "Yakovlev Yak-38",
+      "year": "1971",
+      "status": "retired",
+      "aircraftId": "yak-38",
+      "summary": "第一种量产型，1971年1月15日首飞，1976年8月11日进入苏联海军航空兵服役，共生产143架。主要搭载于“基辅”级载机巡洋舰，1991年停飞封存，2004年正式除役。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5"]
+    },
+    {
+      "id": "yak-38u",
+      "designation": "雅克-38U（双座教练型）",
+      "designationEn": "Yakovlev Yak-38U",
+      "year": "1978",
+      "status": "retired",
+      "summary": "双座教练型，机身加长以容纳教员和学员串列座舱；1978年11月15日服役，共生产38架，1981年交付完毕，北约代号Forger-B。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "yak-38m",
+      "designation": "雅克-38M",
+      "designationEn": "Yakovlev Yak-38M",
+      "year": "1985",
+      "status": "retired",
+      "summary": "改进型，换装R-28V-300主发动机和RD-38升力发动机，垂直起飞最大重量提高到11,300千克、短距起飞约12,000千克；1985年6月后进入部队，共生产50架。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "yak-141",
+      "designation": "雅克-141（后继型，未成）",
+      "designationEn": "Yakovlev Yak-141",
+      "year": "1987",
+      "status": "cancelled",
+      "summary": "雅科夫列夫为替代Yak-38研制的超音速垂直起降战斗机，1987年首飞，共制造4架原型机，1991年项目取消，未投入量产。",
+      "sourceIds": ["f1", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-38",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Как появились первые отечественные «вертикалки» и какими преимуществами они обладали",
+      "publisher": "Ростех",
+      "url": "https://rostec.ru/media/news/samolety-vertikalnogo-vzleta-tupik-ili-budushchee-aviatsii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Корабельный штурмовик вертикального взлета и посадки Як-38",
+      "publisher": "Центральный музей Военно-Воздушных Сил",
+      "url": "https://cmvvs.ru/muzejnaya-deyatelnost/anonsy-i-sobytiya/korabelnyj-shturmovik-vertikalnogo-vzleta-i-posadki-yak-38.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Советский ответ «Харриеру»: Чем уникален вертикальный штурмовик Як-38",
+      "publisher": "Российская газета",
+      "url": "https://rg.ru/2026/08/12/sovetskij-otvet-harrieru-chem-unikalen-vertikalnyj-shturmovik-iak-38.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Як-38",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-38",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "Yakovlev Yak-36",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-36",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f7",
+      "title": "Yakovlev Yak-141",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-141",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

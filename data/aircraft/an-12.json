@@ -1,0 +1,182 @@
+{
+  "id": "an-12",
+  "familyId": "an-12-family",
+  "name": {
+    "zh": "安-12",
+    "en": "Antonov An-12",
+    "aliases": ["An-12", "安-12", "Cub"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；曾在伊尔库茨克、塔什干等地生产"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1957-12-16",
+  "introduced": "1959",
+  "summary": "安东诺夫在An-10四发涡桨客机基础上改制的军用运输机，1957年12月16日首飞、1959年入役，成为苏联和华约空军冷战时期的主力中型运输机，共生产1,248架。An-12可载20吨货物或60名伞兵，军用型尾部装有双管23毫米自卫炮塔；截至2026年多数飞机已退役，但俄罗斯、乌克兰和部分亚非国家仍保留少量军用/民用飞机，俄罗斯机队的维修保障因战争和产业链中断而严重受限。",
+  "overview": [
+    {
+      "text": "An-12由安东诺夫在An-10四发涡桨客机和An-8的设计经验基础上发展而来。1955年11月30日苏联部长会议批准研制，1957年12月16日首架原型机在伊尔库茨克首飞，1959年开始交付苏联空军。飞机采用上单翼、四发涡桨、机头玻璃领航舱、机尾货舱门/跳板和高置尾翼，先后在伊尔库茨克和塔什干生产，至1973年共建造1,248架；中国的Y-8系列也由An-12发展而来。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "作为An-10的军用化发展型，An-12加强了机身地板、货舱门和装卸设备，可运20,000千克货物、60名伞兵或2辆BMD-1装甲车；货舱后部设跳板，并配绞车和电驱龙门吊。标准机组5人（正副驾驶、机械师、领航员、报务员），带自卫炮塔的军用型增加第6名炮手，尾炮塔装2门23毫米NR-23机炮（部分飞机）。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "An-12在冷战期间广泛执行空运、伞降、电子战、搜救和加油等任务，参与了1968年捷克斯洛伐克、1973年中东战争、1979年阿富汗战争等行动。苏联解体后机队分散到俄罗斯、乌克兰等国，2015年俄罗斯空军仍有约60架；2026年4月报道称俄方清册中仍有368架An-12，但大量飞机急需维修，且缺乏国内生产与安东诺夫技术支持。2025年6月，乌克兰“蛛网”行动摧毁1架俄军An-12。全球来看该型已大部退役，仅少数军用和货运用户继续使用，截至2026年仍属少量在役。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["军用运输机", "战术运输机", "安-12", "AN-12", "四发涡桨", "Cub", "伞兵运输", "中型运输机"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 6, "note": "标准机组5人：正副驾驶、飞行工程师、领航员、报务员；带尾炮塔的军用型增加1名炮手" },
+    "troops": { "typical": 60, "max": 100, "note": "公开规格列60名伞兵；另有资料称最多可载100名全装伞兵，口径不一" },
+    "notes": "货运时可载2辆BMD-1或最多20,000 kg货物；货舱后部有跳板，配绞车和电驱龙门吊。军用型部分飞机尾部装2门23毫米NR-23自卫机炮，炮手为第6名乘员；运输任务通常不设固定旅客座位。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 33.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 38, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 10.53, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 121.7, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 28000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 61000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 20000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开规格最大商载20,000 kg；另有资料称货舱额定载荷18,000 kg，可载60名伞兵或2辆BMD-1。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "后部货舱门/跳板配绞车与电驱龙门吊；军用型尾炮塔不占用货舱主要空间。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 660, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 570, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 3600, "unit": "km", "basis": "reported", "note": "最大商载时；最大燃油、载荷减小时航程约5,700 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 10200, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 10.2, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开规格；载重、气温和跑道条件会显著影响航程、升限与起降性能。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Ivchenko AI-20L / AI-20M",
+      "type": "涡桨发动机",
+      "power": { "value": 4000, "unit": "hp", "basis": "reported", "note": "每台4,000轴马力（约2,980 kW）", "sourceIds": ["s1"] },
+      "notes": "配四叶恒速可逆桨距螺旋桨；An-12A使用AI-20K，An-12B/BK使用AI-20M等改型。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": ["副翼、升降舵和方向舵采用常规钢索/拉杆机械传动", "未采用电传飞控", "四发涡桨配可逆桨距螺旋桨，反桨用于缩短着陆滑跑"],
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，主起落架向后收入机身两侧整流鼓包；可在未铺装跑道起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-12/hero.jpg",
+      "width": 2400,
+      "height": 1600,
+      "alt": "停放在瑞典马尔默机场的安-12 运输机，白色机身带蓝色腰线，尾部装有双管炮塔",
+      "caption": "2011 年 3 月，以 ATRAN 涂装停放在瑞典马尔默机场的安-12（RA-93913）。",
+      "author": "Marek Ślusarczyk (Tupungato)",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_An-12,_Malmo_Airport,_Sweden.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "in-flight",
+      "type": "photo",
+      "src": "/media/aircraft/an-12/in-flight.jpg",
+      "width": 1226,
+      "height": 820,
+      "alt": "飞行中的俄罗斯空军安-12BK，四台涡桨发动机和高置尾翼清晰可见",
+      "caption": "俄罗斯空军的一架安-12BK 飞行中，摄于 2011 年 2 月。",
+      "author": "Igor Dvurekov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-12BK,_Russia_-_Air_Force_AN1879625.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "airdrop-platform",
+      "type": "detail",
+      "src": "/media/aircraft/an-12/airdrop-platform.jpg",
+      "width": 3448,
+      "height": 2824,
+      "alt": "波兰航空博物馆展出的安-12 用 P-7 空投平台，金属平台上装有固定货物的装置",
+      "caption": "波兰航空博物馆展出的、供安-12 使用的 P-7 空投平台，配套 MKS-5-12P 降落伞系统。",
+      "author": "Zenwort",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-12B_P7-AirdropPlatform_Krakau-Luftfahrtmuseum_20210907-2wp.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-12",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-12",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-12",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Internal Documents Reveal Systemic Crisis in Maintenance of Antonov Aircraft in Russia",
+      "publisher": "Militarnyi",
+      "url": "https://militarnyi.com/en/news/systemic-crisis-maintenance-antonov-russia/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Today in Aviation History: First Flight of the Antonov An-12",
+      "publisher": "Vintage Aviation News",
+      "url": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history/today-in-aviation-history-first-flight-of-the-antonov-an-12.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

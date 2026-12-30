@@ -1,0 +1,189 @@
+{
+  "id": "mig-29k",
+  "familyId": "mig-29-family",
+  "name": {
+    "zh": "MiG-29K“支点-D”",
+    "en": "Mikoyan MiG-29K Fulcrum-D",
+    "aliases": ["MiG-29K", "米格-29K", "Fulcrum-D", "支点-D", "9.31", "9.41", "MiG-29KR"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su", "ru"],
+  "organizations": [
+    {
+      "id": "mikoyan-gurevich",
+      "role": "prime",
+      "note": "苏联米高扬设计局研制；俄罗斯米格飞机制造集团（现属联合航空制造集团）完成9.41型发展并出口，印度海军和俄罗斯海军使用"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1988-07-23",
+  "introduced": "2010-02",
+  "summary": "MiG-29K是米高扬在MiG-29M基础上发展的舰载多用途战斗机，1988年首飞，苏联解体后项目一度停滞，2004年印度订购后重启。它采用折叠翼、拦阻钩、加强起落架和数字电传飞控，2009年起交付印度海军，2010年进入印度海军服役，俄罗斯海军也装备MiG-29KR/KUBR；截至2026年仍由印度和俄罗斯使用。",
+  "overview": [
+    {
+      "text": "MiG-29K（产品9.31）源于苏联海军对超音速舰载战斗机的需求，先以MiG-29KVP验证短距起降，随后在MiG-29M基础上重新设计。原型机于1988年7月23日在萨基首飞，1989年11月1日首次在“第比利斯”号（后改名“库兹涅佐夫海军元帅”号）航母上完成拦阻着舰和滑跃起飞。苏联解体后，俄海军选择Su-33，MiG-29K项目一度搁置。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "2004年印度海军订购12架单座MiG-29K和4架双座MiG-29KUB，项目由此重启；飞机采用折叠翼、拦阻钩、加强起落架、防腐蚀处理、四通道数字电传飞控、Zhuk-ME雷达和RD-33MK发动机，可挂R-27、R-73、R-77系列空空导弹及Kh-31、KAB-500等对面武器。首批飞机2009年12月交付，2010年2月进入印度海军服役。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "俄罗斯海军随后订购20架MiG-29KR和4架MiG-29KUBR，2016年初交付完毕；截至2026年，印度海军约有40架MiG-29K/KUB在役，俄罗斯海军约有22架。印度已订购26架“阵风”M作为后续舰载机，但首批交付预计在2028—2031年，因此MiG-29K仍将服役一段时间。该机在印度海军使用中曾暴露雷达、飞控和可维护性等问题。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["第四代战斗机", "舰载机", "多用途", "滑跃起飞", "MiG-29改型", "印度海军", "俄罗斯海军", "Fulcrum"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座舰载战斗机，无旅客座位；双座教练型为MiG-29KUB" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 17.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.99, "unit": "m", "basis": "reported", "note": "机翼展开状态；外翼段可折叠以节省甲板与机库空间。", "sourceIds": ["s1"] },
+    "height": { "value": 4.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 45, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 12000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 24500, "unit": "kg", "basis": "reported", "note": "正常起飞重量约18,550 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2200, "unit": "km/h", "basis": "reported", "note": "高空、约Mach 2以上；海平面约1,400 km/h（Mach 1.13）。", "sourceIds": ["s1"] },
+    "range": { "value": 2000, "unit": "km", "basis": "reported", "note": "高空、机内燃油；低空航程约700 km。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 3000, "unit": "km", "basis": "reported", "note": "带3个副油箱；带3个副油箱并空中加油一次可达5,500 km。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 850, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17500, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 330, "unit": "m/s", "basis": "reported", "note": "初始爬升率；0—6,000 m平均约109 m/s。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 442, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.98, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov RD-33MK",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 52.9, "unit": "kN", "basis": "reported", "note": "约11,905 lbf；出口资料常列约52 kN。", "sourceIds": ["s1", "s2"] },
+      "thrustAfterburner": { "value": 88.3, "unit": "kN", "basis": "reported", "note": "约19,840 lbf；出口资料常列约88.2 kN。", "sourceIds": ["s1", "s2"] },
+      "notes": "RD-33MK是RD-33的增推改型，采用模块化设计和数字化控制，适应舰载使用环境。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "四通道数字电传飞控",
+    "features": ["数字电传飞控", "放宽静稳定布局", "舰载起降控制模式与自动油门", "折叠翼、拦阻钩等舰载结构"],
+    "notes": "MiG-29K在MiG-29M基础上采用电传操纵，印度型按四通道数字电传飞控改进；双座MiG-29KUB为同系列战斗教练型。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式加强起落架，可收放；配拦阻钩，机翼可折叠，适应滑跃甲板。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 4500, "unit": "kg", "basis": "reported", "note": "Rosoboronexport与维基百科信息框列4,500 kg、9个挂点；另有印度型5,500 kg、13个挂点的说法，口径不一，此处取较常见的4,500 kg。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 9,
+    "gun": "1× 30 mm GSh-30-1 机炮（150 发）",
+    "weapons": [
+      { "weaponId": "r-27", "roles": ["air-to-air"], "integration": "integrated", "note": "中距空空导弹，MiG-29K/KUB武器谱系包括R-27系列。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "r-73", "roles": ["air-to-air"], "integration": "integrated", "note": "近距红外格斗导弹，印度型通常使用R-73E。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "r-77-1", "roles": ["air-to-air"], "integration": "integrated", "note": "主动雷达制导中距弹；印度型使用RVV-AE/R-77系列，俄军自用型可使用R-77-1。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "kh-31", "roles": ["anti-ship", "anti-radiation"], "integration": "integrated", "note": "Kh-31A/AD反舰型与Kh-31P/PD反辐射型。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级常规无制导炸弹；另可挂KAB-500KR/L系列制导炸弹（taxonomy未单列）。", "sourceIds": ["s1", "s2"] }
+    ],
+    "notes": "9个挂点，包括多联炸弹挂架；可挂8×R-73E或6×RVV-AE，以及Kh-31A/P、KAB-500系列等。机炮为固定武装。印度海军还为其集成了Astra、Rampage等武器。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-29k/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "印度海军米格-29K舰载战斗机（机号833）在拉缅斯科耶机场上空飞行，起落架放下",
+      "caption": "印度海军米格-29K舰载战斗机（机号 833）在俄罗斯拉缅斯科耶机场空域飞行，起落架已放下。",
+      "author": "Alexander Usanov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Navy_Mikoyan-Gurevich_MiG-29K_at_Ramenskoye_Airport.jpg",
+      "sourceTitle": "Indian Navy Mikoyan-Gurevich MiG-29K at Ramenskoye Airport.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-29k/photo-2.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "俄罗斯海军米格-29K舰载战斗机（机号941）在MAKS-2011航展静态展示",
+      "caption": "俄罗斯海军米格-29K（9.41 型，机号 941）在 MAKS-2011 航展静态展示。",
+      "author": "Nockson",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-29K_at_MAKS-2011_airshow.jpg",
+      "sourceTitle": "MiG-29K at MAKS-2011 airshow.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-29k/photo-3.jpg",
+      "width": 1280,
+      "height": 790,
+      "alt": "2022年圣彼得堡海军节阅舰式空中编队：两架图-95轰炸机与两架米格-29K战斗机",
+      "caption": "2022年7月31日圣彼得堡海军节主阅舰式空中编队中的米格-29K与图-95。",
+      "author": "Presidential Executive Office of Russia",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-29K_and_Tu-95_(2022-07-31).jpg",
+      "sourceTitle": "MiG-29K and Tu-95 (2022-07-31).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan MiG-29K",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-29K/KUB",
+      "publisher": "Rosoboronexport",
+      "url": "https://roe.ru/en/production/aerospace-forces/aircraft/multipurpose-fighters-and-fighter-bombers/mig-29k-kub/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "MIG 29K/KUB",
+      "publisher": "Indian Navy",
+      "url": "https://www.indiannavy.nic.in/content/mig-29k-kub",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Rafale M Lands on INS Vikrant for First Time, India Keeps Crash-Prone MiG-29Ks Because 26 French Jets Won’t Fill Two Carriers Until 2031",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/weapon_and_tech/rafale_m_lands_on_ins_vikrant_for_first_time_india_keeps_crash_prone_mig_29ks_because_26_french_jets_wont_fill_two_carriers_until_2031-20293.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "mirage-2000-family",
+  "name": { "zh": "“幻影”2000 系列", "en": "Dassault Mirage 2000 family" },
+  "aliases": ["Mirage 2000", "幻影2000", "Mirage 2000 family"],
+  "summary": "达索“幻影”2000 家族由 1978 年首飞的单发三角翼战斗机发展而来，包括截击型 C、双座 B、核打击型 N、常规攻击型 D 以及出口/改进型 2000-5、2000-5F 和 2000-5Mk2/2000-9。多国至今仍在使用，法国 2000C 于 2022 年退役，但 2000-5F 仍然在役。",
+  "timeline": [
+    {
+      "id": "mirage-2000c",
+      "designation": "Mirage 2000C",
+      "designationEn": "Mirage 2000C",
+      "year": "1978",
+      "status": "retired",
+      "summary": "原型机 1978 年 3 月 10 日首飞，首架生产型 2000C 于 1982 年 11 月 20 日首飞、1983 年起交付；装 RDM/RDI 雷达和 M53 系列发动机。法国空军的 2000C 于 2022 年 6 月全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mirage-2000b",
+      "designation": "Mirage 2000B",
+      "designationEn": "Mirage 2000B",
+      "year": "1980",
+      "status": "in-service",
+      "summary": "双座作战教练型，1980 年 10 月 11 日首飞；法国采购 30 架，出口型包括 2000BM、2000DP、2000TH、2000-5D 等。法国少量 B-S5 与出口用户的派生双座型仍在服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mirage-2000n",
+      "designation": "Mirage 2000N",
+      "designationEn": "Mirage 2000N",
+      "year": "1983",
+      "status": "retired",
+      "summary": "专用核打击型，可携带 ASMP 核巡航导弹；1983 年 2 月 3 日首飞，1988 年进入服役，共生产 75 架，2018 年 6 月 21 日退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mirage-2000d",
+      "designation": "Mirage 2000D",
+      "designationEn": "Mirage 2000D",
+      "year": "1991",
+      "status": "in-service",
+      "summary": "由 2000N 发展的常规对地攻击型，1991 年 2 月 19 日原型首飞，1995 年 4 月服役，共 86 架；2026 年法国仍有 50 架完成 RMV 中期升级的 2000D 在役，计划使用至 2035 年。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mirage-2000-5",
+      "designation": "Mirage 2000-5",
+      "designationEn": "Mirage 2000-5",
+      "year": "1990",
+      "status": "in-service",
+      "aircraftId": "mirage-2000-5",
+      "summary": "出口与改进标准，双座原型 1990 年 10 月 24 日首飞、单座原型 1991 年 4 月 27 日首飞；1996 年首交、1997 年服役，装 RDY 雷达和 MICA。台湾、阿联酋、希腊、乌克兰等用户仍在使用 2000-5 系列。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mirage-2000-5f",
+      "designation": "Mirage 2000-5F",
+      "designationEn": "Mirage 2000-5F",
+      "year": "1997",
+      "status": "in-service",
+      "summary": "法国将 37 架 2000C 升级为 2000-5F，1997 年起有限服役、2000 年达到作战能力。2022 年退役的是 2000C 而非 2000-5F：2024 年 5F 仍参与红海行动，2025 年起援乌。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "mirage-2000-5mk2-9",
+      "designation": "Mirage 2000-5Mk2 / 2000-9",
+      "designationEn": "Mirage 2000-5 Mk2 / Mirage 2000-9",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "阿联酋的 2000-9 与希腊的 2000-5Mk2 是 2000-5 的进一步改进型，装 RDY-2 雷达和 ICMS Mk3，增强对地/反舰能力；阿联酋首架于 2003 年交付，希腊随后接收。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Dassault Mirage 2000",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Dassault Aviation annual report 2014 — Mirage 2000-5 product data",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2015/05/BAT_DAS_61_BAB_VA_BD.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "First Mirage 2000 Fighter Has Arrived In Ukraine",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/first-mirage-2000-fighter-has-arrived-in-ukraine",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "Francja ma tylko 184 samoloty bojowe. Szef Sił Powietrznych ostrzega przed przeciążeniem",
+      "publisher": "Defence24",
+      "url": "https://defence24.pl/sily-zbrojne/francja-ma-tylko-184-samoloty-bojowe-szef-sil-powietrznych-ostrzega-przed-przeciazeniem",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

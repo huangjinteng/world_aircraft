@@ -1,0 +1,98 @@
+{
+  "id": "vulcan-family",
+  "name": { "zh": "“火神”系列", "en": "Avro Vulcan family" },
+  "aliases": ["Vulcan", "火神", "Avro Vulcan", "V-bomber"],
+  "summary": "阿芙罗“火神”家族包括 Type 698 原型、B.1/B.1A、B.2 及 Blue Steel 载机、MRR 侦察型和 K.2 加油机；1956–1984 年为英国皇家空军“V 轰炸机”力量的核心，1982 年参加福克兰战争。",
+  "timeline": [
+    {
+      "id": "type-698",
+      "designation": "Avro Type 698",
+      "designationEn": "Avro Type 698 (Vulcan prototype)",
+      "year": "1952",
+      "status": "retired",
+      "summary": "“火神”原型，VX770 于 1952 年 8 月 30 日首飞；采用无尾三角翼，最初装 4 台 Rolls-Royce Avon，第二架原型 VX777 改用 Olympus。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "vulcan-b1",
+      "designation": "Vulcan B.1",
+      "designationEn": "Vulcan B.1",
+      "year": "1956",
+      "status": "retired",
+      "summary": "首批生产型，装 Olympus 101/102/104 发动机；1956 年 7 月开始交付第 230 作战转换单位，是英国空基核威慑的首批“火神”之一。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "vulcan-b1a",
+      "designation": "Vulcan B.1A",
+      "designationEn": "Vulcan B.1A",
+      "year": "1959",
+      "status": "retired",
+      "summary": "28 架 B.1 于 1959–1963 年升级为 B.1A，增加 B.2 的电子战设备、空中受油探管和 UHF 电台；因未加强低空结构，1968 年前全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "vulcan-b2",
+      "designation": "Vulcan B.2",
+      "designationEn": "Vulcan B.2",
+      "year": "1958",
+      "status": "retired",
+      "aircraftId": "avro-vulcan-b2",
+      "summary": "首架 B.2 XH533 于 1958 年 9 月首飞，1960 年 7 月 1 日服役；采用更大翼展、Olympus 200 系列/301、电子战设备和空中受油探管，最后一架 1965 年交付，1984 年退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "vulcan-b2bs",
+      "designation": "Vulcan B.2 (Blue Steel)",
+      "designationEn": "Vulcan B.2 Blue Steel carrier",
+      "year": "1963",
+      "status": "retired",
+      "summary": "33 架 B.2 具备携带 Blue Steel 空射核导弹的能力；Blue Steel 于 1963 年 2 月服役，1970 年 12 月 31 日退役，其战略核任务后由 WE.177B 等补充。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "vulcan-b2-mrr",
+      "designation": "Vulcan B.2 (MRR)",
+      "designationEn": "Vulcan B.2 (MRR)",
+      "year": "1973",
+      "status": "retired",
+      "summary": "9 架 B.2 改装为海上雷达侦察型（MRR），1973–1982 年由第 27 中队使用，填补“猎迷”退役后的海上巡逻空白。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "vulcan-k2",
+      "designation": "Vulcan K.2",
+      "designationEn": "Vulcan K.2",
+      "year": "1982",
+      "status": "retired",
+      "summary": "6 架 B.2 改装为 K.2 空中加油机，1982–1984 年服役；最后一架于 1984 年退出一线。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Avro Vulcan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avro_Vulcan",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Avro Vulcan B2 XM598",
+      "publisher": "Royal Air Force Museum Midlands",
+      "url": "https://www.rafmuseum.org.uk/midlands/exhibition-items/avro-vulcan-b2-xm598/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Blue Steel (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blue_Steel_(missile)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

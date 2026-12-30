@@ -1,0 +1,195 @@
+{
+  "id": "mig-21mf",
+  "familyId": "mig-21-family",
+  "name": {
+    "zh": "米格-21MF“鱼窝-J”",
+    "en": "Mikoyan-Gurevich MiG-21MF Fishbed-J",
+    "aliases": ["MiG-21MF", "米格-21MF", "Fishbed-J", "鱼窝-J", "Izdeliye 96F", "Type 88"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "mikoyan-gurevich",
+      "role": "prime",
+      "note": "苏联米高扬-古列维奇设计局研制；苏联、印度等按许可生产，印度型称Type 88"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1969",
+  "introduced": "1970",
+  "summary": "米格-21MF是米格-21SM的出口多用途型，1969年首飞、1970年前后投产，换装R-13-300发动机和RP-22雷达，内置23 mm GSh-23L机炮，可挂R-3、R-60等导弹及空地武器。它广泛出口并在印度许可生产，苏联及多数用户已退役。",
+  "overview": [
+    {
+      "text": "MiG-21MF（产品96F）是MiG-21SM的出口型，1969年首飞，1970年前后开始生产。与早期截击型相比，它安装推力更大的R-13-300发动机和RP-22“蓝宝石-21”雷达，恢复内置机炮，兼顾昼间截击、空战和对地攻击，是20世纪70年代米格-21出口型的主力。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "该型装1门23 mm GSh-23L机炮，4个翼下挂点，最大载弹量约1,500 kg；可挂R-3S/R-13A、R-60/R-60MK近距空空导弹，S-24大口径火箭弹、UB-16-57/UB-32A火箭巢以及500 kg级炸弹。机内燃油2,650 L，可带3个共1,470 L的副油箱；R-13-300加力推力约63.7 kN，RP-22雷达和较完善的座舱使其具备有限的复杂气象作战能力。",
+      "sourceIds": ["s2", "s5"]
+    },
+    {
+      "text": "MiG-21MF除装备苏联空军外，还出口到华约、中东、非洲和亚洲多国；印度斯坦航空有限公司也按许可生产米格-21系列（印度型称Type 88）。捷克空军使用该型至2005年7月1日，由JAS-39“鹰狮”取代。截至2026年，MiG-21MF已从主要用户退役，尚未确认仍有该型在一线服役；现役米格-21用户主要使用bis和教练型。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["第二代战斗机", "超音速", "多用途", "三角翼", "米格-21改型", "出口型", "Fishbed", "冷战"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 15.76, "unit": "m", "basis": "reported", "note": "捷克国防部所列含机头空速管长度。", "sourceIds": ["s2"] },
+    "wingspan": { "value": 7.15, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 4.125, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 23, "unit": "m²", "basis": "reported", "note": "MiG-21系列标准三角翼面积。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 5350, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 9400, "unit": "kg", "basis": "reported", "note": "捷克国防部资料所列最大起飞重量；实际使用中随副油箱和挂载构型变化。", "sourceIds": ["s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2230, "unit": "km/h", "basis": "reported", "note": "11,000 m高度（约Mach 2.1）；低空最大巡航速度约1,290 km/h（Mach 1.05）。", "sourceIds": ["s2"] },
+    "range": { "value": 2900, "unit": "km", "basis": "reported", "note": "带3个副油箱、无武器时的最大航程。", "sourceIds": ["s2"] },
+    "combatRadius": { "value": 635, "unit": "km", "basis": "reported", "note": "带副油箱时的战术作战半径；不带副油箱约370 km。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 18200, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "rateOfClimb": { "value": 152, "unit": "m/s", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Tumansky R-13-300",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 39.92, "unit": "kN", "basis": "reported", "sourceIds": ["s2"] },
+      "thrustAfterburner": { "value": 63.66, "unit": "kN", "basis": "reported", "sourceIds": ["s2"] },
+      "notes": "捷克国防部资料将发动机写作R-13F-300；此处采用其推力和燃油数据，型号名称沿用常见的R-13-300。",
+      "sourceIds": ["s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵，配液压助力（非电传）",
+    "features": ["机械/液压助力操纵", "三角翼布局", "无电传飞控", "结构简单、维护门槛低"],
+    "notes": "MiG-21MF沿用米格-21系列的传统机械/液压操纵体制，未装电传飞控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；配减速伞以缩短着陆滑跑距离。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 1500, "unit": "kg", "basis": "reported", "note": "捷克国防部资料所列武器载荷。", "sourceIds": ["s2"] },
+    "hardpoints": 4,
+    "gun": "1× 23 mm GSh-23L 双管机炮",
+    "weapons": [
+      { "weaponId": "r-3", "roles": ["air-to-air"], "integration": "integrated", "note": "R-13A（K-13A/R-3S系列）红外制导近距空空导弹。", "sourceIds": ["s2"] },
+      { "weaponId": "r-60", "roles": ["air-to-air"], "integration": "integrated", "note": "R-60/R-60MK近距红外制导空空导弹。", "sourceIds": ["s2"] },
+      { "weaponId": "ofab-100", "roles": ["air-to-ground"], "integration": "integrated", "note": "100 kg级无制导炸弹；该型可挂载最大500 kg级的常规炸弹。", "sourceIds": ["s2"] },
+      { "weaponId": "fab-250", "roles": ["air-to-ground"], "integration": "integrated", "note": "250 kg级无制导炸弹。", "sourceIds": ["s2"] },
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级无制导炸弹。", "sourceIds": ["s2"] },
+      { "weaponId": "s-5", "roles": ["air-to-ground"], "integration": "integrated", "note": "UB-16-57或UB-32A火箭巢，发射S-5 57 mm无制导火箭；另可使用S-24大口径火箭弹。", "sourceIds": ["s2"] }
+    ],
+    "notes": "4个翼下挂点（另有1个机腹中线副油箱挂点）；固定机炮内置。捷克资料另列S-24火箭弹。",
+    "sourceIds": ["s2", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-21mf/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "波兰德布林空军博物馆馆藏的米格-21MF战斗机（机号9113），银色机身，侧面视角",
+      "caption": "米格-21MF“鱼床-J”战斗机（机号 9113），陈列于波兰德布林空军博物馆。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-21MF_%279113%27_(13469637793).jpg",
+      "sourceTitle": "Mikoyan MiG-21MF '9113' (13469637793).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-21mf/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "孟加拉国空军博物馆陈列的米格-21MF战斗机，机头编号201，垂尾编号7201",
+      "caption": "孟加拉国空军博物馆陈列的米格-21MF（机头编号 201，垂尾编号 7201）。",
+      "author": "Shadman Samee",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:7201_Bangladesh_Air_Force_Mig-21MF_Fishbed._(40492476890).jpg",
+      "sourceTitle": "7201 Bangladesh Air Force Mig-21MF Fishbed. (40492476890).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-21mf/photo-3.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "捷克恰斯拉夫空军基地内保存的米格-21MF战斗机（机号5214），机身上有1955—2005纪念字样",
+      "caption": "捷克空军恰斯拉夫基地内保存的米格-21MF（机号 5214），机身漆有“1955–2005”服役纪念字样。",
+      "author": "Jerry Gunner",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-21MF_%27Fishbed%27_preserved_inside_%C4%8C%C3%A1slav.jpg",
+      "sourceTitle": "MiG-21MF 'Fishbed' preserved inside Čáslav.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "History: MiG-21MF/UM Supersonic Fighter (Decommissioned in 2005)",
+      "publisher": "Ministry of Defence & Armed Forces of the Czech Republic",
+      "url": "https://acr.mo.gov.cz/scripts/detail.php?id=6226",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "МиГ-21МФ",
+      "publisher": "Уголок неба (airwar.ru)",
+      "url": "https://airwar.ru/enc/fighter/mig21mf.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "List of Mikoyan-Gurevich MiG-21 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "Mikojan-Guriewicz MiG-21MF 9107",
+      "publisher": "Polish Aviation Museum in Kraków",
+      "url": "https://muzeumlotnictwa.pl/en/eksponaty/mikojan-guriewicz-mig-21mf-9107-2/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

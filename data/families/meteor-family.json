@@ -1,0 +1,99 @@
+{
+  "id": "meteor-family",
+  "name": { "zh": "“流星”系列", "en": "Gloster Meteor family" },
+  "aliases": ["Meteor", "流星", "Gloster Meteor", "Meteor family"],
+  "summary": "格洛斯特“流星”是英国第一种喷气战斗机，家族包括 F.9/40 原型、F.1/F.3/F.4/F.8 昼间战斗机、FR.9 侦察型、T.7 教练型和 NF.11 等夜间战斗机；F.8 是产量最大的后期昼间型，1950 年代是皇家空军防空主力。",
+  "timeline": [
+    {
+      "id": "f-9-40",
+      "designation": "Gloster F.9/40",
+      "designationEn": "Gloster F.9/40",
+      "year": "1943",
+      "status": "retired",
+      "summary": "“流星”原型，DG206 于 1943 年 3 月 5 日首飞（装 de Havilland Halford H.1）；共 8 架原型，分别试验不同发动机，后来发展为 F.1。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "meteor-f1",
+      "designation": "Meteor F.1",
+      "designationEn": "Meteor F.1",
+      "year": "1944",
+      "status": "retired",
+      "summary": "首型生产型，1944 年 1 月 12 日首飞，1944 年 7 月进入第 616 中队服役；装 Welland 发动机和 4×20 mm 机炮，共 20 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "meteor-f3",
+      "designation": "Meteor F.3",
+      "designationEn": "Meteor F.3",
+      "year": "1944",
+      "status": "retired",
+      "summary": "F.1 的改进型，1944 年 9 月 11 日首飞；装 Derwent I 发动机，共 210 架；1945 年 11 月一架 F.3 创造 975 km/h 的喷气机速度纪录。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "meteor-f4",
+      "designation": "Meteor F.4",
+      "designationEn": "Meteor F.4",
+      "year": "1945",
+      "status": "retired",
+      "summary": "1945 年首飞；装 Derwent 5 发动机、加强机身，格洛斯特生产 489 架、Armstrong Whitworth 生产 46 架，并出口阿根廷、比利时、丹麦、埃及和荷兰。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "meteor-f8",
+      "designation": "Meteor F.8",
+      "designationEn": "Meteor F.8",
+      "year": "1948",
+      "status": "retired",
+      "aircraftId": "gloster-meteor-f8",
+      "summary": "1948 年 10 月 12 日首飞；机身加长、内油增加、装弹射座椅和改尾；1950 年起成为皇家空军防空主力，1957 年退出一线，朝鲜战争中由澳大利亚空军使用。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "meteor-t7",
+      "designation": "Meteor T.7",
+      "designationEn": "Meteor T.7",
+      "year": "1948",
+      "status": "retired",
+      "summary": "F.4 的双座教练型，1948 年 3 月 19 日首飞；共生产 640 架（其中皇家海军 43 架）并出口 72 架；部分后来用作马丁-贝克弹射座椅试验机。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "meteor-nf11",
+      "designation": "Meteor NF.11",
+      "designationEn": "Meteor NF.11",
+      "year": "1950",
+      "status": "retired",
+      "summary": "Armstrong Whitworth 研制的夜间战斗机，1950 年 5 月 31 日首飞；装 AI Mk 10 雷达，机炮移至机翼，生产 311 架并向丹麦交付 20 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "meteor-fr9",
+      "designation": "Meteor FR.9",
+      "designationEn": "Meteor FR.9",
+      "year": "1950",
+      "status": "retired",
+      "summary": "F.8 的武装侦察型，1950 年 3 月 23 日首飞；保留 4 门机炮并增加机头/机身相机，共生产 126 架。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Gloster Meteor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gloster_Meteor",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Gloster Meteor F.8 (WH301) individual history",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/67-A-208-Meteor-F8-WH301.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

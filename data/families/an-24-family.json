@@ -1,0 +1,80 @@
+{
+  "id": "an-24-family",
+  "name": { "zh": "安-24系列", "en": "Antonov An-24 family" },
+  "aliases": ["An-24 family", "An-24", "安-24", "Coke"],
+  "summary": "安东诺夫设计的双发涡桨支线客机家族，1959年首飞、1962年投入航线，定位为替代Il-14的50座级短程客机；An-24A/B/V/RV和An-24T等改型覆盖客运、出口和战术运输，并派生出An-26、An-30、An-32等型号，中国Y-7也由此发展。2026年多国仍在使用，但机龄老化和替代机型使规模持续下降。",
+  "timeline": [
+    {
+      "id": "an-24",
+      "designation": "An-24",
+      "designationEn": "An-24",
+      "year": "1959",
+      "status": "in-service",
+      "aircraftId": "an-24",
+      "summary": "1959年10月29日首飞，1962年10月31日在基辅—赫尔松航线投入客运；早期生产型17架，标准50座，后成为苏联及经互会国家的主力支线客机，累计产量超过1,367架（不含中国Y-7），2026年仍有多国在用。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "an-24a",
+      "designation": "An-24A",
+      "designationEn": "An-24A",
+      "year": "1962",
+      "status": "retired",
+      "summary": "1962年开始生产的首个改进批产型，共200架，载客44人、客舱容积增大，辅助动力装置排气改到右发短舱端部；多数已退出现役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "an-24b",
+      "designation": "An-24B",
+      "designationEn": "An-24B",
+      "year": "1964",
+      "status": "in-service",
+      "summary": "1964年投产的客运型，载客最多52人，最大起飞重量提高到21吨，改用单缝襟翼并加长中央翼弦；至2026年仍有部分飞机在役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "an-24v",
+      "designation": "An-24V / An-24RV",
+      "designationEn": "An-24V / An-24RV",
+      "year": "1964",
+      "status": "in-service",
+      "summary": "1964年开始生产的出口型，装AI-24T发动机；An-24RV在右发短舱内加装推力约1,985磅（8.8 kN）的辅助喷气发动机用于起飞助推。广泛出口至亚非国家，仍在多国使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "an-24t",
+      "designation": "An-24T",
+      "designationEn": "An-24T (tactical transport)",
+      "year": "1965",
+      "status": "retired",
+      "summary": "1965年11月16日首飞的战术运输型，设机身腹部装载舱门、货舱绞车和应急舱口，最大商载5,000 kg；曾用于前线空运，至2026年多已退役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-24",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-24",
+      "publisher": "Antonov",
+      "url": "https://www.antonov.com/en/history/AN-24",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "An-24T",
+      "publisher": "State Museum of Aviation of Ukraine",
+      "url": "https://aviamuseum.com.ua/en/exposition/exposition/kb-antonova/138-an-24t",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

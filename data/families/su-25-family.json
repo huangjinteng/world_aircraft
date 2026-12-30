@@ -1,0 +1,118 @@
+{
+  "id": "su-25-family",
+  "name": {
+    "zh": "苏-25 家族：格拉奇 / 蛙足",
+    "en": "Su-25 family (Grach / Frogfoot)"
+  },
+  "aliases": ["苏-25系列", "Su-25 family", "Grach", "Грач", "Frogfoot", "蛙足"],
+  "summary": "苏联苏霍伊研制的亚音速装甲强击机家族，以高生存性和近距离空中支援为核心，经历 T-8 原型、苏-25 批产型、出口型苏-25K、双座教练型苏-25UB、舰载教练型苏-25UTG、反坦克型苏-25T 以及俄军现代化升级型苏-25SM/SM3 等演进。",
+  "timeline": [
+    {
+      "id": "t-8",
+      "designation": "T-8（T8-1）",
+      "designationEn": "Sukhoi T-8 / T8-1",
+      "year": "1975",
+      "status": "prototype",
+      "summary": "苏-25 的首架原型机 T8-1，1975 年 2 月 22 日由试飞员弗拉基米尔·伊柳申首飞；采用两台无加力涡喷发动机和装甲座舱，为此后批产型奠定基础。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "su-25",
+      "designation": "苏-25",
+      "designationEn": "Sukhoi Su-25 (Frogfoot-A)",
+      "year": "1981",
+      "status": "in-service",
+      "aircraftId": "su-25",
+      "summary": "首种批产单座强击机，1975 年首飞、1978 年在第比利斯批产、1981 年进入服役；装两台 R-195 涡喷、11 个挂点和 GSh-30-2 机炮，最大载弹量约 4,000 kg，仍是俄罗斯和乌克兰等国的主力强击机。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "su-25k",
+      "designation": "苏-25K",
+      "designationEn": "Sukhoi Su-25K",
+      "year": "1984",
+      "status": "in-service",
+      "summary": "出口型单座强击机，1984–1989 年在第比利斯生产约 180 架，主要出口华约和第三世界国家；部分用户已退役，但仍有少量在役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-25ub",
+      "designation": "苏-25UB",
+      "designationEn": "Sukhoi Su-25UB (Frogfoot-B)",
+      "year": "1985",
+      "status": "in-service",
+      "summary": "串列双座教练/战斗型，1985 年 8 月 12 日首飞，由乌兰乌德航空工厂生产；保留单座型的作战能力，用于换装训练和武器训练，部分用户仍在使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-25utg",
+      "designation": "苏-25UTG（苏-25UBP）",
+      "designationEn": "Sukhoi Su-25UTG / Su-25UBP",
+      "year": "1988",
+      "status": "in-service",
+      "summary": "舰载教练型，1988 年 9 月首飞，约生产 10 架；在苏-25UB 基础上加装着舰钩和加固起落架，用于航母滑跃起飞和拦阻着舰训练，俄罗斯海军仍有少量使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-25t",
+      "designation": "苏-25T",
+      "designationEn": "Sukhoi Su-25T",
+      "year": "1990",
+      "status": "retired",
+      "summary": "专用反坦克型，1983–1986 年建造 3 架原型，1990 年生产 8 架；装 Shkval 光电瞄准系统和 Vikhr 激光制导反坦克导弹，可在夜间和恶劣天气下攻击，2000 年项目取消，仅少量服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-25sm",
+      "designation": "苏-25SM",
+      "designationEn": "Sukhoi Su-25SM",
+      "year": "2002",
+      "status": "in-service",
+      "summary": "俄军“负担得起”的现代化升级型，2002 年 3 月 5 日首飞、2006 年 12 月起交付；换装 PrNK-25SM 导航攻击系统、R-73 自卫导弹等，后续苏-25SM3 加装 SOLT-25 光电转塔和 Vitebsk-25 自卫套件，俄空天军仍大量使用。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-25",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1390776207"
+    },
+    {
+      "id": "f2",
+      "title": "Su-25 FROGFOOT Grach (Rook)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/su-25.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Russian Aerospace Forces' Su-25 ground-attack aircraft deliver strikes at AFU units in area of Vostok Group of Forces responsibility",
+      "publisher": "Russian Ministry of Defence",
+      "url": "https://eng.mil.ru/en/mcis/news/more.htm?id=12521297@egNews",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Attack aircraft rocket mock enemy during Zapad 2025 drills — Russian military",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2017447",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "«Грачи» прилетели: полвека первому полету Су-25",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/news/grachi-prileteli-polveka-pervomu-poletu-su-25/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

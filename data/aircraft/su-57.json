@@ -1,0 +1,306 @@
+{
+  "id": "su-57",
+  "familyId": "su-57-family",
+  "name": {
+    "zh": "苏-57",
+    "en": "Sukhoi Su-57",
+    "aliases": ["Su-57", "苏-57", "PAK FA", "T-50", "Felon", "重罪犯"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["ru"],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制，联合航空制造集团（UAC）组织生产，总装位于阿穆尔河畔共青城航空工厂。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-01-29",
+  "introduced": "2020-12-25",
+  "summary": "苏-57（北约代号 Felon）是俄罗斯苏霍伊研制的第五代隐身多用途战斗机，2010 年首飞、2020 年 12 月首架量产机交付，采用内置弹舱、AL-41F-1 发动机、超机动和超音速巡航设计。截至 2026 年产量仍有限、用户仅俄罗斯和阿尔及利亚等少数国家，俄军机队继续扩编，苏-57M 等改进型尚在试飞/计划阶段。",
+  "overview": [
+    {
+      "text": "苏-57 源自 1999 年启动的 PAK FA（前线航空兵前景航空系统）计划，苏霍伊内部代号 T-50。首架原型机于 2010 年 1 月 29 日首飞，2017 年 7 月正式命名为苏-57；首架量产机于 2020 年 12 月 25 日交付俄空天军。俄军最初计划采购 76 架，2028 年前完成交付；出口型苏-57E 于 2019 年莫斯科航展公开。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该机采用翼身融合、宽间距双发、双垂尾和可调边条（LEVCON）布局，强调雷达隐身、超音速巡航和超机动性；装两台带三维推力矢量喷管的 AL-41F-1 加力涡扇发动机，可不开加力达到约 Mach 1.3 的超音速巡航。机内有 6 个武器挂点、外部另有 6 个挂点，最大载弹量约 7,500 kg；航电包括 N036“Byelka”有源相控阵雷达、L402“Himalayas”电子对抗系统和 101KS“Atoll”光电/红外搜索跟踪系统。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "截至 2026 年，苏-57 的产量和用户仍然有限。维基百科汇总的开源数字为 2026 年累计 44 架以上（含 10 架试验机）；Aerospace Global News 2026 年 12 月援引 OSINT 分析称，俄空天军自 2020 年以来累计接收约 50 架，实际可用数量更低，俄官方未公布完整产量。2026 年 2 月、9 月和 11 月，联合航空制造集团又交付了新批次（2 月与 9 月批次数量未公开）。用户方面，俄空天军是唯一大规模用户；阿尔及利亚已接收首批 2 架（2025 年 11 月交付，2026 年 2 月出现影像证据），其他潜在用户尚未形成订单。产能仍在扩编，但受制裁、发动机和航电供应限制；苏-57M 换装 AL-51F-1 的计划仍在推进，截至 2026 年未确认批量服役；双座型苏-57D 于 2026 年 5 月 19 日首飞。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["第五代战斗机", "隐身战斗机", "多用途", "超音速巡航", "苏-57", "Felon", "俄罗斯空天军", "stealth fighter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 20.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 14.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 4.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 78.8,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "公开数据多来自苏-57E 出口型；自用型部分数据未公开。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 18500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 34000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 26,700 kg，满挂状态约 29,800 kg。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2135,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空，约 Mach 2.0；海平面约 1,350 km/h（Mach 1.1）。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 1400,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空超音速巡航，约 Mach 1.3。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 2800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "亚音速；超音速航程约 1,500 km。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 1250,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 4000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 2 个副油箱。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 18800,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "thrustToWeight": {
+      "value": 1.09,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "正常起飞重量；满油满挂约 0.97。",
+      "sourceIds": ["s1"]
+    },
+    "wingLoading": {
+      "value": 371,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "正常起飞重量。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-41F-1（izdeliye 117）",
+      "type": "带加力涡扇发动机，配三维推力矢量喷管",
+      "thrustDry": {
+        "value": 88.3,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": ["s1"]
+      },
+      "thrustAfterburner": {
+        "value": 142.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "紧急状态推力约 147.1 kN。",
+        "sourceIds": ["s1"]
+      },
+      "note": "苏-57M 计划换装 AL-51F-1（izdeliye 30）发动机；截至 2026 年尚未确认批量服役。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（KSU-50）",
+    "features": ["数字电传操纵", "放宽静稳定性", "三维推力矢量喷管", "LEVCON 前缘涡流控制器"],
+    "note": "KSU-50 与推力矢量、LEVCON 综合，可在低速和大迎角下保持操纵；该机强调超机动性。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；无舰载尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 6,
+    "internalStations": 6,
+    "gun": "1× 30 mm GSh-30-1 机炮",
+    "weapons": [
+      {
+        "weaponId": "r-77-1",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-77 系列中距空空导弹；Su-57 内置弹舱主要使用 R-77M/RVV-SDM 等改进型，R-77-1 可外挂（公开资料）。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距格斗导弹；公开图像显示 Su-57 可外挂 R-73/R-74 系列，内置弹舱主要使用 R-74M2 等改进型。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-37",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-37M 超远程空空导弹，外部挂载。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-31",
+        "roles": ["anti-ship", "anti-radiation"],
+        "integration": "integrated",
+        "note": "Kh-31 系列反舰/反辐射导弹，外部挂载。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-59",
+        "roles": ["land-attack", "anti-ship"],
+        "integration": "integrated",
+        "note": "Kh-59MK2 等巡航导弹；2018 年叙利亚行动中据俄国防部披露曾由 Su-57 发射。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "公开资料未确认 Su-57 的 FAB-500 常规挂载；2026 年有报道称可能整合 UMPK 滑翔组件，仍待证实。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "12 个挂点（6 个内部弹舱挂点 + 6 个外部挂点），最大载弹量约 7,500 kg；隐身构型主要使用内置弹舱，非隐身/远程任务可使用外部挂点。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-57/hero.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "俄军一线团列装的首批苏-57 战斗机飞行中",
+      "caption": "俄军一线团列装的首批苏-57 战斗机飞行中（2025 年 8 月 21 日摄）。",
+      "author": "Cebactoiiojlb",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83-57_%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9.jpg",
+      "sourceTitle": "File:Су-57 строевой.jpg"
+    },
+    {
+      "id": "army-2022",
+      "type": "photo",
+      "src": "/media/aircraft/su-57/army-2022.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空军苏-57（RF-81775，红 52）在“军队-2022”论坛静态展示",
+      "caption": "俄罗斯空军苏-57（RF-81775，红 52）在库宾卡“军队-2022”论坛静态展示（2022 年 8 月 18 日摄）。",
+      "author": "Boevaya mashina",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-57_RF-81775_Army-2022.jpg",
+      "sourceTitle": "File:Sukhoi Su-57 RF-81775 Army-2022.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-57",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1391570793"
+    },
+    {
+      "id": "s2",
+      "title": "UAC delivers batch of modernized Su-57 fighter jets to Russian Aerospace Forces",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2221283",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Su-57",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-57/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Russia's Su-57 in 2026: What happened to Putin's most advanced fighter jet?",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/russia-su-57-felon-2026-deliveries-exports-losses/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

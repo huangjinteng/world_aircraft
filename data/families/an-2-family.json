@@ -1,0 +1,79 @@
+{
+  "id": "an-2-family",
+  "name": { "zh": "安-2系列", "en": "Antonov An-2 family" },
+  "aliases": ["An-2 family", "An-2", "安-2", "Colt", "Кукурузник"],
+  "summary": "安东诺夫设计的单发双翼多用途飞机家族，1947年首飞，基础型An-2于1949年投入批产，以短距起降、简易跑道适应性和维护简便闻名，是全球产量最大的飞机之一。家族覆盖客/货运、农业、伞降、浮筒/雪橇、医疗和特种任务改型，并在波兰和中国持续生产；后期出现换装涡桨发动机的An-3和An-2-100。截至2026年，An-2基础型仍在俄罗斯、朝鲜、乌克兰及亚非拉多国用于农业、跳伞、联络和短途运输，部分国家仍作军用，但机队整体老化，替代机型尚未成规模。",
+  "timeline": [
+    {
+      "id": "skh-1",
+      "designation": "SKh-1（An-2原型）",
+      "designationEn": "SKh-1 (An-2 prototype)",
+      "year": "1947",
+      "status": "retired",
+      "summary": "安东诺夫/OKB-153的首架原型机，装ASh-21星形活塞发动机，1947年8月31日在诺沃西比尔斯克首飞；改用ASh-62发动机后定型为An-2并投入批产。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "an-2",
+      "designation": "An-2",
+      "designationEn": "An-2",
+      "year": "1949",
+      "status": "in-service",
+      "aircraftId": "an-2",
+      "summary": "1949年在基辅开始批产，An-2T客/货基型可载12人或2,140 kg；广泛用于农业、联络、伞降和短途运输，至2001年累计生产超过18,000架，2026年多国仍在使用。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "an-2r",
+      "designation": "An-2R",
+      "designationEn": "An-2R (agricultural)",
+      "year": "1960",
+      "status": "in-service",
+      "summary": "波兰米莱茨于1960年开始许可证生产的农业型，装约1,300 kg药/肥料箱；曾大量出口，至今仍有少量用于农林业飞行。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "an-2-100",
+      "designation": "An-2-100",
+      "designationEn": "An-2-100",
+      "year": "2013",
+      "status": "testing",
+      "summary": "2013年7月10日首飞的换发改型，装1,500轴马力Motor Sich MS-14涡桨发动机和三叶可逆桨距螺旋桨，使用航空煤油；未进入大规模生产。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-2",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-2",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Zabiegi agrolotnicze w ochronie lasu",
+      "publisher": "Lasy Państwowe (Polish State Forests)",
+      "url": "https://www.lasy.gov.pl/pl/pro/publikacje/copy_of_gospodarka-lesna/ochrona_lasu/zabiegi-agrolotnicze-w-ochronie-lasu-1",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Antonov flies turboprop-powered An-2-100",
+      "publisher": "FlightGlobal",
+      "url": "http://www.flightglobal.com/news/articles/antonov-flies-turboprop-powered-an-2-100-389083",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

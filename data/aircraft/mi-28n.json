@@ -1,0 +1,210 @@
+{
+  "id": "mi-28n",
+  "familyId": "mi-28-family",
+  "name": {
+    "zh": "米-28N“夜间猎手”",
+    "en": "Mil Mi-28N Night Hunter",
+    "aliases": ["Mi-28N", "Mi-28N Night Hunter", "米-28N", "夜间猎手", "Ночной охотник", "Havoc-B"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["ru"],
+  "organizations": [
+    { "id": "mil", "role": "prime", "note": "米尔莫斯科直升机厂（今属俄罗斯直升机）研制；罗斯托夫罗斯特维尔托尔工厂批量生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1996-11-14",
+  "introduced": "2009-10",
+  "summary": "米尔设计局研制的串列双座全天候反装甲攻击直升机，Mi-28N是装有桅顶雷达和机头光电转塔的夜间型，1996年11月14日首飞，2006年6月首批交付，2009年10月正式列装。它装备30毫米机炮、反坦克导弹和S-8火箭，是俄罗斯陆军航空兵现役主力机型之一，并发展出Mi-28NE出口型和Mi-28NM改进型。",
+  "overview": [
+    {
+      "text": "Mi-28最初是米尔设计局为对抗北约坦克和武装直升机研制的单旋翼、串列双座攻击直升机，原型V-28于1982年11月10日首飞，1988年推出换装更大功率发动机的Mi-28A。苏联空军在1984年的对比试验后一度选择卡-50，Mi-28项目转为出口导向；1990年代米尔又发展出带桅顶雷达和夜视光电系统的Mi-28N。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Mi-28N采用一副五叶主旋翼和X形四叶尾桨，机身细长，串列座舱、风挡和座舱均有装甲；机头下方装30毫米2A42机炮，短翼下有4个外挂点。该型装两台VK-2500涡轴发动机，最大起飞重量11,500 kg，最大速度320 km/h，航程435 km，实用升限5,700 m；标准反坦克武器为9M120 Ataka导弹，并可挂S-8、S-13火箭。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "首架量产Mi-28N于2006年6月5日交付俄军，2009年10月正式列装。Mi-28N在叙利亚和俄乌冲突中均有使用；俄军随后发展Mi-28NM，2016年10月首飞，换装新型雷达、VK-2500P发动机和改进火控，可挂LMUR等新型弹药。截至2026年，公开估计俄军约有94架Mi-28N/NM在役，罗斯托夫工厂继续交付Mi-28NM。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "Mi-28N", "米-28N", "夜间猎手", "Havoc", "串列双座", "anti-armour helicopter"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "串列双座：前座飞行员、后座武器系统操作员" },
+    "passengers": { "typical": 0, "max": 3, "note": "非运输用途；机身小舱可用于撤离被击落机组，最多载3人" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 17.01, "unit": "m", "basis": "reported", "note": "不含旋翼", "sourceIds": ["s1"] },
+    "wingspan": { "value": 4.88, "unit": "m", "basis": "reported", "note": "短翼翼展", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 17.2, "unit": "m", "basis": "reported", "note": "单副五叶主旋翼；旋翼盘面积约232.35 m²", "sourceIds": ["s1"] },
+    "height": { "value": 3.82, "unit": "m", "basis": "reported", "note": "至主旋翼桨毂顶部", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 8590, "unit": "kg", "basis": "reported", "note": "装备完整状态；正常起飞重量约10,700 kg", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 11500, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "最大外挂载荷约2,350 kg；最大起飞重量和载荷随发动机、武器构型及批次变化。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 320, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 270, "unit": "km/h", "basis": "reported", "note": "最大巡航速度", "sourceIds": ["s1"] },
+    "range": { "value": 435, "unit": "km", "basis": "reported", "note": "带5%余油；战斗航程约200 km（10分钟滞空，带5%余油）", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 1100, "unit": "km", "basis": "reported", "note": "挂4个副油箱，带5%余油", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 5700, "unit": "m", "basis": "reported", "note": "无地效悬停升限约3,600 m", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 13.6, "unit": "m/s", "basis": "reported", "note": "海平面最大爬升率", "sourceIds": ["s1"] },
+    "notes": "数据为Mi-28N公开资料；实际性能随发动机批次、外挂构型、外界温度和飞行状态变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov VK-2500",
+      "type": "涡轴发动机",
+      "power": { "value": 1636, "unit": "kW", "basis": "reported", "note": "约2,194 hp；早期Mi-28N使用TV3-117VMA-SB3，2016年前后换装俄罗斯产VK-2500", "sourceIds": ["s1"] },
+      "notes": "发动机短舱布置在机身顶部两侧，排气口向下偏转以降低红外特征。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压操纵，配自动飞行控制与增稳系统",
+    "features": ["串列装甲座舱：飞行员在前、武器操作员在后", "每名乘员配头盔显示器（HMD），可联动瞄准系统", "桅顶毫米波雷达与机头光电/电视转塔、激光测距仪", "液压机械操纵，未采用电传飞控", "座舱风挡和装甲可承受7.62至12.7 mm枪弹及20 mm炮弹破片"],
+    "notes": "Mi-28N的集成火控系统使飞行员可用头盔显示器指示目标，由武器操作员完成瞄准和发射；机身结构在Mi-28基础上保留抗坠毁座椅和吸能起落架。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "固定式前三点起落架加尾轮：前起落架双轮，主起落架单轮，尾部有尾轮",
+    "notes": "起落架和座椅可吸收坠撞能量，公开资料称乘员可承受约12 m/s的垂直坠落；起落架不可收放。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 2350, "unit": "kg", "basis": "reported", "note": "Mi-28N最大外挂载荷", "sourceIds": ["s1"] },
+    "hardpoints": 4,
+    "gun": "1× 30 mm 2A42机炮（250发，机头下方炮塔，可左右转动约110°）",
+    "weapons": [
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "短翼下4个外挂点；可用B-8V20火箭巢，每巢20枚S-8，公开典型挂载约40枚；另有S-13火箭（未列入本目录）。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "9k121-vikhr",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "unconfirmed",
+        "note": "公开资料将Vikhr列为Mi-28系列可选武器，但Mi-28N的标准反坦克导弹是9M120 Ataka（本目录未收录）；Vikhr-1主要见于Mi-28NM的武器适配报道，Mi-28N上的批量集成未获确认。",
+        "sourceIds": ["s1", "s5"]
+      },
+      {
+        "weaponId": "igla-s",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "Mi-28N通常使用Igla-V（9M39，本目录未收录）等近距空空导弹；Igla-S（9K338）在Mi-28N上的集成未见公开确认。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "俄军Mi-28N的制式反坦克武器为9M120 Ataka；Mi-28NM可挂LMUR（产品305）和Khrizantema-VM等，均未列入本目录。翼尖/翼下还可挂R-73、Verba等空空导弹，此处未单列。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-28n/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "MAKS-2013 航展上静态展示的米-28N 攻击直升机（37号），绿色迷彩机身、桅顶球形雷达罩与短翼挂载清晰可见",
+      "caption": "2013年8月，米-28N（37号）在莫斯科茹科夫斯基举行的 MAKS-2013 航展上展出，旋翼桅顶装有球形雷达罩。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi-28N_-_MAKS2013firstpix14.jpg",
+      "sourceTitle": "File:Mi-28N - MAKS2013firstpix14.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-28n/photo-2.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空天军的米-28N 攻击直升机（82号）在跑道上滑行，机头下方装有光电转塔",
+      "caption": "2023年7月，俄罗斯国防部发布的列宁格勒州俄空天军米-28N（82号）直升机照片。",
+      "author": "Ministry of Defence of the Russian Federation",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi-28N_of_Russian_VKS_in_Leningrad_Region.jpg",
+      "sourceTitle": "File:Mi-28N of Russian VKS in Leningrad Region.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mi-28n/photo-3.jpg",
+      "width": 1280,
+      "height": 850,
+      "alt": "米-28N 攻击直升机在“军队-2016”论坛飞行表演中释放热诱饵弹，阴云天空中形成放射状烟迹",
+      "caption": "2016年9月，米-28N 在“军队-2016”（Army-2016）国际军事技术论坛上进行飞行表演时释放红外诱饵弹。",
+      "author": "SergeyGromov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi-28N_hooting_off_false_thermal_targets.jpg",
+      "sourceTitle": "File:Mi-28N hooting off false thermal targets.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-28",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1391639663"
+    },
+    {
+      "id": "s2",
+      "title": "Ми-28НМ: ночной суперохотник для армии",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/news/mi-28nm-nochnoy-superokhotnik-dlya-armii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "В войска Южного военного округа поступила партия новейших ударных вертолетов Ми-28Н",
+      "publisher": "Министерство обороны Российской Федерации",
+      "url": "https://structure.mil.ru/structure/okruga/south/news/more.htm?id=12066710@egNews",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "«Вертолеты России» поставили Министерству обороны РФ партию вертолетов Ми-28Н «Ночной охотник»",
+      "publisher": "Rostec / Russian Helicopters",
+      "url": "https://www.rostec.ru/content/files/press-rel/press-release-Russian-Helicopters-Minoborony-Mi-28H.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "К Дню Армейской авиации – ударный вертолёт Ми-28НМ",
+      "publisher": "Авиация России",
+      "url": "https://aviation21.ru/k-dnyu-armejskoj-aviacii-udarnyj-vertolyot-mi-28nm/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

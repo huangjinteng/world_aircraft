@@ -1,0 +1,97 @@
+{
+  "id": "an-26-family",
+  "name": { "zh": "安-26 / 安-32 轻型运输机系列", "en": "Antonov An-26 / An-32 light transport family" },
+  "aliases": ["An-26", "An-32", "Curl", "Cline", "安-26", "安-32", "安-24运输机改型"],
+  "summary": "安东诺夫以安-24为基础发展的双发涡桨轻型运输机家族：安-26于1969年首飞、1972年服役；安-32是换装更大功率发动机、改善高温高原性能的改进型，1976年首飞。两者均采用尾部货舱坡道，可运人员、伞兵和货物；截至2026年仍有多个军用和民用用户。",
+  "timeline": [
+    {
+      "id": "an-26",
+      "designation": "An-26",
+      "designationEn": "An-26 Curl",
+      "year": "1969",
+      "status": "in-service",
+      "aircraftId": "an-26",
+      "summary": "1969年5月21日首飞，1972年开始服役；双发涡桨，尾部货舱门可下放或滑入机腹，可载约5.5吨或40人。截至2026年仍多国在用，部分早期用户已退役。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "an-32",
+      "designation": "An-32",
+      "designationEn": "An-32 Cline",
+      "year": "1976",
+      "status": "in-service",
+      "aircraftId": "an-32",
+      "summary": "应印度空军需求在安-26基础上研制，换装大功率AI-20系列涡桨并加强增升装置，1976年7月9日首飞；设计可在海拔4,500 m和高气温环境使用，1982年起批量生产。",
+      "sourceIds": ["f2", "f4"]
+    },
+    {
+      "id": "an-32b",
+      "designation": "An-32B",
+      "designationEn": "An-32B",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "1987年5月11日苏联批准安-32改进方案并赋予An-32B编号，成为主要生产型；后续B-100/RE等现代化型最大起飞重量28.5吨、商载7.5吨，其中RE型是印度空军现役机队升级的重点。",
+      "sourceIds": ["f2", "f4"]
+    },
+    {
+      "id": "an-32p",
+      "designation": "An-32P Firekiller",
+      "designationEn": "An-32P Firekiller",
+      "year": "1993",
+      "status": "in-service",
+      "summary": "消防改型，1993年2月16日首飞，1995年取得限制类型号合格证；可装两具外置水箱并投放约8吨灭火剂。乌克兰紧急情况部门自2008年起使用4架，并有海外支援部署记录。",
+      "sourceIds": ["f2", "f4", "f5"]
+    },
+    {
+      "id": "an-26-100",
+      "designation": "An-26-100",
+      "designationEn": "An-26-100",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "客货两用/民用运输改型，1999年起在基辅工厂由安-26改装；保留尾部货舱坡道，可在货运和人员运输构型间转换。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-26",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-26",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Antonov An-32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-32",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "AN-26",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-26",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "AN-32",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-32",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Ukraine Sends An-32P Firefighting Aircraft to Assist Portugal in Combating Forest Fires",
+      "publisher": "Militarnyi",
+      "url": "https://militarnyi.com/en/news/ukraine-sends-an-32p-firefighting-aircraft-to-assist-portugal-in-combating-forest-fires/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

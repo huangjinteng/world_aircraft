@@ -1,0 +1,70 @@
+{
+  "id": "an-8-family",
+  "name": { "zh": "安-8系列", "en": "Antonov An-8 family" },
+  "aliases": ["An-8 family", "An-8", "安-8", "Camp"],
+  "summary": "安东诺夫在1950年代研制的双发涡桨轻型军用运输机家族，作为Li-2的后继，采用上单翼、后部货舱门、机头领航员舱和机尾自卫炮塔，1956年首飞、1958年开始交付，共生产约151架。An-8主要装备苏联空军和民航，An-8T可用于运输燃油，An-8RU试验过火箭助推起飞，另有An-8M反潜和An-8PS搜救等未实施项目。俄国内于1990年代初停用，2004年安东诺夫撤销适航支持，少数海外用户在约2010年前后退出，至2026年全家族已退役。",
+  "timeline": [
+    {
+      "id": "izdeliye-p",
+      "designation": "Izdeliye P（An-8原型）",
+      "designationEn": "Izdeliye P (An-8 prototype)",
+      "year": "1956",
+      "status": "retired",
+      "summary": "安东诺夫内部代号P的原型，装TV-2涡桨发动机，1956年2月11日首飞，同年8月18日在图希诺公开亮相；因发动机与操纵品质问题未直接投产，改进后发展为An-8。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "an-8",
+      "designation": "An-8",
+      "designationEn": "An-8",
+      "year": "1958",
+      "status": "retired",
+      "aircraftId": "an-8",
+      "summary": "换装AI-20D并放大尾翼后的批产型，1958年起在塔什干制造，至1961年共生产约151架；可载60名士兵/40名乘客或11,000 kg，装备苏联空军和民航。俄国内1990年代初停用，2004年失去适航支持，2026年已全数退役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "an-8t",
+      "designation": "An-8T",
+      "designationEn": "An-8T (fuel transport)",
+      "status": "retired",
+      "summary": "燃油运输改型，货舱可装专用燃油罐，用于运送汽车/航空燃油或硝酸、液氧等火箭推进剂；未形成大规模改装。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "an-8ru",
+      "designation": "An-8RU",
+      "designationEn": "An-8RU (rocket-boosted test aircraft)",
+      "year": "1964",
+      "status": "cancelled",
+      "summary": "1964年改装的火箭助推试验机，在机身两侧加装两枚火箭助推器，以验证单发失效后的起飞能力；首架原型在试验中坠毁，项目放弃。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-8",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-8",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "70 years of the An-8 transport aircraft",
+      "publisher": "State Museum of Aviation of Ukraine",
+      "url": "https://aviamuseum.com.ua/en/news/museum-news/1635-70-years-of-the-an-8-transport-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "il-62-family",
+  "name": { "zh": "伊尔-62系列", "en": "Ilyushin Il-62 family" },
+  "aliases": ["Il-62", "IL-62", "伊尔-62", "Classic"],
+  "summary": "伊留申设计局研制的苏联第一代远程四发喷气客机家族，从Il-62基本型发展到换装D-30KU的Il-62M、提高载客量的Il-62MK和货运改型Il-62MGr；2026年民航已基本退役，仅剩极少量政府、军用和货运飞机。",
+  "timeline": [
+    {
+      "id": "il-62",
+      "designation": "Il-62",
+      "designationEn": "Ilyushin Il-62",
+      "year": "1963",
+      "status": "retired",
+      "summary": "基本型，1963年1月2日首飞，1967年9月15日投入莫斯科—蒙特利尔航线；装四台NK-8涡扇发动机，标准载客约174人，共生产94架。俄罗斯民航已停用，少量飞机曾作为政府/军用要客专机。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "il-62m",
+      "designation": "Il-62M",
+      "designationEn": "Ilyushin Il-62M",
+      "year": "1971",
+      "status": "in-service",
+      "aircraftId": "il-62m",
+      "summary": "1971年首飞、1973年投入航线，换装四台D-30KU涡扇发动机、增加垂尾油箱并改进机翼与导航设备，载客168至186人，共生产193架。2026年仅剩俄空天军、朝鲜政府和拉达航空等极少量政府/军用/货运飞机，民航已基本退役。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "il-62mk",
+      "designation": "Il-62MK",
+      "designationEn": "Ilyushin Il-62MK",
+      "year": "1978",
+      "status": "retired",
+      "summary": "1978年推出的中程改型，加强机翼和起落架、提高最大起飞重量，载客量增至195人（另有198座说法）。其是否独立量产在公开资料中存在分歧：有资料称生产约20架，也有资料认为该改型仅停留在项目阶段，强化机翼的Il-62M常被误称为MK。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "il-62mgr",
+      "designation": "Il-62MGr",
+      "designationEn": "Ilyushin Il-62MGr (cargo conversion)",
+      "year": "2006",
+      "status": "in-service",
+      "summary": "由Il-62M客机改装的货运型，由喀山航空生产厂完成设计和改装，2006年初首飞；最大商载约40吨，航程约5,500 km，目前仅极少数货运用户（如白俄罗斯拉达航空）使用。",
+      "sourceIds": ["f1", "f3", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-62",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-62",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1387325933"
+    },
+    {
+      "id": "f2",
+      "title": "Ил-62",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-62",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "156747192"
+    },
+    {
+      "id": "f3",
+      "title": "Kazan aircraft plant to refurbish Il-62M airliners into cargo planes",
+      "publisher": "Interfax",
+      "url": "https://www.interfax-russia.ru/military/news_eng/116922",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "Ilyushin Il-62: Specs, History, Who Flies It",
+      "publisher": "AeroCorner",
+      "url": "https://aerocorner.com/aircraft/ilyushin-il-62/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

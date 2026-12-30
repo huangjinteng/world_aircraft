@@ -1,0 +1,88 @@
+{
+  "id": "mig-17-family",
+  "name": { "zh": "米格-17“壁画”系列", "en": "Mikoyan-Gurevich MiG-17 family" },
+  "aliases": ["MiG-17", "Fresco", "壁画", "米格-17", "Lim-5", "J-5", "歼-5"],
+  "summary": "米格-17是苏联米高扬-古列维奇设计局在米格-15基础上研制的跨音速战斗机，1950年首飞、1952年服役；F型换装加力发动机并成为最著名的改型，PF/PFU等截击型与AS对地攻击型构成完整谱系，曾广泛出口并授权波兰、中国生产。苏联及主要用户已退役，中国歼-5/F-5等衍生型在个别国家仍有使用。",
+  "timeline": [
+    {
+      "id": "mig-17",
+      "designation": "米格-17（SI）",
+      "designationEn": "Mikoyan-Gurevich MiG-17 (SI)",
+      "year": "1952",
+      "status": "retired",
+      "summary": "初始昼间型，1950年1月14日SI原型首飞，1952年10月进入苏联空军服役；装1门37 mm N-37和2门23 mm NR-23机炮，无加力发动机。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-17f",
+      "designation": "米格-17F“壁画-C”",
+      "designationEn": "Mikoyan-Gurevich MiG-17F Fresco-C",
+      "year": "1953",
+      "status": "retired",
+      "aircraftId": "mig-17f",
+      "summary": "换装带加力燃烧室的VK-1F发动机，1953年开始生产，是MiG-17系列产量最大、最著名的改型；在越南战争中广泛使用，苏联及主要用户已退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mig-17as",
+      "designation": "米格-17AS",
+      "designationEn": "Mikoyan-Gurevich MiG-17AS",
+      "year": "1953",
+      "status": "retired",
+      "summary": "以MiG-17A/F为基础加装AS-21火箭系统的对地攻击改型，1953年由OKB-155开始改装；可使用S-21（210 mm）或TRS-190（190 mm）无制导火箭，产量有限。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "mig-17pf",
+      "designation": "米格-17PF“壁画-D”",
+      "designationEn": "Mikoyan-Gurevich MiG-17PF Fresco-D",
+      "year": "1954",
+      "status": "retired",
+      "summary": "全天候截击型，装“红宝石”（Izumrud）系列雷达并保留机炮，1954年完成测试后投产，共生产668架；主要依赖地面引导执行要地防空，现已退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "mig-17pfu",
+      "designation": "米格-17PFU/PM“壁画-E”",
+      "designationEn": "Mikoyan-Gurevich MiG-17PFU Fresco-E",
+      "year": "1956",
+      "status": "retired",
+      "summary": "导弹截击型，取消机炮，挂4枚K-5（AA-1）波束制导空空导弹；1956年从MiG-17PF等改装约47架，是最早的导弹化米格-17改型之一。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan-Gurevich MiG-17F",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Article/196057/mikoyan-gurevich-mig-17f/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "MiG-17 Strike Fighter",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/history/mig-17-strike.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "WSK Lim-5 (lic. Mikojan-Guriewicz MiG-17F)",
+      "publisher": "Polish Aviation Museum in Kraków",
+      "url": "https://muzeumlotnictwa.pl/en/eksponaty/wsk-lim-5-lic-mikojan-guriewicz-mig-17f-2/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "mig-25rb",
+  "familyId": "mig-25-family",
+  "name": {
+    "zh": "米格-25RB“狐蝠-B”",
+    "en": "Mikoyan-Gurevich MiG-25RB",
+    "aliases": ["MiG-25RB", "米格-25RB", "Foxbat-B", "Foxbat B", "狐蝠B", "02B"]
+  },
+  "categoryId": "special",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mikoyan-gurevich", "role": "prime" }
+  ],
+  "status": "retired",
+  "firstFlight": "1964-03-06",
+  "introduced": "1970",
+  "summary": "米格-25RB“狐蝠-B”是米格-25的侦察轰炸型，1970年服役，装侦察相机与电子情报设备、自动轰炸系统，可挂4至8枚FAB-500炸弹。该型在苏联/俄罗斯、印度、阿尔及利亚、叙利亚等国服役；叙利亚剩余飞机于2024年12月被以色列空袭摧毁，2026年已无确认的在役用户，但阿尔及利亚可能保留少量可飞飞机。",
+  "overview": [
+    {
+      "text": "米格-25RB是米格-25R侦察型的改进型，增加“Peleng”自动轰炸系统，可在高空高速水平飞行中投放炸弹。1964年3月6日首飞的Ye-155R-1是侦察型原型，批产R型于1969年开始生产，RB型于1970年服役；该系列在苏联/俄罗斯、乌克兰、哈萨克斯坦、印度、阿尔及利亚、叙利亚、伊拉克、利比亚等国使用。",
+      "sourceIds": ["s1", "s4", "s6"]
+    },
+    {
+      "text": "RB型保留了大后掠翼、双发双垂尾和钢制机体，装侦察相机、电子情报设备与“Peleng”瞄准/轰炸系统，无内装机炮，也不携带空空导弹。其轰炸能力主要用于对已知坐标的面状目标投放无制导炸弹：维基百科称可挂8枚FAB-500，另有资料称早期批产型仅能挂4枚，后续通过翼下挂架和复合挂架增加到6枚乃至10枚（约5,000 kg）；本档案采用4,000 kg、4至8枚的公开值，并在备注中说明差异。",
+      "sourceIds": ["s1", "s5", "s6"]
+    },
+    {
+      "text": "2026年，FlightGlobal的《World Air Forces 2026》未列出任何在役米格-25；阿尔及利亚在2024年11月阅兵中仍展示了可飞的米格-25RBV，2026年有报道称其保留少量可飞飞机用于侦察，但未计入现役。叙利亚剩余的米格-25于2024年12月阿萨德政权倒台后的以色列空袭中被摧毁，伊拉克的飞机在2003年战争中被掩埋或缴获，其中一架MiG-25RB后来入藏美国空军国家博物馆。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["侦察机", "侦察轰炸机", "高空高速", "苏联防空军", "米格-25改型", "Foxbat", "退役"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座侦察轰炸机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 23.82, "unit": "m", "basis": "reported", "note": "含机头空速管；部分资料列不含空速管约21.55 m。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.01, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 6.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 61.4, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 20000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 36720, "unit": "kg", "basis": "reported", "note": "维基百科按MiG-25P/PD规格列出；RB/RBS型的正常起飞重量另有约37,100 kg的记载。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 3000, "unit": "km/h", "basis": "reported", "note": "高空，受热限制约Mach 2.83；无外挂侦察构型有时可超过Mach 2.8，挂弹时速度与升限下降。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 920, "unit": "km", "basis": "reported", "note": "无炸弹侦察构型；带炸弹时约650 km。", "sourceIds": ["s5"] },
+    "serviceCeiling": { "value": 23000, "unit": "m", "basis": "reported", "note": "无炸弹侦察构型；带炸弹时约21,000 m。", "sourceIds": ["s5"] },
+    "rateOfClimb": { "value": 208, "unit": "m/s", "basis": "reported", "note": "MiG-25系列规格值；RB型随挂载变化。", "sourceIds": ["s1"] },
+    "notes": "RB型性能与挂载/任务剖面关系很大：无炸弹侦察时升限约23,000 m、作战半径约920 km；带炸弹时约21,000 m、650 km。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处由最大速度、升限与侦察任务数据生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Tumansky R-15B-300",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 73.5, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 100.1, "unit": "kN", "basis": "reported", "note": "部分资料称侦察型使用R-15BD-300并给出约109.8 kN（24,675 lbf）的加力推力；本档案采用维基百科与博物馆的R-15B-300数据。", "sourceIds": ["s1", "s3", "s6"] },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械/液压式飞行操纵",
+    "features": ["液压助力操纵，无电传飞控", "双发、双垂尾、高置后掠翼布局", "配自动飞行控制系统与导航/轰炸设备"],
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 4000, "unit": "kg", "basis": "reported", "note": "维基百科称8枚FAB-500（约4,000 kg）；另有6枚或最多10枚（约5,000 kg）的公开说法，取决于批型与挂架。", "sourceIds": ["s1", "s6"] },
+    "hardpoints": 6,
+    "gun": "无内装机炮",
+    "weapons": [
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级无制导炸弹，由“Peleng”系统实施自动轰炸；可挂4至8枚（部分资料称最多10枚）。", "sourceIds": ["s1", "s5", "s6"] }
+    ],
+    "notes": "MiG-25RB是侦察/轰炸型，不具备空空导弹能力，故未列任何空空武器。硬点数量按1995年《Air & Space Forces Magazine》所述2个机腹+4个翼下挂架计为6个；早期批产型仅用机腹挂架携带4枚炸弹，后续增加的挂架使载弹量提高。",
+    "sourceIds": ["s1", "s5", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-25rb/hero.jpg",
+      "width": 1280,
+      "height": 850,
+      "alt": "俄罗斯空军米格-25RB 侦察/轰炸机正面滑行",
+      "caption": "俄罗斯空军的一架米格-25RB 在跑道上滑行。RB 型在侦察型米格-25R 基础上增加了轰炸能力，机头内布置侦察相机，并可挂载侦察与对地攻击载荷。",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Mikoyan-Gurevich_MiG-25RB_Beltyukov-1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-25rb/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "米格-25RB 双发加力起飞，尾后视角",
+      "caption": "米格-25RB 双发加力起飞，尾后视角可见其双垂尾与两台加力涡喷发动机。该型是兼具高速侦察与对地轰炸能力的米格-25RB。",
+      "author": "Alex Beltyukov - RuSpotters Team",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-25RB%2C_Russia_-_Air_Force_AN2158681.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-25rb/photo-3.jpg",
+      "width": 1200,
+      "height": 798,
+      "alt": "米格-25RB（机号 48）飞行中，起落架放下",
+      "caption": "俄罗斯空军米格-25RB（机号 48）进场降落，起落架已放下。其机头为侦察型构型，机身采用灰色涂装。",
+      "author": "Toshi Aoki - JP Spotters",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-25RB%2C_Russia_-_Air_Force_AN1978760.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-25 FOXBAT (MIKOYAN-GUREVICH)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/airdef/mig-25.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Mikoyan-Gurevich MiG-25",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196331/mikoyan-gurevich-mig-25/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "MiG-25 FOXBAT - Variants",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/mig-25-variants.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Soviet Spyplanes of the Cold War",
+      "publisher": "Archive.org (book scan)",
+      "url": "https://www.archive.org/download/sovietspyplanesofthecoldwar/Soviet%20Spyplanes%20of%20the%20Cold%20War.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "MiG-25R (\"Foxbat\")",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/1995/10/1095_Oct1995.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

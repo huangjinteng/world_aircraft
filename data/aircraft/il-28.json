@@ -1,0 +1,197 @@
+{
+  "id": "il-28",
+  "familyId": "il-28-family",
+  "name": {
+    "zh": "伊尔-28",
+    "en": "Ilyushin Il-28",
+    "aliases": ["Il-28", "Ил-28", "Beagle", "伊尔-28", "H-5", "轰-5", "轰5"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "ilyushin", "role": "prime", "note": "伊留申设计局研制；苏联多家工厂批量生产，中国哈尔滨飞机制造厂在未获许可的情况下自行仿制生产H-5（轰-5）" }
+  ],
+  "status": "retired",
+  "firstFlight": "1948-07-08",
+  "introduced": "1950",
+  "summary": "伊留申设计局研制的双发喷气式战术轰炸机，1948年7月8日首飞、1950年开始服役，是苏联第一种大批量生产的喷气轰炸机。乘员3人，内弹舱最大载弹3,000千克，装4门23毫米机炮；苏联共生产6,316架并出口约20国，中国自行仿制的轰-5生产了数百架。苏、中、罗等主要用户均已退役，但朝鲜仍保有少量Il-28/H-5，故本档案按主要用户状态记为retired并保留例外说明。",
+  "overview": [
+    {
+      "text": "Il-28是伊留申设计局在1947年底开始研制的双发喷气式战术轰炸机。飞机以英国提供的“尼恩”发动机及其苏联仿制型RD-45为动力，原型机于1948年7月8日由试飞员科基纳基首飞，1949年完成国家试验后获准大批量生产，1950年开始交付部队；苏联共生产6,316架。中国从1952年起获得250余架苏联制造的Il-28，随后在未获生产许可的情况下自行仿制，1966年9月25日轰-5首飞，至1984年停产；中西方资料对轰-5产量的统计口径不一（西方资料称320架以上，中国公开资料称各型共交付507架）。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "Il-28采用平直上单翼、翼下吊舱发动机和后掠尾翼布局，乘员3人分置于加压舱内：领航员兼轰炸员在机头玻璃舱，飞行员在气泡座舱，通信射击员在机尾炮塔舱。机头装2门固定23毫米机炮，尾炮塔装2门23毫米机炮；机身内弹舱可携带4枚100千克炸弹（独立容器）或最大3,000千克的单枚/组合炸弹，正常载弹量约1,000千克。芬兰空军博物馆指出该机操纵无助力、杆力较重。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "Il-28广泛出口至约20个国家，参加过苏伊士运河危机、第三次中东战争、第四次中东战争、越南战争和阿富汗战争等。苏联前线航空兵在20世纪50年代末逐步将其转为二线用途，部分一直使用到80年代；中国轰-5在1987—2009年间分批退役，罗马尼亚的轰-5/Il-28机队使用到2001年，芬兰的Il-28R用到1981年。据公开资料，截至2023年朝鲜是唯一的剩余用户，约保有80架Il-28/H-5（其中约36架可用）。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["轰炸机", "Il-28", "伊尔-28", "Beagle", "喷气式轰炸机", "H-5", "轰-5", "bomber"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员、领航员/轰炸员和尾炮射手" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 17.65, "unit": "m", "basis": "reported", "note": "波兰和芬兰博物馆的Il-28R展机亦为17.65米", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 21.45, "unit": "m", "basis": "reported", "note": "Il-28基本型；带翼尖副油箱的Il-28R为22.65米", "sourceIds": ["s1", "s2", "s3"] },
+    "height": { "value": 6.7, "unit": "m", "basis": "reported", "note": "芬兰博物馆的Il-28R展机数据为6.55米", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 60, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 12890, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 21200, "unit": "kg", "basis": "reported", "note": "正常起飞重量约18,400千克", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 902, "unit": "km/h", "basis": "reported", "note": "4,500米高度；芬兰博物馆给同样数值", "sourceIds": ["s1", "s3"] },
+    "cruiseSpeed": { "value": 770, "unit": "km/h", "basis": "reported", "note": "10,000米高度；中国轰-5资料另给5,000米696 km/h、10,000米559 km/h", "sourceIds": ["s1"] },
+    "range": { "value": 2180, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12300, "unit": "m", "basis": "reported", "note": "中国轰-5资料给12,500米", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 15, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 353, "unit": "kg/m²", "basis": "calculated", "note": "按最大起飞重量21,200千克与翼面积60平方米计算，供参考", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov VK-1A",
+      "type": "离心式涡轮喷气发动机",
+      "thrustDry": { "value": 26.5, "unit": "kN", "basis": "reported", "note": "单台约6,000 lbf；中国轰-5使用涡喷-5甲，单台约26.48 kN", "sourceIds": ["s1"] },
+      "notes": "早期原型使用英国“尼恩”发动机，后改苏联仿制型RD-45，量产型换装VK-1/VK-1A。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式（无助力）操纵",
+    "features": ["平直上单翼、翼下发动机吊舱", "前三点式可收放起落架", "机尾遥控炮塔", "三人加压座舱"],
+    "notes": "芬兰空军博物馆称该机操纵无助力、杆力较重；副翼、升降舵和方向舵均由机械连杆/钢索驱动。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前轮向后收，主轮向前收入发动机短舱",
+    "notes": "常规液压收放；中国轰-5尾端装有减速伞。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内弹舱最大载弹量约3,000千克；正常载弹量约1,000千克",
+      "sourceIds": ["s1"]
+    },
+    "gun": "4×23 mm NR-23 机炮（机头2门、尾炮塔2门）",
+    "weapons": [
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "内弹舱可携带250千克级航空炸弹；中国轰-5资料称弹舱可挂12枚250千克炸弹。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "内弹舱可携带500千克级航空炸弹；中国轰-5资料称弹舱可挂4枚500千克炸弹。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "基本型炸弹全部置于机身弹舱；尾炮塔在部分后期飞机上被拆除以减重。Il-28T可挂鱼雷、Il-28N具备核轰炸能力等特殊挂载未在本目录武器白名单中单列。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-28/monino.jpg",
+      "width": 1024,
+      "height": 685,
+      "alt": "草地上的银色伊尔-28 轰炸机，机头有玻璃轰炸舱，机翼下挂有发动机短舱，机身涂红色 04",
+      "caption": "莫尼诺俄罗斯空军中央博物馆展出的伊尔-28 战术轰炸机（红色 04 号），机头为领航员/投弹手玻璃舱。",
+      "author": "Peer.Gynt",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_Bomber_Ilyushin_Il-28._%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%BE%D0%BC%D0%B1%D0%B0%D1%80%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA_%D0%98%D0%BB-28.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "gatow",
+      "type": "photo",
+      "src": "/media/aircraft/il-28/gatow.jpg",
+      "width": 1280,
+      "height": 636,
+      "alt": "停放在博物馆场地的东德伊尔-28 轰炸机，银灰色机身侧面涂有黑色编号 208，机头为玻璃舱",
+      "caption": "柏林-加托夫德国联邦国防军军事历史博物馆展出的伊尔-28（出厂号 55006448，机身编号 208），曾隶属东德空军。",
+      "author": "Ad Meskens",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Gatow_Luftwaffenmuseum_Ilyushin_Il-28_03.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "warsaw",
+      "type": "detail",
+      "src": "/media/aircraft/il-28/warsaw.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "伊尔-28 机头近景，玻璃轰炸舱、驾驶舱与红色 65 号机身编号清晰可见，机翼下挂有发动机短舱",
+      "caption": "华沙波兰军事技术博物馆展出的伊尔-28，机身涂装编号 65（实际序号 22，出厂号 56729）；2013 年摄。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_IL-28_Beagle_%2765%27_(11122678506).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Iliuszyn Ił-28R",
+      "publisher": "Polish Aviation Museum in Kraków",
+      "url": "https://muzeumlotnictwa.pl/en/exhibits/iliuszyn-il-28r-2/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Ilyushin Il-28R (NH-4)",
+      "publisher": "Finnish Air Force Museum",
+      "url": "https://airforcemuseum.fi/museum%2520objects/ilyushin-il-28r-nh-4/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "[科普中国]-轰5轻型轰炸机",
+      "publisher": "科普中国（中国科协）",
+      "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=332820&business_type=100&classify=0",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

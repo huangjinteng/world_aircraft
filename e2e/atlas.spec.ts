@@ -94,6 +94,60 @@ test.describe("世界飞机大全", () => {
     await expect(page.getByText("歼-16D").first()).toBeVisible();
   });
 
+  test("Antonov manufacturer page and heavy transport family are present", async ({ page }) => {
+    await page.goto("/manufacturer/antonov");
+    await expect(page.getByRole("heading", { level: 1, name: "安东诺夫" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 安-225/ }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 安-2\b/ }).first()).toBeVisible();
+
+    await page.goto("/aircraft/an-225");
+    await expect(page.getByRole("heading", { level: 1, name: /安-225/ })).toBeVisible();
+
+    await page.goto("/family/an-124-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: /安-124 \/ 安-225/ }),
+    ).toBeVisible();
+  });
+
+  test("MiG lineage spans early fighters through modern variants", async ({ page }) => {
+    await page.goto("/manufacturer/mikoyan-gurevich");
+    await expect(page.getByRole("heading", { level: 1, name: "米高扬-格列维奇" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 .*MiG-3/ }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 .*米格-31BM/ }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 .*MiG-35/ }).first()).toBeVisible();
+
+    await page.goto("/family/mig-1-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: "米格-1 / 米格-3 系列" }),
+    ).toBeVisible();
+
+    await page.goto("/family/mig-25-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: "米格-25 / 米格-31 系列" }),
+    ).toBeVisible();
+
+    await page.goto("/aircraft/mig-3");
+    await expect(page.getByRole("heading", { level: 1, name: /MiG-3/ })).toBeVisible();
+  });
+
+  test("v0.4 Soviet, Swedish, French, British and German additions are browsable", async ({ page }) => {
+    await page.goto("/manufacturer/saab");
+    await expect(page.getByRole("heading", { level: 1, name: "萨博" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 Saab JAS 39C/ }).first()).toBeVisible();
+
+    await page.goto("/aircraft/mirage-2000-5");
+    await expect(page.getByRole("heading", { level: 1, name: /幻影.*2000-5/ })).toBeVisible();
+
+    await page.goto("/aircraft/fw-190a-8");
+    await expect(page.getByRole("heading", { level: 1, name: /Fw 190A-8/ })).toBeVisible();
+
+    await page.goto("/family/harrier-family");
+    await expect(page.getByRole("heading", { level: 1, name: /鹞.*系列/ })).toBeVisible();
+
+    await page.goto("/aircraft/avro-vulcan-b2");
+    await expect(page.getByRole("heading", { level: 1, name: /火神.*B\.2/ })).toBeVisible();
+  });
+
   test("mobile filter dialog works", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/browse");

@@ -1,0 +1,204 @@
+{
+  "id": "mig-27k",
+  "familyId": "mig-23-family",
+  "name": {
+    "zh": "米格-27K“鞭挞者-J2”",
+    "en": "Mikoyan MiG-27K",
+    "aliases": ["MiG-27K", "米格-27K", "Flogger-J2", "Flogger J2", "鞭挞者J2", "32-26"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mikoyan-gurevich", "role": "prime" }
+  ],
+  "status": "retired",
+  "firstFlight": "1974-12",
+  "introduced": "1980",
+  "retired": "2023",
+  "summary": "米格-27K“鞭挞者-J2”是米格-27对地攻击机系列中航电与精确打击能力最强的苏联改型，1974年12月首飞、1980年正式列装，装“Kaira”电视/激光瞄准系统和GSh-6-30旋转机炮，可挂Kh-25、Kh-29等精确制导弹药。随着俄罗斯、哈萨克斯坦等用户退役，米格-27系列已于2023年全部退出现役。",
+  "overview": [
+    {
+      "text": "米格-27由米格-23发展而来，保留变后掠翼和单发布局，但为低空攻击优化：机头改为下倾的“鸭嘴”外形，取消截击雷达，换装激光测距/目标指示装置，座舱增加装甲，进气道和喷口简化，起落架加强。米格-27于1975年进入苏联空军前线服役，主要装备方面军航空兵，并出口印度、斯里兰卡等国；苏联/俄罗斯、印度等国将其用于对地攻击和近距空中支援。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "MiG-27K（产品32-26）是苏联最先进的批产型，1974年12月首飞（乌克兰博物馆记为12月29日），1976年起在伊尔库茨克生产（GlobalSecurity记为1977年投产），1980年7月26日正式列装。该型装“Kaira”电视/激光瞄准系统和“Orbita-20-23K”机载计算机，可投放KAB-500L/Kr等制导炸弹，并挂Kh-25ML、Kh-29L/T等空地导弹；装1门30毫米GSh-6-30旋转机炮，最大载弹量4,000公斤，共有7个挂点。",
+      "sourceIds": ["s1", "s2", "s4", "s5", "s6"]
+    },
+    {
+      "text": "MiG-27K因缺乏飞行员装甲而未参加阿富汗战争；苏联/俄罗斯自1990年代起逐步退役。获许可生产的印度MiG-27ML（并非K型）于2019年12月全部退役，哈萨克斯坦的MiG-27（含K型）于2023年退役并于2024年拍卖。2026年公开资料显示米格-27已无在役用户。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["第三代战斗机", "对地攻击机", "变后掠翼", "精确对地攻击", "米格-27改型", "苏联空军", "Flogger", "退役"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座对地攻击机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 17.08, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s4"] },
+    "wingspan": { "value": 13.97, "unit": "m", "basis": "reported", "note": "机翼完全展开状态；完全后掠时7.78 m。", "sourceIds": ["s1"] },
+    "height": { "value": 5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 37.35, "unit": "m²", "basis": "reported", "note": "机翼完全展开状态。", "sourceIds": ["s1"] },
+    "notes": "The World Wars.net列机长17.14 m、翼展13.97 m，与维基百科的17.08 m仅有小幅差异。"
+  },
+  "weights": {
+    "empty": { "value": 11908, "unit": "kg", "basis": "reported", "note": "The World Wars.net列空重11,600 kg。", "sourceIds": ["s1", "s4"] },
+    "maxTakeoff": { "value": 20670, "unit": "kg", "basis": "reported", "note": "The World Wars.net列最大起飞重量20,500 kg、正常起飞重量18,100 kg。", "sourceIds": ["s1", "s4"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1885, "unit": "km/h", "basis": "reported", "note": "8,000 m高空，约Mach 1.7；海平面1,350 km/h（Mach 1.09）。The World Wars.net列最大Mach 1.6。", "sourceIds": ["s1", "s4"] },
+    "combatRadius": { "value": 780, "unit": "km", "basis": "reported", "note": "维基百科列作战半径780 km；另列挂2枚Kh-29时540 km（带3个副油箱）与225 km（无副油箱）的数据，原文对挂载条件的表述不够一致。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2500, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 14000, "unit": "m", "basis": "reported", "note": "The World Wars.net列15,600 m。", "sourceIds": ["s1", "s4"] },
+    "rateOfClimb": { "value": 200, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 605, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.62, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "主要数据取自维基百科MiG-27K规格表（其数据源为airforce-technology.com）；The World Wars.net另列最大速度Mach 1.6、升限15,600 m、航程1,810–2,220 km，数值差异明显。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Tumansky R-29-B-300",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 78.5, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 112.8, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械/液压式飞行操纵",
+    "features": ["变后掠翼（16°/45°/72°）", "液压助力操纵，无电传飞控", "取消截击雷达，机头下倾以改善对地视界", "起落架加强，适应简易跑道"],
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；起落架加强，可在简易跑道起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": { "value": 4000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s4"] },
+    "hardpoints": 7,
+    "gun": "1× 30 mm GSh-6-30 六管旋转机炮（300发；另有资料列260发）",
+    "weapons": [
+      { "weaponId": "kh-25", "roles": ["air-to-ground"], "integration": "integrated", "note": "Kh-25ML激光半主动制导空地导弹；MiG-27K还可使用Kh-27PS反辐射弹（本目录未收录）。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "kh-29", "roles": ["air-to-ground"], "integration": "integrated", "note": "Kh-29L激光制导、Kh-29T电视制导等型别，用于加固目标、桥梁和舰艇。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "s-5", "roles": ["air-to-ground"], "integration": "integrated", "note": "57 mm航空火箭弹。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "s-8", "roles": ["air-to-ground"], "integration": "integrated", "note": "80 mm航空火箭弹。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级无制导炸弹。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "fab-250", "roles": ["air-to-ground"], "integration": "integrated", "note": "250 kg级无制导炸弹。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "ofab-100", "roles": ["air-to-ground"], "integration": "integrated", "note": "100 kg级高爆破片炸弹（OFAB-100-120）。", "sourceIds": ["s1"] },
+      { "weaponId": "r-60", "roles": ["air-to-air"], "integration": "integrated", "note": "R-60M近距红外制导空空导弹，用于自卫。", "sourceIds": ["s1", "s4"] }
+    ],
+    "notes": "7个挂点（1个机身中线、4个机身、2个翼根挂架），最大载弹量4,000 kg。维基百科另列Kh-31P（仅评估）、KAB-500L/Kr制导炸弹等本目录未收录的武器。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-27k/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "喀山胜利公园展出的米格-27K（机号 41）右后方视角",
+      "caption": "2024 年 7 月摄于俄罗斯喀山胜利公园的米格-27K（机号 41）。K 型是米格-27 家族中配备“凯拉”（Kaira）激光/电视瞄准系统的改型，与由米格-23 发展的 BN 型不同。",
+      "author": "Mike1979 Russia",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kazan_MiG-27K_2024-07-18_2403.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-27k/photo-2.jpg",
+      "width": 1280,
+      "height": 659,
+      "alt": "英国纽瓦克航空博物馆展出的米格-27K（机号 71）",
+      "caption": "英国纽瓦克航空博物馆馆藏的米格-27K（机号 71），可见其下反的机头与机腹的 GSh-6-30 机炮。",
+      "author": "Roly-sisaphus",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-27K_%22Flogger%22%2C_Newark_Air_Museum%2C_Nottinghamshire.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-27k/photo-3.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空军米格-27K（机号 06）雪地侧面照",
+      "caption": "俄罗斯空军一架米格-27K（机号 06）在雪地中的侧面照，可见机头下方的光电瞄准窗口与机腹挂架。",
+      "author": "parfaits",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-27K%2C_Russia_-_Air_Force_AN1660244.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan MiG-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-27 FLOGGER",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/mig-27.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "MiG-27K (MiG 23) Flogger Fighter Bomber",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mig27/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "MiG-27 'Flogger'",
+      "publisher": "The World Wars.net",
+      "url": "http://www.theworldwars.net/weapons/entry.php?b=air&m=mig-27",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "MiG-27K aircraft",
+      "publisher": "Museum Fund of Ukraine",
+      "url": "https://museum.mincult.gov.ua/en/collections/litak-mih-27k",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Микоян, Гуревич МиГ-27К",
+      "publisher": "Уголок неба (airwar.ru)",
+      "url": "http://www.airwar.ru/enc/fighter/mig27k.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

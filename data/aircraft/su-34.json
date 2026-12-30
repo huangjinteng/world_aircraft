@@ -1,0 +1,299 @@
+{
+  "id": "su-34",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-34",
+    "en": "Sukhoi Su-34",
+    "aliases": ["Su-34", "苏-34", "Su-32", "Fullback", "鸭嘴兽", "Hellduck", "Platypus"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["ru"],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；批产由苏霍伊集团新西伯利亚飞机制造厂（NAPO）承担。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1990-04-13",
+  "introduced": "2014-03-20",
+  "summary": "苏-34 是苏-27 家族衍生的并列双座重型战斗轰炸机，1990 年首飞、2014 年正式服役，采用装甲座舱、鸭翼、V004 雷达和 12 个挂点，最大载弹量约 12,000–14,000 kg，主要执行对地/对海精确打击和纵深突防任务。俄空天军持续接收苏-34M，2026 年仍有新批次交付。",
+  "overview": [
+    {
+      "text": "苏-34 源自苏-27IB/T-10V 计划，1990 年 4 月 13 日首飞，1994 年 12 月 28 日首架生产标准机首飞，2011 年 9 月完成国家试验，2014 年 3 月 20 日由俄罗斯空军正式采用。它最初用于取代苏-24 前线轰炸机，并计划部分替代图-22M 远程轰炸机，承担战术/纵深打击、反舰和侦察任务。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机沿用苏-27 的翼身融合布局和双发、双垂尾结构，但改为并列双座、装甲座舱和“鸭嘴兽”式前机身，增装鸭翼形成三翼面布局；装两台 AL-31FM1 加力涡扇发动机、V004 无源相控阵雷达、Khibiny 电子对抗系统和 1 门 30 毫米 GSh-30-1 机炮。全机 12 个挂点，最大载弹量约 12,000–14,000 kg，可挂 Kh-31、Kh-59、Kh-29、Kh-25 等对面导弹和 FAB-500 等炸弹，并保留 R-73 用于自卫。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "苏-34 于 2015 年起在叙利亚实战使用，2022 年后在俄乌冲突中大量使用。俄罗斯空天军自 2022 年起接收苏-34M（也称苏-34NVO），重点改进光电瞄准、通信、电子战和武器兼容性；新西伯利亚工厂继续批产，2026 年 11 月联合航空制造集团又交付一批苏-34。出口方面，公开报道称阿尔及利亚自 2025 年起接收苏-34E，2026 年 5 月有影像显示首批 4 架抵达，但俄方未正式确认合同细节和交付总数。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["第四代战斗轰炸机", "并列双座", "重型战斗轰炸机", "苏-27改型", "Fullback", "俄罗斯空天军", "对地攻击", "strike fighter"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗轰炸机，无旅客座位" },
+    "notes": "并列双座：飞行员在左、武器操作员在右。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 23.34,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 14.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 6.09,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 62.04,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 22500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 45100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量约 39,000 kg。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1900,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空，约 Mach 1.8；海平面约 1,435 km/h（Mach 1.2）。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 1300,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 1100,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 12,000 kg 标准武器载荷。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 4500,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 17000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "thrustToWeight": {
+      "value": 0.68,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31FM1",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 132,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台加力推力约 132 kN。",
+        "sourceIds": ["s1"]
+      },
+      "note": "批产型使用 AL-31FM1；苏-34M 继续使用该动力，重点改进航电、电子战和武器兼容性。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（FBW）",
+    "features": ["电传操纵", "放宽静稳定性", "鸭翼/三翼面布局", "未装推力矢量喷管"],
+    "note": "三翼面布局由鸭翼、主翼和常规平尾组成，鸭翼用于增加升力和改善操纵；该型未装推力矢量喷管。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架采用双轮串列布置，前起落架带登机梯；无舰载尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开范围为 12,000–14,000 kg；此处取较低值。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮，180 发",
+    "weapons": [
+      {
+        "weaponId": "kh-31",
+        "roles": ["anti-ship", "anti-radiation"],
+        "integration": "integrated",
+        "note": "Kh-31A/AD 反舰，Kh-31P/PD 反辐射。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-59",
+        "roles": ["land-attack", "anti-ship"],
+        "integration": "integrated",
+        "note": "Kh-59ME/MK/MK2 等型别。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-29",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "Kh-29L/T/D 等型别。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-25",
+        "roles": ["air-to-ground", "anti-radiation"],
+        "integration": "integrated",
+        "note": "Kh-25ML/MT 对地，Kh-25MP 反辐射。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "B-8 火箭发射巢，每巢 20 枚 S-8KOM/OM/BM。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "FAB-500 系列，可使用 UMPK 滑翔增程组件。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "自卫用近距格斗导弹；该机亦可挂 R-77 系列中距空空导弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "12 个挂点（翼下和机身）；最大载弹量约 12,000–14,000 kg，可携带 Kh-31、Kh-59、Kh-29、Kh-25 等精确制导武器和 FAB-500 系列炸弹，并保留 R-73 近距空空导弹用于自卫。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-34/hero.jpg",
+      "width": 1280,
+      "height": 640,
+      "alt": "俄罗斯空军三架苏-34 战斗轰炸机编队飞行",
+      "caption": "俄罗斯空军苏-34 战斗轰炸机三机编队飞行（2012 年 8 月 2 日摄，Vadim Savitsky）。",
+      "author": "Vadim Savitsky",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air-to-air_with_Russian_Air_Force_Sukhoi_Su-34.jpg",
+      "sourceTitle": "File:Air-to-air with Russian Air Force Sukhoi Su-34.jpg"
+    },
+    {
+      "id": "maks-2019",
+      "type": "photo",
+      "src": "/media/aircraft/su-34/maks-2019.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空军苏-34（RF-95848，15 红）在 MAKS-2019 航展静态展示",
+      "caption": "俄罗斯空军苏-34（RF-95848，15 红）在 MAKS-2019 航展静态展示（2019 年 8 月 29 日摄）。",
+      "author": "Anna Zvereva",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force,_RF-95848,_Sukhoi_Su-34_Fullback_(49581012343).jpg",
+      "sourceTitle": "File:Russian Air Force, RF-95848, Sukhoi Su-34 Fullback (49581012343).jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/su-34/three-view.png",
+      "width": 1280,
+      "height": 880,
+      "alt": "苏-34 战斗轰炸机三视图线图",
+      "caption": "苏-34 三视图线图（Kaboldy 绘，2015 年）。",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-34.svg",
+      "sourceTitle": "File:Sukhoi Su-34.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-34",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392946060"
+    },
+    {
+      "id": "s2",
+      "title": "Su-34",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-34/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "UAC hands over new batch of Su-34 frontline bombers to Russian Defense Ministry",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2219441",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

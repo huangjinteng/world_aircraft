@@ -1,0 +1,211 @@
+{
+  "id": "fw-190a-8",
+  "familyId": "fw-190-family",
+  "name": {
+    "zh": "福克-沃尔夫 Fw 190A-8",
+    "en": "Focke-Wulf Fw 190 A-8",
+    "aliases": ["Fw 190A-8", "Fw 190 A-8", "Fw-190A-8", "Fw 190A-8/R6", "百舌鸟", "Würger"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["de"],
+  "organizations": [
+    { "id": "focke-wulf", "role": "prime", "note": "设计方与主制造商；库尔特·坦克负责总体设计" }
+  ],
+  "status": "retired",
+  "firstFlight": "1944",
+  "introduced": "1944",
+  "retired": "1945",
+  "summary": "德国福克-沃尔夫研制的 Fw 190 A 系列高产量改型，装 BMW 801 星型发动机和 2×13 mm 加 4×20 mm 机炮，1944 年投产并广泛用于东、西线。A-8 是 A 系列产量最大的子型，1945 年随德国战败退出现役。",
+  "overview": [
+    {
+      "text": "Fw 190 是库尔特·坦克在 1930 年代后期设计的单座单发战斗机，装 BMW 801 双排星型发动机，采用宽轮距内收起落架和大量电气化附件；原型机于 1939 年 6 月 1 日首飞。A 系列于 1941 年 8 月开始在法国前线作战，在中低空性能上优于当时英国皇家空军的“喷火”Mk V。A-8 于 1944 年 2 月投产，1944 年 3 月至 1945 年 5 月生产了 6,655 架以上，是 A 系列产量最大的子型。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "A-8 的标准武器为 2 门 13 mm MG 131 机枪（机头）和 4 门 20 mm MG 151/20 机炮（2 门翼根、2 门外翼），机腹 ETC 501 中线挂架可带 1 枚 500 kg 级炸弹，翼下还能挂 4 枚 SC 50 炸弹；A-8/R6 加挂 WGr 21 火箭，A-8/R2 则以 2 门 30 mm MK 108 替换外翼机炮，成为“冲击中队”（Sturmbock）的反轰炸机主力。该机既能昼间空战，也用于战斗轰炸、对地攻击、“野猪”夜间截击和反轰炸机编队任务；其高空性能在 6,000 m 以上明显下降。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "A-8 在 1944 年投入作战后迅速成为德国空军东、西线的主力机型之一，并衍生出多种 R 改装包和 F/G 对地攻击型。1945 年德国战败后 A-8 退出现役；被缴获的 Fw 190A 曾被盟军用于试飞评估。英国皇家空军博物馆藏有 1944 年制造的 Fw 190A-8/R6（W.Nr. 733682），是 A-8 存世代表。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "德国空军", "活塞战斗机", "战斗轰炸机", "福克-沃尔夫", "Fw 190", "Focke-Wulf", "Luftwaffe"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 8.95, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.506, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.15, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 18.3, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 3200, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 4900,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "规格表最大起飞重量；标准毛重约 4,417 kg，不同 R 改装包与武器配置使重量差异较大。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 652, "unit": "km/h", "basis": "reported", "note": "5,920 m 高度；不同发动机/加力构型有差异。", "sourceIds": ["s1"] },
+    "range": { "value": 950, "unit": "km", "basis": "reported", "note": "规格表列 900–1,000 km，本文取中值。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 450, "unit": "km", "basis": "reported", "note": "规格表列 400–500 km。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 950, "unit": "km", "basis": "reported", "note": "规格表列 900–1,000 km；带副油箱时约 1,800–2,000 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 10350, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 15, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 241, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "BMW 801D-2",
+      "type": "14 缸双排风冷星型活塞发动机",
+      "power": {
+        "value": 1250,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "1,700 PS（约 1,677 hp）；部分后期 A-8 装 801TU/801Q 并可用 MW 50 或 Erhöhte Notleistung 紧急功率，功率高于基本型。",
+        "sourceIds": ["s1", "s3"]
+      },
+      "notes": "驱动三叶恒速螺旋桨；星型发动机与紧凑整流罩是 Fw 190A 的外形特征。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（刚性推拉杆与轴承）",
+    "features": ["副翼、升降舵和方向舵用刚性推拉杆操纵", "电动水平尾翼配平", "电动起落架收放", "武器电动装填与击发"],
+    "notes": "Fw 190 以推拉杆代替当时常见的钢索滑轮，操纵更直接；配平只需电动调节水平尾翼。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "后三点式，主轮向内收入机翼，尾轮可收放；宽轮距改善地面操纵。部分对地攻击构型为容纳大型外挂会加长尾轮支柱。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "机腹 ETC 501 中线挂架可挂 1×500 kg 级炸弹（如 SC 500）；翼下另可挂 4×SC 50。F-8 等对地攻击型可挂更多，此处按 A-8 战斗轰炸构型计。",
+      "sourceIds": ["s3"]
+    },
+    "hardpoints": 5,
+    "gun": "2× 13 mm MG 131 机枪（机头同步）+ 2× 20 mm MG 151/20 翼根机炮 + 2× 20 mm MG 151/20 外翼机炮（A-8 标准）；A-8/R2 等以 2× 30 mm MK 108 替换外翼机炮",
+    "weapons": [
+      {
+        "weaponId": "sc-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "ETC 501 中线挂架可挂 1×SC 250；同挂架也可带 SC 500，翼下可挂 4×SC 50。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "r4m",
+        "roles": ["air-to-air"],
+        "integration": "tested",
+        "note": "R4M 主要装备 Me 262 与 Fw 190 对地攻击型（F-8 等，A-8 机体发展）的试验挂载；A-8 战斗机型的标准武器中没有 R4M，本文按试验/少量改装登记。",
+        "sourceIds": ["s3", "s4"]
+      }
+    ],
+    "notes": "A-8 标准火力为 2×13 mm 加 4×20 mm；可挂 1×500 kg 级炸弹或 4×SC 50，A-8/R6 加挂 WGr 21 火箭（英国皇家空军博物馆藏机即为 R6 构型）。taxonomy 没有 WGr 21、SC 500、SC 50 条目，故只在文字中说明；R4M 在 A-8/F-8 系列上属试验或少量对地攻击改装。",
+    "sourceIds": ["s1", "s2", "s3", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/fw-190a-8/hero.jpg",
+      "width": 1024,
+      "height": 652,
+      "alt": "1945 年初在比利时圣特龙德被缴获的 Fw 190 A-8（W.Nr. 681497，机身标记“白 11”）停在泥地上，螺旋桨呈模糊状",
+      "caption": "美军第 404 战斗机大队在比利时圣特龙德拍摄的被缴获 Fw 190 A-8（W.Nr. 681497，“白 11”，JG 4 第 5 中队），约 1945 年 1 月 1 日。",
+      "author": "US Army Air Forces",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fw_190_A-8.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/fw-190a-8/photo-2.jpg",
+      "width": 1280,
+      "height": 857,
+      "alt": "巴黎航空航天博物馆收藏的 Fw 190 A-8，机头朝向左前方，绿色螺旋桨罩与星型发动机清晰可见",
+      "caption": "巴黎航空航天博物馆（Musée de l'Air et de l'Espace）展出的 Fw 190 A-8。",
+      "author": "Duch",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fw_190_A-8_-_MAE.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/fw-190a-8/photo-3.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "柏林加托夫德国联邦国防军军事历史博物馆展出的 Fw 190 A-8，机头朝右，机体为浅色涂装",
+      "caption": "柏林加托夫（Gatow）德国联邦国防军军事历史博物馆展出的 Fw 190 A-8。",
+      "author": "Tulik335",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fw_190_A-8_Milit%C3%A4rhistorisches_Museum_der_Bundeswehr_-_Flugplatz_Berlin_Gatow.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Focke-Wulf Fw 190",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Focke-Wulf_Fw_190",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Focke-Wulf Fw 190A-8/R6 individual history",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/1998-0214-A-FW190-A-8.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "List of Focke-Wulf Fw 190 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Focke-Wulf_Fw_190_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "R4M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R4M",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

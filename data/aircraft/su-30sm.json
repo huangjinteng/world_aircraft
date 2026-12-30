@@ -1,0 +1,317 @@
+{
+  "id": "su-30sm",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-30SM",
+    "en": "Sukhoi Su-30SM",
+    "aliases": ["Su-30SM", "苏-30SM", "Flanker-H", "侧卫-H", "Su-30SM2"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["ru"],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；批产由伊尔库特集团伊尔库茨克航空工厂承担。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2012-09-21",
+  "introduced": "2012-11",
+  "summary": "苏-30SM 是俄罗斯在苏-30MKI 基础上发展的双座双发多用途战斗机，2012 年首飞并开始交付，装 N011M“Bars”相控阵雷达、鸭翼和 AL-31FP 推力矢量发动机，兼顾制空、对地/对海打击和远程巡逻。俄空天军和海军航空兵持续接收，并升级为苏-30SM2。",
+  "overview": [
+    {
+      "text": "苏-30SM 是俄罗斯为空天军和海军航空兵自用而发展的苏-30MKI 系列改型，由伊尔库特公司批产。2012 年 9 月 21 日首飞，同年 11 月 22 日首批两架量产机交付；到 2016 年完成前两个合同的交付，随后继续订购。它与出口的苏-30MKA/MKM 同源，但换装俄制敌我识别、通信、弹射座椅和武器系统。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机为串列双座，采用带鸭翼的三翼面布局和 AL-31FP 三维推力矢量发动机，装 N011M“Bars”无源相控阵雷达、OLS-30 光电系统和宽角平显，可挂 R-27、R-73、R-77-1 等空空导弹以及 Kh-31、Kh-59 等对面武器；12 个挂点，最大有效载荷约 8,000 kg，并装 1 门 GSh-30-1 机炮。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "截至 2026 年，苏-30SM 仍是俄罗斯空天军和海军航空兵的主力双座多用途战斗机之一，并继续接收新机；2026 年 7 月和 12 月，联合航空制造集团又分别交付了苏-30SM2 批次（7 月同批还包括苏-34）。SM2 升级换装 Irbis-E 雷达和 AL-41F1S 发动机，增强了探测和武器能力。该型还出口哈萨克斯坦、白俄罗斯、亚美尼亚等国，并曾在叙利亚和俄乌冲突中使用。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["四代半战斗机", "双座多用途", "重型战斗机", "推力矢量", "苏-30", "Flanker-H", "俄罗斯空天军", "multirole"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗机，无旅客座位" },
+    "notes": "串列双座：前座飞行员、后座武器操作/指挥员。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.9,
+      "unit": "m",
+      "basis": "reported",
+      "note": "另有 21.935 m 的公开值。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "wingspan": {
+      "value": 14.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1", "s4"]
+    },
+    "height": {
+      "value": 6.36,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1", "s4"]
+    },
+    "wingArea": {
+      "value": 62,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1", "s4"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 18800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄方 Su-30SM 资料列 18,800 kg；苏-30 基准型公开空重约 17,700 kg。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "maxTakeoff": {
+      "value": 34500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 24,900 kg。",
+      "sourceIds": ["s1", "s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2120,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空；俄方 Su-30SM 资料列 2,125 km/h，低空约 1,350 km/h。另有资料称带鸭翼构型最大速度限制为约 Mach 1.75。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空；低空约 1,270 km。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "combatRadius": {
+      "value": 1500,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": ["s4"]
+    },
+    "serviceCeiling": {
+      "value": 17300,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1", "s4"]
+    },
+    "rateOfClimb": {
+      "value": 230,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "thrustToWeight": {
+      "value": 1.0,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "56% 内部燃油状态。",
+      "sourceIds": ["s1"]
+    },
+    "wingLoading": {
+      "value": 401,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "56% 内部燃油状态。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31FP",
+      "type": "带加力涡扇发动机，配三维推力矢量喷管",
+      "thrustDry": {
+        "value": 76.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 7,800 kgf；另有 74.5 kN 的公开口径。",
+        "sourceIds": ["s1", "s4"]
+      },
+      "thrustAfterburner": {
+        "value": 122.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 12,500 kgf；另有 122.58 kN 的公开口径。",
+        "sourceIds": ["s1", "s4"]
+      },
+      "note": "两台喷管轴线呈约 32° 夹角，可作俯仰和偏航推力矢量控制；苏-30SM2 换装 AL-41F1S 发动机。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控，配鸭翼和三维推力矢量",
+    "features": ["数字电传操纵", "鸭翼/三翼面布局", "三维推力矢量喷管", "放宽静稳定性"],
+    "note": "鸭翼用于补偿增重的雷达和任务系统，并改善大迎角操纵；推力矢量与飞控综合，可完成“眼镜蛇”等过失速机动。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；无舰载尾钩。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料普遍列约 8,000 kg。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "r-27",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中远距空空导弹，含 R-27R/ER/T/ET 等型别。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导格斗导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "r-77-1",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "RVV-AE/R-77-1 主动雷达制导中距空空导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-31",
+        "roles": ["anti-ship", "anti-radiation"],
+        "integration": "integrated",
+        "note": "Kh-31A 反舰，Kh-31P/PD 反辐射。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-59",
+        "roles": ["land-attack", "anti-ship"],
+        "integration": "integrated",
+        "note": "Kh-59M/ME 对地，Kh-59MK 反舰。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 kg 级无制导通用炸弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "12 个挂点；可混挂空空、反舰、反辐射和对地武器；最大有效载荷约 8,000 kg。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-30sm/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "俄罗斯空军苏-30SM（54 蓝）战斗机空对空拍摄",
+      "caption": "俄罗斯空军苏-30SM（54 蓝）多用途战斗机飞行中（2014 年 8 月摄）。",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air-to-air_with_a_Russian_Air_Force_Sukhoi_Su-30SM.jpg",
+      "sourceTitle": "File:Air-to-air with a Russian Air Force Sukhoi Su-30SM.jpg"
+    },
+    {
+      "id": "kursk",
+      "type": "photo",
+      "src": "/media/aircraft/su-30sm/kursk.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空军第 14 近卫歼击航空兵团的苏-30SM 在地面",
+      "caption": "俄罗斯空军第 14 近卫歼击航空兵团苏-30SM 战斗机在地面（2018 年 11 月 30 日摄，俄国防部发布）。",
+      "author": "Ministry of Defence of the Russian Federation",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kursk2018-03.jpg",
+      "sourceTitle": "File:Kursk2018-03.jpg"
+    },
+    {
+      "id": "army-2017",
+      "type": "photo",
+      "src": "/media/aircraft/su-30sm/army-2017.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "库宾卡“军队-2017”论坛展出的苏-30SM（71 红）",
+      "caption": "俄罗斯空军苏-30SM（71 红，c/n 10MK51412）在库宾卡“军队-2017”论坛静态展示（2017 年 8 月 24 日摄）。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-30SM_71_red.jpg",
+      "sourceTitle": "File:Sukhoi Su-30SM 71 red.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-30",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393280288"
+    },
+    {
+      "id": "s2",
+      "title": "UAC delivers Su-30SM2 multirole fighter jets to Russian Defense Ministry",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2237635",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "UAC delivers Su-30SM2, Su-34 fighter jets to Russian Defense Ministry — Rostec",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2157939",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "СУ-30СМ. ВЛАСТЕЛИН НЕБА",
+      "publisher": "Журнал «Армия» (Министерство обороны Республики Беларусь)",
+      "url": "https://army.mil.by/rubrics/our-weapons/su-30cm-the-lord-of-the-sky-/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

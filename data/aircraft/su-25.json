@@ -1,0 +1,295 @@
+{
+  "id": "su-25",
+  "familyId": "su-25-family",
+  "name": {
+    "zh": "苏-25",
+    "en": "Sukhoi Su-25",
+    "aliases": ["Su-25", "苏-25", "Su-25K", "Grach", "Грач", "Frogfoot", "蛙足"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；单座型由第比利斯第 31 厂批产，双座型由乌兰乌德航空工厂生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1975-02-22",
+  "introduced": "1981-07-19",
+  "summary": "苏-25（北约代号 Frogfoot）是苏联苏霍伊研制的亚音速双发装甲强击机，1975 年首飞、1981 年服役，以钛合金装甲座舱、高生存性和近距离空中支援能力著称，曾广泛出口并在多场冲突中使用。俄罗斯、乌克兰等国仍有大量在役，俄军机队持续升级到苏-25SM/SM3。",
+  "overview": [
+    {
+      "text": "1968 年苏联国防部提出研制专用装甲强击机，以弥补苏-7、苏-17、米格-21 等机型在近距离空中支援中的装甲和低速观察能力不足。苏霍伊的 T-8 方案在 1969 年竞标中胜出，原型 T8-1 于 1975 年 2 月 22 日首飞，1978 年在第比利斯第 31 厂开始批产，1981 年 7 月 19 日进入服役（部分俄文资料将正式采用日期记为 1987 年）。",
+      "sourceIds": ["s1", "s5"]
+    },
+    {
+      "text": "苏-25 采用常规气动布局、肩部梯形翼和两侧机身发动机舱，装两台无加力涡喷发动机，后期生产型使用 R-195。座舱为焊接钛合金“浴盆”装甲结构，发动机舱和操纵系统也采取抗损设计，可在简易机场起降。全机 11 个挂点，最大载弹量约 4,000 kg，可挂 Kh-25ML、Kh-29L 等精确制导导弹、S-8 火箭弹和 FAB-250/FAB-500 炸弹，机腹装 1 门 GSh-30-2 30 毫米双管机炮；机头装激光测距/目标指示装置，具备一定的精确打击能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "苏-25 在苏联-阿富汗战争中大量使用，此后又参加两伊战争、车臣战争、叙利亚内战、纳卡冲突和俄乌冲突，俄罗斯与乌克兰双方均在使用。俄罗斯是最大用户，俄军将现役机队持续升级为苏-25SM/SM3，换装 PrNK-25SM 导航攻击系统、SOLT-25 光电转塔和 Vitebsk-25 自卫套件；2024 年俄国防部仍公布苏-25 对乌作战使用，2025 年“西部-2025”演习也出动苏-25。新机生产已于 2010 年代停止，不同来源对最后交付年份有 2010/2017 等说法。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["强击机", "近距离空中支援", "装甲座舱", "亚音速", "苏-25", "Frogfoot", "蛙足", "close-air-support"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座强击机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 15.53,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含机头空速管。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 14.36,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 4.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 33.7,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 9800,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 19300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量约 14,600 kg。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 975,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面；部分资料给出约 950 km/h。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 750,
+      "unit": "km",
+      "basis": "reported",
+      "note": "海平面，带 4,400 kg 武器和两个副油箱。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 7000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "rateOfClimb": {
+      "value": 58,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Soyuz/Tumansky R-195",
+      "type": "无加力涡喷发动机",
+      "thrustDry": {
+        "value": 44.18,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 44.18 kN；早期型使用 R-95Sh。",
+        "sourceIds": ["s1"]
+      },
+      "note": "发动机舱布置在机身两侧，具备装甲和灭火抑爆设计；该型不使用加力燃烧室。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（液压助力）",
+    "features": ["机械式主操纵", "液压助力", "装甲座舱", "双发冗余"],
+    "note": "该型未采用电传飞控，强调战场生存性、抗损性和简易维护。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；可在简易跑道起降；舰载教练型苏-25UTG 加装着舰钩和加固起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料普遍列约 4,000 kg。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 11,
+    "gun": "1× 30 mm GSh-30-2 双管机炮，250 发",
+    "weapons": [
+      {
+        "weaponId": "kh-25",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "Kh-25ML 激光制导空地导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kh-29",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "Kh-29L 激光制导空地导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "B-8M1 火箭发射巢，用于 S-8 系列 80 mm 火箭弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "250 kg 级无制导通用炸弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 kg 级无制导通用炸弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "11 个挂点（每侧机翼 5 个加机身 1 个）；最大载弹量约 4,000 kg，可携带 Kh-25ML、Kh-29L 等精确制导武器、S-8 火箭弹和 FAB-250/FAB-500 炸弹。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-25/hero.jpg",
+      "width": 1280,
+      "height": 833,
+      "alt": "俄罗斯空军苏-25 攻击机（61 红）放下起落架进近",
+      "caption": "俄罗斯空军苏-25 攻击机（61 红）在符拉迪沃斯托克降落进近（2013 年 4 月 25 日摄）。",
+      "author": "Fedor Leukhin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-25_of_the_Russian_Air_Force_landing_at_Vladivostok_(8683076150).jpg",
+      "sourceTitle": "File:Sukhoi Su-25 of the Russian Air Force landing at Vladivostok (8683076150).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/su-25/flight.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空军苏-25 攻击机（02 红）放下起落架飞行",
+      "caption": "俄罗斯空军苏-25 攻击机（02 红）放下起落架飞行（2012 年 12 月 21 日摄）。",
+      "author": "Fedor Leukhin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Sukhoi_Su-25_(1).jpg",
+      "sourceTitle": "File:Russian Air Force Sukhoi Su-25 (1).jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/su-25/cockpit.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "苏-25 攻击机座舱仪表板",
+      "caption": "苏-25 攻击机座舱仪表板特写（2007 年摄）。",
+      "author": "FightinG FalcoN",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C_%D1%88%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%B2%D0%B8%D0%BA%D0%B0_%D0%A1%D1%83-25.jpg",
+      "sourceTitle": "File:Приборная панель штурмовика Су-25.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-25",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1390776207"
+    },
+    {
+      "id": "s2",
+      "title": "Su-25 FROGFOOT Grach (Rook)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/su-25.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Russian Aerospace Forces' Su-25 ground-attack aircraft deliver strikes at AFU units in area of Vostok Group of Forces responsibility",
+      "publisher": "Russian Ministry of Defence",
+      "url": "https://eng.mil.ru/en/mcis/news/more.htm?id=12521297@egNews",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Attack aircraft rocket mock enemy during Zapad 2025 drills — Russian military",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2017447",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "«Грачи» прилетели: полвека первому полету Су-25",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/news/grachi-prileteli-polveka-pervomu-poletu-su-25/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

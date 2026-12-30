@@ -1,0 +1,87 @@
+{
+  "id": "tu-144-family",
+  "name": { "zh": "图-144超音速客机系列", "en": "Tupolev Tu-144 family" },
+  "aliases": ["Tu-144", "图-144", "Tu-144S", "Tu-144D", "Tu-144LL", "Charger"],
+  "summary": "苏联图波列夫设计局研制的超音速客机家族，1968年原型机首飞，1975年Tu-144S投入货运、1977年开始载客，1978年Tu-144D恢复货运并在1983年项目终止后转作飞行实验室；NASA参与的Tu-144LL于1996—1999年用于高速研究飞行，整个家族于1999年结束飞行。",
+  "timeline": [
+    {
+      "id": "tu-144-044",
+      "designation": "图-144（044型原型机）",
+      "designationEn": "Tu-144 prototype (Izdeliye 044)",
+      "year": "1968",
+      "status": "prototype",
+      "summary": "1968年12月31日首飞，是世界上第一种飞上天空的民用超音速运输机；1969年6月5日突破音速，1970年5月26日首次超过Mach 2。原型机装NK-144发动机，尺寸、机翼和起落架与后续生产型差别较大，仅建造1架。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "tu-144s",
+      "designation": "图-144S（生产型）",
+      "designationEn": "Tu-144S",
+      "year": "1975",
+      "status": "retired",
+      "aircraftId": "tu-144",
+      "summary": "生产型客机，1975年12月26日投入莫斯科—阿拉木图货运和邮件运营，1977年11月1日开始载客，典型布置140座（11公务+129经济）。1978年6月1日后退出客运，共完成55次载客航班，1983年项目终止。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "tu-144d",
+      "designation": "图-144D（远程型）",
+      "designationEn": "Tu-144D",
+      "year": "1979",
+      "status": "retired",
+      "summary": "换装无加力RD-36-51涡喷发动机的远程型。首架D型在1978年5月23日交付前试飞中迫降失事，其余飞机1979年6月起恢复货运；1983年项目终止后用于“暴风雪”训练和科研。共建造5架D型，另有1架未完成。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "tu-144ll",
+      "designation": "图-144LL（飞行实验室）",
+      "designationEn": "Tu-144LL Flying Laboratory",
+      "year": "1996",
+      "status": "retired",
+      "summary": "1995年将Tu-144D 77114改装为飞行实验室，换装4台NK-32-1发动机。1996年11月29日首飞，1996—1999年为NASA高速研究计划完成27次研究飞行；1999年项目因经费终止，1999年6月26日完成图-144最后一次飞行。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "tu-144da",
+      "designation": "图-144DA（远程改进方案）",
+      "designationEn": "Tu-144DA (project study)",
+      "status": "cancelled",
+      "summary": "远程改进研究方案：增大翼面积，最大起飞重量提高到235吨，燃油从98吨增加到125吨，换装推力提高约5%的RD-36-61发动机，目标航程约7,500千米；未制造，随Tu-144项目终止而取消。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-144",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-144",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "The Tu-144LL: A Supersonic Flying Laboratory (NASA Facts FS-062-DFRC)",
+      "publisher": "NASA Dryden Flight Research Center",
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/09/120315main_fs-062-dfrc.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "В Жуковском открыли памятник самолету Ту-144",
+      "publisher": "Tupolev PJSC",
+      "url": "https://tupolev.ru/press/news/2019/v-zhukovskom-otkryli-pamyatnik-samoletu-tu-144/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Ту-144",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-144",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

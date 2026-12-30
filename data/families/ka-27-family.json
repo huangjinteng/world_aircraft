@@ -1,0 +1,133 @@
+{
+  "id": "ka-27-family",
+  "name": { "zh": "卡-27系列", "en": "Kamov Ka-27 family" },
+  "aliases": ["Ka-27", "Kamov Ka-27", "卡-27", "Helix", "Ka-25"],
+  "summary": "卡莫夫设计局为苏联海军发展的共轴双旋翼舰载直升机家族，以Ka-27反潜型为核心，衍生出搜救型Ka-27PS、出口型Ka-28、运输突击型Ka-29、预警型Ka-31和现代化改型Ka-27M，并取代了早期的Ka-25。",
+  "timeline": [
+    {
+      "id": "ka-25",
+      "designation": "Ka-25",
+      "designationEn": "Kamov Ka-25",
+      "year": "1961",
+      "status": "retired",
+      "summary": "苏联海军第一代舰载反潜/导弹中继制导直升机，1961年6月20日首飞。采用共轴反转双旋翼和紧凑机身，为Ka-27的前身；1980年代起被Ka-27系列逐步取代。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "ka-27",
+      "designation": "Ka-27",
+      "designationEn": "Kamov Ka-27",
+      "year": "1973",
+      "status": "in-service",
+      "aircraftId": "ka-27",
+      "summary": "1973年8月8日首飞（原型Ka-252），1981年4月14日进入苏联海军服役；装两台TV3-117系列涡轴发动机和四点式起落架，配‘章鱼’搜索瞄准系统，用于反潜、搜索和救援，取代Ka-25。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "ka-27ps",
+      "designation": "Ka-27PS",
+      "designationEn": "Kamov Ka-27PS (search and rescue)",
+      "year": "1979",
+      "status": "in-service",
+      "summary": "搜救型（Helix-D），1978至1979年完成国家试验。拆除反潜设备，加装300 kg救助绞车和搜索设备，可载12人或4副担架，用于海上搜救和航天器返回舱回收。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "ka-28",
+      "designation": "Ka-28",
+      "designationEn": "Kamov Ka-28 (export)",
+      "year": "1979",
+      "status": "in-service",
+      "summary": "Ka-27PL的出口型（Helix-A），1978至1979年完成国家试验。最大起飞重量12,000 kg，燃油和航程较自用型增加，出口印度、中国、越南等国。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "ka-27pl",
+      "designation": "Ka-27PL",
+      "designationEn": "Kamov Ka-27PL (anti-submarine)",
+      "year": "1981",
+      "status": "in-service",
+      "summary": "主要反潜型（Helix-A），1981年随基本型一起服役。配雷达、吊放声呐或磁探仪，可携带鱼雷、深水炸弹和36枚声呐浮标，通常以双机编队协同搜索和攻击潜艇。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "ka-29",
+      "designation": "Ka-29",
+      "designationEn": "Kamov Ka-29 (assault transport)",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "装甲运输突击型（Helix-B），约1984年投产、1987年服役。可载2名飞行员和16名士兵，4个外挂点可挂火箭、机炮、炸弹和反坦克导弹，共生产60余架，目前部分飞机正在升级。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ka-31",
+      "designation": "Ka-31",
+      "designationEn": "Kamov Ka-31 (airborne early warning)",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "舰载预警直升机（Ka-29RLD），1987年首飞、1995年服役。机腹装可旋转雷达天线，为舰队提供远程雷达警戒和目标指示，出口中国、印度等国。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "ka-27m",
+      "designation": "Ka-27M",
+      "designationEn": "Kamov Ka-27M (modernised)",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "反潜型现代化改型，换装FH-A有源相控阵雷达及新型声学、磁探和电子侦察设备；2016年12月首批8架交付，现役Ka-27PL正分批升级为Ka-27M。",
+      "sourceIds": ["f1", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Kamov Ka-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393108789"
+    },
+    {
+      "id": "f2",
+      "title": "Ка-27",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "151946929"
+    },
+    {
+      "id": "f3",
+      "title": "«Вертолеты России» модернизируют Ка-27 для ВМФ на заводе в Кумертау",
+      "publisher": "Rostec / Russian Helicopters",
+      "url": "https://rostec.ru/upload/iblock/968/968b0f9d85bb75e40578018a3e467563.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Опередивший время. Почему Ка-50 «Черная акула» не прижился в войсках",
+      "publisher": "РИА Новости",
+      "url": "https://ria.ru/20260617/vertolet-2099269839.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "马来西亚等东南亚国家有意购俄制卡-31预警直升机",
+      "publisher": "解放军报（新浪转载）",
+      "url": "http://news.sina.com.cn/w/2004-07-26/12043203628s.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Ка-25 – первый советский боевой вертолет",
+      "publisher": "РГАНТД (Российский государственный архив научно-технической документации)",
+      "url": "https://mail.rgantd.ru/news/pamyatnye-daty/ka-25-pervyy-sovetskiy-boevoy-vertolet/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

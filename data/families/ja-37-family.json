@@ -1,0 +1,107 @@
+{
+  "id": "ja-37-family",
+  "name": { "zh": "“雷”式系列", "en": "Saab 37 Viggen family" },
+  "aliases": ["Viggen", "雷", "Saab 37", "Viggen family"],
+  "summary": "萨博“雷”式家族以 1967 年首飞的单发双三角翼平台为基础，发展出攻击、侦察、教练和截击等多种改型；JA 37 是家族最后的截击型。瑞典空军在 1971–2005 年使用该系列，未获出口订单。",
+  "timeline": [
+    {
+      "id": "aj-37",
+      "designation": "AJ 37",
+      "designationEn": "AJ 37 Viggen",
+      "year": "1971",
+      "status": "retired",
+      "summary": "单座攻击/战斗轰炸型，装 RM8A 和 PS 37A 雷达；首架生产型 1971 年 2 月 23 日首飞，1971 年 7 月交付，共 108 架，其中 48 架升级为 AJS 37。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "sk-37",
+      "designation": "SK 37",
+      "designationEn": "SK 37 Viggen",
+      "year": "1970",
+      "status": "retired",
+      "summary": "双座教练型，1970 年 7 月 2 日首飞，1972 年起交付；共 17 架，无雷达且内油减少，10 架后来改装为 SK 37E 电子战教练机。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "sf-37",
+      "designation": "SF 37",
+      "designationEn": "SF 37 Viggen",
+      "year": "1973",
+      "status": "retired",
+      "summary": "单座照相侦察型，1973 年 5 月 21 日首飞，1977 年起交付；共 28 架，机头装 7 组侦察传感器，25 架升级为 AJSF 37。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "sh-37",
+      "designation": "SH 37",
+      "designationEn": "SH 37 Viggen",
+      "year": "1975",
+      "status": "retired",
+      "summary": "单座海上侦察与反舰攻击型，1975 年起交付；共 27 架，装 PS-371A 雷达，25 架升级为 AJSH 37。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ajs-37",
+      "designation": "AJS/AJSF/AJSH 37",
+      "designationEn": "AJS 37 Viggen upgrade",
+      "year": "1993",
+      "status": "retired",
+      "summary": "1993–1998 年对 AJ/SF/SH 37 进行的共同升级，改装 48 架 AJ、25 架 SF 和 25 架 SH；换装数字总线和任务计算机，并可集成 RB 99（AMRAAM）等新武器。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ja-37",
+      "designation": "JA 37",
+      "designationEn": "JA 37 Viggen",
+      "year": "1974",
+      "status": "retired",
+      "aircraftId": "ja-37",
+      "summary": "全天候截击型，1974 年 9 月 27 日首飞，1979 年开始服役；装 RM8B、PS-46/A 雷达、RB 71 与 30 mm KCA，共 149 架，2004 年退出作战序列、2005 年 2 月完成最后一次试验飞行。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ja-37d",
+      "designation": "JA 37D",
+      "designationEn": "JA 37D Viggen",
+      "year": "1993",
+      "status": "retired",
+      "summary": "1993–1998 年改装的 35 架 JA 37，换用 CD-207 计算机并集成 RB 99（AMRAAM）、U95 干扰吊舱等，是“雷”式家族最后期的截击构型。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ja-37di",
+      "designation": "JA 37DI",
+      "designationEn": "JA 37DI Viggen",
+      "year": "1998",
+      "status": "retired",
+      "summary": "JA 37D 的国际任务构型，20 架改装，仪表改用英制单位（英尺、节）；未出口，仅瑞典使用。",
+      "sourceIds": ["f1", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Saab 37 Viggen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_37_Viggen",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Saab 37 Viggen",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/fi/markets/finland/artikkelit/2017/saab-37-viggen",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "JA 37",
+      "publisher": "Wikipedia (Swedish)",
+      "url": "https://sv.wikipedia.org/wiki/JA_37",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

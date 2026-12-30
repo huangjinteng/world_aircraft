@@ -2437,5 +2437,444 @@
         }
       ]
     }
+    ,
+    {
+      "id": "r-3",
+      "name": {
+        "zh": "R-3 / K-13 空空导弹",
+        "en": "R-3 (K-13 / AA-2 Atoll)"
+      },
+      "aliases": [
+        "K-13",
+        "R-3S",
+        "R-3R",
+        "AA-2 Atoll",
+        "环礁"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "R-3（北约代号 AA-2“环礁”）是苏联仿照 AIM-9B 发展的近距空空导弹，R-3S 为红外制导型，R-3R 为雷达制导型，曾广泛装备 MiG-19、MiG-21 等战斗机。",
+      "guidance": "R-3S 为红外被动寻的，R-3R 为半主动雷达寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "K-13 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/K-13_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-24",
+      "name": {
+        "zh": "R-24 中距空空导弹",
+        "en": "R-24"
+      },
+      "aliases": [
+        "R-24R",
+        "R-24T",
+        "AA-7 Apex",
+        "顶点"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "R-24 是苏联在 R-23 基础上改进的中距空空导弹，供 MiG-23 等战斗机使用，有半主动雷达制导的 R-24R 和红外制导的 R-24T。",
+      "guidance": "R-24R 半主动雷达制导；R-24T 红外制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-23 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-23_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-33",
+      "name": {
+        "zh": "R-33 远程空空导弹",
+        "en": "R-33"
+      },
+      "aliases": [
+        "R-33",
+        "AA-9 Amos",
+        "阿莫斯"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su",
+        "ru"
+      ],
+      "summary": "R-33 是苏联为 MiG-31 截击机研制的远程半主动雷达制导空空导弹，配合 N007“闪电”雷达用于拦截高空高速目标。",
+      "guidance": "半主动雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-33 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-33_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-37",
+      "name": {
+        "zh": "R-37 远程空空导弹",
+        "en": "R-37"
+      },
+      "aliases": [
+        "R-37",
+        "R-37M",
+        "RVV-BD",
+        "AA-13 Arrow",
+        "箭"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "ru"
+      ],
+      "summary": "R-37 是俄罗斯研制的超远程空空导弹，R-37M 型装备 MiG-31BM 等截击机，采用惯性制导加主动雷达末制导。",
+      "guidance": "惯性导航加主动雷达末制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-37 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-37_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-40",
+      "name": {
+        "zh": "R-40 远程空空导弹",
+        "en": "R-40"
+      },
+      "aliases": [
+        "R-40",
+        "R-40R",
+        "R-40T",
+        "AA-6 Acrid",
+        "辛辣"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "R-40 是苏联为 MiG-25P 截击机研制的远程空空导弹，尺寸较大，有半主动雷达制导的 R-40R 和红外制导的 R-40T。",
+      "guidance": "R-40R 半主动雷达制导；R-40T 红外制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-40 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-40_(missile)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-22",
+      "name": {
+        "zh": "Kh-22 大型空射导弹",
+        "en": "Kh-22"
+      },
+      "aliases": [
+        "Kh-22",
+        "AS-4 Kitchen",
+        "厨房"
+      ],
+      "kind": "cruise-missile",
+      "roles": [
+        "anti-ship",
+        "land-attack"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "Kh-22 是苏联研制的大型空射反舰/对地导弹，主要装备 Tu-22M 系列轰炸机；改进型 Kh-32 提升了射程和抗干扰能力。",
+      "guidance": "惯性制导加主动雷达或被动雷达末制导，部分型号可换装核战斗部。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-22",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-22",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "kh-29",
+      "name": {
+        "zh": "Kh-29 战术空地导弹",
+        "en": "Kh-29"
+      },
+      "aliases": [
+        "Kh-29T",
+        "Kh-29L",
+        "Kh-29TE",
+        "AS-14 Kedge"
+      ],
+      "kind": "air-to-ground-missile",
+      "roles": [
+        "air-to-ground"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "Kh-29 是苏联研制的战术空地导弹，用于攻击加固目标、桥梁和舰艇，有电视、激光和红外等导引头，装备 Su-25、MiG-27K、Su-34 等机型。",
+      "guidance": "电视、激光半主动或红外成像制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Kh-29",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-29",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "fab-100",
+      "name": {
+        "zh": "FAB-100 航空炸弹",
+        "en": "FAB-100"
+      },
+      "aliases": [
+        "FAB-100",
+        "ФАБ-100"
+      ],
+      "kind": "unguided-bomb",
+      "roles": [
+        "air-to-ground"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "FAB-100 是苏联 100 千克级高爆航空炸弹，装备 Il-2、Pe-2、MiG-3 等二战及战后初期机型。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Soviet and Russian aerial bombs",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Soviet_and_Russian_aerial_bombs",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "rs-82",
+      "name": {
+        "zh": "RS-82 航空火箭弹",
+        "en": "RS-82"
+      },
+      "aliases": [
+        "RS-82",
+        "PC-82"
+      ],
+      "kind": "rocket",
+      "roles": [
+        "air-to-ground",
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "RS-82 是苏联 82 毫米航空火箭弹，二战中装备 Il-2、Yak-9、La-7 等飞机，用于对地攻击，也可用于空战。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "RS-82 (rocket family)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/RS-82_(rocket_family)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "rs-132",
+      "name": {
+        "zh": "RS-132 航空火箭弹",
+        "en": "RS-132"
+      },
+      "aliases": [
+        "RS-132",
+        "PC-132"
+      ],
+      "kind": "rocket",
+      "roles": [
+        "air-to-ground"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "RS-132 是苏联 132 毫米航空火箭弹，主要装备 Il-2、Pe-2 等飞机，用于打击地面目标和舰艇。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "RS-82 (rocket family)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/RS-82_(rocket_family)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "ptab-2-5",
+      "name": {
+        "zh": "PTAB-2.5 反坦克集束炸弹",
+        "en": "PTAB-2.5"
+      },
+      "aliases": [
+        "PTAB-2.5-1.5",
+        "ПТАБ-2.5-1.5"
+      ],
+      "kind": "unguided-bomb",
+      "roles": [
+        "air-to-ground"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "PTAB-2.5 是苏联在二战中使用的 2.5 千克级反坦克空心装药集束炸弹，Il-2 攻击机一次可携带大量该型炸弹。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "PTAB (bomb)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PTAB_(bomb)",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "s-5",
+      "name": {
+        "zh": "S-5 航空火箭弹",
+        "en": "S-5"
+      },
+      "aliases": [
+        "S-5",
+        "ARS-57"
+      ],
+      "kind": "rocket",
+      "roles": [
+        "air-to-ground",
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "S-5 是苏联 57 毫米航空火箭弹，从 1950 年代起装备 MiG-17、MiG-19、MiG-21 等战斗机，用于对地攻击。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "S-5 rocket",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S-5_rocket",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "rb-71-skyflash",
+      "name": {
+        "zh": "RB 71“天空闪光”空空导弹",
+        "en": "RB 71 Skyflash"
+      },
+      "aliases": [
+        "Skyflash",
+        "RB 71",
+        "天空闪光"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "gb",
+        "se"
+      ],
+      "summary": "RB 71“天空闪光”是英国在 AIM-7E 基础上发展的半主动雷达制导中距空空导弹，瑞典授权生产并装备 JA 37“雷”式战斗机。",
+      "guidance": "半主动雷达制导。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Skyflash",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skyflash",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "we-177",
+      "name": {
+        "zh": "WE.177 核炸弹",
+        "en": "WE.177"
+      },
+      "aliases": [
+        "WE 177",
+        "WE.177",
+        "WE.177A",
+        "WE.177B"
+      ],
+      "kind": "other",
+      "roles": [
+        "land-attack"
+      ],
+      "originCountryIds": [
+        "gb"
+      ],
+      "summary": "WE.177 是英国在 1960 至 1990 年代使用的核炸弹系列，曾装备 Vulcan B.2 等轰炸机；WE.177A 为战术核炸弹，WE.177B/C 为较大当量型号。",
+      "guidance": "无制导自由落体，部分型号采用降落伞减速。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "WE.177",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/WE.177",
+          "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    }
   ]
 }

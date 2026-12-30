@@ -1,0 +1,183 @@
+{
+  "id": "mig-1",
+  "familyId": "mig-1-family",
+  "name": {
+    "zh": "米高扬-格列维奇 MiG-1",
+    "en": "Mikoyan-Gurevich MiG-1",
+    "aliases": ["MiG-1", "米格-1", "I-200", "И-200", "izdeliye 61"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [{ "id": "mikoyan-gurevich", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1940-04-05",
+  "introduced": "1941",
+  "retired": "1944",
+  "summary": "MiG-1（研制代号 I-200）是米高扬-格列维奇设计局的首款量产战斗机，1940 年 4 月 5 日首飞，同年投产，以轻巧机体追求高空高速截击性能。100 架产量全部在 1940 年完成，1941 年起交付部队，多数在苏德战争爆发初期损失，1944 年从苏联空军装备序列中注销。",
+  "overview": [
+    {
+      "text": "1939 年，苏联空军提出高空高速战斗机需求，最初由波利卡尔波夫设计局以 I-200 为代号研制；同年秋，米高扬与格列维奇领导的 OKO 接手后续工作。由于 AM-37 发动机尚未成熟，飞机改用米库林 AM-35A 液冷 V12 发动机；为节省战略材料，机体使用焊接钢管、木材和少量铝合金，后机身与机翼大部分为木结构。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "首架原型机于 1940 年 4 月 5 日在莫斯科霍登卡机场首飞，5 月即达到 648.5 km/h（6,900 m）。试飞暴露出操纵沉重、纵向稳定性差、座舱视野和散热不佳、失速后易进入难以改出的螺旋等缺陷，但军方仍决定立即量产。1940 年 12 月 9 日，首批 100 架 I-200 被正式命名为 MiG-1；生产在 1940 年 12 月结束，随后转产改进型 MiG-3。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "MiG-1 从 1941 年 4 月起交付战斗机团，但许多飞行员只完成了少量改装训练。1941 年 6 月 22 日德国入侵时，大部分 MiG-1 集中在西部边境军区，在开战最初几天大量被毁；只有少量飞机继续用于防空和训练。维基百科记载，直到 1944 年仍有 1 架 MiG-1 留在苏联空军装备序列中，并于该年注销，这也是本档案退役年份的依据。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "标准武装为机头的 1 挺 12.7 mm UBS 与 2 挺 7.62 mm ShKAS 同步机枪；部分生产机在翼下增加两个挂点，可各挂 1 枚 100 kg 级航空炸弹。第 3 架原型机曾参与 RS-82 火箭和 23 mm MP-3/MP-6 机炮试验，但这些试验性武装没有进入量产标准。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["二战", "苏联空军", "活塞式战斗机", "高空截击机", "MiG-1", "米格-1", "I-200", "World War II"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.155, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 2.62, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 17.44, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "虚拟航空博物馆列机长 8.16 m、机高 2.62 m，与维基百科基本一致。"
+  },
+  "weights": {
+    "empty": { "value": 2602, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": {
+      "value": 3319,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科最大起飞重量；正常起飞重量约 3,099 kg（莫尼诺博物馆与虚拟航空博物馆数据）。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 636,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "维基百科给出 628–636 km/h 区间；虚拟航空博物馆列 628 km/h；原型机曾达到 648.5–651 km/h。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": { "value": 580, "unit": "km", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "serviceCeiling": { "value": 12000, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "rateOfClimb": { "value": 16.8, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 177.7, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Mikulin AM-35A",
+      "type": "V12 液冷活塞发动机",
+      "power": { "value": 1007, "unit": "kW", "basis": "reported", "note": "约 1,350 hp；驱动 3 叶 VISH-22Ye 可变距螺旋桨。", "sourceIds": ["s1", "s2"] },
+      "notes": "原计划使用 AM-37，因该发动机尚未可用而换装 AM-35A。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式杆索操纵",
+    "features": ["副翼、升降舵与方向舵机械传动", "无增稳或电传系统", "后三点式起落架，主轮液压收放", "高空性能较好，但纵向稳定性与失速特性差"],
+    "notes": "操纵力沉重、纵向稳定性不足，失速后易进入螺旋；这些缺陷在 MiG-3 上得到部分改善。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；三个机轮均液压收放，主轮向内收入机翼中央段",
+    "notes": "尾轮可收放；座舱位置靠后，滑行和着陆时前方视野有限。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "翼下 2 个挂点，各可挂 1 枚 100 kg 级炸弹（FAB-100）。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 2,
+    "gun": "1× 12.7 mm UBS 机枪；2× 7.62 mm ShKAS 机枪（均为机头同步武器）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "部分生产型在翼下挂架挂载 100 kg 级航空炸弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": ["air-to-ground", "air-to-air"],
+        "integration": "tested",
+        "note": "第 3 架 I-200 原型机进行过 RS-82 火箭试验，未成为 MiG-1 的标准武装。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "标准型以机枪为主；炸弹与火箭挂载在 MiG-1 上属于有限或试验性配置。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-1/hero.jpg",
+      "width": 300,
+      "height": 166,
+      "alt": "1940 年春停放在机库前的 MiG-1 单座战斗机历史照片",
+      "caption": "MiG-1 历史照片（1940 年春摄）。MiG-1 是米高扬-格列维奇设计局的首款战斗机，产量有限；本图为档案照片，分辨率较低。",
+      "author": "Unknown author",
+      "license": { "name": "Public domain (PD-Russia-1996)" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "mig-3-reference",
+      "type": "orthographic",
+      "src": "/media/aircraft/mig-1/reference-mig-3-3view.png",
+      "width": 1280,
+      "height": 1507,
+      "alt": "MiG-3 三视线图（家族构型参考；并非 MiG-1 本体）",
+      "caption": "MiG-3 三视线图（Kaboldy 绘）。Commons 上可自由使用的 MiG-1 实机照片仅有一张，因此本图仅作 MiG-1/MiG-3 家族构型参考；图中飞机是 MiG-3，并非 MiG-1。",
+      "author": "Kaboldy",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-3_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-1",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mikoyan/Gurevich MiG-1",
+      "publisher": "Virtual Aircraft Museum",
+      "url": "http://www.aviastar.org/air/russia/mig-1.php",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "МиГ-1",
+      "publisher": "Central Air Force Museum (Monino)",
+      "url": "http://www.monino.ru/index.sema?a=aviation&sa=item&id=44&doshow=1&doid=19&sh19=1&sh28=1&sh32=1&sh14=1&sh16=1&sh17=1&sh21=1&sh24=1",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

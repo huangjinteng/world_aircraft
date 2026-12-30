@@ -10,6 +10,7 @@
       "designationEn": "Mikoyan-Gurevich MiG-21F-13",
       "year": "1960",
       "status": "retired",
+      "aircraftId": "mig-21f-13",
       "summary": "首种大规模生产的昼间截击型，1960 年前后投产，装 R-11F-300 发动机、1 门 30 mm 机炮，可挂 K-13 近距空空导弹；除苏联外还出口并授权捷克斯洛伐克生产，现已退役。",
       "sourceIds": ["f1"]
     },
@@ -28,6 +29,7 @@
       "designationEn": "Mikoyan-Gurevich MiG-21MF",
       "year": "1970",
       "status": "retired",
+      "aircraftId": "mig-21mf",
       "summary": "1970 年前后投产的多用途改型，换装 R-13-300 发动机和 RP-22 雷达，重新加装 23 mm 机炮并增强对地攻击能力，出口多国；大多数用户已退役该型。",
       "sourceIds": ["f1"]
     },

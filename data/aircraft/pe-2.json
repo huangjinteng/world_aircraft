@@ -1,0 +1,201 @@
+{
+  "id": "pe-2",
+  "familyId": "pe-2-family",
+  "name": {
+    "zh": "佩-2",
+    "en": "Petlyakov Pe-2",
+    "aliases": ["Pe-2", "佩-2", "Peshka", "Пешка", "Buck", "Pawn"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "petlyakov", "role": "prime", "note": "弗拉基米尔·彼得利亚科夫领导的OKB-100（KB-100）设计局研制；主要在第22、39厂生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1940-12-15",
+  "introduced": "1941-06",
+  "summary": "彼得利亚科夫设计局研制的双发三座俯冲轰炸机，由VI-100高空战斗机发展而来，第一架生产型于1940年12月15日首飞，1941年6月被苏联空军采用。Pe-2装两台M-105发动机，最大速度540千米/小时，最大载弹量1,000千克，共生产约11,430架，是二战中产量最大的苏联轰炸机；战后逐步退役，并被波兰、捷克斯洛伐克、南斯拉夫等国使用到1950年代。",
+  "overview": [
+    {
+      "text": "Pe-2由彼得利亚科夫设计局的高空截击机VI-100发展而来。VI-100于1939年12月22日首飞，装增压座舱、涡轮增压器和全金属结构；1940年5月，苏联决定将其改为三座俯冲轰炸机PB-100，取消增压和涡轮增压，加装俯冲减速板、扩展机头玻璃和防御机枪。经过重新设计后，飞机直接投入批产，首架生产型于1940年12月15日首飞，1941年6月被苏联空军采用。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Pe-2采用全金属应力蒙皮、双发下单翼、双垂尾布局，装两台Klimov M-105RA液冷V12活塞发动机（各1,100马力），三叶恒速螺旋桨。机内弹舱可挂6枚100千克炸弹：机身弹舱4枚、两侧发动机短舱各1枚；四个翼下挂架可挂4枚100/250千克或2枚500千克炸弹，最大载弹量1,000千克。早期武装为机首2挺7.62毫米ShKAS、背部1挺、腹部1挺，后期换装12.7毫米UBT/BK机枪；从第32系列起还可加装RS-132/RS-82火箭导轨。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Pe-2于1941年6月起参加卫国战争，广泛用于俯冲轰炸、水平轰炸、侦察和反舰，是苏联前线航空兵的主力轰炸机；也在战后出口或移交给波兰、捷克斯洛伐克、保加利亚、南斯拉夫和芬兰等国。波兰和捷克斯洛伐克使用到1951年，南斯拉夫使用到1954年。彼得利亚科夫在1942年1月的一起Pe-2事故中遇难，但该机此后继续大批生产并发展出Pe-2FT、Pe-3、Pe-2R、Pe-2I和Pe-2M等改型。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["二战", "俯冲轰炸机", "Pe-2", "佩-2", "彼得利亚科夫", "苏联空军", "双发轰炸机", "dive bomber"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员、领航员/投弹手、射手/无线电员" },
+    "passengers": { "typical": 0, "max": 0, "note": "三座轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 12.66, "unit": "m", "basis": "reported", "note": "早期生产型；后续系列机身加长至约12.78 m", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 17.16, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.42, "unit": "m", "basis": "reported", "note": "英文维基与俄文资料第1系列给3.42 m；俄文资料不同版本另给约3.925 m", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 40.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 5950, "unit": "kg", "basis": "reported", "note": "俄文维基给约5,840 kg；不同生产系列有差异", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 8520, "unit": "kg", "basis": "reported", "note": "俄文维基给约8,500 kg；正常起飞重量约7,536 kg", "sourceIds": ["s1", "s2"] },
+    "notes": "载弹量增加或燃油加满时重量上升，早期批次的起飞重量限制和操纵特性对飞行员要求较高。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 540, "unit": "km/h", "basis": "reported", "note": "5,000 m高度；早期生产型海平面速度约452 km/h", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 428, "unit": "km/h", "basis": "reported", "note": "最大持续巡航速度", "sourceIds": ["s1"] },
+    "range": { "value": 1315, "unit": "km", "basis": "reported", "note": "带1,000 kg炸弹；俄文维基给1,200 km", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 8800, "unit": "m", "basis": "reported", "note": "俄文维基给约8,700 m", "sourceIds": ["s1", "s2"] },
+    "rateOfClimb": { "value": 9.8, "unit": "m/s", "basis": "calculated", "note": "俄文维基给出的计算值；爬升至3,000 m约3.76分钟", "sourceIds": ["s1", "s2"] },
+    "notes": "性能为Pe-2早期生产型公开数据；实际性能因生产批次、载弹、燃油和发动机状态差异较大。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov M-105RA",
+      "type": "液冷V12活塞发动机，配两速机械增压器",
+      "power": { "value": 820, "unit": "kW", "basis": "reported", "note": "约1,100 hp；不同批次使用M-105RA、M-105PF等改型，后期功率提高", "sourceIds": ["s1", "s2"] },
+      "notes": "配三叶VISH-62恒速螺旋桨，直径约3.25 m；发动机短舱后部兼作主起落架舱。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（钢索/拉杆），部分辅助系统电动",
+    "features": ["副翼、升降舵和方向舵由机械传动", "操纵面配配平调整片，水平尾翼可调", "襟翼、俯冲减速板、散热器风门、配平调整片和起落架由电动机构驱动", "无液压助力主飞行操纵和电传系统"],
+    "notes": "Pe-2在主操纵面上保留机械传动，但在当时较早在辅助操纵系统中大量采用电动机，便于减轻重量和简化管路。",
+    "sourceIds": ["s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主轮向后收入发动机短舱；尾轮为自转向尾轮，后期批次改进为可收放",
+    "notes": "主起落架为双支柱结构；着陆时较易弹跳，对飞行员操纵要求较高。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": { "value": 1000, "unit": "kg", "basis": "reported", "note": "最大载弹量；正常载弹量约600 kg（6×100 kg）", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 4,
+    "internalStations": 6,
+    "gun": "早期：2× 7.62 mm ShKAS机首固定机枪，背部1× ShKAS、腹部1× ShKAS；后期换装12.7 mm UBT/BK机枪",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "机身弹舱4枚、发动机短舱弹舱2枚，共6×100 kg；翼下挂架也可挂100 kg炸弹。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "4个翼下挂架可挂4×250 kg；仅外挂炸弹可进行大角度俯冲投掷。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "过载构型下翼下挂架可挂2×500 kg，总载弹量仍为1,000 kg。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "rs-132",
+        "roles": ["air-to-ground", "anti-ship"],
+        "integration": "integrated",
+        "note": "第32系列起在翼下增设导轨，最多可挂10枚RS-132（或RS-82）火箭弹，用于对地和对舰攻击。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "内部弹舱只能使用水平轰炸或浅俯冲投弹；大角度俯冲时仅使用外挂炸弹。后期部分飞机装有DAG-10掷弹筒，可投放AG-2空爆杀伤榴弹。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pe-2/hero.jpg",
+      "width": 1280,
+      "height": 902,
+      "alt": "芬兰空军使用的佩-2 双发俯冲轰炸机在野战机场上滑行，双垂尾与玻璃机头座舱清晰可见",
+      "caption": "1944年6月30日，芬兰空军第48轰炸机中队（Pommituslentolaivue 48）的佩-2（PE-215）在拉彭兰塔，摄于一次侦察飞行之后。",
+      "author": "Eino Nurmi (SA-kuva)",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petljakov_Pe-2_(SA-kuva_155463).jpg",
+      "sourceTitle": "File:Petljakov Pe-2 (SA-kuva 155463).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/pe-2/photo-2.jpg",
+      "width": 1280,
+      "height": 832,
+      "alt": "波尔塔瓦机场上，苏联飞行员和地勤人员站在一架佩-2 轻型轰炸机前合影，机尾涂有红星和白色“10”号",
+      "caption": "1944年6月，美军穿梭轰炸期间，苏联飞行员和地勤人员在波尔塔瓦机场的一架佩-2 轰炸机前合影（美国空军照片）。",
+      "author": "U.S. Air Force photo",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petlyakov_Pe-2_at_Poltava,_Russia.jpg",
+      "sourceTitle": "File:Petlyakov Pe-2 at Poltava, Russia.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/pe-2/three-view.jpg",
+      "width": 837,
+      "height": 900,
+      "alt": "佩-2 轰炸机三视图黑色剪影，包含正视图、俯视图与侧视图",
+      "caption": "佩-2 三视图剪影，展示双发动机、双垂尾与后三点起落架布局。",
+      "author": "TSRL",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petlyakov_Pe-2_3-view_silhouette.jpg",
+      "sourceTitle": "File:Petlyakov Pe-2 3-view silhouette.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Petlyakov Pe-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392826766"
+    },
+    {
+      "id": "s2",
+      "title": "Пе-2",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "154461586"
+    },
+    {
+      "id": "s3",
+      "title": "Пикирующий бомбардировщик Пе-2 – «пешка»",
+      "publisher": "Центральный музей Военно-воздушных сил (Монино)",
+      "url": "https://cmvvs.ru/samoljoty-velikoj-pobedy/pikiruyushchij-bombardirovshchik-pe-2---peshka.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "yak-9-family",
+  "name": { "zh": "雅克-9战斗机系列", "en": "Yakovlev Yak-9 family" },
+  "aliases": ["Yak-9", "Yak-9T", "Yak-9K", "Yak-9U", "Yak-9P", "雅克-9"],
+  "summary": "苏联雅科夫列夫设计局在二战期间发展的单发单座活塞式战斗机家族。1942年Yak-9投产，先后发展出T、K、D、B、U、P等改型；1942—1948年共生产16,769架，是二战中苏联产量最大的战斗机，战后在苏联和多个盟国一直使用到20世纪50年代末至60年代初。",
+  "timeline": [
+    {
+      "id": "yak-9",
+      "designation": "雅克-9（基本型）",
+      "designationEn": "Yakovlev Yak-9",
+      "year": "1942",
+      "status": "retired",
+      "aircraftId": "yak-9",
+      "summary": "基本生产型，装M-105PF发动机，1门20毫米ShVAK机炮和1挺12.7毫米UBS机枪，可挂6枚RS-82火箭或2枚FAB-100炸弹。1942年投产、10月起交付部队；1942—1948年全族共生产16,769架。",
+      "sourceIds": ["f1", "f3", "f4", "f5"]
+    },
+    {
+      "id": "yak-9t",
+      "designation": "雅克-9T",
+      "designationEn": "Yakovlev Yak-9T",
+      "year": "1943",
+      "status": "retired",
+      "summary": "以37毫米NS-37机炮替换20毫米ShVAK的“坦克猎手”型，座舱后移0.4米以配平重心，共生产2,748架；广泛用于攻击舰船和装甲目标，也可用于空战。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "yak-9k",
+      "designation": "雅克-9K",
+      "designationEn": "Yakovlev Yak-9K",
+      "year": "1943",
+      "status": "retired",
+      "summary": "在9T基础上装45毫米NS-45机炮，带明显炮口制退器。后坐力大、可靠性不足且高空性能下降，仅少量使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "yak-9d",
+      "designation": "雅克-9D（远程型）",
+      "designationEn": "Yakovlev Yak-9D",
+      "year": "1943",
+      "status": "retired",
+      "summary": "远程护航型，机翼内燃油从约440升增加到650升，最大航程约1,400千米。其发展型Yak-9DD进一步把燃油增加到845升、航程约2,285千米，曾为佩-2、图-2及盟军轰炸机护航。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "yak-9b",
+      "designation": "雅克-9B（歼击轰炸型）",
+      "designationEn": "Yakovlev Yak-9B",
+      "year": "1944",
+      "status": "retired",
+      "summary": "在座舱后设置4个垂直弹舱的歼击轰炸型，可携带最多4枚FAB-100或4箱PTAB反坦克子母弹的专用弹箱。因装填不便、缺少轰炸瞄准设备且满挂时操纵性下降，仅有限生产。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "yak-9u",
+      "designation": "雅克-9U",
+      "designationEn": "Yakovlev Yak-9U",
+      "year": "1944",
+      "status": "retired",
+      "summary": "1943年12月原型机首飞，1944年起量产。换装1,230 kW的VK-107A发动机，机体结构和气动重新设计，装1门20毫米ShVAK和2挺12.7毫米UBS，是Yak-9系列中高空性能最好的型号。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "yak-9p",
+      "designation": "雅克-9P（战后型）",
+      "designationEn": "Yakovlev Yak-9P",
+      "year": "1946",
+      "status": "retired",
+      "summary": "Yak-9系列的最终改进型，1946年出现，采用全金属机翼和VK-107发动机，是雅科夫列夫最后的活塞式战斗机。朝鲜战争初期朝鲜人民军空军的Yak-9P曾参战。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Yakovlev Yak-9U",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/yakovlev-yak-9u",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "115 лет исполняется со дня рождения выдающегося авиаконструктора Александра Сергеевича Яковлева",
+      "publisher": "ПАО «Яковлев»",
+      "url": "https://yakovlev.ru/press-centre/releases/115-let-ispolnyaetsya-so-dnya-rozhdeniya-vydayushchegosya-aviakonstruktora-aleksandra-sergeevicha-ya/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "雅克-9：苏联歼击机量产之王",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/yw_208727/16490369.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Yakovlev Yak 9",
+      "publisher": "Pilotfriend",
+      "url": "http://pilotfriend.com/photo_albums/timeline/ww2/2/Yakovlev%20Yak%209.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

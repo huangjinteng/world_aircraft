@@ -1,0 +1,204 @@
+{
+  "id": "mig-23mld",
+  "familyId": "mig-23-family",
+  "name": {
+    "zh": "米格-23MLD“鱼窝-K”",
+    "en": "Mikoyan-Gurevich MiG-23MLD",
+    "aliases": ["MiG-23MLD", "米格-23MLD", "Flogger-K", "Flogger K", "鱼窝K", "23-18"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mikoyan-gurevich", "role": "prime" }
+  ],
+  "status": "retired",
+  "firstFlight": "1982",
+  "introduced": "1982",
+  "summary": "米格-23MLD“鱼窝-K”是米格-23单座战斗机家族的最终改型，1982年起由ML/MLA升级（出口型为新造），重点改善大迎角机动性并换装Sapfir-23MLA-II雷达。苏联/俄罗斯及主要出口用户均已退役；截至2026年仍有少量米格-23系列飞机在部分国家活动，但公开资料未确认MLD型仍在役。",
+  "overview": [
+    {
+      "text": "米格-23是苏联米高扬-古列维奇设计局研制的变后掠翼超音速战斗机，1967年6月原型首飞，1969年MiG-23S投产，是苏联第一种装下视下射雷达的战斗机，也是最早配备超视距空空导弹的苏联战斗机之一，系列总产量超过5,000架。MLD（产品23-18）是继M、ML/MLA之后的最终战斗机改型：1982年5月至1985年5月，560架苏军ML/MLA在三处维修厂升级为MLD；出口型为新造，1982至1984年向保加利亚交付16架、向叙利亚交付50架。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "MLD的改进集中于大迎角操纵性和航电：翼根前缘采用锯齿状涡流发生器，空速管加装涡流发生器，飞控引入SOS-3-4综合限制装置，翼枢加强后增加33°后掠位置；雷达换为Sapfir-23MLA-II（N008），对轰炸机目标探测距离约70公里，并配备SPO-15L雷达告警接收机。武器包括R-24R/T中距空空导弹、R-60近距导弹和GSh-23L 23毫米机炮，外挂能力约2,000公斤。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "苏联解体后，俄罗斯的米格-23截击型最后于1998年退役，保加利亚的MiG-23MLD则于2004年随全系退役。2026年公开资料仍列出安哥拉、埃塞俄比亚、利比亚、朝鲜和苏丹等国拥有米格-23，但现有资料未确认MLD仍在其中服役；朝鲜在2026年恢复活动的机队通常被描述为MiG-23ML。本档案因此按退役记录，实际状态可能随出口用户的保有与适航情况变化。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["第三代战斗机", "变后掠翼", "超音速截击机", "米格-23改型", "苏联空军", "Flogger", "退役"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 16.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 13.965, "unit": "m", "basis": "reported", "note": "机翼完全展开（16°）状态。", "sourceIds": ["s1"] },
+    "height": { "value": 4.82, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 37.35, "unit": "m²", "basis": "reported", "note": "机翼完全展开状态。", "sourceIds": ["s1"] },
+    "notes": "完全后掠（72°）时翼展7.779 m、翼面积34.16 m²。"
+  },
+  "weights": {
+    "empty": { "value": 10230, "unit": "kg", "basis": "reported", "note": "The World Wars.net列MLD空重10,230 kg；维基百科未列空重，并称ML比M型减重约1,250 kg。", "sourceIds": ["s6"] },
+    "maxTakeoff": { "value": 17800, "unit": "kg", "basis": "reported", "note": "The World Wars.net列最大起飞重量20,100 kg，Pima航空博物馆列满载15,700 kg，口径差异较大。", "sourceIds": ["s1", "s6"] },
+    "notes": "维基百科另列正常起飞重量14,840 kg；不同来源对最大起飞重量的统计口径不一致。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 2500, "unit": "km/h", "basis": "reported", "note": "高空约Mach 2.35；海平面约1,400 km/h（Mach 1.14）。", "sourceIds": ["s1"] },
+    "range": { "value": 1900, "unit": "km", "basis": "reported", "note": "干净构型；带标准武装和3个800 L副油箱时航程/转场航程为2,360 km。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1450, "unit": "km", "basis": "reported", "note": "带标准武装、无副油箱。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2360, "unit": "km", "basis": "reported", "note": "带3个800 L副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18500, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 230, "unit": "m/s", "basis": "reported", "note": "海平面。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.91, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 370, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Khatchaturov R-35-300",
+      "type": "带加力涡喷发动机，可变几何喷管",
+      "thrustDry": { "value": 83.6, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 127.49, "unit": "kN", "basis": "reported", "note": "部分资料取约127 kN。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械/液压式飞行操纵，配SAU-23-18自动飞行控制系统",
+    "features": ["变后掠翼，后掠角16°/45°/72°，MLD增加33°位置", "液压助力操纵，无电传飞控", "SOS-3-4综合限制装置，改善大迎角操纵与安全", "翼根前缘锯齿与空速管涡流发生器"],
+    "notes": "MLD是在ML/MLA基础上的气动与飞控改进型，重点改善大迎角特性。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；可在前线机场起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 2000, "unit": "kg", "basis": "reported", "note": "常见对地构型为4枚FAB-500或4枚FAB-250等。", "sourceIds": ["s1", "s6"] },
+    "hardpoints": 5,
+    "gun": "1× 23 mm GSh-23L 双管机炮，200发",
+    "weapons": [
+      { "weaponId": "r-24", "roles": ["air-to-air"], "integration": "integrated", "note": "R-24R半主动雷达制导/R-24T红外制导中距空空导弹，通常挂2枚。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "r-60", "roles": ["air-to-air"], "integration": "integrated", "note": "近距红外空空导弹；部分资料称最多可挂8枚。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "r-73", "roles": ["air-to-air"], "integration": "unconfirmed", "note": "规格资料列可挂4枚R-73，但苏军MLD常规近距弹为R-60；实际批产整合与部署范围未见明确证据。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "s-5", "roles": ["air-to-ground"], "integration": "integrated", "note": "57 mm航空火箭弹，使用UB-32系列发射巢。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "s-8", "roles": ["air-to-ground"], "integration": "integrated", "note": "80 mm航空火箭弹，使用B-8M1 20管发射巢。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "fab-250", "roles": ["air-to-ground"], "integration": "integrated", "note": "250 kg级无制导炸弹。", "sourceIds": ["s1", "s6"] },
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级无制导炸弹；MLD标准对地构型可挂4枚。", "sourceIds": ["s1", "s6"] }
+    ],
+    "notes": "共5个外挂点（1个机腹、2个翼根、2个翼下）；维基百科规格表按2个机身挂点计为6个，存在计数差异。Kh-23空地导弹曾用于米格-23攻击型，但本武器目录未收录；R-73的批产整合情况存疑。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-23mld/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "米格-23MLD 战斗机在德国阿尔特斯·拉格进场降落，机号 47",
+      "caption": "1992 年 5 月，驻德国阿尔特斯·拉格（Altes Lager，即于特博格）的米格-23MLD（机号 47）在苏军撤离前进场降落，翼下挂载副油箱。MLD 是米格-23 防空截击型的最后一种主要改型。",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-23MLD_Altes_Lager_(22152846118).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-23mld/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "美国皮马航空航天博物馆展出的米格-23MLD（机号 35），左前方视角",
+      "caption": "美国亚利桑那州皮马航空航天博物馆馆藏的米格-23MLD（机号 35）左前方视角，可见其机头、座舱与可变后掠翼。",
+      "author": "Mike LaChance",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan_Gurevich_MiG-23MLD_Flogger_K_(32458080437).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-23mld/photo-3.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "皮马航空航天博物馆米格-23MLD（机号 35）的右后方视角",
+      "caption": "同一架米格-23MLD（机号 35）的右后方视角，可见可变后掠翼、机腹与翼下挂架以及单垂尾布局。",
+      "author": "Aeroprints.com",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:35_Red_Mikoyan-Gurevich_Mig-23MLD_Flogger-K_Soviet_Air_Force_(_23709_)_(8738050607).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-23",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-23 FLOGGER (MIKOYAN-GUREVICH)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/airdef/mig-23.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Mikoyan-Gurevich MiG-23MLD Flogger-K",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/designation/mig-23mld/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Mikoyan-Gurevich MiG-23MS 'Flogger-E'",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/1162493/mikoyan-gurevich-mig-23ms-flogger-e/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "MiG-23 FLOGGER - Variants",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/mig-23-variants.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "MiG-23 'Flogger'",
+      "publisher": "The World Wars.net",
+      "url": "http://www.theworldwars.net/weapons/entry.php?b=air&m=mig-23",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

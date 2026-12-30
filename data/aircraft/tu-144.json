@@ -1,0 +1,199 @@
+{
+  "id": "tu-144",
+  "familyId": "tu-144-family",
+  "name": {
+    "zh": "图-144",
+    "en": "Tupolev Tu-144",
+    "aliases": ["Tu-144", "图-144", "Tu-144S", "Charger", "Concordski", "协和斯基"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "tupolev", "role": "prime", "note": "图波列夫设计局（OKB-156）负责总体设计；批量生产由沃罗涅日飞机制造厂承担" }
+  ],
+  "status": "retired",
+  "firstFlight": "1968-12-31",
+  "introduced": "1975-12-26",
+  "retired": "1983",
+  "summary": "苏联图波列夫设计局研制的超音速客机，1968年12月31日原型机首飞，是世界上第一种飞上天空的民用超音速运输机。1975年底投入货运、1977年11月开始载客，共建成16架机体；1978年客运营运中止，1983年计划终止。飞机随后用作“暴风雪”训练机和NASA Tu-144LL飞行实验室，1999年完成最后一次飞行。",
+  "overview": [
+    {
+      "text": "图-144是苏联图波列夫设计局研制的超音速客机。1962年提出初步方案，1963年7月26日正式立项，1968年12月31日原型机从茹科夫斯基首飞，比英法协和早约两个月；1969年6月5日突破音速，1970年5月26日成为世界上第一种超过两倍音速的民用运输机。包括原型机、预生产型和Tu-144S/D在内共建成16架机体，生产由沃罗涅日飞机制造厂承担。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "生产型Tu-144S于1975年12月26日在莫斯科—阿拉木图航线上投入货运和邮件运营，1977年11月1日开始载客。1978年5月23日一架Tu-144D在交付前试飞中迫降起火，两名飞行工程师遇难，随后客运营运于1978年6月1日结束；Tu-144D改用RD-36-51发动机，1979年6月起恢复货运。1983年7月1日苏联政府决定终止Tu-144计划，飞机转作飞行实验室。整个商业运营期间共完成约102次航班，其中55次载客。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "生产型Tu-144S采用双三角翼、可收放前翼（“胡须”鸭翼）和四台NK-144A加力涡扇发动机，客舱典型布置140座（11公务+129经济），后期Tu-144D资料给最多150座。公开数据：最大速度约2,500 km/h，超音速巡航约2,200 km/h，实用升限约19,000米，最大起飞重量195吨，最大商载约15吨；飞机没有推力反向器，依靠减速伞缩短着陆滑跑。客舱噪声高、可靠性差、油耗和维护成本高，是其退出商业运营的重要原因。",
+      "sourceIds": ["s1", "s4", "s6"]
+    },
+    {
+      "text": "1985年Tu-144D曾用于“暴风雪”航天飞机飞行员训练。1995年一架Tu-144D（77114）改装为Tu-144LL飞行实验室，换装4台NK-32-1发动机，1996年11月29日首飞，1996—1999年为NASA高速研究计划完成27次研究飞行；1999年项目因经费终止，图-144于1999年6月26日完成最后一次飞行。现存飞机分别陈列于莫尼诺、喀山、萨马拉、乌里扬诺夫斯克以及德国辛斯海姆博物馆等。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["超音速客机", "图-144", "Tu-144", "协和斯基", "SST", "民航", "airliner"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "俄文资料列4人；部分英文资料（Tu-144D）记3人" },
+    "passengers": { "typical": 140, "max": 150, "note": "Tu-144S典型布置140座（11公务+129经济）；Tu-144D资料常给150座（11+139）" },
+    "sourceIds": ["s1", "s4", "s6"]
+  },
+  "dimensions": {
+    "length": { "value": 65.7, "unit": "m", "basis": "reported", "note": "Tu-144S按飞行手册数据为65.695米；原型机约59.4米，Tu-144D约65.7米", "sourceIds": ["s4"] },
+    "wingspan": { "value": 28.0, "unit": "m", "basis": "reported", "note": "Tu-144S为28.0米；Tu-144D为28.8米，原型机约27.65米", "sourceIds": ["s4"] },
+    "height": { "value": 12.5, "unit": "m", "basis": "reported", "note": "Tu-144S；原型机约12.25米，英文资料对D型给12.55米", "sourceIds": ["s4"] },
+    "wingArea": { "value": 503, "unit": "m²", "basis": "reported", "note": "Tu-144S，含前翼；Tu-144D为507平方米", "sourceIds": ["s4"] },
+    "notes": "本档案技术数据以Tu-144S（NK-144A动力）为基准；原型机、Tu-144D和Tu-144LL的尺寸、重量与发动机不同。"
+  },
+  "weights": {
+    "empty": { "value": 91800, "unit": "kg", "basis": "reported", "note": "Tu-144S；Tu-144D约99,200千克", "sourceIds": ["s5"] },
+    "maxTakeoff": { "value": 195000, "unit": "kg", "basis": "reported", "note": "Tu-144S；正常起飞重量约180,000千克，Tu-144D为207,000千克", "sourceIds": ["s4"] },
+    "maxLanding": { "value": 120000, "unit": "kg", "basis": "reported", "sourceIds": ["s4"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 15000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料所称有效载荷（旅客、行李和货物合计）；并非纯货舱商载。",
+      "sourceIds": ["s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2500, "unit": "km/h", "basis": "reported", "note": "Tu-144S公开数据上限；飞行手册给出最大使用Mach 2.10、最大允许Mach 2.15（约2,230–2,285 km/h）", "sourceIds": ["s4"] },
+    "cruiseSpeed": { "value": 2200, "unit": "km/h", "basis": "reported", "note": "超音速巡航；飞行手册另给Mach 2.00，亚音速巡航约Mach 0.85", "sourceIds": ["s4"] },
+    "range": { "value": 3100, "unit": "km", "basis": "reported", "note": "Tu-144S最大商载航程；部分资料给3,080千米；Tu-144D约5,330千米", "sourceIds": ["s4"] },
+    "serviceCeiling": { "value": 19000, "unit": "m", "basis": "reported", "note": "Tu-144S飞行手册数据；英文维基对Tu-144D给20,000米", "sourceIds": ["s4"] },
+    "wingLoading": { "value": 388, "unit": "kg/m²", "basis": "calculated", "note": "按最大起飞重量195,000千克与翼面积503平方米计算，供参考", "sourceIds": ["s4"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Kuznetsov NK-144A",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": { "value": 178, "unit": "kN", "basis": "reported", "note": "单台最大推力约178 kN；俄文维基所引Tu-144飞行手册另给4×20,000 kgf（约196 kN）起飞推力，数据口径不一", "sourceIds": ["s4"] },
+      "notes": "Tu-144S装NK-144A；Tu-144D改换无加力的Kolesov RD-36-51涡喷发动机；Tu-144LL装NK-32-1。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞行操纵，配自动飞行控制和增稳系统",
+    "features": ["可收放前翼（生产型）", "双三角翼与升降副翼", "自动飞行控制与导航系统", "驾驶杆/脚蹬液压助力操纵"],
+    "notes": "公开资料称Tu-144装有四套独立液压系统，但具体余度与飞控计算机架构资料有限；1983年后的Tu-144LL换装了美方参与改装的研究设备。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；无推力反向器，依靠机身尾部的减速伞缩短着陆滑跑距离。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-144/ulyanovsk.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "白色涂装、带蓝色腰线的图-144S 超音速客机停放在博物馆草地上，机头锥细长，机翼为大三角翼",
+      "caption": "乌里扬诺夫斯克航空博物馆展出的图-144S（CCCP-77110，机身编号 345）；该机曾执飞莫斯科—阿拉木图客运航线。",
+      "author": "Vlad Volkov",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-144,_Ulyanovsk_Aircraft_Museum.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/tu-144/cockpit.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "图-144S 驾驶舱正视图，两只黑色驾驶盘位于青绿色仪表板前，中央有一块圆形雷达显示器",
+      "caption": "莫尼诺中央空军博物馆图-144S（CCCP-77106）的驾驶舱，可见青绿色仪表板、双驾驶盘与中央雷达显示器（2009 年摄）。",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-144_(CCCP-77106)_cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "prototype-1969",
+      "type": "photo",
+      "src": "/media/aircraft/tu-144/prototype-1969.jpg",
+      "width": 1024,
+      "height": 624,
+      "alt": "图-144 原型机 CCCP-68001 在云层上方飞行，细长机身与三角翼清晰可见",
+      "caption": "图-144 原型机（CCCP-68001）试飞中的空对空照片，摄于 1969 年 2 月；该机是最初的原型机，并非后续量产的图-144S/图-144D。",
+      "author": "Lev Polikashin / Лев Поликашин",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_566221_Tu-144_passenger_airliner.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-144",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-144",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "The Tu-144LL: A Supersonic Flying Laboratory (NASA Facts FS-062-DFRC)",
+      "publisher": "NASA Dryden Flight Research Center",
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/09/120315main_fs-062-dfrc.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "В Жуковском открыли памятник самолету Ту-144",
+      "publisher": "Tupolev PJSC",
+      "url": "https://tupolev.ru/press/news/2019/v-zhukovskom-otkryli-pamyatnik-samoletu-tu-144/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Ту-144",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-144",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "Tupolev Tu-144",
+      "publisher": "Wikipédia (français)",
+      "url": "https://fr.wikipedia.org/wiki/Tupolev_Tu-144",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s6",
+      "title": "Tupolev Tu-144 becomes the first commercial plane reaching Mach 2",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/25045-tupolev-tu-144-becomes-the-first-commercial-plane-reaching-mach-2",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

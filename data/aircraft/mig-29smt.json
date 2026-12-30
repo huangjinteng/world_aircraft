@@ -1,0 +1,193 @@
+{
+  "id": "mig-29smt",
+  "familyId": "mig-29-family",
+  "name": {
+    "zh": "MiG-29SMT“支点”",
+    "en": "Mikoyan MiG-29SMT Fulcrum",
+    "aliases": ["MiG-29SMT", "米格-29SMT", "Fulcrum", "支点", "9.17", "9.19R", "MiG-29SMT(R)"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["ru"],
+  "organizations": [
+    {
+      "id": "mikoyan-gurevich",
+      "role": "prime",
+      "note": "俄罗斯米格飞机制造集团（现属联合航空制造集团）在苏联/俄罗斯米高扬设计局谱系基础上改进"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-11",
+  "introduced": "2009",
+  "summary": "MiG-29SMT是米格-29早期型（9.12/9.13）的深度升级型，1997年首飞，通过加高背脊油箱、换装Zhuk-ME雷达、数字电传飞控和玻璃化座舱提升航程与多用途能力，并可挂R-27、R-77系列、Kh-29/Kh-31和KAB-500等武器。俄罗斯空天军是主要用户，2009—2010年起接收首批飞机，截至2026年仍在服役，但机队规模有限。",
+  "overview": [
+    {
+      "text": "MiG-29SMT（产品9.17/9.19R）由俄罗斯米格飞机制造集团在MiG-29M技术基础上改进早期9.12/9.13机体而来，1997年11月首飞。它保留MiG-29的翼身融合、双发和双垂尾布局，但加装大型背脊油箱、升级航电，并强化了对地/对海精确打击能力，是米格-29系列从一线制空型向多用途战斗机转型的重要型号。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "SMT的主要特征是机身背脊内增加的燃油，使机内航程达到约2,100 km；换装Zhuk-ME多功能雷达、HOTAS双杆操纵、2块彩色液晶多功能显示器及2块单色液晶屏；升级包含数字电传飞控；装2台RD-33 ser.3发动机，单台加力推力约81.4 kN；7个挂点、最大载弹量4,500 kg，可挂R-73E、RVV-AE（R-77系列）、R-27R1/ER1、Kh-29T/TE、Kh-31A/P和KAB-500KR等。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "俄罗斯空军于2009—2010年接收了28架原为阿尔及利亚订货的MiG-29SMT，2014年又追加16架；由于俄军MiG-29机队中仍有相当数量的早期型和教练型，SMT的数量相对有限。2025年有报道称伊朗接收了一批俄制MiG-29，但公开信息未明确其是否全部为SMT标准；截至2026年，已确认的SMT用户仍以俄罗斯为主。",
+      "sourceIds": ["s1", "s3", "s5"]
+    }
+  ],
+  "tags": ["第四代战斗机", "多用途", "双发", "超视距空战", "米格-29改型", "俄罗斯空军", "Fulcrum"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位；同系列双座升级型为MiG-29UBT" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 17.32, "unit": "m", "basis": "reported", "sourceIds": ["s4"] },
+    "wingspan": { "value": 11.36, "unit": "m", "basis": "reported", "sourceIds": ["s4"] },
+    "height": { "value": 4.73, "unit": "m", "basis": "reported", "sourceIds": ["s4"] },
+    "wingArea": { "value": 38, "unit": "m²", "basis": "reported", "note": "MiG-29系列标准翼面积；SMT主要增加背脊油箱。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 11600, "unit": "kg", "basis": "reported", "note": "红星报资料所列空重。", "sourceIds": ["s4"] },
+    "maxTakeoff": { "value": 22000, "unit": "kg", "basis": "reported", "note": "俄罗斯媒体2014年资料列最大起飞重量22,000 kg、正常起飞重量17,000 kg；红星报资料列最大起飞重量21,000 kg。", "sourceIds": ["s3", "s4"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2400, "unit": "km/h", "basis": "reported", "note": "高空；海平面约1,500 km/h。", "sourceIds": ["s3"] },
+    "range": { "value": 2100, "unit": "km", "basis": "reported", "note": "机内燃油；带3个副油箱并空中加油一次时超过6,000 km。", "sourceIds": ["s1", "s3"] },
+    "ferryRange": { "value": 6000, "unit": "km", "basis": "reported", "note": "带3个副油箱并空中加油一次；俄罗斯媒体称“超过6,000 km”。", "sourceIds": ["s3"] },
+    "serviceCeiling": { "value": 17500, "unit": "m", "basis": "reported", "note": "俄罗斯媒体2014年资料；红星报资料列18,000 m。", "sourceIds": ["s3", "s4"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s3"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov RD-33 ser.3",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": { "value": 81.4, "unit": "kN", "basis": "reported", "note": "单台8,300 kgf（约81.4 kN）；红星报资料列2×8,300 kgf。", "sourceIds": ["s3", "s4"] },
+      "notes": "RD-33 ser.3是RD-33的增寿、增推改型；干推力在此次引用的资料中未单列。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（升级加装）",
+    "features": ["数字电传飞控", "HOTAS双杆操纵", "玻璃化座舱（2块彩色MFD＋2块单色LCD）"],
+    "notes": "SMT升级方案包含数字电传飞控改装，这与早期MiG-29A的机械/液压操纵体制不同；座舱还换装彩色多功能显示器并实现HOTAS。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；沿用MiG-29早期型起落架布局，适应前线机场。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 4500, "unit": "kg", "basis": "reported", "note": "6个翼下挂点和1个机身中线挂点合计7个挂点；最大载弹量4,500 kg。", "sourceIds": ["s1", "s3"] },
+    "hardpoints": 7,
+    "gun": "1× 30 mm GSh-30-1 机炮",
+    "weapons": [
+      { "weaponId": "r-27", "roles": ["air-to-air"], "integration": "integrated", "note": "R-27R1/ER1半主动雷达制导中距弹，为俄罗斯媒体所列SMT标准武器。", "sourceIds": ["s3"] },
+      { "weaponId": "r-73", "roles": ["air-to-air"], "integration": "integrated", "note": "R-73E近距红外制导导弹。", "sourceIds": ["s3"] },
+      { "weaponId": "r-77-1", "roles": ["air-to-air"], "integration": "integrated", "note": "主动雷达制导中距弹；SMT使用RVV-AE（R-77出口型），与R-77-1同属一个武器系列。", "sourceIds": ["s3"] },
+      { "weaponId": "kh-31", "roles": ["anti-ship", "anti-radiation"], "integration": "integrated", "note": "Kh-31A反舰型和Kh-31P反辐射型。", "sourceIds": ["s3"] },
+      { "weaponId": "kh-29", "roles": ["air-to-ground"], "integration": "integrated", "note": "Kh-29T/TE电视制导空地导弹。", "sourceIds": ["s3"] },
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级常规无制导炸弹；公开资料另列KAB-500KR电视制导炸弹。", "sourceIds": ["s3"] }
+    ],
+    "notes": "7个挂点（6个翼下＋1个机身中线）；SMT的出口/自用构型武器配置可能不同。2025年伊朗接收的MiG-29具体构型未获独立证实。",
+    "sourceIds": ["s1", "s3", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-29smt/hero.jpg",
+      "width": 1280,
+      "height": 772,
+      "alt": "MAKS-2011航展静态展示的米格-29SMT战斗机，机背隆起的大型油箱清晰可见",
+      "caption": "MAKS-2011 航展上静态展示的米格-29SMT，机背加高的油箱隆起清晰可见。",
+      "author": "Doomych",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-29SMT_at_the_MAKS-2011_(01).jpg",
+      "sourceTitle": "MiG-29SMT at the MAKS-2011 (01).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-29smt/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "俄罗斯空军的米格-29SMT战斗机（RF-92935，机号23红）停在奇卡洛夫斯基机场，机背油箱隆起",
+      "caption": "俄罗斯空军的米格-29SMT（RF-92935，机号 23 红），摄于奇卡洛夫斯基机场。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-29SMT_Fulcrum_RF-92935_23_red.jpg",
+      "sourceTitle": "Mikoyan MiG-29SMT Fulcrum RF-92935 23 red.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-29smt/photo-3.jpg",
+      "width": 1280,
+      "height": 816,
+      "alt": "MAKS-2009航展上的米格-29SMT战斗机（机号03红），浅灰色涂装，机背油箱隆起",
+      "caption": "MAKS-2009 航展上的米格-29SMT（机号 03 红）。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-29SMT_MAKS-2009_(1).jpg",
+      "sourceTitle": "MiG-29SMT MAKS-2009 (1).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan MiG-29",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-29SMT Program",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/mig-29smt-program.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Фронтовую авиацию усилят 16 истребителями МиГ-29СМТ",
+      "publisher": "Российская газета (Rossiyskaya Gazeta)",
+      "url": "https://rg.ru/2014/04/15/istrebiteli-site.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Москва стала ближе",
+      "publisher": "Красная звезда (Red Star)",
+      "url": "http://archive.redstar.ru/index.php/dudenko/item/32726-moskva-stala-blizhe",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Iranian MP announces arrival of Russian-made MiG-29 fighter jets",
+      "publisher": "TASS",
+      "url": "https://tass.com/economy/2020221",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

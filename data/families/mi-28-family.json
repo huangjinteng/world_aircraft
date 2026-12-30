@@ -1,0 +1,98 @@
+{
+  "id": "mi-28-family",
+  "name": { "zh": "米-28系列", "en": "Mil Mi-28 family" },
+  "aliases": ["Mi-28", "Mil Mi-28", "米-28", "Havoc", "夜间猎手", "Night Hunter"],
+  "summary": "米尔设计局研制的单旋翼、串列双座全天候反装甲攻击直升机家族，从V-28/Mi-28原型经Mi-28A发展到Mi-28N、Mi-28NE出口型和Mi-28NM改进型，是俄罗斯陆军航空兵现役主力装备之一。",
+  "timeline": [
+    {
+      "id": "v-28",
+      "designation": "Mi-28（V-28）",
+      "designationEn": "Mil V-28 / Mi-28 prototype",
+      "year": "1982",
+      "status": "prototype",
+      "summary": "1982年11月10日首飞的原型（V-28），采用串列双座、单旋翼和机头30毫米机炮布局。1984年与美国式武装直升机方案对比后，苏联空军一度选择卡-50，Mi-28继续发展用于出口和后续改进。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-28a",
+      "designation": "Mi-28A",
+      "designationEn": "Mil Mi-28A",
+      "year": "1988",
+      "status": "cancelled",
+      "summary": "1988年1月首飞的改进型，换装更大功率发动机和X形四叶尾桨，1989年在巴黎航展公开亮相。由于仍不具备全天候能力、竞争力不足，该项目于1993年取消。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-28n",
+      "designation": "Mi-28N“夜间猎手”",
+      "designationEn": "Mil Mi-28N Night Hunter",
+      "year": "1996",
+      "status": "in-service",
+      "aircraftId": "mi-28n",
+      "summary": "全天候夜间型，1996年11月14日首飞；装桅顶毫米波雷达、机头光电/电视转塔和新涡轮轴发动机，2006年6月首批交付，2009年10月正式列装。它是俄军现役主力攻击直升机之一，2026年公开估计约94架Mi-28N/NM在役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "mi-28ne",
+      "designation": "Mi-28NE",
+      "designationEn": "Mil Mi-28NE (export)",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "Mi-28N的出口型，伊拉克于2012年订购、2014年起接收，阿尔及利亚等国也有使用；出口型按用户要求改装通信和敌我识别设备，后期批次增加定向红外对抗系统和增强装甲。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "mi-28nm",
+      "designation": "Mi-28NM",
+      "designationEn": "Mil Mi-28NM",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "深度现代化型，2016年10月首飞；换装H025新型雷达、VK-2500P发动机和复合材料桨叶，改进火控和电子设备，可挂Khrizantema-VM、Ataka-VM和LMUR等新型导弹，俄军计划大批量采购。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mi-28ub",
+      "designation": "Mi-28UB",
+      "designationEn": "Mil Mi-28UB (training and combat)",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "双座教练-战斗型（Uchebno-Boyevoy），保留作战能力并增加教员操纵和显示设备；2016年4月俄军首批订购24架，随后交付部队用于Mi-28N飞行员的改装训练。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-28",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1391639663"
+    },
+    {
+      "id": "f2",
+      "title": "Ми-28НМ: ночной суперохотник для армии",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/news/mi-28nm-nochnoy-superokhotnik-dlya-armii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "В войска Южного военного округа поступила партия новейших ударных вертолетов Ми-28Н",
+      "publisher": "Министерство обороны Российской Федерации",
+      "url": "https://structure.mil.ru/structure/okruga/south/news/more.htm?id=12066710@egNews",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Mi-28NE",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/combat-and-combat-transport-helicopters/mi-28ne/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

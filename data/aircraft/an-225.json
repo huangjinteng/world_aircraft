@@ -1,0 +1,193 @@
+{
+  "id": "an-225",
+  "familyId": "an-124-family",
+  "name": {
+    "zh": "安-225“梦想”",
+    "en": "Antonov An-225 Mriya",
+    "aliases": ["An-225", "安-225", "Mriya", "梦想", "Cossack"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su", "ua"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，基辅航空制造厂总装；唯一完工机体后由安东诺夫航空商业运营"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1988-12-21",
+  "retired": "2022-02-27",
+  "summary": "安东诺夫在安-124基础上放大的六发超重型战略运输机，1988年12月21日首飞，唯一完工机体曾用于运输“暴风雪”航天飞机和超重商业货物。2022年2月27日在霍斯托梅尔安东诺夫机场的战斗中被毁，截至2026年仍按退役状态记录；第二架机体未完工，后续重建计划未形成新的适航飞机。",
+  "overview": [
+    {
+      "text": "安-225的研制始于1984年，是苏联为运输“暴风雪”航天飞机及“能源”号火箭部件而提出的超重型运输需求。安东诺夫在安-124基础上加长机身、重新设计机翼中央段、增加两台D-18T发动机（共六台），并改用双垂尾以避开外挂载荷的尾流。1988年12月21日首飞，只完成一架（CCCP-82060，后为UR-82060），第二架机体长期未完工。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-225最大起飞重量640吨，机身长84米、翼展88.4米，货舱容积约1,300立方米，可载约250吨机内货物或约200吨机背外挂货物；起落架共32轮，前起落架可“跪式”下压以便从机头货门装卸。其飞控采用电传操纵和三余度液压系统；与安-124不同，安-225未设后部货舱门和坡道，机内配4台各可起吊约5吨的吊车。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-225在1989年随“暴风雪”航天飞机公开亮相，冷战结束后一度封存；2000—2001年改进后以安-225-100标准恢复商业运营，由安东诺夫航空用于超重、超尺寸货物运输并创下多项世界纪录。2022年2月5日执行最后一次商业飞行后返回霍斯托梅尔；俄乌冲突爆发后，2月27日乌克兰方面确认该机在安东诺夫机场战斗中被毁。乌克兰曾提出完成第二架机体或重建，但截至2026年没有新的完工适航飞机，故本档案将唯一完工机体标记为退役。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["超重型运输机", "战略运输机", "An-225", "安-225", "Mriya", "梦想", "安东诺夫", "六发运输机"],
+  "occupancy": {
+    "crew": { "min": 6, "max": 6, "note": "An-225-100公开规格给6人：2名飞行员、2名领航员和2名飞行工程师；首飞时另有主任试飞工程师，任务编成可随任务调整" },
+    "passengers": { "typical": 0, "max": 0, "note": "本档案按重型货运机构型记旅客座位为0" },
+    "troops": { "typical": 0, "max": 0, "note": "未设计成建制作战人员运输构型；任务人员、押运人员和工程人员另计" },
+    "notes": "唯一完工机体于2022年2月27日毁于霍斯托梅尔；安-225并非战术人员运输平台。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 84, "unit": "m", "basis": "reported", "note": "安东诺夫官网与维基百科同值", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 88.4, "unit": "m", "basis": "reported", "note": "安东诺夫官网给88.40 m", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 18.1, "unit": "m", "basis": "reported", "note": "维基百科给18.1 m；安东诺夫官网给18.2 m", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 905, "unit": "m²", "basis": "reported", "note": "安东诺夫官网与维基百科同值", "sourceIds": ["s1", "s2"] },
+    "notes": "尺寸为An-225-100/唯一完工机体的公开数据。"
+  },
+  "weights": {
+    "empty": { "value": 285000, "unit": "kg", "basis": "reported", "note": "An-225-100公开规格", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 640000, "unit": "kg", "basis": "reported", "note": "2000—2001年改进后的最大起飞重量；最初为600,000 kg", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 250000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "机内最大商载约250吨；机背外挂约200吨；公开记录的商业载荷约247吨，纪录载荷253.82吨。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "volume": {
+      "value": 1300,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "货舱长43.35 m、宽6.4 m、高4.4 m。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "不设后部货舱门/坡道，靠机头货门和跪式前起落架装卸；机内配4台机载吊车，每台可起吊约5吨。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "performance": {
+    "maxSpeed": { "value": 850, "unit": "km/h", "basis": "reported", "note": "维基百科值", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 800, "unit": "km/h", "basis": "reported", "note": "安东诺夫官网与维基百科同值", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 15400, "unit": "km", "basis": "reported", "note": "最大燃油；载200吨时约4,000 km", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 9000, "unit": "m", "basis": "reported", "note": "安东诺夫官网列9,000 m；维基百科/Jane's资料给11,000 m，存在口径差异", "sourceIds": ["s1", "s2"] },
+    "wingLoading": { "value": 662.9, "unit": "kg/m²", "basis": "reported", "note": "约135.8 lb/sq ft", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.234, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "An-225-100的最大速度、航程、升限等为不同来源汇总；载重—航程随构型和外部挂载变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 6,
+      "designation": "Progress D-18T",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 229.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约51,600 lbf；较安-124增加2台",
+        "sourceIds": ["s1"]
+      },
+      "notes": "六台发动机分列于机翼下方；机翼中央段重新设计以容纳外侧发动机。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控，三余度液压作动",
+    "features": ["主操纵面采用电传操纵", "三余度液压系统驱动", "双垂尾布局，水平尾翼加大以避开外挂载荷尾流"],
+    "notes": "安-225在安-124的电传/机械混合架构基础上改为电传控制；外挂载荷产生的尾流要求采用双垂尾。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，共32个机轮，部分机轮可转向",
+    "notes": "前起落架可“跪式”下压，使机身前倾，便于从机头货舱门装卸；可在60米宽跑道内转弯。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-225/hero.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "安东诺夫航空的安-225“梦想”六发超重型运输机（UR-82060）在里加国际机场滑行",
+      "caption": "安东诺夫航空安-225“梦想”（UR-82060）在里加国际机场（2014年6月）",
+      "author": "Helmuts Rudzītis",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_Mriya_(14226410137).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "landing",
+      "type": "photo",
+      "src": "/media/aircraft/an-225/landing.jpg",
+      "width": 1280,
+      "height": 850,
+      "alt": "安-225“梦想”（UR-82060）在戈斯托梅尔机场降落，六台D-18T发动机和双垂尾清晰可见",
+      "caption": "安-225“梦想”（UR-82060）在戈斯托梅尔机场降落（2014年）",
+      "author": "Vasiliy Koba",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_landing_at_Gostomel_Airport.jpeg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "buran-1989",
+      "type": "photo",
+      "src": "/media/aircraft/an-225/buran-1989.jpg",
+      "width": 1024,
+      "height": 682,
+      "alt": "安-225“梦想”背负“暴风雪”航天飞机在1989年巴黎布尔歇航展上展出",
+      "caption": "1989年巴黎航展上的安-225“梦想”与机背搭载的“暴风雪”航天飞机",
+      "author": "Ralf Manteufel",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_with_Buran_at_Le_Bourget_1989_Manteufel.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-225 Mriya",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-225 \"MRIYA\"",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-225-mriya",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "World's largest cargo plane 'destroyed' during Russian invasion, Ukrainian Foreign Minister says",
+      "publisher": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/2022-02-28/world-s-largest-plane-destroyed-in-ukraine-authorities-say/100868428",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

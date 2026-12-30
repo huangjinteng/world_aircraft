@@ -1,0 +1,221 @@
+{
+  "id": "yak-38",
+  "familyId": "yak-38-family",
+  "name": {
+    "zh": "雅克-38",
+    "en": "Yakovlev Yak-38",
+    "aliases": ["Yak-38", "Як-38", "Forger", "Forger-A", "雅克-38", "雅克38"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "yakovlev", "role": "prime", "note": "雅科夫列夫设计局（OKB-115）研制；量产由萨拉托夫航空工厂等承担" }
+  ],
+  "status": "retired",
+  "firstFlight": "1971-01-15",
+  "introduced": "1976-08-11",
+  "retired": "1991",
+  "summary": "苏联雅科夫列夫设计局研制的舰载垂直/短距起降攻击机，1971年1月15日首飞、1976年8月服役，是苏联海军航空兵第一种实用化的固定翼舰载喷气机，主要搭载于“基辅”级载机巡洋舰。采用1台升力/巡航发动机加2台升力发动机的布局，可携带R-60空空导弹、S-5火箭弹和OFAB-100等航空炸弹；1991年停飞封存，2004年正式除役。",
+  "overview": [
+    {
+      "text": "Yak-38由雅科夫列夫设计局在Yak-36技术验证机基础上研制，早期代号Yak-36M，后改称Yak-38。原型机VM-01于1970年4月完成，首架生产型Yak-38于1971年1月15日首飞，1976年8月11日开始进入苏联海军航空兵服役，基本型共生产143架。它是苏联第一种批量生产的垂直起降作战飞机，主要部署在“基辅”级航空巡洋舰上。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Yak-38采用独特的垂直起降布局：机身后部装1台可偏转喷管的R-27V-300升力/巡航涡喷发动机，机身前部装2台RD-36-35FVR升力涡喷发动机，仅在起降阶段工作。飞机装自动弹射座椅，当升力发动机故障或飞机滚转超过60°时会自动弹射飞行员。受升力发动机和燃油限制，其航程、载弹量和作战半径有限：公开数据最大速度约1,210 km/h（低空）、实用升限11,300米，作战半径最大约370千米。",
+      "sourceIds": ["s1", "s4", "s5"]
+    },
+    {
+      "text": "Yak-38主要装备苏联海军航空兵的舰载攻击航空团，其中279团最初驻克里米亚萨基，311团随“明斯克”号部署太平洋舰队。1980年有4架Yak-38在阿富汗进行实战试用，表现不及Su-25。1985年起改进型Yak-38M进入部队，换装推力更大的R-28V-300和RD-38发动机；双座教练型Yak-38U于1978年11月15日服役，共生产38架。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "随着“基辅”级航母和雅克-38机体老化，该机于1991年停止飞行并转入封存，2004年正式从俄海军除役。接替它的超音速垂直起降战斗机Yak-141仅制造了4架原型机，项目于1991年取消。现存Yak-38/Yak-38M/Yak-38U分散陈列于莫尼诺中央空军博物馆、萨基等地。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["战斗机", "Yak-38", "雅克-38", "垂直起降", "舰载机", "VTOL", "苏联海军", "fighter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座攻击机，无旅客座位" },
+    "sourceIds": ["s1", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 15.98, "unit": "m", "basis": "reported", "note": "俄文资料给15.98米（Yak-38/Yak-38M）；另有15.25米、带空速管16.37米等口径，本档案取俄文维基数据", "sourceIds": ["s5"] },
+    "wingspan": { "value": 7.02, "unit": "m", "basis": "reported", "note": "展开状态；折叠后约4.4米。英文维基Yak-38M数据给7.32米", "sourceIds": ["s5"] },
+    "height": { "value": 4.4, "unit": "m", "basis": "reported", "note": "停机状态；英文维基Yak-38M数据给4.25米", "sourceIds": ["s5"] },
+    "wingArea": { "value": 18.69, "unit": "m²", "basis": "reported", "note": "含机身中段；英文资料一般给18.5平方米", "sourceIds": ["s5"] },
+    "notes": "本档案以基本型Yak-38为基准；Yak-38M、Yak-38U的尺寸和重量略有不同。"
+  },
+  "weights": {
+    "maxTakeoff": { "value": 10300, "unit": "kg", "basis": "reported", "note": "垂直起飞最大重量；短距滑跑起飞可达11,300千克。部分资料给空重7,020千克，但口径不一，未单列empty", "sourceIds": ["s4", "s5"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1210, "unit": "km/h", "basis": "reported", "note": "低空最大速度；高空约1,100 km/h。部分资料称该机限Mach 0.95（约1,010 km/h）", "sourceIds": ["s4", "s5"] },
+    "combatRadius": { "value": 370, "unit": "km", "basis": "reported", "note": "最大约370千米；低空、垂直起飞时为195千米（俄文维基）", "sourceIds": ["s4", "s5"] },
+    "serviceCeiling": { "value": 11300, "unit": "m", "basis": "reported", "note": "基本型；Yak-38M为12,000米", "sourceIds": ["s4", "s5"] },
+    "wingLoading": { "value": 551, "unit": "kg/m²", "basis": "calculated", "note": "按垂直起飞最大重量10,300千克与翼面积18.69平方米计算，供参考", "sourceIds": ["s5"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限与作战半径等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Tumansky R-27V-300",
+      "type": "带推力矢量喷管的涡轮喷气发动机（升力/巡航）",
+      "thrustDry": { "value": 59.8, "unit": "kN", "basis": "reported", "note": "约6,100 kgf；Yak-38M换装R-28V-300（约66.7 kN）", "sourceIds": ["s5"] },
+      "notes": "主发动机喷口可向下偏转，用于垂直/短距起降和过渡飞行。",
+      "sourceIds": ["s5", "s1"]
+    },
+    {
+      "count": 2,
+      "designation": "RD-36-35FVR",
+      "type": "升力涡喷发动机",
+      "thrustDry": { "value": 29.9, "unit": "kN", "basis": "reported", "note": "单台约3,050 kgf，仅在起降阶段工作；Yak-38M换装RD-38（约31.9 kN）", "sourceIds": ["s5"] },
+      "sourceIds": ["s5", "s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵，配自动飞行控制和自动弹射系统",
+    "features": ["升力/巡航发动机可偏转喷管", "机身前部2台升力发动机", "自动弹射座椅（升力发动机故障或滚转超过60°时触发）", "舰载起降适配"],
+    "notes": "自动弹射系统在垂直起降阶段为飞行员提供安全保障，曾在多次事故中成功挽救机组。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式可收放起落架",
+    "notes": "可在“基辅”级载机巡洋舰飞行甲板和陆基机场起降，依靠垂直/短距起降方式，不需要滑跃甲板。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "短距滑跑起飞时约1,500千克；垂直起飞时约1,000千克",
+      "sourceIds": ["s5"]
+    },
+    "hardpoints": 4,
+    "gun": "2×23 mm GSh-23L 机炮（UPK-23-250 吊舱，最多4具）；另可挂VPU-36机炮吊舱",
+    "weapons": [
+      {
+        "weaponId": "r-60",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-60/R-60M近距红外空空导弹，最多2枚，用于自卫。",
+        "sourceIds": ["s1", "s4", "s5"]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "S-5 57毫米无控火箭弹，使用UB-16-57/UB-32系列发射巢。",
+        "sourceIds": ["s1", "s5"]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "OFAB-100-120、OFAB-100NV高爆破片航空炸弹；Yak-38公开挂载清单中列有100千克级OFAB/FAB炸弹。",
+        "sourceIds": ["s5", "s4"]
+      }
+    ],
+    "notes": "4个翼下挂点，另有1个机腹VPU-36机炮吊舱挂点。公开资料还列有Kh-23M、Kh-25MR空地导弹，S-8、S-24B火箭弹，OFAB-250、FAB-250及RBK集束炸弹等，其中部分型号未列入本目录武器白名单，故未新建条目。",
+    "sourceIds": ["s5", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-38/in-flight.jpg",
+      "width": 1280,
+      "height": 925,
+      "alt": "黑白照片中一架雅克-38 从上方飞过，三角翼、机头双发进气道与机腹升力发动机舱盖可辨",
+      "caption": "苏联海军雅克-38“Forger-A”垂直/短距起降攻击机飞行中（美国国防部资料照片，1986 年）。",
+      "author": "Unknown author (U.S. Department of Defense / defenseimagery.mil)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yak-38_aircraft_in_flight.JPEG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "monino",
+      "type": "photo",
+      "src": "/media/aircraft/yak-38/monino.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "从正后方拍摄的雅克-38 展机，机翼上的前缘襟翼竖起，周围是博物馆的其他飞机",
+      "caption": "莫斯科州莫尼诺中央空军博物馆室外展出的雅克-38（2006 年摄）。",
+      "author": "Pavel Adzhigildaev",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-38_at_Central_Air_Force_museum_(3).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "carrier",
+      "type": "photo",
+      "src": "/media/aircraft/yak-38/carrier.jpg",
+      "width": 1280,
+      "height": 889,
+      "alt": "黑白俯拍照片中，多架雅克-38 停放或滑行在苏联基辅级航母的飞行甲板上",
+      "caption": "基辅级航空母舰飞行甲板上的雅克-38 垂直/短距起降攻击机（美国国防部资料照片，1982 年）。",
+      "author": "Unknown author (U.S. Department of Defense / defenseimagery.mil)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yak-38_aircraft_on_carrier.JPEG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-38",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Как появились первые отечественные «вертикалки» и какими преимуществами они обладали",
+      "publisher": "Ростех",
+      "url": "https://rostec.ru/media/news/samolety-vertikalnogo-vzleta-tupik-ili-budushchee-aviatsii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Корабельный штурмовик вертикального взлета и посадки Як-38",
+      "publisher": "Центральный музей Военно-Воздушных Сил",
+      "url": "https://cmvvs.ru/muzejnaya-deyatelnost/anonsy-i-sobytiya/korabelnyj-shturmovik-vertikalnogo-vzleta-i-posadki-yak-38.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Советский ответ «Харриеру»: Чем уникален вертикальный штурмовик Як-38",
+      "publisher": "Российская газета",
+      "url": "https://rg.ru/2026/08/12/sovetskij-otvet-harrieru-chem-unikalen-vertikalnyj-shturmovik-iak-38.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Як-38",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-38",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

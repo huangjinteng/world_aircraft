@@ -1,0 +1,237 @@
+{
+  "id": "jas-39c",
+  "familyId": "jas-39-family",
+  "name": {
+    "zh": "Saab JAS 39C“鹰狮”",
+    "en": "Saab JAS 39C Gripen",
+    "aliases": ["JAS 39C", "JAS-39C", "Gripen C", "鹰狮", "Gripen"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["se"],
+  "organizations": [
+    { "id": "saab", "role": "prime", "note": "机体设计、总装与系统集成；C/D 型由萨博负责研制和出口改装" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2002-08-14",
+  "introduced": "2003",
+  "summary": "瑞典萨博研制的单发鸭式三角翼多用途战斗机，C 型是面向北约互操作性的单座出口标准型，2002 年 8 月首飞、2003 年起服役。2026 年 C/D 仍在瑞典及多个出口用户服役，E/F 已开始交付。",
+  "overview": [
+    {
+      "text": "JAS 39“鹰狮”是萨博为瑞典空军研制的轻型单发多用途战斗机，采用近距耦合鸭翼、三角翼与放宽静稳定性布局；原型机于 1988 年 12 月 9 日首飞，A 型于 1996 年服役。第三批次 C/D 型面向北约互操作性要求，1997 年订购；单座 C 型原型机 39.208 于 2002 年 8 月 14 日首飞，同年 9 月 6 日首架交付，2003 年起进入部队服役。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "C 型装一台 Volvo RM12 加力涡扇发动机（通用电气 F404 的授权发展型），采用三余度数字电传飞控与 PS-05/A 脉冲多普勒雷达。全机 8 个挂点、最大外挂 5,300 kg，可挂 AIM-9L（瑞典编号 RB 74）、AIM-120（RB 99）、IRIS-T（RB 98）与“流星”（RB 101）等空空导弹，机内装 1 门 27 mm BK-27 机炮。相比 A 型，C/D 增加空中受油、机载制氧、北约标准通信/数据链和更完善的电子战设备，并保持短距和分散基地起降能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "截至 2026 年 12 月，C/D 仍是瑞典及捷克、匈牙利、南非、泰国等用户的主力装备之一，萨博于 2026 年 12 月 21 日获得进一步改进 C/D 的订单；E/F 型已开始交付并逐步接替部分早期批次。C 型因此仍处于现役状态（in-service）。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "tags": ["战斗机", "多用途战斗机", "鸭式三角翼", "单发", "鹰狮", "Gripen", "fighter", "canard delta"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.9,
+      "unit": "m",
+      "basis": "reported",
+      "note": "萨博官方“全长”含皮托管；另有以不含皮托管的 14.1 m 计的口径。",
+      "sourceIds": ["s2", "s1"]
+    },
+    "wingspan": { "value": 8.4, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s1"] },
+    "height": { "value": 4.5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 30, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 6800, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 14000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2100,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空 Mach 2（约 15,240 m）；海平面约 Mach 1.2（约 1,470 km/h）。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": { "value": 800, "unit": "km", "basis": "reported", "note": "维基百科所列作战半径；随挂载与任务剖面而变。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 3200, "unit": "km", "basis": "reported", "note": "转场航程，通常含副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15240, "unit": "m", "basis": "reported", "note": "50,000 ft。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.97, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 283, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Volvo RM12",
+      "type": "带加力涡扇发动机（F404 派生型）",
+      "thrustDry": { "value": 54, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": {
+        "value": 80.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "萨博 C 系列页面列最大推力 80.5 kN；E/F 型改用推力更大的 F414-GE-39E（RM16）。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "三余度数字电传飞控（带机械备份）",
+    "features": ["近距耦合鸭翼与三角翼", "放宽静稳定性布局", "三余度数字电传飞控", "HOTAS 座舱与 EP-17 显示系统"],
+    "notes": "数字电传系统为三余度，油门保留机械备份；鸭翼在低速时提供升力并参与俯仰控制。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，前起落架双轮、主起落架单轮；按短距和分散基地起降要求设计。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "8 个挂架的最大外挂能力；实际挂载随批次、MS 升级和用户而变，含副油箱和吊舱。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 8,
+    "gun": "1× 27 mm Mauser BK-27 转膛机炮，120 发（单座型）",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "瑞典编号 RB 74（AIM-9L），翼尖挂架用于近距格斗和自卫。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "aim-120-amraam",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "瑞典编号 RB 99；C/D 型的中距主动雷达制导弹，后期 MS20 升级可兼容更新的 AIM-120C 系列。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "iris-t",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "瑞典编号 RB 98；C/D 可挂 IRIS-T 近距空空导弹，匈牙利等出口用户亦已订购。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "meteor",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "瑞典编号 RB 101；经 MS20 升级的 C/D 可携带，用于超视距拦截。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "本文只登记 taxonomy 白名单内、且有公开资料支持的主要武器；具体可用性取决于批次、MS 标准与出口用户。C/D 的 PS-05/A 雷达后期可通过 MS20 升级至 Mk4 标准。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/jas-39c/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "瑞典空军 JAS 39C“鹰狮”战斗机（编号 39232）在厄兰岛上空爬升，机头朝右上方，鸭翼与大三角翼清晰可见",
+      "caption": "瑞典空军的 JAS 39C“鹰狮”（编号 39232）在厄兰岛上空飞行，2023 年 9 月 30 日。",
+      "author": "Aero.vhmq",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAS_39C_39232.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/jas-39c/photo-2.jpg",
+      "width": 1280,
+      "height": 698,
+      "alt": "瑞典空军 JAS 39C“鹰狮”（编号 39280）放下起落架进近，机头朝右，鸭翼与机翼后缘清晰可见",
+      "caption": "瑞典空军 JAS 39C（编号 39280）在乌普萨拉进行 2026 年表演训练时放下起落架进近。",
+      "author": "WikiEdvard",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_JAS-39C_Gripen_39280.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/jas-39c/photo-3.jpg",
+      "width": 1280,
+      "height": 591,
+      "alt": "2018 年亚洲防务展上展出的 JAS 39C“鹰狮”平视显示器（HUD）实物，绿色显示画面位于展台内",
+      "caption": "JAS 39C“鹰狮”的平视显示器（HUD）实物，摄于 2018 年亚洲防务与安全展（ADAS，马尼拉）展台。",
+      "author": "Rhk111",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_JAS-39C_Gripen_HUD_at_ADAS_2018.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Saab JAS 39 Gripen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Gripen C-series",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/products/gripen-c-series",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Saab delivers latest Gripen, the first JAS 39C for Sweden",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/press-releases/2002/saab-delivers-latest-gripen-the-first-jas-39c-for-sweden",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Nu levereras JAS 39C",
+      "publisher": "Flygvapennytt (Swedish Air Force)",
+      "url": "https://www.fht.nu/bilder/Flygvapnet/Flygvapennytt/fv_nytt_3_2002_nu_lev_jas_39c.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Saab receives order for further development of Gripen C/D",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/press-releases/2026/saab-receives-order-for-further-development-of-gripen-cd",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

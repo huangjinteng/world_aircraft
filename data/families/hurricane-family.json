@@ -1,0 +1,90 @@
+{
+  "id": "hurricane-family",
+  "name": { "zh": "“飓风”系列", "en": "Hawker Hurricane family" },
+  "aliases": ["Hurricane", "飓风", "Hurricane family"],
+  "summary": "霍克“飓风”是二战英国皇家空军产量最大的单座战斗机系列之一，从 Mk I 的 8 挺机枪发展到 IIC 的 4 门 20 mm 机炮、IID 的 40 mm 机炮和 Mk IV 的通用挂载，并衍生出舰载“海飓风”。",
+  "timeline": [
+    {
+      "id": "hurricane-mk-i",
+      "designation": "Hurricane Mk I",
+      "designationEn": "Hurricane Mk I",
+      "year": "1935",
+      "status": "retired",
+      "summary": "首型单座战斗机，原型机 1935 年 11 月 6 日首飞，1937 年 12 月进入皇家空军服役；装 8 挺 .303 英寸机枪，采用钢骨蒙布结构，便于前线维修。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "hurricane-iia",
+      "designation": "Hurricane Mk IIA",
+      "designationEn": "Hurricane Mk IIA",
+      "year": "1940",
+      "status": "retired",
+      "summary": "换装 Merlin XX 发动机的改进型，1940 年 6 月 11 日首飞、9 月服役；保留 8 挺机枪，机身因发动机加长而增加前机身段；霍克和格洛斯特共生产 451 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "hurricane-iib",
+      "designation": "Hurricane Mk IIB",
+      "designationEn": "Hurricane Mk IIB",
+      "year": "1941",
+      "status": "retired",
+      "summary": "机枪增加到 12 挺 .303 英寸，翼下可挂 2×250/500 lb 炸弹或副油箱；英国生产 3,178 架，加拿大另生产 515 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "hurricane-iic",
+      "designation": "Hurricane Mk IIC",
+      "designationEn": "Hurricane Mk IIC",
+      "year": "1941",
+      "status": "retired",
+      "aircraftId": "hurricane-iic",
+      "summary": "以 4 门 20 mm Hispano Mk II 机炮取代机枪，翼下增加 250/500 lb 炸弹挂点；1941 年 2 月至 1944 年 7 月生产 4,751 架，后期大量改装为战斗轰炸机。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "hurricane-iid",
+      "designation": "Hurricane Mk IID",
+      "designationEn": "Hurricane Mk IID",
+      "year": "1941",
+      "status": "retired",
+      "summary": "反坦克型，翼下吊舱装 2 门 40 mm 机炮（早期 Rolls-Royce，后为 Vickers S），另有 2 挺 .303 英寸机枪用于瞄准；1941 年 9 月 18 日首飞，1942 年起交付，共 296 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "hurricane-mk-iv",
+      "designation": "Hurricane Mk IV",
+      "designationEn": "Hurricane Mk IV",
+      "year": "1943",
+      "status": "retired",
+      "summary": "采用“通用翼”，可挂 2×250/500 lb 炸弹、2×40 mm 机炮、8 枚 RP-3 火箭或副油箱；1942 年 12 月至 1944 年 3 月生产 524 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "sea-hurricane",
+      "designation": "Sea Hurricane",
+      "designationEn": "Sea Hurricane",
+      "year": "1941",
+      "status": "retired",
+      "summary": "皇家海军舰载型，加装弹射器、拦阻钩和舰用无线电，包括 Mk IA/IB/IC/IIC 等；1941 年起由 CAM 船、护航航母和 MAC 船使用，参加 1942 年“基座行动”等作战。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Hawker Hurricane",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hawker_Hurricane",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Hawker Hurricane Mk. IIC",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/hawker-hurricane-mk-iic/nasm_A19700066000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

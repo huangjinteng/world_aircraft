@@ -1,0 +1,95 @@
+{
+  "id": "an-12-family",
+  "name": { "zh": "安-12系列", "en": "Antonov An-12 family" },
+  "aliases": ["An-12 family", "An-12", "安-12", "Cub"],
+  "summary": "安东诺夫在An-10四发涡桨客机基础上发展的中型军用运输机家族，1957年首飞、1959年服役。An-12采用上单翼、四发涡桨、机尾货舱门/跳板和自卫炮塔，可载20吨货物或约60名伞兵，累计生产1,248架，并衍生出An-12A/B/BP/BK、电子战、搜救、加油等大量改型；中国的Y-8系列也由An-12发展而来。2026年多数飞机已退役，仅少量在俄罗斯、乌克兰和亚非国家继续军用或民用飞行。",
+  "timeline": [
+    {
+      "id": "an-10",
+      "designation": "An-10",
+      "designationEn": "An-10 Ukraina",
+      "year": "1957",
+      "status": "retired",
+      "summary": "四发涡桨客机，1957年3月7日首飞、1959年投入Aeroflot航线，共建造104架；An-12在其基础上改为军用运输机，An-10本身于1972年从民航退役，1974年前后从军内退役。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "an-12",
+      "designation": "An-12",
+      "designationEn": "An-12",
+      "year": "1957",
+      "status": "in-service",
+      "aircraftId": "an-12",
+      "summary": "1957年12月16日首飞，1959年服役；四发涡桨、20吨级商载，共生产1,248架，长期作为苏联/华约主力中型运输机。2026年多数已退役，少数军用/民用飞机仍在使用。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "an-12b",
+      "designation": "An-12B / An-12BP",
+      "designationEn": "An-12B / An-12BP",
+      "year": "1961",
+      "status": "in-service",
+      "summary": "An-12B于1961年首飞、1962年起批产，采用整体机翼油箱、AI-20M发动机、加强机翼和TG-16辅助动力装置；An-12BP增加腹舱副油箱和导航设备，成为标准战术运输型，仍有少量在用。",
+      "sourceIds": ["f1", "f4", "f5"]
+    },
+    {
+      "id": "an-12bk",
+      "designation": "An-12BK",
+      "designationEn": "An-12BK",
+      "year": "1967",
+      "status": "in-service",
+      "summary": "1967年开始批产的改进型，采用改进航电、TG-16M辅助动力装置和加宽货舱门，部分飞机按公开改型资料商载提高到30吨；部分改装为电子战、搜救和特种任务平台。仍有少量在役。",
+      "sourceIds": ["f1", "f5", "f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-12",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-12",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-12",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Antonov An-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "An-12 CUB - Program",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/an-12-program.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "List of Antonov An-12 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Antonov_An-12_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "#042 An-12BK 1:72",
+      "publisher": "Roden",
+      "url": "https://roden.eu/en/kits/042",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

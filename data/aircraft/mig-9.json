@@ -1,0 +1,220 @@
+{
+  "id": "mig-9",
+  "familyId": "mig-9-family",
+  "name": {
+    "zh": "米高扬-格列维奇 MiG-9",
+    "en": "Mikoyan-Gurevich MiG-9",
+    "aliases": ["MiG-9", "米格-9", "I-300", "I-301", "Fargo", "МиГ-9"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [{ "id": "mikoyan-gurevich", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1946-04-24",
+  "introduced": "1948",
+  "summary": "MiG-9 是苏联第一款飞上天的国产涡喷战斗机，1946 年 4 月 24 日首飞，1948 年进入苏联空军服役。它采用两台仿德国 BMW 003 的 RD-20 发动机和平直机翼，1946–1948 年生产约 600 架，很快被 MiG-15 取代；部分飞机于 1950–1951 年援助中国。",
+  "overview": [
+    {
+      "text": "1945 年 2 月，苏联政府要求米高扬-格列维奇设计局研制装备两台德国 BMW 003 发动机的单座喷气战斗机。设计局采用发动机并列布置在座舱后下方的“短舱加尾撑”布局和机头两侧进气，飞机代号 I-300（工厂代号“F”）。首架原型机于 1946 年 4 月 24 日在拉缅斯科耶首飞，成为苏联第一种飞上天的国产涡喷战斗机；首架原型机随后于 7 月 11 日的试飞中坠毁，试飞员格林奇克遇难。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "MiG-9 采用全金属平直中单翼、前三点式可收放起落架和两台 RD-20 涡轮喷气发动机，单台推力 7.8 kN。早期生产型没有弹射座椅、减速板和灭火系统，座舱也未增压；机炮在高空连续射击时燃气被吸入进气道，导致发动机熄火，成为该型长期未解决的问题。I-302、I-305、I-307、MiG-9M 和 I-320 等改型分别尝试改变机炮位置或更换发动机，均未进入量产。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "MiG-9 的预生产型于 1946 年 10 月试飞，1948 年开始交付苏联空军，主要装备 1、7、14、15、16 航空集团军的战斗机团。生产于 1948 年停止，原因是性能更优的 MiG-15 已开始量产；英文维基百科记载共制造 610 架（含原型），俄文资料为 602–604 架。1950–1951 年有 372 架转交中国，用于防空和喷气飞行员改装训练。随着新装备到货，MiG-9 在 1950 年代初从苏联空军退役。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "双座教练型 I-301T（工厂代号“FT”，即 UTI MiG-9）于 1947 年首飞，采用串列双座、双套操纵和两具弹射座椅，座舱后部视野经改进后通过国家试验，但因 MiG-15 即将投产而只制造了 2 架原型机。现存示例包括莫尼诺中央空军博物馆的 Red 01 和中国航空博物馆的 White 30。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["冷战", "苏联空军", "第一代喷气战斗机", "涡轮喷气", "MiG-9", "米格-9", "Fargo", "Cold War"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 9.75, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": {
+      "value": 3.225,
+      "unit": "m",
+      "basis": "reported",
+      "note": "虚拟航空博物馆列 3.22 m。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "wingArea": { "value": 18.2, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "虚拟航空博物馆列机长 9.83 m，与维基百科的 9.75 m 略有差异。"
+  },
+  "weights": {
+    "empty": { "value": 3283, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 4860,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科的毛重（gross weight）；俄文资料列空重 3,533 kg、正常起飞重量 4,988 kg，应源于不同测试状态与载油量。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 864,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面；4,500 m 高度约 910 km/h，10,000 m 约 853 km/h（俄文资料）。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "range": {
+      "value": 800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "10,000 m 高度；俄文资料列 5,000 m 高度约 605 km、1,000 m 约 430 km。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 13000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列 13,500 m。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "rateOfClimb": { "value": 22, "unit": "m/s", "basis": "reported", "note": "海平面初始爬升率。", "sourceIds": ["s1", "s3"] },
+    "wingLoading": {
+      "value": 267,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "俄文资料列 278 kg/m²，与采用的重量基准有关。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov RD-20",
+      "type": "轴流式涡轮喷气发动机（德国 BMW 003 的苏联仿制型）",
+      "thrustDry": { "value": 7.8, "unit": "kN", "basis": "reported", "note": "单台推力约 800 kgf。", "sourceIds": ["s1", "s3"] },
+      "notes": "两台发动机并列布置于座舱后下方的机身内，尾喷口位于尾翼下方；后期部分飞机换装推力更大的 RD-20F/RD-21，MiG-9M 即采用 RD-21。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式杆索操纵",
+    "features": ["副翼为 Frise 型，带 20% 轴向补偿", "升降舵、方向舵与副翼均为机械传动", "无增稳或电传系统", "早期生产型无减速板，1947 年停产修改期间补装"],
+    "notes": "试飞评价认为飞机在地面滑行和空中操纵上较为简单；早期型缺少弹射座椅与减速板，且高空射击时发动机容易因燃气吸入而熄火。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主起落架为单柱式，前轮可转向，油气式减震",
+    "notes": "前三点布局改善了起降视野和地面操控；主轮尺寸 660×160 mm，前轮 480×200 mm，起落架收放为气动系统（俄文资料）。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "标准 MiG-9 战斗机没有炸弹挂架；仅双座教练型 I-301T/UTI MiG-9 曾有翼下挂架，可挂 2×50 kg 或 2×100 kg 炸弹。此处按教练型挂载上限估算，不代表一线 MiG-9 的典型构型。",
+      "sourceIds": ["s3"]
+    },
+    "hardpoints": 2,
+    "gun": "1× 37 mm N-37 机炮（40 发）；2× 23 mm NS-23 机炮（各 80 发）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "标准生产型 MiG-9 无外部炸弹挂架；仅教练型 I-301T 的翼下挂架可挂 50/100 kg 炸弹。未证实一线 MiG-9 曾挂载 FAB-100。",
+        "sourceIds": ["s3"]
+      }
+    ],
+    "notes": "37 mm 机炮布置在机头进气口中央隔板，两门 23 mm 机炮位于进气口下唇；高空连续射击时燃气被吸入进气道导致发动机熄火，是该型长期未解决的问题。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-9/hero.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "莫斯科莫尼诺空军博物馆展出的 MiG-9 喷气式战斗机（机号 01）",
+      "caption": "莫尼诺空军博物馆展出的 MiG-9（机号 01，2011 年摄）。机头双进气口和四门机炮的布置清晰可见。",
+      "author": "Mike1979 Russia",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-9_VVS_museum.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "china-aviation-museum",
+      "type": "photo",
+      "src": "/media/aircraft/mig-9/china-aviation-museum.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "北京中国航空博物馆室内展出的 MiG-9（机号 30）",
+      "caption": "北京中国航空博物馆收藏的 MiG-9（机号 30，2002 年摄）。",
+      "author": "Thomas Vogt (Triple-green)",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-9_(37072653055).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mig-9/three-view.png",
+      "width": 1280,
+      "height": 1661,
+      "alt": "MiG-9 侧视与俯视线图",
+      "caption": "MiG-9 侧视与俯视线图（arz 绘；Commons 文件题为三视图）。",
+      "author": "arz",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mig-9.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mikoyan/Gurevich MiG-9",
+      "publisher": "Virtual Aircraft Museum",
+      "url": "http://www.aviastar.org/air/russia/mig-9.php",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "МиГ-9",
+      "publisher": "Russian Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-9",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "МиГ-9",
+      "publisher": "Central Air Force Museum (Monino)",
+      "url": "http://monino.ru/index.sema?a=aviation&doid=20&doshow=1&id=46&sa=item&sh14=1&sh15=1&sh17=1&sh20=1&sh21=1&sh23=1&sh24=1&sh28=1&sh30=1",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

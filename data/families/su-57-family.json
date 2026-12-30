@@ -1,0 +1,92 @@
+{
+  "id": "su-57-family",
+  "name": {
+    "zh": "苏-57 家族：PAK FA / 重罪犯",
+    "en": "Su-57 family (PAK FA / Felon)"
+  },
+  "aliases": ["苏-57系列", "Su-57 family", "PAK FA", "T-50", "Felon", "重罪犯"],
+  "summary": "俄罗斯苏霍伊研制的第五代隐身多用途战斗机家族，源自 PAK FA/T-50 计划，发展出苏-57 批产型、苏-57E 出口型、苏-57D 双座型和计划中的苏-57M 改进型；截至 2026 年产量和用户仍有限，但俄军机队继续扩编。",
+  "timeline": [
+    {
+      "id": "t-50",
+      "designation": "T-50（PAK FA）",
+      "designationEn": "Sukhoi T-50 / PAK FA",
+      "year": "2010",
+      "status": "prototype",
+      "summary": "PAK FA 计划的首架原型机 T-50-1，2010 年 1 月 29 日首飞；共建造 10 架可飞原型和 3 架非飞行试验机体，用于气动、结构、航电和武器试验。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-57",
+      "designation": "苏-57",
+      "designationEn": "Sukhoi Su-57 (Felon)",
+      "year": "2020",
+      "status": "in-service",
+      "aircraftId": "su-57",
+      "summary": "俄空天军批产型，2017 年正式命名，2020 年 12 月 25 日首架量产机交付；装 AL-41F-1 发动机、N036 有源相控阵雷达和内置弹舱，具备隐身、超音速巡航和超机动能力。2026 年 2 月、9 月和 11 月继续交付新批次。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "su-57e",
+      "designation": "苏-57E",
+      "designationEn": "Sukhoi Su-57E",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "出口型，2019 年莫斯科航展首次公开；换装出口型敌我识别、英制显示和英语座舱标识，可按客户要求整合非俄制武器。阿尔及利亚已接收首批 2 架（2025 年 11 月交付）。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-57m",
+      "designation": "苏-57M",
+      "designationEn": "Sukhoi Su-57M (Megapolis)",
+      "year": "2022",
+      "status": "testing",
+      "summary": "“Megapolis”计划下的改进型，计划换装 AL-51F-1（izdeliye 30）发动机、改进任务系统、可靠性和机电作动器；2022 年起开展部件和原型试飞，截至 2026 年尚未确认批量服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "su-57d",
+      "designation": "苏-57D",
+      "designationEn": "Sukhoi Su-57D",
+      "year": "2026",
+      "status": "testing",
+      "summary": "双座型，后座任务系统可承担武器系统军官和无人机协同控制任务，同时用于训练；2026 年 5 月 19 日首飞，尚处试飞阶段。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-57",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1391570793"
+    },
+    {
+      "id": "f2",
+      "title": "UAC delivers batch of modernized Su-57 fighter jets to Russian Aerospace Forces",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2221283",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "Su-57",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-57/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Russia's Su-57 in 2026: What happened to Putin's most advanced fighter jet?",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/russia-su-57-felon-2026-deliveries-exports-losses/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

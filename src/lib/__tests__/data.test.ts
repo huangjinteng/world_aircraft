@@ -11,8 +11,8 @@ describe("published dataset", () => {
     const { errors, warnings } = summarize(issues);
     expect(errors, issues.filter((issue) => issue.severity === "error").map((issue) => `${issue.file}: ${issue.message}`).join("\n")).toBe(0);
     expect(warnings, issues.filter((issue) => issue.severity === "warning").map((issue) => `${issue.file}: ${issue.message}`).join("\n")).toBe(0);
-    expect(dataset.aircraft.length).toBe(179);
-    expect(dataset.families.length).toBe(113);
+    expect(dataset.aircraft.length).toBe(232);
+    expect(dataset.families.length).toBe(147);
   });
 
   it("contains the required Chinese current-generation variants and iteration links", () => {
@@ -73,6 +73,16 @@ describe("published dataset", () => {
       "ju-52-3m",
       "i-16-type-24",
       "ju-87b-2",
+      "an-2",
+      "an-8",
+      "an-12",
+      "an-22",
+      "an-24",
+      "an-26",
+      "an-32",
+      "an-72",
+      "an-74",
+      "an-225",
     ]) {
       expect(ids.has(id), `missing ${id}`).toBe(true);
     }
@@ -116,6 +126,131 @@ describe("published dataset", () => {
     }
     for (const id of ["j-11", "j-11b", "j-15", "j-16", "j-16d"]) {
       expect(links("flanker-family").has(id), `flanker-family should link ${id}`).toBe(true);
+    }
+  });
+
+  it("links the Antonov transport families", () => {
+    const dataset = loadDataset();
+    const links = (familyId: string) =>
+      new Set(
+        dataset.families
+          .find((family) => family.id === familyId)
+          ?.timeline.map((variant) => variant.aircraftId)
+          .filter(Boolean) ?? [],
+      );
+
+    for (const id of ["an-26", "an-32"]) {
+      expect(links("an-26-family").has(id), `an-26-family should link ${id}`).toBe(true);
+    }
+    for (const id of ["an-72", "an-74"]) {
+      expect(links("an-72-family").has(id), `an-72-family should link ${id}`).toBe(true);
+    }
+    for (const id of ["an-124", "an-225"]) {
+      expect(links("an-124-family").has(id), `an-124-family should link ${id}`).toBe(true);
+    }
+  });
+
+  it("contains the v0.4 MiG lineage and global audit additions", () => {
+    const dataset = loadDataset();
+    const ids = new Set(dataset.aircraft.map((item) => item.id));
+    for (const id of [
+      "mig-1",
+      "mig-3",
+      "mig-9",
+      "mig-15",
+      "mig-15uti",
+      "mig-17f",
+      "mig-19s",
+      "mig-21f-13",
+      "mig-21mf",
+      "mig-23mld",
+      "mig-23bn",
+      "mig-27k",
+      "mig-25p",
+      "mig-25rb",
+      "mig-31bm",
+      "mig-29k",
+      "mig-29smt",
+      "mig-35",
+      "su-25",
+      "su-27s",
+      "su-30sm",
+      "su-34",
+      "su-57",
+      "tu-22m3",
+      "tu-144",
+      "yak-9",
+      "yak-38",
+      "il-2m3",
+      "il-28",
+      "il-62m",
+      "mi-28n",
+      "ka-50",
+      "ka-27",
+      "la-7",
+      "pe-2",
+      "jas-39c",
+      "ja-37",
+      "mirage-2000-5",
+      "hurricane-iic",
+      "harrier-gr9",
+      "fw-190a-8",
+      "avro-vulcan-b2",
+      "gloster-meteor-f8",
+    ]) {
+      expect(ids.has(id), `missing ${id}`).toBe(true);
+    }
+  });
+
+  it("links the v0.4 MiG, Soviet and global expansion families", () => {
+    const dataset = loadDataset();
+    const links = (familyId: string) =>
+      new Set(
+        dataset.families
+          .find((family) => family.id === familyId)
+          ?.timeline.map((variant) => variant.aircraftId)
+          .filter(Boolean) ?? [],
+      );
+
+    const expected: Array<[string, string[]]> = [
+      ["mig-1-family", ["mig-1", "mig-3"]],
+      ["mig-9-family", ["mig-9"]],
+      ["mig-15-family", ["mig-15", "mig-15bis", "mig-15uti"]],
+      ["mig-17-family", ["mig-17f"]],
+      ["mig-19-family", ["mig-19s"]],
+      ["mig-21-family", ["mig-21f-13", "mig-21mf", "mig-21bis"]],
+      ["mig-23-family", ["mig-23mld", "mig-23bn", "mig-27k"]],
+      ["mig-25-family", ["mig-25p", "mig-25rb", "mig-31bm"]],
+      ["mig-29-family", ["mig-29a", "mig-29k", "mig-29smt", "mig-35"]],
+      ["flanker-family", ["su-27s", "su-30sm", "su-34"]],
+      ["su-25-family", ["su-25"]],
+      ["su-57-family", ["su-57"]],
+      ["tu-22m-family", ["tu-22m3"]],
+      ["tu-144-family", ["tu-144"]],
+      ["yak-9-family", ["yak-9"]],
+      ["yak-38-family", ["yak-38"]],
+      ["il-2-family", ["il-2m3"]],
+      ["il-28-family", ["il-28"]],
+      ["il-62-family", ["il-62m"]],
+      ["mi-28-family", ["mi-28n"]],
+      ["ka-50-family", ["ka-50", "ka-52"]],
+      ["ka-27-family", ["ka-27"]],
+      ["la-7-family", ["la-7"]],
+      ["pe-2-family", ["pe-2"]],
+      ["jas-39-family", ["jas-39c"]],
+      ["ja-37-family", ["ja-37"]],
+      ["mirage-2000-family", ["mirage-2000-5"]],
+      ["hurricane-family", ["hurricane-iic"]],
+      ["harrier-family", ["harrier-gr9"]],
+      ["fw-190-family", ["fw-190a-8"]],
+      ["vulcan-family", ["avro-vulcan-b2"]],
+      ["meteor-family", ["gloster-meteor-f8"]],
+    ];
+
+    for (const [familyId, expectedIds] of expected) {
+      for (const id of expectedIds) {
+        expect(links(familyId).has(id), `${familyId} should link ${id}`).toBe(true);
+      }
     }
   });
 

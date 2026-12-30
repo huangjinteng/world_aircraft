@@ -1,0 +1,105 @@
+{
+  "id": "jas-39-family",
+  "name": { "zh": "JAS 39“鹰狮”系列", "en": "Saab JAS 39 Gripen family" },
+  "aliases": ["Gripen", "鹰狮", "JAS 39 family", "Gripen family"],
+  "summary": "萨博“鹰狮”家族从 1988 年首飞的轻型多用途战斗机发展到 A/B、C/D 和 E/F 三代；C/D 为北约互操作标准型，E/F 换装 F414G 发动机与 Raven ES-05 有源相控阵雷达。A/B 已逐步退出一线，C/D 在多个国家服役，E/F 自 2019 年起交付。",
+  "timeline": [
+    {
+      "id": "jas-39a",
+      "designation": "JAS 39A",
+      "designationEn": "JAS 39A Gripen",
+      "year": "1996",
+      "status": "retired",
+      "summary": "首批单座生产型，1988 年 12 月 9 日首飞，1996 年进入瑞典空军服役；Batch I/II 的部分飞机升级至 C 标准或改装为 D 型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jas-39b",
+      "designation": "JAS 39B",
+      "designationEn": "JAS 39B Gripen",
+      "year": "1996",
+      "status": "retired",
+      "summary": "A 型的双座型，1996 年首飞；机身加长 0.66 m，为容纳第二座取消机炮并减少内油，主要用于训练和改装。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jas-39c",
+      "designation": "JAS 39C",
+      "designationEn": "JAS 39C Gripen",
+      "year": "2002",
+      "status": "in-service",
+      "aircraftId": "jas-39c",
+      "summary": "北约互操作单座型，2002 年 8 月 14 日首飞、9 月 6 日首架交付、2003 年起服役；第三批次于 2002–2008 年交付。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "jas-39d",
+      "designation": "JAS 39D",
+      "designationEn": "JAS 39D Gripen",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "C 型的双座教练/作战型，与 C 同属第三批次；瑞典空军自 2003 年起接收，出口用户也使用该型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jas-39e",
+      "designation": "JAS 39E",
+      "designationEn": "JAS 39E Gripen",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "单座 E 型，2017 年 6 月 15 日首飞；换装 F414G 发动机、Raven ES-05 AESA 雷达，增大机身和内油，2019 年起交付瑞典和巴西。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jas-39f",
+      "designation": "JAS 39F",
+      "designationEn": "JAS 39F Gripen",
+      "year": "2026",
+      "status": "testing",
+      "summary": "E 型的双座型，2026 年 8 月 28 日首飞；面向巴西的教练、作战与电子战角色，2026 年仍处于试飞阶段。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Saab JAS 39 Gripen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Gripen C-series",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/products/gripen-c-series",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Saab delivers latest Gripen, the first JAS 39C for Sweden",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/press-releases/2002/saab-delivers-latest-gripen-the-first-jas-39c-for-sweden",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Nu levereras JAS 39C",
+      "publisher": "Flygvapennytt (Swedish Air Force)",
+      "url": "https://www.fht.nu/bilder/Flygvapnet/Flygvapennytt/fv_nytt_3_2002_nu_lev_jas_39c.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Saab receives order for further development of Gripen C/D",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/press-releases/2026/saab-receives-order-for-further-development-of-gripen-cd",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

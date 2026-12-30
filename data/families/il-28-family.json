@@ -1,0 +1,96 @@
+{
+  "id": "il-28-family",
+  "name": { "zh": "伊尔-28轰炸机系列", "en": "Ilyushin Il-28 family" },
+  "aliases": ["Il-28", "Il-28R", "Il-28T", "Il-28U", "H-5", "轰-5", "Beagle"],
+  "summary": "苏联伊留申设计局研制的双发喷气式战术轰炸机家族。Il-28于1948年首飞、1950年服役，是苏联第一种大批量生产的喷气轰炸机，苏联共生产6,316架，并衍生出侦察型Il-28R、鱼雷型Il-28T、教练型Il-28U和中国仿制的轰-5（H-5）。该家族在苏、中、罗等主要用户均已退役，朝鲜仍保有少量。",
+  "timeline": [
+    {
+      "id": "il-28",
+      "designation": "伊尔-28（基本轰炸型）",
+      "designationEn": "Ilyushin Il-28",
+      "year": "1948",
+      "status": "retired",
+      "aircraftId": "il-28",
+      "summary": "1948年7月8日首飞，1949年完成国家试验并投产，1950年开始交付部队。乘员3人，装2台VK-1A发动机，内弹舱最大载弹3,000千克，装4门23毫米机炮；苏联共生产6,316架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "il-28u",
+      "designation": "伊尔-28U（教练型）",
+      "designationEn": "Ilyushin Il-28U",
+      "year": "1950",
+      "status": "retired",
+      "summary": "无武装教练型，机头改为教员座舱，学员使用原驾驶舱；1950年3月18日首飞，北约代号Mascot。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "il-28r",
+      "designation": "伊尔-28R（侦察型）",
+      "designationEn": "Ilyushin Il-28R",
+      "year": "1950",
+      "status": "retired",
+      "summary": "战术照相侦察型，1950年4月19日首飞；弹舱内增加燃油并加装翼尖副油箱，取消1门机头机炮，加强起落架。芬兰曾使用Il-28R执行侦察、测绘和拖靶任务，1960—1981年在役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "il-28t",
+      "designation": "伊尔-28T（鱼雷轰炸型）",
+      "designationEn": "Ilyushin Il-28T",
+      "year": "1951",
+      "status": "retired",
+      "summary": "苏联海军航空兵使用的鱼雷轰炸型，弹舱加长，可容纳2枚小型或1枚大型鱼雷（包括RAT-52火箭助推鱼雷）；1950—1951年完成设计、制造和试验。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "h-5",
+      "designation": "轰-5 / H-5（中国仿制型）",
+      "designationEn": "Harbin H-5",
+      "year": "1966",
+      "status": "retired",
+      "summary": "中国哈尔滨飞机制造厂在未获苏联许可的情况下自行仿制的Il-28，1966年9月25日首飞，1967年4月投入批量生产，至1984年停产；含教练、侦察和电子战等型别，中国空军的轰-5于1987—2009年全部退役。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-28",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Iliuszyn Ił-28R",
+      "publisher": "Polish Aviation Museum in Kraków",
+      "url": "https://muzeumlotnictwa.pl/en/exhibits/iliuszyn-il-28r-2/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Ilyushin Il-28R (NH-4)",
+      "publisher": "Finnish Air Force Museum",
+      "url": "https://airforcemuseum.fi/museum%2520objects/ilyushin-il-28r-nh-4/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "[科普中国]-轰5轻型轰炸机",
+      "publisher": "科普中国（中国科协）",
+      "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=332820&business_type=100&classify=0",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Il-28 BEAGLE (ILYUSHIN) - Variants",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/wmd/world/russia/il-28-variants.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

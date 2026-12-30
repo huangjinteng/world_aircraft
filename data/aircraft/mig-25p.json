@@ -1,0 +1,164 @@
+{
+  "id": "mig-25p",
+  "familyId": "mig-25-family",
+  "name": {
+    "zh": "米格-25P“狐蝠-A”",
+    "en": "Mikoyan-Gurevich MiG-25P",
+    "aliases": ["MiG-25P", "米格-25P", "Foxbat-A", "Foxbat A", "狐蝠A", "Ye-155P"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mikoyan-gurevich", "role": "prime" }
+  ],
+  "status": "retired",
+  "firstFlight": "1964-09-09",
+  "introduced": "1970",
+  "summary": "米格-25P“狐蝠-A”是苏联第一代批产的单座全天候截击型米格-25，1964年截击原型Ye-155P-1首飞，1970年服役，装RP-25“闪电”雷达和4枚R-40远程空空导弹。该型生产460架，1980年代被MiG-25PD/PDS取代，已全部退役。",
+  "overview": [
+    {
+      "text": "米格-25是米高扬-古列维奇设计局为苏联防空军研制的高空高速截击机，机体约80%为镍钢合金，以承受高速飞行的气动加热。1964年3月6日侦察原型Ye-155R-1首飞，同年9月9日截击原型Ye-155P-1首飞；1967年多莫杰多沃航展首次公开，1970年进入防空军服役。P型（Foxbat-A）是首种批产截击型，1971至1982年生产460架。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "MiG-25P装2台R-15B-300加力涡喷发动机，单台加力推力约100 kN，最大速度受热限制为Mach 2.83（约3,000 km/h），带4枚导弹时升限约20,700米。机头装Smerch-A（RP-25）雷达，对轰炸机类目标探测距离可达约120公里，但缺乏下视下射能力；武装为4枚R-40R（半主动雷达制导）或R-40T（红外制导）远程导弹，无内装机炮。飞机采用机械/液压式操纵，配SAU-155P1自动飞行控制系统。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "1976年9月6日别连科驾驶MiG-25P叛逃日本，促使苏联加速研制MiG-25PD；PD于1978至1984年生产104架、1979年服役，459架P型被升级为PDS。P型随后全部退出现役，出口用户接收的多为PD/PDS；截至2026年，米格-25系列已无在役用户。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["第二代战斗机", "高空高速截击机", "苏联防空军", "米格-25改型", "Foxbat", "冷战", "退役"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座截击机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 23.82, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 14.01, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 6.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 61.4, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "不同资料对机长和翼展的记载差异较大（部分早期资料列约21.3 m/12.6 m）；此处采用维基百科MiG-25P/PD规格表。"
+  },
+  "weights": {
+    "empty": { "value": 20000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 36720, "unit": "kg", "basis": "reported", "note": "维基百科列为正常起飞重量（gross weight），部分资料将其视为最大起飞重量。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 3000, "unit": "km/h", "basis": "reported", "note": "高空，约Mach 2.83；理论上可达Mach 3.2以上，但会损坏发动机。海平面限制约1,300 km/h。", "sourceIds": ["s1"] },
+    "range": { "value": 1860, "unit": "km", "basis": "reported", "note": "Mach 0.9高空；Mach 2.35时约1,630 km。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2575, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 300, "unit": "km", "basis": "reported", "note": "别连科事件后西方分析给出的数据；低空亚音速最大航程约1,197 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 20700, "unit": "m", "basis": "reported", "note": "带4枚导弹；带2枚导弹时约24,000 m。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 208, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 598, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.55, "unit": "ratio", "basis": "reported", "note": "按正常起飞重量计算。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Tumansky R-15B-300",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 73.5, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 100.1, "unit": "kN", "basis": "reported", "note": "维基百科规格表与博物馆均列约100 kN（22,500 lbf）；部分资料称P型使用R-15BD-300并给出不同推力值。", "sourceIds": ["s1", "s3"] },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械/液压式飞行操纵，配SAU-155P1自动飞行控制系统",
+    "features": ["液压助力操纵，无电传飞控", "双发、双垂尾、高置后掠翼布局", "SAU-155P1自动飞行控制与地面引导交联"],
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 1900, "unit": "kg", "basis": "estimated", "note": "按4枚R-40、单枚约475 kg估算；公开资料未单列MiG-25P的最大外挂重量。", "sourceIds": ["s1"] },
+    "hardpoints": 4,
+    "gun": "无内装机炮",
+    "weapons": [
+      { "weaponId": "r-40", "roles": ["air-to-air"], "integration": "integrated", "note": "R-40R半主动雷达制导型可挂4枚；R-40T红外制导型仅挂内侧挂架，最多2枚。", "sourceIds": ["s1"] }
+    ],
+    "notes": "4个翼下挂架，主要挂载R-40系列远程空空导弹。R-60是MiG-25PD才增加的能力，P型未装备，故未列r-60。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-25p/hero.jpg",
+      "width": 1280,
+      "height": 873,
+      "alt": "乌里扬诺夫斯克航空博物馆的米格-25P 截击机正面",
+      "caption": "俄罗斯乌里扬诺夫斯克航空博物馆的米格-25P 正面照，前方展板标注“МиГ-25П”。P 型是米格-25 的首款量产截击型，机头装有截击雷达。",
+      "author": "Andrey Mossejev (user:amoses)",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-25P_in_Ulyanovsk_Aircraft_Museum.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-25p/photo-2.jpg",
+      "width": 1200,
+      "height": 907,
+      "alt": "米格-25P 截击机（机号 04）侧面",
+      "caption": "米格-25P（机号 04）的侧面视角，机头为截击雷达罩。该型专用于高空高速拦截，与承担侦察/轰炸任务的米格-25RB 在机头设备和挂载上不同。",
+      "author": "Dmitry Avdeev",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-25P%2C_Russia_-_Air_Force_AN1548516.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-25 FOXBAT (MIKOYAN-GUREVICH)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/airdef/mig-25.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Mikoyan-Gurevich MiG-25",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196331/mikoyan-gurevich-mig-25/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "MiG-25 FOXBAT - Variants",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/mig-25-variants.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

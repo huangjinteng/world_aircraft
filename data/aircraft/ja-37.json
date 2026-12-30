@@ -1,0 +1,215 @@
+{
+  "id": "ja-37",
+  "familyId": "ja-37-family",
+  "name": {
+    "zh": "Saab JA 37“雷”",
+    "en": "Saab JA 37 Viggen",
+    "aliases": ["JA 37", "JA-37", "Viggen", "Jaktviggen", "雷", "JA 37D", "JA 37DI"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["se"],
+  "organizations": [
+    { "id": "saab", "role": "prime", "note": "机体设计、总装与系统集成；发动机由 Volvo Flygmotor 授权生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1974-09-27",
+  "introduced": "1979",
+  "retired": "2005-02",
+  "summary": "瑞典萨博研制的单发双三角翼全天候截击战斗机，是“雷”式家族最后服役、产量最多的改型。JA 37 于 1974 年首飞、1979 年开始服役，2004 年退出作战序列，2005 年 2 月完成最后一次试验飞行。",
+  "overview": [
+    {
+      "text": "“雷”式是萨博为瑞典空军研制的单发鸭翼双三角翼多用途战斗机，1967 年 2 月 8 日首飞，AJ 37 攻击型于 1971 年服役。全天候截击型 JA 37 于 1974 年 9 月 27 日首飞，1979 年完成作战试验并开始服役，1980 年 6 月 25 日起交付 F13 飞行团；瑞典空军共使用 149 架 JA 37，最后一架于 1990 年 6 月交付。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "JA 37 保留固定式鸭翼与双三角翼，机身加长以容纳推力更大的 RM8B 加力涡扇（干推 72.1 kN、加力 125 kN），机头装 PS-46/A 脉冲多普勒雷达，可制导 2 枚 RB 71“天空闪光”半主动雷达弹。固定武器为 1 门 30 mm Oerlikon KCA 机炮（125 发），近距弹先为 RB 24J，后增加 RB 74（AIM-9L），后期 JA 37D 集成 RB 99（AMRAAM）。其数字中央计算机、STRIL 60 数据链和战术显示器使飞机能与地面防空系统协同作战。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "与早期“雷”式相比，JA 37 以空战为主并保留次要的对地攻击能力，可挂 135 mm 火箭巢等武器。JA 37D 换装新计算机并集成 AMRAAM 和电子战设备，JA 37DI 改为英制仪表供国际任务使用。JA 37 于 2004 年退出瑞典空军作战序列，2005 年 2 月 1 日在试验中心完成最后一次飞行；整个“雷”式家族最后一架一线飞机于 2005 年 11 月 25 日退役。该机没有出口用户。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战斗机", "截击机", "瑞典空军", "鸭式三角翼", "双三角翼", "雷", "Viggen", "fighter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座截击战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 16.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 10.6, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 46, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 9500, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 19274,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科规格表所列 JA 37 最大起飞重量；不同资料对最大起飞重量的口径略有差异。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2231,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 11,000 m 高度，Mach 2.1。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 1820, "unit": "km", "basis": "reported", "note": "仅内油。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 203, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Volvo RM8B",
+      "type": "带加力涡扇发动机（普拉特·惠特尼 JT8D 授权改型）",
+      "thrustDry": { "value": 72.1, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 125, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "notes": "RM8B 增加低压压气机级并提高涡轮前温度，比 AJ 37 的 RM8A 推力更大；尾喷口配反推力装置。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "自动数字飞行控制系统（增稳/自动驾驶），主操纵为液压助力机械式",
+    "features": ["固定式鸭翼与双三角翼", "SAAB/Honeywell 自动数字飞行控制系统", "增稳、自动驾驶与雷达/火控交联", "机翼前缘锯齿产生涡流以改善大迎角性能"],
+    "notes": "JA 37 的自动驾驶可跟随雷达控制以精确射击机炮；数字飞行控制系统是萨博与 Honeywell 合作研制的早期生产型数字飞控系统。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；发动机配反推力装置，配合双三角翼与鸭翼设计，可在 500 m 级公路跑道及 Bas 60 分散基地起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科规格表所列 9 个挂点的最大能力（含对地与副油箱）；典型防空挂载为 2×RB 71 加 4×RB 24J/RB 74，远低于该值。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 9,
+    "gun": "1× 30 mm Oerlikon KCA 机炮（瑞典编号 30 mm akan m/75），125 发",
+    "weapons": [
+      {
+        "weaponId": "rb-71-skyflash",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "JA 37 的核心超视距武器，可挂 2 枚于翼下内侧挂架，由 PS-46/A 雷达半主动制导；JA 37D 后期保留并补充 RB 99。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "瑞典编号 RB 74（AIM-9L）；JA 37 早期使用 RB 24J（AIM-9J），AIM-9L 为后期补充。taxonomy 只有 AIM-9L 条目，本文用它指代其“响尾蛇”近距弹挂载。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "aim-120-amraam",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "瑞典编号 RB 99；1997 年前后经 EDIT 34 / 改装包 D 在 JA 37D 上集成，原始 JA 37 不具有该能力。",
+        "sourceIds": ["s3"]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "瑞典编号 RB 75；JA 37B1 改装包曾计划增加 RB 75 能力，但该改装包未实施。RB 75 实际主要装备 AJ/AJS 37 攻击型，JA 37 生产型未集成。",
+        "sourceIds": ["s3"]
+      }
+    ],
+    "notes": "JA 37 以空战截击为主、对地攻击为次要任务；AJ/AJS 37 攻击型才常规使用 RB 75“小牛”、RB 04/RBS 15 等对地/反舰武器。taxonomy 只有 AIM-9L 条目，未单列 RB 24J；本文在备注中说明早期型别。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ja-37/hero.jpg",
+      "width": 1280,
+      "height": 818,
+      "alt": "20 世纪 80 年代初，瑞典 F 13 联队布罗瓦拉基地停机坪上并排停放的几架 JA 37“雷”截击机，远处可见树林与阴云",
+      "caption": "20 世纪 80 年代初，F 13 联队布罗瓦拉（Bråvalla）基地的 JA 37“雷”机群；图片说明注明照片来自 F13 协会（f13.kamratforening.se）。",
+      "author": "Nicklas77",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JA_37_Viggen_vid_F_13_tidigt_80-tal.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ja-37/photo-2.jpg",
+      "width": 1230,
+      "height": 595,
+      "alt": "瑞典空军 JA 37“雷”截击机（编号 37329，垂尾编号 69）停在 F 13 布罗瓦拉基地停机坪上，机头朝右",
+      "caption": "瑞典空军的 JA 37（编号 37329，垂尾编号 69）在 F 13 布罗瓦拉基地；该机于 1982 年 9 月交付。",
+      "author": "Nicklas77",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_JA_37_Viggen_37329_001.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/ja-37/photo-3.jpg",
+      "width": 1200,
+      "height": 798,
+      "alt": "瑞典空军博物馆室内展出的 JA 37“雷”截击机（编号 37449）正面特写，可见白色机头雷达罩、座舱与进气道",
+      "caption": "瑞典空军博物馆收藏的 JA 37（编号 37449）机头特写；该机 1990 年交付，是最后一架生产的“雷”式，1999 年退役。",
+      "author": "Torsten Nilsson / Swedish Air Force Museum",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_JA_37_Viggen_37449_001.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Saab 37 Viggen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_37_Viggen",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Saab 37 Viggen",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/fi/markets/finland/artikkelit/2017/saab-37-viggen",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "JA 37",
+      "publisher": "Wikipedia (Swedish)",
+      "url": "https://sv.wikipedia.org/wiki/JA_37",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,233 @@
+{
+  "id": "harrier-gr9",
+  "familyId": "harrier-family",
+  "name": {
+    "zh": "BAE Systems“鹞”GR.9",
+    "en": "BAE Systems Harrier GR.9",
+    "aliases": ["Harrier GR9", "Harrier GR.9", "Harrier GR9A", "鹞式", "Harrier"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["gb"],
+  "organizations": [
+    { "id": "bae-systems", "role": "prime", "note": "英国 Harrier II 的总承包商与 JUMP 升级主承包商" },
+    { "id": "mcdonnell-douglas", "role": "partner", "note": "Harrier II/AV-8B 的联合研制伙伴" },
+    { "id": "hawker", "role": "designer", "note": "Harrier 系列源自 Hawker Siddeley；Hawker Siddeley 于 1977 年并入 British Aerospace" }
+  ],
+  "status": "retired",
+  "firstFlight": "2003-05-30",
+  "introduced": "2006-09",
+  "retired": "2011-03",
+  "summary": "英国宇航系统公司（BAE Systems）在 GR7 基础上经 JUMP 升级发展的第二代“鹞”式攻击机，2003 年首飞、2006 年服役。GR9 换装综合航电并增强精确打击能力，2011 年随英国 Harrier II 机队提前退役。",
+  "overview": [
+    {
+      "text": "Harrier II 是英美合作发展的第二代垂直/短距起降攻击机。英国宇航（BAe，今 BAE Systems）为英方主承包商，麦道为合作伙伴；英国型由 GR5 起步（1985 年 4 月 30 日首飞、1987 年服役），GR7 于 1990 年首飞并服役。GR9 是 GR7 经“联合更新与维护计划”（JUMP）升级的产物：首架升级机于 2003 年 5 月 30 日在沃顿首飞，2006 年 9 月达到服役状态（ISD），2007 年 1 月首次作战部署。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "GR9 沿用 GR7 的复合材料机身/机翼、Pegasus 105/107 矢量推力涡扇和 8 个挂点（最大 3,650 kg）。JUMP 升级分阶段更新航电、通信、导航、IFF、DJRP 侦察吊舱和武器能力，集成 AGM-65“小牛”和 Paveway 系列制导炸弹，并以 Sniper 吊舱取代 TIALD；Brimstone 只完成挂载/处理试验，未在退役前获准部署。英国 Harrier II 未装雷达，空战自卫依赖 AIM-9“响尾蛇”近距导弹。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "GR9 于 2007 年 1 月起在阿富汗坎大哈执行近距空中支援、武装侦察和打击任务，至 2009 年 6 月撤出。2010 年 10 月英国战略防务与安全评估决定提前退役“鹞”式；机队最后一次作战飞行是 2010 年 12 月 15 日，2011 年 3 月正式退役。2011 年 11 月，72 架 Harrier II 售予美国海军陆战队用作备件；其任务由 F-35B 接替。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["战斗机", "攻击机", "垂直/短距起降", "鹞", "Harrier", "VSTOL", "英国皇家空军", "RAF"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座攻击战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 14.12, "unit": "m", "basis": "reported", "note": "维基百科 Harrier GR7 规格；GR9 机体尺寸相同。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.25, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.56, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 22.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 5670, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 14061,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "短距起飞（STO）构型 31,000 lb；纯垂直起飞（VTO）时约 8,596 kg，载荷相应减少。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1065, "unit": "km/h", "basis": "reported", "note": "约 575 kn；低空亚音速。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 560, "unit": "km", "basis": "reported", "note": "约 300 nmi；随任务剖面与挂载变化。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 3256, "unit": "km", "basis": "reported", "note": "带 4 个副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15000, "unit": "m", "basis": "reported", "note": "50,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 74.75, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce Pegasus Mk 105 / Mk 107",
+      "type": "带水喷射的矢量推力涡扇发动机",
+      "thrustDry": {
+        "value": 96.7,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "Mk 105（GR9）带水喷射推力 21,750 lbf；装 Mk 107（GR9A）时约 106.8 kN（24,000 lbf 级）。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "四个可旋转喷管提供垂直/短距起降推力；水喷射用于高温高载条件下的起飞和着陆。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵，配自动增稳系统",
+    "features": ["矢量喷管可在 0°–98° 范围偏转", "机头、机尾和翼尖的反应控制喷嘴用于悬停操纵", "常规全动平尾与襟副翼用于机翼升力飞行", "自动增稳系统（SAS）"],
+    "notes": "悬停和矢量推力飞行时，常规气动舵面失效，由发动机引气的反应控制喷嘴提供俯仰、滚转和偏航控制；两种控制方式完全联动。",
+    "sourceIds": ["s5", "s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；英国 Harrier II 为陆基型，未装雷达，无舰载型拦阻钩；可借助矢量推力从航母短距/垂直起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3650,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "8 个挂点的最大载荷 8,000 lb；实际载重受起飞方式、燃油和温度限制。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 8,
+    "gun": "2× 25 mm ADEN 机炮吊舱（机身下；维基百科称仅获紧急使用许可）",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "翼尖/外侧挂架用于自卫，可挂 4–6 枚 AIM-9 系列；GR9 退役前使用 AIM-9L（部分资料列为 AIM-9M）。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "JUMP 升级中集成；2003 年伊拉克战争中 RAF Harrier 曾大量使用。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "paveway-iv",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "GR9 的 Capability C 升级整合 Paveway 系列制导炸弹；维基百科规格表列 Paveway II/III/IV，具体可用性随软件和批次。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "brimstone",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "tested",
+        "note": "2007 年 2 月开始挂载/处理试验；因 2010–2011 年提前退役，Brimstone 未获准在 GR9 上部署，不能视为已形成作战能力。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "GR7/GR9 的常规无制导炸弹为 540 lb 与 1,000 lb 级，CRV7 70 mm 火箭也常被使用；taxonomy 中 british-500lb-mc 条目为二战 500 lb MC 炸弹，与这些现代弹种不同，故未以该条目代替。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/harrier-gr9/hero.jpg",
+      "width": 1280,
+      "height": 852,
+      "alt": "英国皇家空军 Harrier GR9 攻击机在阿富汗上空巡逻，机头朝左，翼下挂载多组外挂物",
+      "caption": "英国皇家空军 Harrier GR9 在阿富汗上空执行战斗巡逻，2008 年 12 月 12 日；美国空军摄。",
+      "author": "Staff Sgt. Aaron Allmon",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAF_Harrier_GR9.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/harrier-gr9/photo-2.jpg",
+      "width": 1280,
+      "height": 851,
+      "alt": "英国皇家空军 Harrier GR9（编号 ZG502）在费尔福德 RIAT 航展上滑行，四分之三侧视角，机头朝左",
+      "caption": "英国皇家空军 Harrier GR9（ZG502）在 2008 年皇家国际航空纹身会（RIAT，费尔福德）上的四分之三侧视角。",
+      "author": "Adrian Pingstone (Arpingstone)",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-user"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harrier_gr9_zg502_threequarter_arp.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/harrier-gr9/photo-3.jpg",
+      "width": 1280,
+      "height": 856,
+      "alt": "英国皇家空军 Harrier GR9 在沃丁顿基地滑跑准备起飞，垂尾带黄黑相间的第 4 中队标记",
+      "caption": "第 IV（R）中队的 Harrier GR9 在沃丁顿基地准备起飞，2010 年 7 月 4 日。",
+      "author": "Dan Davison",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harrier_GR9_ready_for_take_off_at_RAF_Waddington_4_Jul_2010.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "British Aerospace Harrier II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Aerospace_Harrier_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "British Aerospace Harrier GR9A",
+      "publisher": "Royal Air Force Museum London",
+      "url": "https://www.rafmuseum.org.uk/london/exhibition-items/british-aerospace-harrier-gr9a/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Harrier GR9 takes to the skies",
+      "publisher": "BAE Systems (via GlobalSecurity.org)",
+      "url": "https://www.globalsecurity.org/military/library/news/2003/05/mil-030530-bae-systems01.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "BAE Systems delivers latest Harrier for UK service",
+      "publisher": "BAE Systems (via GlobalSecurity.org)",
+      "url": "https://www.globalsecurity.org/military/library/news/2006/10/mil-061010-bae-systems01.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Harrier jump jet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harrier_jump_jet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

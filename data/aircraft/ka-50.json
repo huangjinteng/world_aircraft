@@ -1,0 +1,202 @@
+{
+  "id": "ka-50",
+  "familyId": "ka-50-family",
+  "name": {
+    "zh": "卡-50“黑鲨”",
+    "en": "Kamov Ka-50 Black Shark",
+    "aliases": ["Ka-50", "Black Shark", "黑鲨", "卡-50", "Hokum A", "Werewolf", "V-80"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["su", "ru"],
+  "organizations": [
+    { "id": "kamov", "role": "prime", "note": "卡莫夫设计局（现属俄罗斯直升机）研制；阿尔谢尼耶夫“进步”航空制造厂生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1982-06-17",
+  "introduced": "1995-08-28",
+  "summary": "卡莫夫设计局研制的单座共轴反转双旋翼武装直升机，V-80原型于1982年6月17日首飞，1995年8月28日被俄军正式采用为Ka-50。该机装30毫米机炮、Vikhr反坦克导弹和K-37-800弹射救生系统，但仅少量生产，2009年1月停产；俄军最终选择双座Ka-52，Ka-50未大规模服役，2026年公开资料显示其已不再运营。",
+  "overview": [
+    {
+      "text": "Ka-50源于1976年苏联关于新型反坦克武装直升机的需求，卡莫夫设计局的V-80原型于1982年6月17日首飞。它在与米尔Mi-28的对比试验中一度胜出，1995年8月28日经总统令正式采用；但由于资金和需求变化，仅建造约12架，2006年曾小批量补充生产，2009年1月停产。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Ka-50采用两副三叶共轴反转旋翼，取消尾桨，单座座舱可承受12.7 mm枪弹和23 mm炮弹破片，是世界首种装备火箭弹射座椅的量产直升机：弹射前先炸开旋翼和座舱盖。该机装两台TV3-117VMA涡轴发动机，最大起飞重量10,800 kg，最大速度约315 km/h；机身右侧固定安装一门30 mm 2A42机炮，翼下4个挂点可挂12枚9K121“旋风”反坦克导弹或S-8、S-13火箭，翼尖挂架曾用于试验近距空空导弹。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Ka-50只在第二次车臣战争（2000至2001年）中由两架飞机组成的小分队进行过有限的实战检验，此后主要留在训练和试验单位。俄罗斯国防部最终选择双座Ka-52作为主力，Ka-50的夜间改进型Ka-50Sh和出口型Ka-50-2均未量产。俄文公开资料称，2011年后仅约6架适航机用于训练，其余退役；2026年俄媒回顾该机时仍称其“未在部队扎根”，现有公开资料显示Ka-50已不再运营。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "Ka-50", "卡-50", "黑鲨", "共轴双旋翼", "单座", "attack helicopter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1, "note": "单座；飞行员兼负责飞行、搜索目标和武器使用" },
+    "passengers": { "typical": 0, "max": 0, "note": "专用攻击直升机，无旅客或兵员座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.0, "unit": "m", "basis": "reported", "note": "含旋翼；俄文资料给15.6 m", "sourceIds": ["s1", "s2"] },
+    "rotorDiameter": { "value": 14.5, "unit": "m", "basis": "reported", "note": "两副三叶共轴反转旋翼，每副直径约14.5 m", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 4.93, "unit": "m", "basis": "reported", "note": "至旋翼桨毂顶部", "sourceIds": ["s1"] },
+    "notes": "翼展7.34 m；无尾桨，机身较短；旋翼桨叶带弹射前炸开装置。"
+  },
+  "weights": {
+    "empty": { "value": 7700, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 10800, "unit": "kg", "basis": "reported", "note": "正常起飞重量约9,800 kg", "sourceIds": ["s1", "s2"] },
+    "notes": "最大外挂载荷约2,000 kg；性能随发动机批次和挂载构型变化。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 315, "unit": "km/h", "basis": "reported", "note": "英文维基数据；俄文资料给最大速度310 km/h、最大允许速度350 km/h", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 270, "unit": "km/h", "basis": "reported", "note": "俄文资料给255 km/h", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 545, "unit": "km", "basis": "reported", "note": "英文维基数据；俄文资料给450 km，作战航程约470 km", "sourceIds": ["s1", "s2"] },
+    "ferryRange": { "value": 1160, "unit": "km", "basis": "reported", "note": "挂副油箱；俄文资料给1,100 km", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 5500, "unit": "m", "basis": "reported", "note": "动升限；静升限约4,000 m", "sourceIds": ["s1", "s2"] },
+    "rateOfClimb": { "value": 12, "unit": "m/s", "basis": "reported", "note": "英文维基数据；俄文资料给10 m/s（2,500 m高度）", "sourceIds": ["s1", "s2"] },
+    "notes": "数据为Ka-50公开参数；最大速度、航程和爬升率随发动机型号、外挂和高度变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV3-117VMA",
+      "type": "涡轴发动机",
+      "power": { "value": 1640, "unit": "kW", "basis": "reported", "note": "约2,200 hp；英文维基规格表列出VK-2500（2,400 shp），可能反映后期或通用化数据", "sourceIds": ["s1", "s2"] },
+      "notes": "发动机短舱分置机身两侧，传动系统驱动上下两副反转旋翼；另有AI-9V辅助动力装置。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵，配自动驾驶仪和瞄准-导航-驾驶综合系统",
+    "features": ["两副三叶共轴反转旋翼，无尾桨", "单座座舱，配头盔瞄准系统和电视/激光瞄准设备", "K-37-800火箭弹射座椅，弹射前炸开旋翼和座舱盖", "装甲座舱可承受12.7 mm枪弹和23 mm炮弹破片", "自动飞行控制、导航和数字火控系统"],
+    "notes": "Ka-50采用机械/液压操纵而非电传飞控；瞄准-导航-驾驶综合系统（PrPNK-80“Rubikon”）可自动完成部分飞行和攻击流程。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架单轮",
+    "notes": "可收放，带减震器；机体下方可外挂3吨以下货物。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": { "value": 2000, "unit": "kg", "basis": "reported", "note": "翼下外挂载荷；总武器载荷（含固定机炮）俄文资料给约2,800 kg", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 4,
+    "gun": "1× 30 mm 2A42机炮（460发，机身右侧固定安装，可有限俯仰/偏转）",
+    "weapons": [
+      {
+        "weaponId": "9k121-vikhr",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多12枚，装于2套APU-6发射装置，射程约8至10 km；也可使用9M120 Ataka（未列入本目录）。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "4个B-8V20A火箭巢，最多80枚S-8；另可使用S-13 122 mm火箭（未列入本目录）。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "igla-s",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "Ka-50/Ka-50Sh曾计划或试验在翼尖挂架使用Igla-V（9M39，本目录未收录）；Igla-S（9K338）在Ka-50上的集成未见公开确认。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "另有UPK-23-250机炮吊舱、S-13火箭和FAB-100/250/500系列炸弹等（部分未列入本目录）；翼尖可挂干扰弹投放装置。Ka-50Sh/Ka-52的空空和空地武器能力更完整，不适用于本单座基本型。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ka-50/hero.jpg",
+      "width": 1280,
+      "height": 851,
+      "alt": "MAKS-2007 航展静态展示的卡-50“黑鲨”攻击直升机（18号），绿黑迷彩机身配共轴双旋翼，短翼下挂载反坦克导弹与火箭发射巢",
+      "caption": "2007年8月，卡-50（18号）在莫斯科茹科夫斯基举行的 MAKS-2007 航展上展出。",
+      "author": "Karen Abeyasekere, U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-50_in_Moscow.jpg",
+      "sourceTitle": "File:Kamov Ka-50 in Moscow.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ka-50/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "黑色涂装的卡-50 攻击直升机（26号）在 MAKS-2007 航展地面展示，座舱盖打开，共轴双旋翼与短翼挂载清晰可见",
+      "caption": "2007年8月23日，卡-50（26号）在 MAKS-2007 航展静态展示区，短翼下挂有火箭发射巢与反坦克导弹。",
+      "author": "Oleg V. Belyakov - AirTeamImages",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-50,_Russia_-_Air_Force_AN1263465.jpg",
+      "sourceTitle": "File:Kamov Ka-50, Russia - Air Force AN1263465.jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/ka-50/cockpit.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "卡-50 单座驾驶舱内景，前方为蓝绿色仪表板和显示器，可见弹射座椅与侧置操纵杆",
+      "caption": "卡-50 单座驾驶舱内景，可见弹射座椅、仪表板与侧置操纵杆；摄于2012年4月。",
+      "author": "Alex Beltyukov - RuSpotters Team",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-50_Black_Shark,_Russia_-_Air_Force_AN2104650.jpg",
+      "sourceTitle": "File:Kamov Ka-50 Black Shark, Russia - Air Force AN2104650.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kamov Ka-50",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-50",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1391477169"
+    },
+    {
+      "id": "s2",
+      "title": "Ка-50",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-50",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "151072367"
+    },
+    {
+      "id": "s3",
+      "title": "Опередивший время. Почему Ка-50 «Черная акула» не прижился в войсках",
+      "publisher": "РИА Новости",
+      "url": "https://ria.ru/20260617/vertolet-2099269839.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Вертолет огневой поддержки Ка-50 «Черная акула»",
+      "publisher": "Министерство обороны Российской Федерации",
+      "url": "https://structure.mil.ru/structure/forces/air/weapons/aviation/more.htm?id=10333044@morfMilitaryModel",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "an-8",
+  "familyId": "an-8-family",
+  "name": {
+    "zh": "安-8",
+    "en": "Antonov An-8",
+    "aliases": ["An-8", "安-8", "Camp"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；1958—1961年在塔什干第84厂批量生产"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1956-02-11",
+  "introduced": "1958",
+  "summary": "安东诺夫设计局在1950年代研制的双发涡桨轻型军用运输机，1956年2月11日首飞，1958年起在塔什干批产，至1961年共建造约151架。An-8采用上单翼、后部货舱门和机尾自卫炮塔，可载60名士兵或约11吨货物，曾在苏联空军和民航服役；俄国内于1990年代初停用，2004年安东诺夫撤销适航支持，少数海外用户约在2010年前后退出，截至2026年已全部退役。",
+  "overview": [
+    {
+      "text": "1953年苏联部长会议要求在DT-5/8方案基础上研制双发涡桨运输机，内部代号Izdeliye P；原型机装两台库兹涅佐夫TV-2涡桨发动机，1956年2月11日在基辅首飞，同年8月18日在图希诺公开亮相。由于TV-2高空稳定性、起动和使用寿命不理想，加上原型机存在螺旋、方向稳定性、前轮摆振和操纵品质问题，未直接投产；安东诺夫放大尾翼、取消前缘缝翼、加强结构并换装AI-20D后，转由塔什干工厂批量生产。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "An-8采用高置上单翼、矩形截面非增压机身、机头领航员玻璃舱和机腹导航雷达罩；后部货舱门便于车辆和装备直接进出，机尾设炮手位置和1门23毫米自卫机炮。公开规格给双发AI-20D各5,180轴马力，可载40名乘客或60名士兵，最大商载11,000千克；机长26米、翼展30米、最大起飞重量40,000千克，最大速度610千米/小时、实用升限9,600米。总产量约151架，博物馆资料另给149架口径。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "An-8主要装备苏联空军和民航，1960年代起承担战术空运、电子侦察和核试验后大气取样等任务；1968年曾参与占领捷克斯洛伐克普尔森机场的特种作战。1970年代起大批飞机转给民航作货机，1990年代初俄国内因事故频发停用；部分飞机销往中东和非洲，在利比里亚、刚果（金）和安哥拉等国使用到约2010年。安东诺夫于2004年撤销该型适航证与技术支持，此后不再有合法运营，截至2026年全型已退役。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["军用运输机", "轻型运输机", "安-8", "AN-8", "双发涡桨", "Camp", "战术运输", "retired"],
+  "occupancy": {
+    "crew": { "min": 6, "max": 6, "note": "6人：正副驾驶、领航员、飞行工程师、尾炮手、报务员" },
+    "passengers": { "typical": 40, "max": 48, "note": "研制要求载40名乘客；公开规格表列最多48人/11,000 kg载荷" },
+    "troops": { "typical": 60, "max": 60, "note": "研制要求和公开资料给出可载60名士兵" },
+    "notes": "机头设领航员舱、机腹设导航/测绘雷达罩；机尾炮手位置装1门23毫米自卫机炮；后部货舱门可装载车辆和火炮。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 26, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 30, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 9.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 117.2, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 21250, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 40000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 11000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开规格表列最大商载11,000 kg（48人）；研制要求和部分资料以40名乘客或60名士兵为典型载员。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "货舱不增压，后部货舱门便于车辆和火炮直接进出；机尾设自卫炮塔。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 610, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 480, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 2780, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 9600, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 7.12, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开规格；载重、航程和升限随任务构型与发动机状态变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ivchenko AI-20D",
+      "type": "涡桨发动机",
+      "power": { "value": 5180, "unit": "hp", "basis": "reported", "note": "5,180轴马力（约3,860 kW）", "sourceIds": ["s1"] },
+      "notes": "配四叶恒速螺旋桨；原型机曾装Kuznetsov TV-2涡桨发动机。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": ["主操纵面采用钢索/拉杆机械传动", "未采用电传飞控或增稳系统", "尾翼面积按方向稳定性要求放大"],
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，主起落架向后收入机身两侧整流舱；可在未铺装跑道起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-8/hero.jpg",
+      "width": 1250,
+      "height": 831,
+      "alt": "停放在停机坪上的前苏联民航安-8 运输机，具有上单翼和四叶螺旋桨",
+      "caption": "1992 年 7 月，前苏联民航（Aeroflot）的一架安-8 停放在俄罗斯米亚奇科沃机场。",
+      "author": "Charles Osta",
+      "license": {
+        "name": "GFDL",
+        "url": "http://www.gnu.org/copyleft/fdl.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Antonov_An-8_Osta.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "ramp",
+      "type": "photo",
+      "src": "/media/aircraft/an-8/ramp.jpg",
+      "width": 4256,
+      "height": 2837,
+      "alt": "停放在沙漠停机坪上的安-8 运输机，机翼下可见两台带四叶螺旋桨的涡桨发动机",
+      "caption": "2000 年 11 月，注册号为 EL-AKZ 的安-8 停放于阿联酋沙迦机场的沙地停机位。",
+      "author": "Ken Fielding",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EL-AKZ_An-8_SCI_Santa_Crus_Imperial_SHJ_21NOV00_(6823331488).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-8",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-8",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "70 years of the An-8 transport aircraft",
+      "publisher": "State Museum of Aviation of Ukraine",
+      "url": "https://aviamuseum.com.ua/en/news/museum-news/1635-70-years-of-the-an-8-transport-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

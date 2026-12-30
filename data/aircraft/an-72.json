@@ -1,0 +1,184 @@
+{
+  "id": "an-72",
+  "familyId": "an-72-family",
+  "name": {
+    "zh": "安-72",
+    "en": "Antonov An-72",
+    "aliases": ["An-72", "安-72", "Coaler", "Cheburashka", "车布拉什卡"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，哈尔科夫航空制造厂批量生产"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1977-08-31",
+  "introduced": "1987",
+  "summary": "安东诺夫研制的双发涡扇短距起降轻型运输机，1977年8月31日首飞，1987年量产型开始服役。发动机置于机翼上方，利用喷流吹过翼面的柯恩达效应增升，设计可在600米级未铺装跑道和冰雪场地起降；截至2026年，俄罗斯、哈萨克斯坦、乌克兰等国仍有使用，部分早期用户已退役。",
+  "overview": [
+    {
+      "text": "安-72是苏联为取代安-26而研制的喷气式短距起降运输机。1974年5月苏联航空工业、空军和民航部门启动论证，1976年7月正式立项；1977年5月原型机出厂，8月31日首飞。量产型1985年12月22日在哈尔科夫首飞，1987年5月开始交付服役；安东诺夫称1984—1992年在哈尔科夫制造114架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-72采用上单翼、T形尾翼和两台D-36涡扇发动机，发动机短舱位于机翼上方、靠近机身，排气沿机翼上表面向后吹出，利用柯恩达效应提高升力；这一布局同时降低简易跑道上的外来物吸入风险。机翼配前缘缝翼和多缝襟翼，机体设尾部货舱坡道，可在沙地、草地等未铺装场地和冰雪表面起降；公开资料给最多52名乘员/乘客或10吨货物，可空投7.5吨，起飞滑跑约620 m、着陆滑跑约420 m。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "安-72衍生出极地运输型安-74、预警原型安-71、武装巡逻型安-72P和要员运输型安-72S等。苏联解体后，俄罗斯、乌克兰、哈萨克斯坦等国继承并继续使用；截至2026年2月，维基百科汇总的军用在役数量约51架，部分民用货运用户也有使用，格鲁吉亚、摩尔多瓦、秘鲁、刚果（金）等早期用户已退役。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["轻型运输机", "短距起降运输机", "An-72", "安-72", "安东诺夫", "涡扇运输机", "柯恩达效应", "Coaler"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "Osprey资料给5人；1996年《Air Force Magazine》给6人，可能因任务构型而异" },
+    "passengers": { "typical": 0, "max": 0, "note": "本档案按军用运输机构型记旅客座位为0；人员运输能力计入 troops" },
+    "troops": { "typical": 52, "max": 52, "note": "客舱最多52名人员/乘客；货运构型可载10吨，空投载荷最多7.5吨" },
+    "notes": "可用于人员/伞兵运输、货物空投和医疗后送；尾部货舱坡道便于车辆和装备装卸。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 28.07, "unit": "m", "basis": "reported", "note": "安东诺夫官网与 Osprey/维基百科同值", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 31.89, "unit": "m", "basis": "reported", "note": "安东诺夫官网与 Osprey/维基百科同值", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 8.65, "unit": "m", "basis": "reported", "note": "安东诺夫官网与 Osprey/维基百科同值", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 98.62, "unit": "m²", "basis": "reported", "note": "Osprey/维基百科值；安东诺夫官网给98.78 m²", "sourceIds": ["s1", "s2"] },
+    "notes": "尺寸主要采用安东诺夫官网与 Osprey 数据；翼面积在官网与 Osprey 之间有98.78/98.62 m²的差异。"
+  },
+  "weights": {
+    "empty": { "value": 19050, "unit": "kg", "basis": "reported", "note": "Osprey/维基百科值", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 34500, "unit": "kg", "basis": "reported", "note": "Osprey/维基百科列为 gross weight，此处按最大起飞重量口径使用；不同改型可能不同", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 10000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料给最多10,000 kg；空投载荷最多7,500 kg。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "尾部货舱门和坡道用于车辆、托盘货物装卸及空投。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "performance": {
+    "maxSpeed": { "value": 700, "unit": "km/h", "basis": "reported", "note": "Osprey/维基百科值", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 540, "unit": "km/h", "basis": "reported", "note": "安东诺夫官网值", "sourceIds": ["s2"] },
+    "range": { "value": 4325, "unit": "km", "basis": "reported", "note": "Osprey/维基百科值；安东诺夫官网给4,320 km", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 10100, "unit": "m", "basis": "reported", "note": "安东诺夫官网值", "sourceIds": ["s2"] },
+    "notes": "最大速度取 Osprey/维基百科，巡航速度、航程和升限取安东诺夫官网；短距起降性能对载重、跑道表面和气温敏感。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Lotarev D-36 series 1A",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 63.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约14,330 lbf",
+        "sourceIds": ["s1"]
+      },
+      "notes": "安装于机翼上方靠近机身，喷流吹过机翼上表面以利用柯恩达效应增升，并降低外来物吸入风险。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "自动飞行控制系统配常规液压作动",
+    "features": ["自动飞行控制系统", "含多普勒雷达的自动导航系统", "前缘缝翼与多缝襟翼", "T形尾翼布局"],
+    "notes": "维基百科指出，安-72的短距起降能力使自动飞控系统的研制具有挑战性。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "主起落架为四根独立单轮支柱，向内收入机身两侧整流罩",
+    "notes": "配高浮力轮胎，可在沙地、草地等未铺装表面及冰雪场地起降；尾部货舱坡道用于装卸和空投。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-72/hero.jpg",
+      "width": 1023,
+      "height": 769,
+      "alt": "俄罗斯空军的一架安-72运输机正面视角，机翼上方安装的两台涡扇发动机短舱清晰可见",
+      "caption": "俄罗斯空军安-72在契卡洛夫斯基机场（2010年），上表面吹气布局的发动机短舱位于机翼上方",
+      "author": "Kirill Naumenko",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-72_Cheburashka.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "zhulyany",
+      "type": "photo",
+      "src": "/media/aircraft/an-72/zhulyany.jpg",
+      "width": 1280,
+      "height": 854,
+      "alt": "乌克兰国民警卫队的安-72运输机停在基辅茹良尼机场，可见上单翼、T形尾翼和翼上发动机",
+      "caption": "乌克兰国民警卫队安-72在基辅茹良尼机场（2015年8月）",
+      "author": "Alex Pigariev",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukraine_National_Guard_Antonov_An-72_at_Zhulyany.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/an-72/three-view.png",
+      "width": 1280,
+      "height": 1377,
+      "alt": "安-72运输机三视图，包含正视、俯视和侧视，展示机翼上方发动机与T形尾翼布局",
+      "caption": "安-72三视图（Kaboldy 绘制，2014年）",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-72_3view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-72",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-72",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-72",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-72",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Antonov An-72 and An-74 (NATO 'Coaler')",
+      "publisher": "Air & Space Forces Magazine (Air Force Magazine, March 1996)",
+      "url": "https://www.airandspaceforces.com/app/uploads/1996/03/0396_March1996.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

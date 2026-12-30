@@ -1,0 +1,130 @@
+{
+  "id": "tu-22m-family",
+  "name": { "zh": "图-22M“逆火”系列", "en": "Tupolev Tu-22M family" },
+  "aliases": ["Tu-22M", "Tu-22M Backfire", "图-22M", "逆火", "Backfire family"],
+  "summary": "苏联/俄罗斯图-22M可变后掠翼超音速轰炸机家族：1969年Tu-22M0首飞，1972年Tu-22M2投入量产，1977年Tu-22M3首飞，至1993年停产共生产各型约500架。Tu-22M3经多次升级后仍是俄罗斯远程航空兵现役机型，Tu-22M3M深度现代化和未成的Tu-22M4是后续发展方向；早期Tu-22并非本家族的直接改型。",
+  "timeline": [
+    {
+      "id": "tu-22",
+      "designation": "图-22（早期型，非Tu-22M）",
+      "designationEn": "Tupolev Tu-22 (Blinder)",
+      "year": "1959",
+      "status": "retired",
+      "summary": "图波列夫在20世纪50年代研制的苏联第一种超音速轰炸机，1960年代服役。Tu-22M虽沿用Tu-22编号以强调其是Tu-22的改进，但实际采用可变后掠翼和全新机体设计，二者并无直接改型关系；本条目仅作渊源说明，不计入Tu-22M的产量。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "tu-22m0",
+      "designation": "图-22M0（预生产型）",
+      "designationEn": "Tupolev Tu-22M0",
+      "year": "1969",
+      "status": "prototype",
+      "summary": "Tu-22M的首批预生产型，1969年首飞，北约代号Backfire-A；共生产约9架，用于试飞和部队试用。其航程和速度未完全达到预期，随后发展出M1和M2。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "tu-22m1",
+      "designation": "图-22M1",
+      "designationEn": "Tupolev Tu-22M1",
+      "year": "1971",
+      "status": "prototype",
+      "summary": "批产前的过渡型，1971年首飞，1971—1972年生产9架；北约代号仍为Backfire-A，主要用于试飞和训练。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "tu-22m2",
+      "designation": "图-22M2",
+      "designationEn": "Tupolev Tu-22M2",
+      "year": "1972",
+      "status": "retired",
+      "summary": "第一种大规模生产型，1972年投产并首飞，1972—1984年共生产211架。换装NK-22发动机、加长机翼并重新设计机身，乘员增至4人，北约代号Backfire-B。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "tu-22m3",
+      "designation": "图-22M3",
+      "designationEn": "Tupolev Tu-22M3",
+      "year": "1977",
+      "status": "in-service",
+      "aircraftId": "tu-22m3",
+      "summary": "1977年6月20日首飞，1978年开始批量生产，1983年投入使用、1989年3月正式入役，至1993年共生产268架。换装NK-25发动机、楔形进气道和新雷达，最大速度约Mach 1.88—2.05，是俄罗斯现役主力，2012年后持续接受SVP-24-22等升级。",
+      "sourceIds": ["f1", "f3", "f4", "f6", "f7"]
+    },
+    {
+      "id": "tu-22m3m",
+      "designation": "图-22M3M",
+      "designationEn": "Tupolev Tu-22M3M",
+      "year": "2018",
+      "status": "testing",
+      "summary": "深度现代化改型：计划换装NK-32-02发动机、NV-45雷达、新航电和电子战系统，并恢复空中受油能力。2018年8月首架交付喀山厂试验，同年12月28日首飞；截至2026年，其批量交付进度只有零星公开信息。",
+      "sourceIds": ["f1", "f5", "f7"]
+    },
+    {
+      "id": "tu-22m4",
+      "designation": "图-22M4（计划）",
+      "designationEn": "Tupolev Tu-22M4 (project)",
+      "year": "1990",
+      "status": "cancelled",
+      "summary": "1983年启动的深度改进方案，计划换装NK-32发动机、新导航攻击系统和Tu-160的雷达，1990年制成一架原型机，1991年11月暂停并随后终止。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-22M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Tupolev Tu-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Tu-22M3",
+      "publisher": "United Aircraft Corporation (UAC)",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/tu-22m3/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Дальний ракетоносец-бомбардировщик Ту-22М3",
+      "publisher": "Министерство обороны Российской Федерации",
+      "url": "https://structure.mil.ru/structure/forces/air/weapons/aviation/more.htm?id=10370679@morfMilitaryModel",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Tupolev assigned Tu-22M3M for testing",
+      "publisher": "Tupolev PJSC",
+      "url": "https://www.tupolev.ru/en/press/news/2018/tupolev-pjsc-assigned-tu-22m3m-for-testing-/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Russia to upgrade Tu-22M3 strategic bombers in 2018",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/976261",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Russian long-range aircraft upgrading improves weapons accuracy — Defense Ministry",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2063597",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

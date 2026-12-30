@@ -1,0 +1,208 @@
+{
+  "id": "an-26",
+  "familyId": "an-26-family",
+  "name": {
+    "zh": "安-26",
+    "en": "Antonov An-26",
+    "aliases": ["An-26", "安-26", "Curl", "Curl-A", "Nastia"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，基辅航空制造厂批量生产"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1969-05-21",
+  "introduced": "1972",
+  "summary": "安东诺夫在安-24基础上研制的双发涡桨轻型军用运输机，1969年5月21日首飞、1972年开始服役。尾部货舱门可下放或滑入机腹，便于车辆和货物装卸，可载约5.5吨货物或40名人员；截至2026年仍有多国在役，部分早期用户已退役。",
+  "overview": [
+    {
+      "text": "安-26源自安-24运输机。安-24T的机腹货舱口不利于车辆装卸和伞兵跳伞，安东诺夫设计局因此在1966年前后启动带可收放尾舱坡道的新改型研究，1968年3月获官方批准。原型机于1969年5月21日首飞，1972年开始服役；与安-24相比，安-26加长了后机身，采用可在飞行中密封增压的货舱和尾部坡道门，主要装备苏联军事运输航空兵，也广泛出口。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-26沿用安-24的上单翼、双发布局，装两台AI-24VT涡桨发动机，并在右侧发动机短舱内装一台Ru19A-300涡喷发动机，兼作辅助动力装置和起飞助推。尾部坡道可下放用于车辆直接驶入，也可滑入机腹下方，使货物从卡车车厢直接平移装入；货舱可布置折叠伞兵座椅、担架和吊装设备，运兵、货运和医疗后送构型可在较短时间内转换。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "安-26是冷战时期苏联盟友和多个地区空军的中型战术运输机。苏联解体后，俄罗斯、乌克兰、哈萨克斯坦、古巴等国继续使用；阿富汗、波兰、匈牙利、斯洛伐克、塞尔维亚等早期用户已分批退役。截至2026年，维基百科仍将其列为在役机型。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["轻型运输机", "战术运输机", "An-26", "安-26", "安东诺夫", "涡桨运输机", "Curl"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "正副驾驶、领航员、飞行工程师和无线电员各1名" },
+    "passengers": { "typical": 0, "max": 0, "note": "本档案按军用运输机构型记旅客座位为0；人员运输能力计入 troops" },
+    "troops": { "typical": 40, "max": 40, "note": "人员/伞兵运输构型约40人；可改装为24副担架的医疗后送构型" },
+    "notes": "货物和人员运输是主要任务；尾舱门坡道便于车辆、装备直接装卸，也可用于伞降和空投。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 23.8, "unit": "m", "basis": "reported", "note": "安东诺夫官网、捷克军方与 Jane's 均为约23.8 m", "sourceIds": ["s1", "s2", "s3"] },
+    "wingspan": { "value": 29.2, "unit": "m", "basis": "reported", "note": "安东诺夫官网与捷克军方为29.20 m；Jane's 给29.3 m", "sourceIds": ["s1", "s2", "s3"] },
+    "height": { "value": 8.58, "unit": "m", "basis": "reported", "note": "安东诺夫官网为8.58 m；捷克军方给8.575 m", "sourceIds": ["s1", "s2", "s3"] },
+    "wingArea": { "value": 74.98, "unit": "m²", "basis": "reported", "note": "安东诺夫官网与 Jane's 同值", "sourceIds": ["s1", "s2"] },
+    "notes": "尺寸采用安东诺夫官网与捷克军方资料；不同手册对翼展有29.2/29.3 m之别。"
+  },
+  "weights": {
+    "empty": { "value": 15020, "unit": "kg", "basis": "reported", "note": "Jane's/维基百科值；捷克军方与 VHÚ 博物馆给15,400 kg", "sourceIds": ["s1", "s3", "s4"] },
+    "maxTakeoff": { "value": 24000, "unit": "kg", "basis": "reported", "note": "Jane's/维基百科值；捷克军方列正常起飞24,000 kg、最大起飞25,000 kg", "sourceIds": ["s1", "s3"] },
+    "notes": "不同资料的空重和最大起飞重量口径略有差异，详见各项注记。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 5500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科/Jane's 值；捷克军方与 VHÚ 博物馆给6,000 kg。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    "notes": "尾舱门坡道便于车辆和托盘装卸，可执行伞降、空投和医疗后送。",
+    "sourceIds": ["s1", "s2", "s3", "s4"]
+  },
+  "performance": {
+    "maxSpeed": { "value": 540, "unit": "km/h", "basis": "reported", "note": "捷克军方与 VHÚ 博物馆所列高速度巡航值；另给典型巡航440 km/h", "sourceIds": ["s1", "s3", "s4"] },
+    "cruiseSpeed": { "value": 440, "unit": "km/h", "basis": "reported", "note": "安东诺夫官网、捷克军方与 VHÚ 博物馆同值", "sourceIds": ["s1", "s2", "s3", "s4"] },
+    "range": { "value": 1100, "unit": "km", "basis": "reported", "note": "最大商载/最大载荷时；维基百科与安东诺夫官网同值", "sourceIds": ["s1", "s2", "s3"] },
+    "ferryRange": { "value": 2500, "unit": "km", "basis": "reported", "note": "最大燃油、轻载口径；维基百科给2,500 km，捷克军方给2,550 km", "sourceIds": ["s1", "s3"] },
+    "serviceCeiling": { "value": 7500, "unit": "m", "basis": "reported", "note": "Jane's/维基百科、捷克军方与 VHÚ 博物馆给7,500 m；安东诺夫官网列9,000 m", "sourceIds": ["s1", "s2", "s3", "s4"] },
+    "rateOfClimb": { "value": 8, "unit": "m/s", "basis": "reported", "note": "维基百科约8 m/s；捷克军方给450 m/min（约7.5 m/s）", "sourceIds": ["s1", "s3"] },
+    "notes": "上述为基本型/常见军用运输型资料，实际性能随载重、发动机状态和机场条件变化；公开资料对升限和转场航程有不同口径。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Progress (Ivchenko) AI-24VT",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 2103,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约2,820 hp",
+        "sourceIds": ["s1", "s3", "s4"]
+      },
+      "notes": "四叶恒速螺旋桨，螺旋桨直径约3.90 m。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "count": 1,
+      "designation": "Tumansky (Soyuz) Ru19A-300",
+      "type": "辅助动力/起飞助推涡喷发动机",
+      "thrustDry": {
+        "value": 7.85,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约1,760 lbf",
+        "sourceIds": ["s1", "s3", "s4"]
+      },
+      "notes": "装于右侧发动机短舱内，作辅助动力装置并在起飞时提供附加推力。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，襟翼等增升装置由液压作动",
+    "features": ["常规机械操纵，未采用电传飞控", "升降舵、方向舵和副翼由机械传动", "襟翼由液压作动"],
+    "notes": "操纵系统为20世纪60年代典型的机械传动布局，结构相对简单；公开资料对具体助力方式记载不一。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架；主起落架支柱较长，适应简易和未铺装跑道起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-26/hero.jpg",
+      "width": 1280,
+      "height": 718,
+      "alt": "罗马尼亚空军的安-26战术运输机（编号810）在费尔福德机场滑行，可见两台涡桨发动机与高置机翼",
+      "caption": "罗马尼亚空军安-26（810）在费尔福德皇家国际航空展（2023年7月）",
+      "author": "Colin Cooke Photo",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RoAF_Antonov_An-26_at_RAF_Fairford_2023_(cropped).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cargo",
+      "type": "cabin",
+      "src": "/media/aircraft/an-26/cargo.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "安-26（RA-26604）货舱内部，可见货舱地板、裸露的舱壁和设备",
+      "caption": "安-26（RA-26604）货舱内部（2012年5月），该机货舱可由尾部货舱门和坡道装卸",
+      "author": "Dmitry Belov",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonow_An-26_inside_Dmitry_Belov_1898.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "air-force",
+      "type": "photo",
+      "src": "/media/aircraft/an-26/air-force.jpg",
+      "width": 1197,
+      "height": 797,
+      "alt": "俄罗斯空军的一架安-26运输机在机场跑道旁滑行",
+      "caption": "俄罗斯空军安-26运输机（2010年8月）",
+      "author": "Igor Dvurekov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Antonov_An-26_Dvurekov.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-26",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-26",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-26",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-26",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "An-26",
+      "publisher": "Ministry of Defence & Armed Forces of the Czech Republic",
+      "url": "https://www.mo.gov.cz/scripts/detail.php?id=6200",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Antonov An-26, výr. č. 12507",
+      "publisher": "Vojenský historický ústav Praha (Military History Institute Prague)",
+      "url": "https://www.vhu.cz/exhibit/antonov-an-26-vyr-c-12507/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

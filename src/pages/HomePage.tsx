@@ -64,6 +64,8 @@ const ORGANIZATION_SPOTLIGHT = [
   "airbus",
   "tupolev",
   "sukhoi",
+  "mikoyan-gurevich",
+  "antonov",
   "dassault",
   "comac",
 ];

@@ -1,0 +1,89 @@
+{
+  "id": "mig-1-family",
+  "name": { "zh": "米格-1 / 米格-3 系列", "en": "Mikoyan-Gurevich MiG-1 / MiG-3 family" },
+  "aliases": ["MiG-1", "MiG-3", "米格-1", "米格-3", "I-200", "I-230"],
+  "summary": "由 I-200 原型发展而来的苏联高空高速截击机家族。MiG-1 于 1940 年投产，改进型 MiG-3 在 1941 年大量生产并在卫国战争初期承担截击任务；该系列在低空性能和火力上存在不足，随着发动机资源让位于 Il-2，于 1942 年停产，1944 年前后退出现役。",
+  "timeline": [
+    {
+      "id": "i-200",
+      "designation": "I-200",
+      "designationEn": "Mikoyan-Gurevich I-200",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "I-200 原型机于 1940 年 4 月 5 日首飞，装 AM-35A 发动机；在米高扬-格列维奇接手后完成研制，并直接发展为 MiG-1。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-1",
+      "designation": "MiG-1",
+      "designationEn": "Mikoyan-Gurevich MiG-1",
+      "year": "1940",
+      "status": "retired",
+      "aircraftId": "mig-1",
+      "summary": "1940 年 12 月由 I-200 定名，首批 100 架于 1940 年内完成；1941 年交付部队，多数在苏德战争初期损失，1944 年从装备序列注销。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-3",
+      "designation": "MiG-3",
+      "designationEn": "Mikoyan-Gurevich MiG-3",
+      "year": "1940",
+      "status": "retired",
+      "aircraftId": "mig-3",
+      "summary": "第 4 架 I-200 原型机于 1940 年 10 月 29 日首飞，同年 12 月定名 MiG-3 并投产；1941 年大批量交付，1942 年停产，1944 年前后全部退出一线。",
+      "sourceIds": ["f2", "f3"]
+    },
+    {
+      "id": "i-210",
+      "designation": "I-210（MiG-3-82）",
+      "designationEn": "Mikoyan-Gurevich I-210",
+      "year": "1941",
+      "status": "prototype",
+      "summary": "1941 年将 MiG-3 改装为 ASh-82A 星型发动机的试验型，曾称 MiG-3-82 或 Izdeliye 65；性能未达预期，仅作技术验证并发展为 I-211。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "i-230",
+      "designation": "I-230（MiG-3U）",
+      "designationEn": "Mikoyan-Gurevich I-230",
+      "year": "1943",
+      "status": "prototype",
+      "summary": "MiG-3 的深度减重改型，1943 年首飞，曾称 MiG-3U 或 Samolet D；制造 1 架原型和 5 架预生产机，未投入量产。",
+      "sourceIds": ["f2", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-1",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan-Gurevich MiG-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-3",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Mikoyan-Gurevich MiG-3",
+      "publisher": "Military Aviation Museum",
+      "url": "https://www.militaryaviationmuseum.org/aircraft/mikoyan-gurevich-mig-3/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "В 1943 г. свой первый полет совершил первый экземпляр И-230 (МиГ-ЗУ)",
+      "publisher": "Central Museum of the Air Force",
+      "url": "https://www.cmvvs.ru/muzejnaya-deyatelnost/znamenatelnye-daty/v-1943-g-svoj-pervyj-polet-sovershil-pervyj-ekzemplyar-i-230-mig-zu.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

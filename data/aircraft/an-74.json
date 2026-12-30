@@ -1,0 +1,190 @@
+{
+  "id": "an-74",
+  "familyId": "an-72-family",
+  "name": {
+    "zh": "安-74",
+    "en": "Antonov An-74",
+    "aliases": ["An-74", "安-74", "Coaler", "Cheburashka", "车布拉什卡"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，哈尔科夫航空制造厂生产"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1983-09-29",
+  "summary": "安东诺夫在安-72基础上发展的极地/高寒运输机，1983年9月29日首飞，1985—2004年在哈尔科夫生产62架。加大燃油和雷达、改进导航与除冰设备，可选装轮-滑橇起落架，用于北极/南极科考、冰情巡逻和人员货物运输；截至2026年仍有少量在俄罗斯、乌克兰、伊朗、埃及、土库曼斯坦等国使用。",
+  "overview": [
+    {
+      "text": "安-74由安-72发展而来，最初是面向北极/南极的“安-72A北极型”。1974年6月苏联启动极地运输机论证，1977年6月批准在安东诺夫研制；1983年9月29日原型机首飞，1989年1月3日量产型首飞，1991年8月2日取得型号合格证。安东诺夫称1985—2004年在哈尔科夫生产62架，维基百科称生产在2004年结束。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-74保留安-72的上单翼、T形尾翼、翼上D-36涡扇和尾部货舱坡道，利用发动机喷流吹过翼面增升。与安-72相比，安-74增大了燃油容量，换装更大的机头雷达，改进导航和除冰设备，并可选装轮-滑橇起落架，可在-60℃至45℃、包括北极点和南极的严寒环境中执行运输、冰情巡逻和科考支援任务。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-74可载最多52名人员/乘客或约11吨货物；军用巡逻型安-74MP可载44名士兵、22名伞兵或10吨货物。苏联解体后，安-74T/TK系列继续在俄罗斯、乌克兰、伊朗、埃及、土库曼斯坦等国使用；2025年公开报道显示，安东诺夫航空仍运营安-74TK-300D，但生产线已于2004年停止，安-74系列目前仅少量在役。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["轻型运输机", "极地运输机", "短距起降运输机", "An-74", "安-74", "安东诺夫", "涡扇运输机", "Coaler"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "机长、副驾驶、领航员、飞行工程师和装载员各1名" },
+    "passengers": { "typical": 0, "max": 0, "note": "本档案按军用运输机构型记旅客座位为0；人员运输能力计入 troops" },
+    "troops": { "typical": 44, "max": 52, "note": "安-74MP军用巡逻型可载44名士兵、22名伞兵；客运型最多52座，本档案按运输机将旅客座位记0" },
+    "notes": "可执行极地科考、冰情巡逻、人员/货物运输和医疗后送；货舱尾部有坡道。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 28.01, "unit": "m", "basis": "reported", "note": "安东诺夫官网值；Osprey/维基百科给28.07 m", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 31.89, "unit": "m", "basis": "reported", "note": "安东诺夫官网与 Osprey/维基百科同值", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 8.65, "unit": "m", "basis": "reported", "note": "安东诺夫官网与 Osprey/维基百科同值", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 102, "unit": "m²", "basis": "reported", "note": "安东诺夫官网值；Osprey/维基百科给98.62 m²", "sourceIds": ["s1", "s2"] },
+    "notes": "机长和翼面积在安东诺夫官网与 Osprey 之间有差异，本档案采用官网数据并在注记中保留 Osprey 值。"
+  },
+  "weights": {
+    "empty": { "value": 19050, "unit": "kg", "basis": "reported", "note": "Osprey/维基百科基本型数据；不同改型有差异", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 34500, "unit": "kg", "basis": "reported", "note": "Osprey/维基百科基本型 gross weight 口径；An-74T-100/T-200A等改型资料值更高", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 11000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科概述给约11吨；安-74MP军用巡逻型可载10吨货物。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "尾部货舱坡道用于车辆、装备和托盘货物装卸；可执行空投和极地科考补给。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "performance": {
+    "maxSpeed": { "value": 700, "unit": "km/h", "basis": "reported", "note": "Osprey/维基百科值", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 550, "unit": "km/h", "basis": "reported", "note": "维基百科给550或600 km/h；安东诺夫官网给540—560 km/h", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 4325, "unit": "km", "basis": "reported", "note": "Osprey/维基百科值；安东诺夫官网给4,320—4,600 km（依改型）", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 10100, "unit": "m", "basis": "reported", "note": "安东诺夫官网与维基百科同值", "sourceIds": ["s1", "s2"] },
+    "notes": "巡航速度、航程在官网与 Osprey 之间有差异，且随改型变化；本档案采用常用公开值并在注记中列出官网范围。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Lotarev D-36 series 1A",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 63.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约14,330 lbf",
+        "sourceIds": ["s1"]
+      },
+      "notes": "翼上安装，喷流吹过机翼上表面利用柯恩达效应增升；进气道位于机翼前上方，是安-72/74系列的显著特征。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "自动飞行控制系统配常规液压作动",
+    "features": ["自动飞行控制系统", "配改进雷达的自动导航系统", "前缘缝翼与多缝襟翼", "T形尾翼布局"],
+    "notes": "安-74在安-72基础上改进了导航和雷达设备，以适应极地低能见度和冰雪跑道使用。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式；可换装轮-滑橇组件，适应冰雪跑道和极地浮冰起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-74/hero.jpg",
+      "width": 1280,
+      "height": 854,
+      "alt": "安东诺夫设计局的一架安-74运输机（UR-74010）停在戈斯托梅尔机场，可见上单翼与翼上发动机",
+      "caption": "安-74（UR-74010）在戈斯托梅尔机场（2008年9月）",
+      "author": "Dmitry A. Mottl",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov-An-74.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "irgc",
+      "type": "photo",
+      "src": "/media/aircraft/an-74/irgc.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "伊朗伊斯兰革命卫队航空航天部队的安-74TK-200运输机，采用翼上发动机布局",
+      "caption": "伊朗伊斯兰革命卫队航空航天部队的安-74TK-200（2009年9月）",
+      "author": "Shahram Sharifi",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_An-74TK-200_of_IRGC.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "an-74d",
+      "type": "photo",
+      "src": "/media/aircraft/an-74/an-74d.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "安-74D运输机（RA-74015）在圣彼得堡普尔科沃机场滑行",
+      "caption": "安-74D（RA-74015）在普尔科沃机场（2009年5月）",
+      "author": "Igor Dvurekov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-74D_AN1528064.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-74",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-74",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-74",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-74",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Antonov An-72 and An-74 (NATO 'Coaler')",
+      "publisher": "Air & Space Forces Magazine (Air Force Magazine, March 1996)",
+      "url": "https://www.airandspaceforces.com/app/uploads/1996/03/0396_March1996.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Seltene Antonow An-74TK-300D: Was macht der ukrainische Jet-Exot in Leipzig?",
+      "publisher": "Flug Revue",
+      "url": "https://www.flugrevue.de/zivil/was-macht-dieses-seltene-flugzeug-in-leipzig-raritaet-antonow-an-74tk-300d/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

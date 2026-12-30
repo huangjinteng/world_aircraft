@@ -1,0 +1,97 @@
+{
+  "id": "fw-190-family",
+  "name": { "zh": "Fw 190 系列", "en": "Focke-Wulf Fw 190 family" },
+  "aliases": ["Fw 190", "百舌鸟", "Würger", "Focke-Wulf Fw 190", "Ta 152"],
+  "summary": "福克-沃尔夫 Fw 190 家族由 1939 年首飞的 BMW 801 星型发动机战斗机发展而来，包括 A 系列战斗机、F/G 对地攻击型、D 系列液冷发动机型和 Ta 152 高空型，是德国空军二战中后期的主力装备。",
+  "timeline": [
+    {
+      "id": "fw-190-v1",
+      "designation": "Fw 190 V1",
+      "designationEn": "Fw 190 V1 prototype",
+      "year": "1939",
+      "status": "retired",
+      "summary": "首架原型机 V1（D-OPZE）于 1939 年 6 月 1 日首飞，装 BMW 139 星型发动机；V5 改用 BMW 801，并采用后来量产的机翼。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "fw-190a",
+      "designation": "Fw 190 A 系列",
+      "designationEn": "Fw 190 A series",
+      "year": "1941",
+      "status": "retired",
+      "summary": "A-1 于 1941 年 6 月投产，8 月起在法国前线作战；从 A-1 的 6 挺机枪逐步发展到 A-2 的翼根 20 mm 机炮、A-7 的 13 mm 机头机枪和 A-8 的 4 门 20 mm 机炮。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "fw-190a-8",
+      "designation": "Fw 190 A-8",
+      "designationEn": "Fw 190 A-8",
+      "year": "1944",
+      "status": "retired",
+      "aircraftId": "fw-190a-8",
+      "summary": "A 系列产量最大的子型，1944 年 2 月投产；标准武器为 2×13 mm 加 4×20 mm，可挂 1×500 kg 级炸弹或 4×SC 50，并有 /R2 Sturmbock、/R6 等改装包。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "fw-190f-8",
+      "designation": "Fw 190 F-8",
+      "designationEn": "Fw 190 F-8",
+      "year": "1944",
+      "status": "retired",
+      "summary": "F 系列对地攻击型，基于 A-8 改进增压器并强化装甲和挂架；固定武器为 2×20 mm 和 2×13 mm，机腹/翼下可挂炸弹和火箭，是 F 系列的主力，产量 3,400 架以上。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "fw-190d-9",
+      "designation": "Fw 190 D-9",
+      "designationEn": "Fw 190 D-9",
+      "year": "1944",
+      "status": "retired",
+      "summary": "“朵拉”型，换装 Jumo 213A 液冷 V12 发动机并加长机身；1944 年 8 月投产、9 月起服役，共 1,805 架，爬升和高空性能优于 A 系列。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "ta-152",
+      "designation": "Focke-Wulf Ta 152",
+      "designationEn": "Focke-Wulf Ta 152",
+      "year": "1945",
+      "status": "retired",
+      "summary": "由 Fw 190D 发展的高空战斗机，Ta 152H 装 Jumo 213E、长翼展和增压座舱；1945 年 1 月进入服役，产量很小，同年 2 月停产。",
+      "sourceIds": ["f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Focke-Wulf Fw 190",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Focke-Wulf_Fw_190",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Focke-Wulf Fw 190A-8/R6 individual history",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/1998-0214-A-FW190-A-8.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Focke-Wulf Ta 152",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Focke-Wulf_Ta_152",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "List of Focke-Wulf Fw 190 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Focke-Wulf_Fw_190_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

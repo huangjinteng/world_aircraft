@@ -2,7 +2,7 @@
   "id": "flanker-family",
   "name": { "zh": "侧卫家族：苏-27 / 歼-11 / 歼-15 / 歼-16", "en": "Flanker family (Su-27 / J-11 / J-15 / J-16)" },
   "aliases": ["侧卫", "Flanker", "苏-27系列", "歼-11系列", "歼-15系列", "歼-16系列"],
-  "summary": "以苏联苏-27（T-10S）为基础发展出的重型双发战斗机家族，涵盖苏-30、苏-33、苏-34、苏-35等俄罗斯改型，以及中国歼-11、歼-15、歼-16等衍生型号，是20世纪末以来产量最大、改型最丰富的重型战斗机系列之一。",
+  "summary": "以苏联苏-27（T-10S）为基础发展出的重型双发战斗机家族，苏-27S（Flanker-B）是苏联/俄罗斯首种批产单座型；俄罗斯在其基础上发展出苏-27SM/SM3、苏-30、苏-33、苏-34、苏-35等改型，中国则衍生出歼-11、歼-15、歼-16等型号，是20世纪末以来产量最大、改型最丰富的重型战斗机系列之一。",
   "timeline": [
     {
       "id": "t-10",
@@ -19,6 +19,7 @@
       "designationEn": "Sukhoi Su-27S (Flanker-B)",
       "year": "1981",
       "status": "in-service",
+      "aircraftId": "su-27s",
       "summary": "首批生产型单座制空战斗机，采用 T-10S 布局，1981年4月20日首飞，1985年起交付苏联空军，1990年正式服役；10个挂点，主要使用 R-27/R-73，是侧卫家族的基础型号。",
       "sourceIds": ["f1"]
     },
@@ -64,6 +65,7 @@
       "designationEn": "Sukhoi Su-34 (Fullback)",
       "year": "1990",
       "status": "in-service",
+      "aircraftId": "su-34",
       "summary": "并列双座重型战斗轰炸机，1990年4月13日首飞，2014年正式服役；采用装甲座舱、12个挂点和约12,000–14,000 kg 载弹量，主要执行对地/对海精确打击。",
       "sourceIds": ["f4"]
     },
@@ -191,6 +193,15 @@
       "sourceIds": ["f7"]
     },
     {
+      "id": "su-30m2",
+      "designation": "苏-30M2",
+      "designationEn": "Sukhoi Su-30M2",
+      "year": "2010",
+      "status": "in-service",
+      "summary": "由 KnAAPO 在苏-30MK2 基础上为俄军发展的双座多用途战斗机，2009 年订购，2010 年完成工厂试飞；俄空天军少量装备，用于制空、对地/对海打击和训练任务。",
+      "sourceIds": ["f2"]
+    },
+    {
       "id": "j-16",
       "designation": "歼-16",
       "designationEn": "Shenyang J-16 (Flanker-N)",
@@ -206,6 +217,7 @@
       "designationEn": "Sukhoi Su-30SM (Flanker-H)",
       "year": "2012",
       "status": "in-service",
+      "aircraftId": "su-30sm",
       "summary": "俄军自用的苏-30MKI 系列改型，2012年9月21日首飞，同年开始交付；装备 N011M Bars 雷达和推力矢量发动机，可挂约8,000 kg 武器。",
       "sourceIds": ["f2"]
     },

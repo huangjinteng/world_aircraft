@@ -1,0 +1,197 @@
+{
+  "id": "il-62m",
+  "familyId": "il-62-family",
+  "name": {
+    "zh": "伊尔-62M",
+    "en": "Ilyushin Il-62M",
+    "aliases": ["Il-62M", "IL-62M", "伊尔-62M", "伊留申-62M", "Classic"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "ilyushin", "role": "prime", "note": "伊留申设计局（OKB-240）研制；由喀山航空生产厂批量生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1971",
+  "introduced": "1973",
+  "summary": "伊留申设计局在Il-62基础上研制的四发远程喷气客机，1971年首飞、1973年投入航线。它换装D-30KU涡扇发动机、增加垂尾油箱并改进机翼与设备，标准载客168至186人，曾是苏联远程国际航线的主力。截至2026年民航已基本退役，只剩极少量俄罗斯空天军、朝鲜政府及货运用户的飞机仍在飞行。",
+  "overview": [
+    {
+      "text": "Il-62是苏联第一种远程四发喷气客机，1963年1月2日首飞，1967年9月15日投入莫斯科至蒙特利尔航线。四台发动机成对布置在机身尾部两侧，配合T形尾翼、后掠翼和机翼前缘“锯齿”结构，是该机最显著的设计特征；机体采用全金属半硬壳结构，客舱可按不同舱位布置。",
+      "sourceIds": ["s1", "s6"]
+    },
+    {
+      "text": "Il-62M于1971年首飞、1973年投入航线，换装推力更大的索洛维耶夫D-30KU涡扇发动机，增加垂尾油箱，改用双缝襟翼和可差动的扰流板，并改进导航设备与行李装卸系统。最大起飞重量165,000 kg，标准载客168至186人；Il-62MK载客量提高到195人，但该改型的产量与是否独立量产在公开资料中存在分歧。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    {
+      "text": "随着新一代客机替换和运营成本上升，Il-62系列在2008年后基本退出俄罗斯定期客运。截至2026年，俄罗斯民航已不再使用该型执行客运航班，俄空天军仍以少量Il-62M执行运输和要员专机任务，俄罗斯政府特别飞行队也保留该型；朝鲜政府和白俄罗斯拉达航空的少量飞机继续用于政府运输或货运。2026年4月的公开统计称约有11架Il-62M仍在飞行，民航已基本退役。",
+      "sourceIds": ["s3", "s4", "s5", "s6"]
+    }
+  ],
+  "tags": ["远程客机", "四发喷气客机", "Il-62M", "伊尔-62", "政府专机", "伊留申", "窄体客机", "long-haul airliner"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 5, "note": "标准5人：正副驾驶、飞行工程师、领航员和报务员；部分构型可减至3人，另配4至8名乘务员" },
+    "passengers": { "typical": 168, "max": 186, "note": "Il-62M载客168至186人（单级最多186人）；Il-62MK最多195人（另有198座说法）；政府/VIP专机构型座位更少" },
+    "notes": "四发远程窄体客机，机身下有多个行李/货舱；货机型Il-62MGr可载约40吨货物。",
+    "sourceIds": ["s1", "s2", "s6"]
+  },
+  "dimensions": {
+    "length": { "value": 53.12, "unit": "m", "basis": "reported", "note": "各资料在53.12至53.13 m之间", "sourceIds": ["s1"] },
+    "wingspan": { "value": 43.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 12.35, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 279.55, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "Il-62M与Il-62基本型尺寸相同；机身为椭圆截面，尾部两侧成对安装四台发动机。"
+  },
+  "weights": {
+    "empty": { "value": 71600, "unit": "kg", "basis": "reported", "note": "Jane's 1988–89数据；不同客舱和设备构型有差异", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 165000, "unit": "kg", "basis": "reported", "note": "Il-62M；1978年强化机翼的改进型提高到167,000 kg，Il-62MK也使用约167,000 kg", "sourceIds": ["s1", "s6"] },
+    "notes": "最大燃油量约84,240 kg（105,300 L）；机头设有水箱配重，用于轻载或空载转场时保持重心。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 950, "unit": "km/h", "basis": "reported", "note": "fliegerweb等资料给出的最大速度；1977年FAI纪录中Il-62M在5,000 km闭合航线上达到953 km/h。英文维基只列巡航速度", "sourceIds": ["s7"] },
+    "cruiseSpeed": { "value": 900, "unit": "km/h", "basis": "reported", "note": "另有820至900 km/h口径；实际巡航速度随高度和载重变化", "sourceIds": ["s1"] },
+    "range": { "value": 10000, "unit": "km", "basis": "reported", "note": "载10,000 kg商载时的航程；最大燃油/少载构型的转场航程更长", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12000, "unit": "m", "basis": "reported", "note": "英文维基列为最大巡航高度；fliegerweb等资料给出13,000 m使用升限", "sourceIds": ["s1", "s7"] },
+    "rateOfClimb": { "value": 18, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "性能为Il-62M公开数据；实际载重—航程、巡航高度和速度随发动机状态、载重及气象条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Soloviev D-30KU",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": { "value": 107.9, "unit": "kN", "basis": "reported", "note": "约24,250 lbf；外侧两台发动机带反推装置", "sourceIds": ["s1"] },
+      "notes": "Il-62M换装D-30KU，取代基本型的库兹涅佐夫NK-8系列；四台发动机成对布置在机身尾部两侧。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配自动飞行控制系统",
+    "features": ["副翼、升降舵和方向舵由钢索、拉杆、滑轮及气动/配重平衡驱动", "全机械、无动力助力操纵（大型客机中较为少见）", "可调水平尾翼用于起飞、着陆配平", "扰流板/减升板与差动扰流板辅助滚转和减速", "配自动飞行控制和导航系统"],
+    "notes": "Il-62M的扰流板由液压驱动，部分辅助系统已自动化，但主飞行操纵仍为机械式；Polyot-1自动飞行控制系统可执行航线飞行和自动进近。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架双轮，每组主起落架为四轮小车；另有一组可收放的尾部辅助支撑轮",
+    "notes": "因重心位于主起落架之后，停放时需放下尾部辅助支撑防止后倾；机腹结构按迫降要求加强。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-62m/hero.jpg",
+      "width": 1280,
+      "height": 854,
+      "alt": "苏联民航涂装的伊尔-62M 客机在伦敦希思罗机场滑行，机身后部可见四台尾吊发动机与 T 形尾翼",
+      "caption": "1982年3月23日，苏联民航（Aeroflot）的伊尔-62M（CCCP-86513）在伦敦希思罗机场；该机于1980年交付苏联民航。",
+      "author": "Paul Seymour",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CCCP-86513_Ilyushin_Il-62M_Aeroflot,_London_Heathrow_23_March_1982.jpg",
+      "sourceTitle": "File:CCCP-86513 Ilyushin Il-62M Aeroflot, London Heathrow 23 March 1982.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/il-62m/photo-2.jpg",
+      "width": 1280,
+      "height": 819,
+      "alt": "古巴航空涂装的伊尔-62M 客机停在巴黎奥利机场停机坪，白色机身配红蓝腰线，尾翼为蓝红条纹",
+      "caption": "1989年6月17日，古巴航空（Cubana de Aviación）的伊尔-62M（CU-T1281）停在巴黎奥利机场。",
+      "author": "Paul Hunter-Higgins",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CU-T1281_Cubana_de_Aviaci%C3%B3n_Ilyushin_Il-62M_at_Paris_Orly_Airport,_17_June_1989.jpg",
+      "sourceTitle": "File:CU-T1281 Cubana de Aviación Ilyushin Il-62M at Paris Orly Airport, 17 June 1989.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/il-62m/three-view.png",
+      "width": 566,
+      "height": 363,
+      "alt": "伊尔-62M 三视图黑色剪影，依次为俯视、侧视和前视轮廓",
+      "caption": "伊尔-62M 三视线图剪影（Greg Goebel 绘制），可见四台发动机尾吊布局与 T 形尾翼。",
+      "author": "Greg Goebel",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_Il-62M_Classic_three-view_silhouette.png",
+      "sourceTitle": "File:Ilyushin Il-62M Classic three-view silhouette.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-62",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-62",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1387325933"
+    },
+    {
+      "id": "s2",
+      "title": "Aircraft Performance Database — IL62",
+      "publisher": "EUROCONTROL",
+      "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=IL62",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Ilyushin Il-62: Specs, History, Who Flies It",
+      "publisher": "AeroCorner",
+      "url": "https://aerocorner.com/aircraft/ilyushin-il-62/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Russia resumes flights to Khmeimim airbase in Syria",
+      "publisher": "NV (Nowy Yedynyi Vek)",
+      "url": "https://english.nv.ua/nation/russia-resumes-flights-to-khmeimim-airbase-in-syria-50556878.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Самолет спецотряда РФ появился в Стамбуле",
+      "publisher": "FederalPress",
+      "url": "https://fedpress.ru/news/western-asia/policy/3379655",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Ил-62",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-62",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "156747192"
+    },
+    {
+      "id": "s7",
+      "title": "Iljuschin Il-62M",
+      "publisher": "fliegerweb.com",
+      "url": "https://fliegerweb.com/de/lexicon/Airliner/Iljuschin+Il-62M-10",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

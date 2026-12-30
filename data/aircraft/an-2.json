@@ -1,0 +1,191 @@
+{
+  "id": "an-2",
+  "familyId": "an-2-family",
+  "name": {
+    "zh": "安-2",
+    "en": "Antonov An-2",
+    "aliases": ["An-2", "安-2", "Colt", "Кукурузник", "Y-5", "运-5"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；曾在苏联基辅、多尔戈普鲁德内、波兰米莱茨等地生产，中国按许可生产Y-5/运-5"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1947-08-31",
+  "introduced": "1949",
+  "summary": "安东诺夫设计局研制的单发双翼多用途飞机，1947年8月31日首飞、1949年开始批产，以短距起降、简易跑道适应性和维护简便著称，至2001年累计产量超过18,000架。截至2026年，An-2仍在俄罗斯、朝鲜、乌克兰及亚非拉多国用于农业、跳伞、联络和短途运输，但机队整体老化，替代机型尚未成规模。",
+  "overview": [
+    {
+      "text": "An-2源于1940年代苏联林业部门替换Po-2的需求，由安东诺夫设计局在诺沃西比尔斯克开始研制。首架原型机SKh-1装ASh-21发动机，1947年8月31日首飞；随后换装功率更大的ASh-62发动机，1949年在基辅开始批产，后来又在多尔戈普鲁德内、波兰米莱茨和中国生产（中国型号为Y-5/运-5），至2001年停产时总产量超过18,000架。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "该机采用全金属双翼布局、固定式后三点起落架和自动前缘缝翼，低速操纵性与短距起降能力突出：起飞滑跑约170米、着陆滑跑约215米，可在未铺装短跑道和极寒地区使用。典型动力为750千瓦的ASh-62IR九缸星形活塞发动机；最大速度258千米/小时、巡航速度190千米/小时、实用升限4,500米。农业型可装约1,300千克药/肥料箱，浮筒型与雪橇型可适应水域和冰雪场地。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "An-2T货运/客运型可载约12人，An-2P为客运改型（苏联造10座、波兰造12–14座），An-2TD用于伞兵空降，An-2R是波兰大量生产的农业型；后来又出现换装涡桨发动机的An-3和2013年首飞的An-2-100。2015年公开估计仍有数千架在役（俄罗斯逾1,500架、哈萨克斯坦294架、乌克兰54架），2024年俄罗斯空降兵仍使用An-2组织伞降训练。截至2026年，该机在俄罗斯、朝鲜、乌克兰及亚非拉多国继续用于农业、跳伞、联络和短途运输；俄罗斯已推动LMS-901“贝加尔”等替代机型，但形成规模尚需时间。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["多用途飞机", "双翼机", "安-2", "An-2", "农业机", "短距起降", "Colt", "utility aircraft"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 2, "note": "标准通用/客运型1–2人（正驾驶，部分任务配副驾驶或观察员）" },
+    "passengers": { "typical": 12, "max": 12, "note": "An-2T/An-2P基本客运布局约12人；An-2P部分批次为10座，波兰型可增至12–14人" },
+    "troops": { "typical": 12, "max": 12, "note": "An-2TD伞兵型设12个座位/伞兵位置" },
+    "notes": "An-2为单发双翼多用途机，农业型可装约1,300 kg药/肥料箱；浮筒/雪橇型可在水域和冰雪场地起降。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 12.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 18.2, "unit": "m", "basis": "reported", "note": "上翼翼展18.2 m；下翼翼展14.2 m", "sourceIds": ["s1"] },
+    "height": { "value": 4.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 71.52, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "尺寸为基本型An-2数据，浮筒/雪橇型的外廓略有不同。"
+  },
+  "weights": {
+    "empty": { "value": 3300, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 5440,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科规格表列为gross weight 5,440 kg，未另列最大起飞重量；本档案按最大起飞重量口径采用。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 2140,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开规格给12名乘员或2,140 kg载荷；农业型药/肥料箱容量约1,300 kg。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "货舱为通用客/货两用布局；An-2R农业型以药/肥料箱替代客货舱，An-2V浮筒型和雪橇型用于水域/冰雪作业。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 258, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 190, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 845, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 4500, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 3.5, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开规格；实际航程、升限和起降距离随载荷、气温、跑道条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov ASh-62IR",
+      "type": "九缸气冷星形活塞发动机",
+      "power": { "value": 750, "unit": "kW", "basis": "reported", "sourceIds": ["s1"] },
+      "notes": "配四叶恒速螺旋桨；An-2-100改型换装1,500轴马力Motor Sich MS-14涡桨发动机。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": ["副翼、升降舵和方向舵采用机械传动", "上下翼间设自动前缘缝翼，低速时由气流和弹簧放出", "未采用电传飞控或增稳系统"],
+    "notes": "设计强调简单可靠，尽量少用复杂系统，以适应简易机场和维护条件有限的地区。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "固定式后三点；主轮×2、尾轮×1",
+    "notes": "可在未铺装跑道起降；主轮可换装浮筒或雪橇，配气动刹车。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-2/hero.jpg",
+      "width": 1165,
+      "height": 764,
+      "alt": "在机场上空飞行的一架安-2 双翼运输机",
+      "caption": "2018 年 7 月，安-2 在英国皇家国际航空纹身会（RIAT）上进行飞行展示。",
+      "author": "Ronnie Macdonald",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_AN-2_(cropped).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/an-2/cockpit.jpg",
+      "width": 4224,
+      "height": 2376,
+      "alt": "安-2 驾驶舱内景，可见并列的双套飞行仪表和操纵装置",
+      "caption": "保存于美国圣路易斯历史飞机修复博物馆的安-2 驾驶舱。",
+      "author": "TimVickers",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov-2_cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/an-2/three-view.png",
+      "width": 1600,
+      "height": 1530,
+      "alt": "安-2 的三视图线图，包含侧视、俯视和正视轮廓",
+      "caption": "安-2 三视图，展示其双翼布局和固定式后三点起落架。",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-2_3view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-2",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-2",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "99 років з дня заснування київського серійного заводу та 70 років першому серійному Ан-2",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/article/99-rokiv-z-dnya-zasnuvannya-kijivskogo-seriynogo-zavodu-ta-70-rokiv-pershomu-seriynomu-an-2",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Russian Airborne Forces conscripts make first An-2 parachute jumps in Tula Oblast",
+      "publisher": "Russian Ministry of Defence",
+      "url": "https://function.mil.ru/news_page/country/more.htm?id=12519985@egNews",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

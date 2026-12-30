@@ -1,0 +1,298 @@
+{
+  "id": "su-27s",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-27S",
+    "en": "Sukhoi Su-27S",
+    "aliases": ["Su-27S", "Su-27", "苏-27", "苏-27S", "Flanker-B", "侧卫-B", "T-10S"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；批产主要由阿穆尔河畔共青城飞机制造厂（KnAAPO/KnAAZ）承担。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1981-04-20",
+  "introduced": "1990-08",
+  "summary": "苏-27S（北约代号 Flanker-B）是苏-27 家族的首种批产单座重型制空战斗机，1981 年首飞、1985 年起交付、1990 年正式服役，以长航程、高机动性和 R-27/R-73 武器组合著称。俄罗斯、乌克兰等国仍有使用，部分机队已升级为苏-27SM/SM3 或乌方改进型，部分国家已退役。",
+  "overview": [
+    {
+      "text": "苏-27S 是 T-10S 气动布局的首种批产单座型，北约代号 Flanker-B，苏霍伊内部也称 T-10P。首架 T-10S 原型于 1981 年 4 月 20 日首飞；1985 年 6 月起苏联空军开始接收，1990 年 8 月正式进入服役。它针对美国 F-15 等重型战斗机设计，与米格-29 形成高低搭配，承担远程制空、护航和国土防空任务。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该机采用翼身融合、边条翼、双垂尾和尾撑布局，装两台 AL-31F 加力涡扇发动机，单台加力推力约 122.6 kN；装 N001“剑”脉冲多普勒雷达、OLS-27 红外搜索跟踪/激光测距系统和头盔瞄准具。全机 10 个挂点，可挂 R-27 中远距空空导弹、R-73 近距格斗导弹以及 S-8 火箭弹、FAB-500 炸弹等对地武器，机腹右侧装 1 门 GSh-30-1 30 毫米机炮。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "截至 2026 年，苏-27S 仍在俄罗斯和乌克兰等国服役。俄罗斯的早期苏-27S 部分已被升级为苏-27SM/SM3，部分部队换装苏-35S、苏-30SM 等较新型号；乌克兰则使用苏-27S/苏-27P 及苏-27P1M、苏-27UP1M 等改进型。白俄罗斯等原用户已于 2012 年前后退役该型；中国、越南、印度尼西亚等国使用的出口型苏-27SK/SKM 属于另一条出口改型脉络。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["第四代战斗机", "重型制空战斗机", "双发", "苏-27", "侧卫-B", "Flanker-B", "俄罗斯空天军", "air-superiority"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.935,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄方公开值 21.935 m；部分资料取整为 21.9 m。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "wingspan": {
+      "value": 14.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1", "s3"]
+    },
+    "height": {
+      "value": 5.92,
+      "unit": "m",
+      "basis": "reported",
+      "note": "另有约 5.9 m 的取整值。",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 62,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 16300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量约 22,500 kg；出口型苏-27SK 公开空重约 16,380 kg。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "maxTakeoff": {
+      "value": 30000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "自用型苏-27S 公开值；出口型苏-27SK 加强起落架后最大起飞重量约 33,000 kg。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2500,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空，约 Mach 2.35；海平面约 1,400 km/h。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "range": {
+      "value": 3680,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空；带 2 枚 R-27 和 2 枚 R-73 时约 3,530 km，海平面约 1,340 km。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 18500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "动态升限约 24,000 m。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "rateOfClimb": {
+      "value": 300,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "thrustToWeight": {
+      "value": 1.07,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "56% 内部燃油状态；满载内部燃油时约 0.91。",
+      "sourceIds": ["s1"]
+    },
+    "wingLoading": {
+      "value": 377.9,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "56% 燃油状态；满载内部燃油时约 444.6 kg/m²。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31F",
+      "type": "带加力涡扇发动机",
+      "thrustDry": {
+        "value": 74.53,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 7,600 kgf；另有 75.22 kN 等公开口径。",
+        "sourceIds": ["s1", "s3"]
+      },
+      "thrustAfterburner": {
+        "value": 122.58,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 12,500 kgf；另有 122.6 kN 等公开口径。",
+        "sourceIds": ["s1", "s3"]
+      },
+      "note": "苏-27S 使用 AL-31F；后期苏-27SM/SM3 等改型换装 AL-31F-M1 等改进型。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（FBW）",
+    "features": ["多通道电传操纵", "放宽静稳定性布局", "大迎角可控飞行", "未装推力矢量喷管"],
+    "note": "苏-27 是苏联首种采用电传飞控的服役战斗机；与苏-35S 不同，苏-27S 未装推力矢量喷管。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；无舰载尾钩，配减速伞。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄方资料列 6,000 kg；出口型苏-27SK 常见公开值为 4,430 kg。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "r-27",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中远距半主动雷达/红外制导空空导弹，含 R-27R/ER/T/ET 等型别。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导格斗导弹，配合头盔瞄准具使用。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "S-8 系列 80 mm 航空火箭弹，通常由 B-8 系列火箭发射巢携带。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 kg 级无制导通用炸弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "10 个挂点；主要执行空战时以 R-27/R-73 为主，对地任务可挂火箭弹和通用炸弹。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-27s/hero.jpg",
+      "width": 1280,
+      "height": 848,
+      "alt": "俄罗斯空军苏-27S（06 红）在 MAKS-2013 航展静态展示",
+      "caption": "俄罗斯空军苏-27S（06 红）在茹科夫斯基 MAKS-2013 航展静态展示（2013 年摄）。",
+      "author": "Hornet Driver",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Su-27S_MAKS_Airshow_2013.JPG",
+      "sourceTitle": "File:Su-27S MAKS Airshow 2013.JPG"
+    },
+    {
+      "id": "kubinka",
+      "type": "photo",
+      "src": "/media/aircraft/su-27s/kubinka.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "俄罗斯空军苏-27S（04 蓝，“俄罗斯勇士”飞行表演队涂装）停放在库宾卡机场",
+      "caption": "俄罗斯空军苏-27S（04 蓝，“俄罗斯勇士”飞行表演队涂装）停放在库宾卡机场（2010 年摄）。",
+      "author": "Alex Beltyukov - RuSpotters Team",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-27_(Su-27S),_Russia_-_Air_Force_AN1677403.jpg",
+      "sourceTitle": "File:Sukhoi Su-27 (Su-27S), Russia - Air Force AN1677403.jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/su-27s/cockpit.jpg",
+      "width": 1280,
+      "height": 814,
+      "alt": "苏-27 单座型战斗机座舱",
+      "caption": "苏-27 单座型座舱（2011 年摄于第 790 歼击航空兵团）；Commons 仅标注为 Su-27，未细分 Su-27S 子型，此处作为家族参考图。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_of_Sukhoi_Su-27.jpg",
+      "sourceTitle": "File:Cockpit of Sukhoi Su-27.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393225251"
+    },
+    {
+      "id": "s2",
+      "title": "Su-27 FLANKER",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/su-27.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Сверхманевренный удар: истребитель Су-27 за 60 секунд",
+      "publisher": "Телеканал «Звезда»",
+      "url": "https://tvzvezda.ru/news/20191181315-5MlVS.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "The Su-27SM3 crews of the Southern Military District worked out fighter cover of an air patrol over the Black Sea",
+      "publisher": "Russian Ministry of Defence",
+      "url": "https://eng.mil.ru/en/structure/okruga/south/news/more.htm?id=12400240@egNews",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,209 @@
+{
+  "id": "avro-vulcan-b2",
+  "familyId": "vulcan-family",
+  "name": {
+    "zh": "阿芙罗“火神”B.2",
+    "en": "Avro Vulcan B.2",
+    "aliases": ["Vulcan B.2", "Vulcan B2", "Avro Vulcan B2", "火神", "Vulcan"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["gb"],
+  "organizations": [
+    { "id": "avro", "role": "prime", "note": "设计方与主制造商；Avro 自 1963 年起以 Hawker Siddeley Aviation 名义运营" }
+  ],
+  "status": "retired",
+  "firstFlight": "1958-09",
+  "introduced": "1960-07-01",
+  "retired": "1984",
+  "summary": "阿芙罗为英国皇家空军研制的无尾三角翼战略轰炸机，B.2 是增大机翼、换装奥林匹斯 200/301 发动机的改进型。B.2 于 1958 年首飞、1960 年服役，1984 年退出一线，是冷战时期英国空基核威慑和 1982 年福克兰战争远程轰炸的主力。",
+  "overview": [
+    {
+      "text": "“火神”源于阿芙罗为英国空军部 B.35/46 规范设计的 Avro Type 698，是世界上第一种采用大后掠无尾三角翼的大型轰炸机。原型机 VX770 于 1952 年 8 月 30 日首飞，B.1 于 1956 年交付；B.2 于 1958 年 9 月首飞，1960 年 7 月 1 日服役。B.2 增大机翼、加强结构和电气系统，换装推力更大的奥林匹斯 200 系列/301 发动机，增加空中受油探管和电子战设备，33 架具备携带 Blue Steel 空射核导弹的能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B.2 采用无尾三角翼布局和 5 人乘员组，机内弹舱可带 21×1,000 lb 常规炸弹，或 1 枚 Blue Steel 核导弹/1 枚 WE.177B 核炸弹；飞机没有防御性机炮或雷达制导武器，依靠电子战、高速和高空飞行，后来改为低空突防。最大起飞重量 204,000 lb（约 93,000 kg），装 4 台奥林匹斯涡喷发动机。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "B.2 在 1960–1984 年间是英国“V 轰炸机”力量的核心之一，1982 年福克兰战争中进行“黑公鹿”远程轰炸。1984 年 B.2 退出一线；XH558 作为展示机保留至 1992 年，后由民间修复并于 2008–2015 年重新飞行（2015 年 10 月最后一次飞行）。B.2 还被改装为海上雷达侦察型（MRR）和 K.2 空中加油机；XM598 现藏于英国皇家空军博物馆米德兰兹馆。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["轰炸机", "战略轰炸机", "冷战", "英国皇家空军", "三角翼", "火神", "Vulcan", "V-bomber"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5 },
+    "passengers": { "typical": 0, "max": 0, "note": "5 名机组人员：正副驾驶、AEO、领航员/雷达、领航员/绘图员；无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 30.45,
+      "unit": "m",
+      "basis": "reported",
+      "note": "不含空中受油探管；装探管时全长约 32.16 m。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": { "value": 33.83, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 8.26, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 368.3, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 93000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "204,000 lb；维基百科比较表取整为 93,000 kg。B.2 的空重未在该表列出。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "B.2 最大起飞重量 204,000 lb；不同任务构型与加装设备会造成差异。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1038,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "B.2 比较表列最大 Mach 0.93 indicated（装奥林匹斯 301 时为 Mach 0.92 indicated）；常用公开值约 1,038 km/h。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 912, "unit": "km/h", "basis": "reported", "note": "高亚音速巡航；比较表列巡航 Mach 0.86 indicated。", "sourceIds": ["s1"] },
+    "serviceCeiling": {
+      "value": 17000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "B.2 比较表列 45,000–60,000 ft，取决于氧气设备；常用值 55,000 ft（约 17,000 m）。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Bristol Siddeley Olympus 301（早期 B.2 为 Olympus 201）",
+      "type": "双转子涡轮喷气发动机",
+      "thrustDry": {
+        "value": 89,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "奥林匹斯 301 推力 20,000 lbf（约 89 kN）；早期 B.2 的奥林匹斯 201 为 17,000 lbf（约 76 kN）。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "B.2 采用埋入式翼根发动机布局，每侧 2 台；后期发动机推力提升改善了高空与低空性能。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵（电液作动器），配人工感与自动增稳",
+    "features": ["无尾三角翼布局", "B.2 采用 8 块升降副翼", "方向舵双余度作动", "俯仰/偏航阻尼器", "自动马赫数配平", "6 块电动减速板"],
+    "notes": "每个操纵面由独立的电液压控制单元驱动，方向舵有双套作动；B.2 用 8 块升降副翼取代 B.1 的 4 块升降舵和 4 块副翼。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，主起落架多轮布置；尾锥内装减速伞，并配电动减速板以缩短着陆滑跑。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9525,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "21×1,000 lb 常规炸弹（9,525 kg）。Avro 曾验证可带 30×1,000 lb 的挂架但未采用；携带 Blue Steel 或 WE.177B 核武器时按相应任务构型计算。",
+      "sourceIds": ["s1"]
+    },
+    "internalStations": 21,
+    "weapons": [
+      {
+        "weaponId": "we-177",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "WE.177B 为无制导核炸弹（部分型号带降落伞减速），B.2 自 1960 年代中期起在低空突防构型中使用，取代早期的 Blue Steel 等空射核武器。",
+        "sourceIds": ["s1", "s3"]
+      }
+    ],
+    "notes": "B.2 无防御性机炮；常规炸弹为 21×1,000 lb，taxonomy 未提供英国 1,000 lb 炸弹条目，故未以 british-500lb-mc 替代。Blue Steel 空射核导弹（1963 年服役、1970 年退役）不在白名单内，只在正文说明。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/avro-vulcan-b2/hero.jpg",
+      "width": 1280,
+      "height": 844,
+      "alt": "英国皇家空军“火神”展示队的 Avro Vulcan B.2 在 1985 年 Air Fete 航展上飞行，迷彩机身、大三角翼与四台发动机清晰可见",
+      "caption": "英国皇家空军“火神”展示队的 Vulcan B.2 在 1985 年 Air Fete 航展上进行飞行表演；美国空军摄。",
+      "author": "Sgt. David S. Nolan, US Air Force",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avro_Vulcan_Bomber_RAF.JPEG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/avro-vulcan-b2/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "美国路易斯安那州巴克斯戴尔全球力量博物馆户外展出的 Avro Vulcan B.2，机头朝左",
+      "caption": "美国巴克斯戴尔全球力量博物馆（路易斯安那州）展出的 Vulcan B.2，2015 年 9 月。",
+      "author": "Michael Barera",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barksdale_Global_Power_Museum_September_2015_39_(Avro_Vulcan_B.2).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/avro-vulcan-b2/photo-3.png",
+      "width": 1280,
+      "height": 1330,
+      "alt": "Avro Vulcan B.2 三视图线图，自上而下为侧视、俯视与正视",
+      "caption": "Avro Vulcan B.2 三视图线图（侧视、俯视、正视），Commons 用户 Kaboldy 绘制。",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avro_Vulcan_B.2_3-view_line_drawing.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Avro Vulcan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avro_Vulcan",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Avro Vulcan B2 XM598",
+      "publisher": "Royal Air Force Museum Midlands",
+      "url": "https://www.rafmuseum.org.uk/midlands/exhibition-items/avro-vulcan-b2-xm598/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Blue Steel (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blue_Steel_(missile)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

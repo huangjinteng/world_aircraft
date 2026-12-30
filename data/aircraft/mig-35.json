@@ -1,0 +1,188 @@
+{
+  "id": "mig-35",
+  "familyId": "mig-29-family",
+  "name": {
+    "zh": "MiG-35“支点-F”",
+    "en": "Mikoyan MiG-35 Fulcrum-F",
+    "aliases": ["MiG-35", "米格-35", "Fulcrum-F", "支点-F", "9.41SR", "MiG-35S", "MiG-35D", "MiG-35UB"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["ru"],
+  "organizations": [
+    {
+      "id": "mikoyan-gurevich",
+      "role": "prime",
+      "note": "俄罗斯米格飞机制造集团（现属联合航空制造集团）在MiG-29M/M2和MiG-29K/KUB基础上发展"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2016-12",
+  "introduced": "2019-06-17",
+  "summary": "MiG-35是MiG-29M/M2和MiG-29K/KUB的进一步发展，2016年12月首飞、2017年莫斯科航展首次正式公开，2019年首批两架量产型交付俄空天军。它换装RD-33MK、Zhuk-ME雷达（可选AESA）和OLS-13SM-1光电系统，载弹量6,500 kg；但产量和用户有限，2026年公开报道显示俄军仅有约6架，俄罗斯是唯一确认用户，该型已用于本土防空拦截无人机。",
+  "overview": [
+    {
+      "text": "MiG-35（产品9.41SR，北约代号“支点-F”）是俄罗斯米格飞机制造集团在MiG-29M/M2和MiG-29K/KUB基础上发展的4++代多用途战斗机，2016年12月首飞，2017年莫斯科航展上首次以现名公开。它沿用MiG-29系列的双发双垂尾布局，但采用数字电传飞控、RD-33MK发动机、Zhuk-ME机械扫描雷达和OLS-13SM-1红外搜索跟踪系统，出口/改进方案可选装Zhuk-A/AM有源相控阵雷达。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "量产型MiG-35保留1门30 mm GSh-30-1机炮，设9个挂点、最大外挂载荷6,500 kg，可挂R-73、R-77系列空空导弹，Kh-29、Kh-31等空地/反舰/反辐射导弹及KAB-500系列制导炸弹。与MiG-29A相比，它的航程、载弹量、座舱和航电均有提升，但量产型未装推力矢量喷管，推力矢量可作为客户选装。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "俄罗斯国防部2018年订购首批6架，2019年6月17日接收首批两架量产型；维基百科统计已建造至少6架量产型和2—8架试验/预生产型。2019年后交付进度缓慢，2025年5月俄媒称其批产问题仍未完全解决。2025年5月，俄方报道MiG-35首次用于莫斯科方向拦截无人机；2026年10月Defense Express报道称俄空天军仅有6架MiG-35（4架单座、2架双座），并称其为2018—2023年完成的试验批，近期被用于拦截乌克兰远程无人机。不同来源对量产/试验批的统计口径不一，但均显示机队规模很小。出口方面，印度、埃及、孟加拉国、马来西亚等国的推销均未形成确认订单，俄罗斯是唯一已确认用户。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["第四代++战斗机", "多用途", "双发", "超视距空战", "米格-29改型", "俄罗斯空军", "Fulcrum", "AESA可选"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位；双座型为MiG-35D/UB" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 17.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 12, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 41, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 11000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 24500, "unit": "kg", "basis": "reported", "note": "正常起飞重量17,500 kg；最大着陆重量16,800 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2100, "unit": "km/h", "basis": "reported", "note": "高空；海平面约1,400 km/h。维基百科信息框同时列Mach 2.25（约2,400 km/h）一说。", "sourceIds": ["s1"] },
+    "range": { "value": 2100, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1000, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 3000, "unit": "km", "basis": "reported", "note": "带3个副油箱；带3个副油箱并空中加油一次可达6,000 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 16000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 330, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov RD-33MK",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 52, "unit": "kN", "basis": "reported", "sourceIds": ["s1", "s2"] },
+      "thrustAfterburner": { "value": 88.2, "unit": "kN", "basis": "reported", "sourceIds": ["s1", "s2"] },
+      "notes": "RD-33MK较基础型RD-33增推并采用模块化、数字化控制设计。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": ["数字电传飞控", "放宽静稳定布局", "量产型不装推力矢量喷管（客户可选装）", "数字式综合航电与HOTAS"],
+    "notes": "MiG-35由MiG-29M/K系列发展而来，采用电传操纵；量产型未安装此前宣传的推力矢量喷管，客户可选装。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 6500, "unit": "kg", "basis": "reported", "note": "最大外挂载荷（含副油箱等），出口资料与维基百科均列6,500 kg。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 9,
+    "gun": "1× 30 mm GSh-30-1 机炮（100 发）",
+    "weapons": [
+      { "weaponId": "r-27", "roles": ["air-to-air"], "integration": "integrated", "note": "R-27R/T/ER/ET系列中距弹；公开资料列MiG-35可挂4枚。", "sourceIds": ["s1", "s2", "s4"] },
+      { "weaponId": "r-73", "roles": ["air-to-air"], "integration": "integrated", "note": "近距红外格斗导弹。", "sourceIds": ["s1", "s2", "s4"] },
+      { "weaponId": "r-77-1", "roles": ["air-to-air"], "integration": "integrated", "note": "主动雷达制导中距弹；维基百科与Defense Express列R-77系列，俄军/出口型对应R-77-1/RVV-AE。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "kh-29", "roles": ["air-to-ground"], "integration": "integrated", "note": "Kh-29L/TE电视或激光制导空地导弹。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "kh-31", "roles": ["anti-ship", "anti-radiation"], "integration": "integrated", "note": "Kh-31A反舰型与Kh-31PD反辐射型。", "sourceIds": ["s1", "s4"] },
+      { "weaponId": "fab-500", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 kg级常规无制导炸弹；公开资料另列KAB-500KR/L/S-E制导炸弹。", "sourceIds": ["s1", "s2"] }
+    ],
+    "notes": "9个挂点，可挂副油箱和各型制导/非制导武器。量产型雷达为Zhuk-ME机械扫描阵，Zhuk-A/AM有源相控阵为试验/出口选装。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-35/hero.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯国防部发布的米格-35战斗机飞行照片，翼下挂载空空导弹",
+      "caption": "俄罗斯国防部公布的米格-35多用途战斗机试飞照片，翼下挂载 R-73 空空导弹。",
+      "author": "Ministry of Defence (Russia)",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1MiG-35.jpg",
+      "sourceTitle": "1MiG-35.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-35/photo-2.jpg",
+      "width": 1280,
+      "height": 848,
+      "alt": "MAKS-2019航展上展出的米格-35原型机，座舱盖打开，机头朝向画面右侧",
+      "caption": "MAKS-2019 航展上展出的米格-35原型机（出口型改装展示），座舱盖打开。",
+      "author": "Alexandr Ermakov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-35_prot_maks2019_1.jpg",
+      "sourceTitle": "MiG-35 prot maks2019 1.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/mig-35/photo-3.jpg",
+      "width": 1280,
+      "height": 852,
+      "alt": "米格-35原型机的地面展示，机尾视角，可见双发尾喷口和双垂尾",
+      "caption": "2011年8月在茹科夫斯基拍摄的米格-35原型机地面展示（机尾视角）。",
+      "author": "Peer.Gynt",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-35.jpg",
+      "sourceTitle": "MiG-35.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan MiG-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-35",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "MiG-35/35D",
+      "publisher": "Rosoboronexport",
+      "url": "https://roe.ru/en/production/aerospace-forces/aircraft/multipurpose-fighters-and-fighter-bombers/mig-35-35d/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "МиГ-35 впервые с начала СВО применили для поражения дронов ВСУ",
+      "publisher": "Российская газета (Rossiyskaya Gazeta)",
+      "url": "https://rg.ru/2025/05/08/mig-35-vpervye-snachala-svo-primenili-dlia-porazheniia-dronov-vsu.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "russia Has Started Scrambling Even Its Rare MiG-35 Fighters to Counter Ukraine's Deep Strikes, Despite Having Only Six",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/news/russia_has_started_scrambling_even_its_rare_mig_35_fighters_to_counter_ukraines_deep_strikes_despite_having_only_six-20171.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

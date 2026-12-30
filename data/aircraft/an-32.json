@@ -1,0 +1,181 @@
+{
+  "id": "an-32",
+  "familyId": "an-26-family",
+  "name": {
+    "zh": "安-32",
+    "en": "Antonov An-32",
+    "aliases": ["An-32", "安-32", "Cline"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，基辅航空制造厂生产"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1976-07-09",
+  "summary": "安东诺夫应印度空军需求、在安-26基础上研制的双发涡桨运输机，1976年7月9日首飞，1982年起在基辅批量生产。AI-20DM发动机短舱抬高安装，强化了高温高原和简易机场起降能力；截至2026年，印度空军仍保有约百架并持续推进升级，俄罗斯、乌克兰、孟加拉国、斯里兰卡、秘鲁等国也仍有使用。",
+  "overview": [
+    {
+      "text": "安-32是安-26的换发改进型，由安东诺夫应印度空军要求研制。1975年6月苏联航空工业部下达研制指令，1976年7月9日首飞，同年11—12月赴印度展示；1980年12月苏联批准为印度空军生产出口型（118架），1982年首架预生产型在基辅出厂。安东诺夫官方资料称1982—1996年在基辅生产358架，维基百科则称生产持续到2012年。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "安-32保留安-26的机身和尾部货舱坡道，换装功率更大的AI-20DM涡桨发动机；发动机短舱抬高约1.5 m安装于机翼上方，可容纳更大直径螺旋桨并减少简易跑道上的外来物损伤。机翼增装自动前缘缝翼和多缝后缘襟翼，并加大平尾，以改善高温高原和短距起降性能。公开资料称其可在海拔4,500 m、气温最高55℃的机场使用，最大商载6,700 kg，可载42名伞兵或50名人员。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "印度空军是安-32的最大用户：维基百科称其累计订购125架、约105架仍在役，并分批升级航电、供氧系统和座椅；安哥拉、孟加拉国、斯里兰卡、秘鲁、乌克兰、俄罗斯等国也有使用。生产线于2012年停止，截至2026年仍有多国在役，但印度等国已规划以新一代中型运输机逐步替换。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["轻型运输机", "战术运输机", "An-32", "安-32", "安东诺夫", "涡桨运输机", "高温高原", "Cline"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "正副驾驶、领航员和飞行工程师各1名；B-110/B-120等新航电型可采用2人制" },
+    "passengers": { "typical": 0, "max": 0, "note": "本档案按军用运输机构型记旅客座位为0；人员运输能力计入 troops" },
+    "troops": { "typical": 42, "max": 50, "note": "最多42名伞兵或50名人员；医疗后送可载24副担架和3名医护人员" },
+    "notes": "尾部货舱坡道用于车辆、装备和伞兵装卸；高温高原性能是其设计重点。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 23.78, "unit": "m", "basis": "reported", "note": "Jane's/维基百科值；安东诺夫官网给23.68 m", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 29.2, "unit": "m", "basis": "reported", "note": "Jane's/维基百科与安东诺夫官网均为29.20 m", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 8.75, "unit": "m", "basis": "reported", "note": "Jane's/维基百科与安东诺夫官网同值", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 75, "unit": "m²", "basis": "reported", "note": "Jane's/维基百科给75 m²；安东诺夫官网给74.98 m²", "sourceIds": ["s1", "s2"] },
+    "notes": "安东诺夫官网与 Jane's 的机长和翼面积存在小幅差异，本档案采用 Jane's 数据并在注记中保留官网值。"
+  },
+  "weights": {
+    "empty": { "value": 16800, "unit": "kg", "basis": "reported", "note": "Jane's/维基百科值；安东诺夫官网未列空重", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 27000, "unit": "kg", "basis": "reported", "note": "基本型；An-32B-100/An-32RE等现代化型提高到28,500 kg", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 6700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "基本型最大商载（或42名伞兵/50名人员）；B-100/RE等型提高到7,500 kg。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "尾部货舱坡道可用于车辆、装备和伞兵装卸，也可执行货物空投。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "performance": {
+    "maxSpeed": { "value": 530, "unit": "km/h", "basis": "reported", "note": "Jane's/维基百科值", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 470, "unit": "km/h", "basis": "reported", "note": "Jane's/维基百科值；安东诺夫官网给460 km/h", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 2500, "unit": "km", "basis": "reported", "note": "载重3,700 kg、无备份油；安东诺夫官网列800 km，口径与构型未注明，本档案采用 Jane's 值", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 9500, "unit": "m", "basis": "reported", "note": "Jane's/维基百科值；安东诺夫官网列8,000 m，口径未注明", "sourceIds": ["s1", "s2"] },
+    "notes": "安东诺夫官网与 Jane's 之间的航程、升限差异较大，可能与载重、发动机型和高温高原条件有关；本档案采用 Jane's/维基百科数值并在注记中列出官网值。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "ZMKB Progress AI-20DM",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 3812,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约5,112 hp；An-32B-300试验型换装4,600 hp级Rolls-Royce AE 2100发动机",
+        "sourceIds": ["s1"]
+      },
+      "notes": "短舱抬高约1.5 m安装于机翼上方，配四叶恒速螺旋桨，以容纳更大直径螺旋桨并减少外来物损伤。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配液压助力",
+    "features": ["副翼、方向舵和升降舵采用钢索-拉杆-摇臂联合传动，并配液压助力器", "配双套驾驶盘和脚蹬", "襟翼、扰流板和起落架由液压操纵", "未采用电传飞控"],
+    "notes": "美国国防技术信息中心（DTIC）对安-32的技术描述强调机械传动与液压助力，属于典型第二代运输机操纵布局。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架；发动机短舱抬高和大直径螺旋桨使其能在简易、未铺装跑道起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-32/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "印度空军的安-32双发涡桨运输机在2024年共和国日空中分列式中飞行",
+      "caption": "印度空军安-32运输机参加2024年共和国日飞行表演",
+      "author": "Naman Vishwajeet",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Antonov_An-32_of_the_Indian_Air_Force.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "takeoff",
+      "type": "photo",
+      "src": "/media/aircraft/an-32/takeoff.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "墨西哥海军的安-32B运输机从基辅茹良尼机场起飞，机翼上方可见抬高的发动机短舱",
+      "caption": "墨西哥海军安-32B从基辅茹良尼机场起飞（2009年5月）",
+      "author": "Oleg Belyakov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_Navy_Antonov_An-32B_2009_Belyakov.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/an-32/three-view.jpg",
+      "width": 574,
+      "height": 385,
+      "alt": "安-32运输机三视图线图，包含正视、俯视和侧视",
+      "caption": "安-32三视图线图（美国陆军 FM 44-80 手册资料）",
+      "author": "U.S. Army (Field Manual 44-80)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonow_An-32_Risszeichnung_cline_d1.gif",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-32",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-32",
+      "publisher": "Antonov Company",
+      "url": "https://antonov.com/en/history/an-32",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "AN-32 Transportation Aircraft, USSR",
+      "publisher": "Defense Technical Information Center (DTIC)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA131013.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

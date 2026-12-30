@@ -1,0 +1,210 @@
+{
+  "id": "il-2m3",
+  "familyId": "il-2-family",
+  "name": {
+    "zh": "伊尔-2M3",
+    "en": "Ilyushin Il-2M3",
+    "aliases": ["Il-2M3", "Il-2 Type 3", "Il-2m3", "Ил-2М3", "Il-2", "Shturmovik", "Sturmovik", "Stormovik", "Bark", "伊尔-2M3", "伊尔-2"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "ilyushin", "role": "prime", "note": "伊留申设计局研制；战时由莫斯科、沃罗涅日、古比雪夫等地多家工厂大批量生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1943",
+  "introduced": "1943",
+  "retired": "1954",
+  "summary": "伊留申设计局研制的苏联装甲强击机，1941年服役；1943年出现的Il-2M3（Il-2 Type 3）采用前缘后掠的“箭翼”，是Il-2系列中产量最大的型号。飞机以承力装甲、VYa-23机炮、RS-82/RS-132火箭、FAB-100炸弹和PTAB反坦克子母弹著称，在苏德战争中大量用于近距空中支援；各用户至1954年全部退役。",
+  "overview": [
+    {
+      "text": "Il-2是伊留申设计局1938年开始研制的装甲强击机。双座原型TsKB-55（BSh-2）于1939年10月2日首飞，因动力不足改为单座TsKB-57，1940年10月12日首飞，1941年3月通过国家验收，4月正式定名为Il-2，5月起交付部队。其装甲板作为承力机体的一部分，保护发动机、座舱和油箱。苏德战争期间共生产36,183架Il-2，加上后继的Il-10共42,330架，是人类历史上产量最大的军用飞机设计。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "前期单座型损失惨重，1942年恢复双座布局，后座增加1挺12.7毫米UBT机枪，同年9月以Il-2M名义进入部队。1943年起换装AM-38F发动机，并推出外翼前缘后掠15°的“箭翼”型，即Il-2M3或Il-2 Type 3，成为产量最大的型号。后期生产型装2门23毫米VYa-23机炮、2挺7.62毫米ShKAS机枪和1挺后座UBT机枪，可携8枚RS-82或4枚RS-132火箭、最多6枚100千克炸弹，以及4箱共192枚PTAB-2.5-1.5反坦克子母弹。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Il-2在东线广泛用于近距空中支援、反坦克和战场遮断，是苏联空军和海军航空兵的主力强击机，也提供给波兰、捷克斯洛伐克、保加利亚、匈牙利、蒙古和南斯拉夫等国。战后各用户陆续退役，南斯拉夫等最后用户使用到1954年。现存的Il-2M3分布在美国国家航空航天博物馆、俄罗斯莫尼诺中央空军博物馆、塞尔维亚贝尔格莱德航空博物馆等处。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["攻击机", "强击机", "Il-2M3", "伊尔-2", "二战", "装甲", "近距支援", "fighter"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "飞行员与后座射击员" },
+    "passengers": { "typical": 0, "max": 0, "note": "双座强击机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 11.65, "unit": "m", "basis": "reported", "note": "史密森尼美国国家航空航天博物馆给11.6米", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 14.6, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 4.17, "unit": "m", "basis": "reported", "note": "尾轮着地状态；史密森尼给4.1米", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 38.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 4425, "unit": "kg", "basis": "reported", "note": "史密森尼给4,525千克（可能为该馆藏机状态）", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 6360, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 410, "unit": "km/h", "basis": "reported", "note": "1,500米高度", "sourceIds": ["s1"] },
+    "range": { "value": 765, "unit": "km", "basis": "reported", "note": "275 km/h、1,000米高度；续航约2.75小时", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 4525, "unit": "m", "basis": "reported", "note": "使用升限；绝对升限约6,360米", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 165, "unit": "kg/m²", "basis": "calculated", "note": "按最大起飞重量6,360千克与翼面积38.5平方米计算，供参考", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程与使用升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Mikulin AM-38F",
+      "type": "V12液冷活塞发动机",
+      "power": { "value": 1280, "unit": "kW", "basis": "reported", "note": "起飞功率约1,280 kW（1,720 hp）；750米高度约1,100 kW（1,500 hp）", "sourceIds": ["s1"] },
+      "notes": "早期Il-2装AM-38；Il-2M3（Type 3）使用起飞功率提高的AM-38F。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式（钢索/拉杆）操纵",
+    "features": ["单发下单翼布局", "装甲板承力机体", "双座串列座舱（飞行员/后座射击员）", "后三点式起落架"],
+    "notes": "公开资料对Il-2操纵系统的细节记载有限；本条目按二战苏联常规机械操纵布局记录。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主起落架收入机翼，尾轮可收放",
+    "notes": "可在前线简易跑道和草地机场起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最多6枚100千克炸弹，置于机翼弹舱或翼下；实战中常使用50千克级炸弹",
+      "sourceIds": ["s1"]
+    },
+    "gun": "2×23 mm VYa-23 机炮（各150发）+ 2×7.62 mm ShKAS 机枪（各750发）+ 1×12.7 mm UBT 后座机枪（300发）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多6枚FAB-100，挂于机翼弹舱和翼下。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多8枚RS-82无控火箭弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "rs-132",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多4枚RS-132无控火箭弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "ptab-2-5",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "PTAB-2.5-1.5反坦克子母弹，4箱共192枚，1943年库尔斯克战役首次大规模使用。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "Il-2M3的炸弹与火箭用于反坦克和近距支援；具体挂载组合随生产批次和任务变化。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-2m3/paine-field.jpg",
+      "width": 1280,
+      "height": 749,
+      "alt": "修复后的伊尔-2M3 双座对地攻击机停在佩恩机场停机坪，蓝色桨毂罩与串列双座座舱清晰可见",
+      "caption": "美国飞行遗产收藏馆（Flying Heritage Collection）修复的伊尔-2M3 双座型（N112VW），2012 年 9 月摄于华盛顿州佩恩机场。",
+      "author": "John Veit",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_Il-2m3_Shturmovik_-_Paine_Field_-_USA_(Sept_2012)_-_Ready_to_fly_view_2..jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "rear-gunner",
+      "type": "detail",
+      "src": "/media/aircraft/il-2m3/kbely.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "伊尔-2M3 机身后部特写：双座座舱后座的机枪手位置装有一挺机枪，机身涂有红星",
+      "caption": "捷克布拉格克别利航空博物馆展出的伊尔-2M3（出厂号 12438），可见后座机枪手舱及其机枪。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_Il-2m3_Stormovik_38_white_(8238012468).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "berlin-nose-section",
+      "type": "detail",
+      "src": "/media/aircraft/il-2m3/berlin-nose.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "博物馆展台上的伊尔-2M3 前机身残骸与螺旋桨叶片，金属蒙皮锈蚀，可见装甲座舱结构",
+      "caption": "德国技术博物馆展出的 1943 年制造伊尔-2M3 前机身残骸：装甲浴盆保护飞行员与后座机枪手，木质后机身已在坠毁和风化中损毁。",
+      "author": "anagoria",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260210_Rumpfvorderteil_Iljuschin_Il-2_M3_(1943)_Deutsches_Technikmuseum_Berlin_anagoria.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ilyushin Il-2 Shturmovik",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/ilyushin-il-2-shturmovik/nasm_A19950142000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Летающие танки Сергея Ильюшина",
+      "publisher": "Ростех",
+      "url": "https://rostec.ru/media/news/letayushchie-tanki-sergeya-ilyushina/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Крылья Победы",
+      "publisher": "Объединённая авиастроительная корпорация (UAC)",
+      "url": "https://uacrussia.ru/ru/9may/victory-wings/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

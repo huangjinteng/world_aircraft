@@ -1,0 +1,197 @@
+{
+  "id": "mig-15uti",
+  "familyId": "mig-15-family",
+  "name": {
+    "zh": "米高扬-格列维奇 MiG-15UTI",
+    "en": "Mikoyan-Gurevich MiG-15UTI",
+    "aliases": ["MiG-15UTI", "米格-15UTI", "UTI MiG-15", "ST-2", "双座米格-15", "Midget", "CS-102", "МиГ-15УТИ"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["su"],
+  "organizations": [{ "id": "mikoyan-gurevich", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1949",
+  "introduced": "1950",
+  "retired": "1980",
+  "summary": "MiG-15UTI（工厂代号 ST-2）是 MiG-15 的串列双座教练型，1949 年首飞，随后在苏联和授权国家大量生产。它保留了 MiG-15 的飞行特性和弹射座椅，主要用于喷气战斗机改装训练，是冷战时期华约及多个亲苏国家最常见的高级喷气教练机之一；主要军用用户已退役，仅有少量民间或承包商飞机仍在飞行，英文维基百科称朝鲜人民军空军仍保留少量 MiG-15 用于高级训练。",
+  "overview": [
+    {
+      "text": "1948 年 11 月，苏联空军科学试验院（GK NII VVS）建议米高扬-格列维奇设计局以 MiG-15 为基础研制双座教练机。设计局于 1949 年 2 月 27 日批准草图，苏联部长会议于 4 月 6 日、航空工业部于 4 月 13 日相继下达正式任务，飞机代号 I-312、工厂代号“ST”。首架 ST-1 由一架生产型 MiG-15（编号 104015，装 RD-45F）改装而成，1949 年 5 月 23 日至 8 月 20 日完成工厂试飞，随后转入国家试验；首飞时间通常记为 1949 年（捷克国防部资料则记为 1950 年）。",
+      "sourceIds": ["s4", "s3"]
+    },
+    {
+      "text": "UTI 采用串列双座和双套操纵，学员在前、教员在后，两具座位均配弹射座椅，座舱盖可抛放。为容纳后座，设计取消了前机身的一个燃油箱并缩小了另一个，内部载油量减少约三分之一；后座视野在 ST-1 上不佳，ST-2 改用更大的玻璃、取消两舱之间的隔板后得到改善。武装被简化为 1 挺 12.7 mm UBS/UBK-E 机枪（ST-1 还保留 1 门 NR-23 机炮），翼下可挂 2 枚 50 kg 或 100 kg 炸弹或副油箱。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "带 OSP-48 盲目着陆设备的 ST-2 于 1950 年 8 月 4 日首飞，并被采用为生产标准。苏联的四家工厂——古比雪夫第 1 厂、哈尔科夫第 135 厂、新西伯利亚第 153 厂和乌兰乌德第 99 厂——在 1950–1959 年共生产约 3,433 架（俄文资料）；捷克斯洛伐克 Aero Vodochody 在 1955–1961 年又按 CS-102 许可生产了 2,013 架。UTI 被广泛出口，芬兰于 1962 年 1 月订购 4 架捷克制造的飞机，同年 11 月交付，用于从 Fouga Magister 向 MiG-21 过渡的训练，最后一架于 1977 年 2 月停飞。",
+      "sourceIds": ["s4", "s2", "s3"]
+    },
+    {
+      "text": "退役与生产口径：苏联的生产于 1959 年结束，捷克许可生产延续到 1961 年；俄文维基信息框记载苏联空军使用到 1980 年代初，本档案据此把退役年份记为 1980 年。军用用户中，芬兰最后一架 1977 年停飞，其余华约和亲苏国家也先后退役。英文维基百科记载，截至 2015 年仍有民用承包商运营的 MiG-15UTI 供美国空军和海军试飞学校使用，另有私人收藏的适航飞机，因此本档案的“退役”指军用一线使用状态；该条目还称朝鲜人民军空军仍将少量 MiG-15 用作高级教练机，但未说明其中是否全部为 UTI。1968 年 3 月，苏联宇航员尤里·加加林在驾驶 MiG-15UTI 进行训练时坠机身亡。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["冷战", "苏联空军", "喷气式教练机", "双座", "MiG-15UTI", "米格-15UTI", "Midget", "教练机"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座教练机；前座学员、后座教员，无旅客座位" },
+    "notes": "串列双座，前后各一具弹射座椅。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 10.11, "unit": "m", "basis": "reported", "note": "俄文资料；芬兰空军博物馆列 10.10 m，捷克 CS-102 资料列 10.10 m。", "sourceIds": ["s4", "s2", "s3", "s5"] },
+    "wingspan": { "value": 10.08, "unit": "m", "basis": "reported", "note": "芬兰、捷克与俄文资料均为 10.08 m。", "sourceIds": ["s4", "s2", "s3", "s5"] },
+    "height": { "value": 3.7, "unit": "m", "basis": "reported", "note": "俄文与捷克 CS-102 资料列 3.70 m；芬兰空军博物馆列 3.40 m。", "sourceIds": ["s4", "s2", "s5"] },
+    "wingArea": { "value": 20.6, "unit": "m²", "basis": "reported", "sourceIds": ["s4", "s5"] },
+    "notes": "UTI 与单座 MiG-15 的翼展、翼面积基本相同；机长数据因来源和改型略有差异。"
+  },
+  "weights": {
+    "empty": { "value": 3694, "unit": "kg", "basis": "reported", "note": "ST-2；捷克 CS-102（VK-1 发动机）资料为空重 3,681 kg。", "sourceIds": ["s4", "s5"] },
+    "maxTakeoff": {
+      "value": 4850,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "ST-2 正常起飞重量；捷克 CS-102 资料正常起飞 5,069 kg、最大起飞 6,038 kg。",
+      "sourceIds": ["s4", "s5"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1015,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料 1,000 m 高度数据；5,000 m 约 1,010 km/h。捷克 CS-102（VK-1）资料列海平面 1,076 km/h，芬兰空军博物馆列 1,015 km/h。",
+      "sourceIds": ["s4", "s5", "s2"]
+    },
+    "range": {
+      "value": 950,
+      "unit": "km",
+      "basis": "reported",
+      "note": "ST-2 实用航程；捷克 CS-102 资料列 1,000 m 高度、不挂副油箱时 565 km，差异可能来自发动机型别、载油量和任务剖面。",
+      "sourceIds": ["s4", "s5"]
+    },
+    "ferryRange": { "value": 1424, "unit": "km", "basis": "reported", "note": "带副油箱；捷克 CS-102 资料列最大航程 1,860 km。", "sourceIds": ["s4", "s5"] },
+    "serviceCeiling": {
+      "value": 14625,
+      "unit": "m",
+      "basis": "reported",
+      "note": "ST-2；捷克 CS-102（VK-1）资料列 15,500 m。",
+      "sourceIds": ["s4", "s5"]
+    },
+    "rateOfClimb": { "value": 38.5, "unit": "m/s", "basis": "reported", "note": "海平面；捷克 CS-102 资料列 46 m/s。", "sourceIds": ["s4", "s5"] },
+    "wingLoading": { "value": 240.8, "unit": "kg/m²", "basis": "reported", "note": "俄文与捷克 CS-102 资料一致。", "sourceIds": ["s4", "s5"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Klimov RD-45F",
+      "type": "离心式涡轮喷气发动机（Rolls-Royce Nene 的苏联仿制型）",
+      "thrustDry": { "value": 22.3, "unit": "kN", "basis": "reported", "note": "约 2,270 kgf；ST-2 装用。", "sourceIds": ["s4", "s3"] },
+      "notes": "早期 UTI 装 RD-45F；部分后期型（含捷克 CS-102）换装推力约 26.5 kN 的 VK-1。",
+      "sourceIds": ["s1", "s3", "s4", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵，串列双套联动",
+    "features": ["串列双座，学员与教员均有一套操纵装置", "后座教员席经改进，ST-2 的视野优于 ST-1", "无增稳或电传系统", "机械传动、双套联动"],
+    "notes": "双座构型占用了前机身燃油箱，使 UTI 的航程明显短于单座战斗机；ST-1 曾因后座视野不良未通过国家试验，改进后的 ST-2 才成为生产标准。",
+    "sourceIds": ["s4", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主轮收入机翼，前轮可转向",
+    "notes": "起落架布局与 MiG-15 相同；芬兰空军博物馆指出其气压刹车迟缓、制动力不足，地面操控存在一定困难。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-15uti/hero.jpg",
+      "width": 1200,
+      "height": 797,
+      "alt": "匈牙利空军博物馆展出的双座 MiG-15UTI 教练机（机号 203）",
+      "caption": "匈牙利空军博物馆展出的 MiG-15UTI 双座教练机（机号 203，2005 年摄）。串列双座舱和加长的座舱盖是其识别特征。",
+      "author": "Varga Attila",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-15UTI_Hu.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "finland-mu4",
+      "type": "photo",
+      "src": "/media/aircraft/mig-15uti/finland-mu4.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "芬兰中部航空博物馆展出的双座 MiG-15UTI 教练机 MU-4",
+      "caption": "芬兰中部航空博物馆展出的 MiG-15UTI 教练机 MU-4（2012 年摄）。该机曾服役于芬兰空军。",
+      "author": "MKFI",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-15_UTI_MU-4_Keski-Suomen_ilmailumuseo_1.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cavanaugh",
+      "type": "photo",
+      "src": "/media/aircraft/mig-15uti/cavanaugh.jpg",
+      "width": 1200,
+      "height": 803,
+      "alt": "美国卡瓦诺飞行博物馆室内展出的双座 MiG-15UTI（机号 115）",
+      "caption": "美国得克萨斯州卡瓦诺飞行博物馆的 MiG-15UTI（机号 115，2011 年摄）。",
+      "author": "Valder137",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-15UTI_Midget_LSideFront_CFM_7Oct2011_(15138444730).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mikoyan-Gurevich MiG-15UTI (MU-4)",
+      "publisher": "Finnish Air Force Museum",
+      "url": "https://airforcemuseum.fi/museum%20objects/mikoyan-gurevich-mig-15uti/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "MiG-15 Fagot",
+      "publisher": "Ministry of Defence of the Czech Republic",
+      "url": "https://lznamest.mo.gov.cz/mig-15-fagot",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "МиГ-15УТИ",
+      "publisher": "Russian Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-15%D0%A3%D0%A2%D0%98",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "MIG 15 UTI",
+      "publisher": "Ministry of Defence of the Czech Republic",
+      "url": "https://lznamest.mo.gov.cz/mig-15-uti",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

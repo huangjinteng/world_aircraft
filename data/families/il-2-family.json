@@ -1,0 +1,105 @@
+{
+  "id": "il-2-family",
+  "name": { "zh": "伊尔-2强击机系列", "en": "Ilyushin Il-2 family" },
+  "aliases": ["Il-2", "Il-2M", "Il-2M3", "Il-10", "Shturmovik", "Sturmovik", "伊尔-2"],
+  "summary": "苏联伊留申设计局研制的装甲强击机家族。1939年TsKB-55原型首飞，1941年单座Il-2服役，1942年恢复双座，1943年出现产量最大的箭翼型Il-2M3；Il-2各型共生产36,183架，加上后继Il-10共42,330架，是人类历史上产量最大的军用飞机设计。该家族在苏德战争中承担了近距空中支援和反坦克任务，各用户至1954年全部退役。",
+  "timeline": [
+    {
+      "id": "tskb-55",
+      "designation": "TsKB-55 / BSh-2（装甲原型）",
+      "designationEn": "TsKB-55 / BSh-2",
+      "year": "1939",
+      "status": "prototype",
+      "summary": "伊留申设计局1938年开始研制的双座装甲强击机原型，1939年10月2日首飞，装AM-35发动机，约700千克装甲壳体承力；因动力不足未被直接投产，但奠定了Il-2的装甲布局和设计思想。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "il-2-single-seat",
+      "designation": "伊尔-2（单座型）",
+      "designationEn": "Ilyushin Il-2 (single-seat)",
+      "year": "1941",
+      "status": "retired",
+      "summary": "改为较轻的单座TsKB-57，装AM-38发动机，1940年10月12日首飞，1941年3月通过国家验收、4月定名Il-2，5月起交付部队。早期单座型缺乏后向防御，损失较大。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "il-2m",
+      "designation": "伊尔-2双座型（Il-2M）",
+      "designationEn": "Ilyushin Il-2M",
+      "year": "1942",
+      "status": "retired",
+      "summary": "1942年2月恢复双座布局，后座增设12.7毫米UBT机枪，同年9月以Il-2M名义进入部队；1943年起换装AM-38F。后座机枪手的加入使最大炸弹载荷从600千克降至400千克。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "il-2m3",
+      "designation": "伊尔-2M3（Il-2 Type 3）",
+      "designationEn": "Ilyushin Il-2M3",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "il-2m3",
+      "summary": "1943年出现的箭翼型，外翼前缘后掠15°，改善了增加后座后重心后移带来的操纵问题，成为产量最大的Il-2型号。装VYa-23机炮、ShKAS和UBT机枪，可携RS-82/RS-132火箭、FAB-100炸弹和PTAB-2.5-1.5反坦克子母弹；各用户使用至1954年。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "il-2-37",
+      "designation": "伊尔-2-37（NS-37机炮型）",
+      "designationEn": "Ilyushin Il-2-37 (Il-2 Type 3M)",
+      "year": "1943",
+      "status": "retired",
+      "summary": "在双座Il-2翼下加装37毫米NS-37机炮吊舱的反坦克改型，共生产约3,500架；因载弹量降至200千克、实战效果有限，后被携带PTAB子母弹的常规Il-2取代。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "il-10",
+      "designation": "伊尔-10（后继型）",
+      "designationEn": "Ilyushin Il-10",
+      "year": "1944",
+      "status": "retired",
+      "summary": "Il-2的后继型号，1944年4月18日首飞，战后继续生产并出口；Il-2与Il-10合计生产42,330架，捷克斯洛伐克还按许可证生产Avia B-33。",
+      "sourceIds": ["f1", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ilyushin Il-2 Shturmovik",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/ilyushin-il-2-shturmovik/nasm_A19950142000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Летающие танки Сергея Ильюшина",
+      "publisher": "Ростех",
+      "url": "https://rostec.ru/media/news/letayushchie-tanki-sergeya-ilyushina/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Крылья Победы",
+      "publisher": "Объединённая авиастроительная корпорация (UAC)",
+      "url": "https://uacrussia.ru/ru/9may/victory-wings/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Ilyushin Il-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

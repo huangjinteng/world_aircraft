@@ -1,0 +1,185 @@
+{
+  "id": "la-7",
+  "familyId": "la-7-family",
+  "name": {
+    "zh": "拉-7",
+    "en": "Lavochkin La-7",
+    "aliases": ["La-7", "拉-7", "Fin", "Ла-7"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "lavochkin", "role": "prime", "note": "拉沃契金设计局（OKB-301）在La-5基础上研制；由第21、381、99厂生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1944",
+  "introduced": "1944",
+  "retired": "1947",
+  "summary": "拉沃契金设计局研制的单座活塞式战斗机，1944年初首飞并同年进入苏联空军服役，是La-5的直接改进型。该机采用ASh-82FN星形发动机、全金属翼梁和减重措施，最大速度661千米/小时，装两门20毫米ShVAK或三门B-20机炮，共生产5,753架，是二战后期苏联主力战斗机之一。苏军于1947年将其退役，捷克斯洛伐克使用到1950年。",
+  "overview": [
+    {
+      "text": "La-7是拉沃契金设计局在La-5基础上发展的最后一代活塞式战斗机。设计吸收了中央空气流体动力学研究院（TsAGI）对La-5气动改进的成果，1944年初首飞，同年进入苏联空军服役；第21、381、99厂共生产5,753架，另有584架双座教练型La-7UTI。它沿用了LaGG-1/La-5系列的木金属混合结构，但用金属翼梁替换部分木质构件并改善发动机整流罩密封，以减重和提高速度。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "La-7装一台Shvetsov ASh-82FN两排14缸星形发动机（1,850马力），配三叶VISh-105V-4恒速螺旋桨；最大速度661 km/h（6,000 m），实用升限10,450 m，航程665 km。武装为两门20 mm ShVAK机炮（每门200发），1945年1月起部分飞机换装三门20 mm Berezin B-20机炮（每门100发）；翼下可挂两枚100 kg炸弹，并可使用RS-82火箭。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "La-7于1944年9月起在第63近卫歼击航空团进行作战试验，随后大量装备前线部队。苏联头号王牌伊万·科热杜布在La-7上取得最后17个战果，其座机“白色27号”现陈列于莫尼诺的中央空军博物馆；捷克斯洛伐克空军获得56架，称S-97，使用到1950年。苏军1947年退役该型，随后由La-9和La-11接替。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "活塞战斗机", "La-7", "拉-7", "拉沃契金", "苏联空军", "Fin", "WWII fighter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1, "note": "单座战斗机" },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 8.6, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.8, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 2.54, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 17.59, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 2638, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 3315, "unit": "kg", "basis": "reported", "note": "公开规格列为正常起飞重量；该机最大起飞重量数据不常见", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 661, "unit": "km/h", "basis": "reported", "note": "6,000 m高度；早期生产型试飞约658 km/h（5,900 m）", "sourceIds": ["s1"] },
+    "range": { "value": 665, "unit": "km", "basis": "reported", "note": "1944年生产型数据", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 10450, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 15.7, "unit": "m/s", "basis": "reported", "note": "爬升至5,000 m约5.3分钟", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 188, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "性能为1945年生产型公开数据；实际速度、航程和爬升率随发动机状态、外挂和气象条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov ASh-82FN",
+      "type": "两排14缸风冷星形活塞发动机，带机械增压器",
+      "power": { "value": 1380, "unit": "kW", "basis": "reported", "note": "1,850 hp；配三叶VISh-105V-4恒速螺旋桨，直径约3.1 m", "sourceIds": ["s1"] },
+      "notes": "发动机整流罩和进气道经过整流，La-7的发动机进气口移至翼根，以改善飞行员视野。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（钢索/拉杆），配配平调整片",
+    "features": ["副翼、升降舵和方向舵为机械传动", "各操纵面装配配平调整片", "无液压助力、电传飞控或自动增稳", "后三点式起落架，主轮可收放"],
+    "notes": "La-7采用较轻的操纵面和良好的气动平衡，低速机动性较好；其操纵品质在二战活塞战斗机中位居前列。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主轮向内收入机翼，尾轮可收放",
+    "notes": "主轮带油气减震支柱和刹车；起落架收放由机械/电气装置驱动。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 200, "unit": "kg", "basis": "reported", "note": "两枚100 kg炸弹；另有资料给最大炸弹载荷150 kg", "sourceIds": ["s1", "s3"] },
+    "hardpoints": 2,
+    "gun": "2× 20 mm ShVAK机炮（每门200发）；1945年1月起部分飞机装3× 20 mm Berezin B-20机炮（每门100发）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "翼下两个挂架，最多2枚FAB-100；总炸弹载荷约200 kg。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": ["air-to-ground", "air-to-air"],
+        "integration": "integrated",
+        "note": "翼下导轨可挂最多6枚RS-82火箭弹；用于对地攻击，也可攻击低空目标。",
+        "sourceIds": ["s3"]
+      }
+    ],
+    "notes": "La-7的机炮全部为发动机整流罩内的固定武器；部分后期飞机换装B-20机炮后火力增强。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/la-7/hero.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "莫尼诺中央空军博物馆展出的拉-7 战斗机（“白27”号），近处陈列 ASH-82FN 星形发动机与科热杜布胸像",
+      "caption": "莫斯科莫尼诺中央空军博物馆馆藏的拉-7（“白27”号，伊万·科热杜布座机涂装），前方为 ASH-82FN 发动机展品与科热杜布胸像；摄于2016年8月。",
+      "author": "Alf van Beem",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavochkin_LA-7_pic1.JPG",
+      "sourceTitle": "File:Lavochkin LA-7 pic1.JPG"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/la-7/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "自机头左前方拍摄的拉-7 战斗机，红色发动机整流罩与三叶螺旋桨位于前景，机身为“白27”号科热杜布座机涂装",
+      "caption": "莫尼诺中央空军博物馆内以“白27”号涂装展示的拉-7，纪念苏联头号王牌伊万·科热杜布；摄于2016年5月。",
+      "author": "Toshonenov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-7_Kozhedub_Monino.jpg",
+      "sourceTitle": "File:La-7 Kozhedub Monino.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/la-7/three-view.png",
+      "width": 1280,
+      "height": 1368,
+      "alt": "拉-7 战斗机三视线图，包含侧视、俯视和前视轮廓",
+      "caption": "拉-7 三视线图（Kaboldy 绘制），含侧视、俯视与前视轮廓，展示星形活塞发动机和收放式起落架布局。",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavochkin_La-7_3-view.svg",
+      "sourceTitle": "File:Lavochkin La-7 3-view.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lavochkin La-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavochkin_La-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1385466078"
+    },
+    {
+      "id": "s2",
+      "title": "Истребитель Ла-7",
+      "publisher": "Центральный музей Военно-воздушных сил (Монино)",
+      "url": "https://cmvvs.ru/index.php/ekspozitsiya/letatelnye-apparaty?view=article&id=435",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Lavochkin La-7",
+      "publisher": "fliegerweb.com",
+      "url": "https://fliegerweb.com/de/lexicon/Geschichte/Lavochkin+La-7-340",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "an-22-family",
+  "name": { "zh": "安-22“安泰”系列", "en": "Antonov An-22 Antei family" },
+  "aliases": ["An-22 family", "An-22", "安-22", "Antei", "Antaeus", "安泰", "Cock"],
+  "summary": "安东诺夫研制的四发涡桨重型战略运输机家族，1965年首飞、1967年服役；以80吨商载和NK-12MA对转桨发动机成为冷战时期苏联战略空运的象征，共生产约68架。An-22A改进了电气和无线电导航设备并具备自主起动能力；两架An-22PZ被改装用于驮运An-124/An-225的机翼部件。2024年俄军停用，2025年12月最后一架可飞飞机坠毁，2026年全家族退役。",
+  "timeline": [
+    {
+      "id": "an-22-prototype",
+      "designation": "An-22（原型）",
+      "designationEn": "An-22 prototype",
+      "year": "1965",
+      "status": "retired",
+      "summary": "1965年2月27日首飞，装NK-12MA涡桨发动机，采用玻璃机头；1965年巴黎航展首次公开展出，共建造3架原型机。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "an-22",
+      "designation": "An-22",
+      "designationEn": "An-22 Antei",
+      "year": "1966",
+      "status": "retired",
+      "aircraftId": "an-22",
+      "summary": "1966年1月27日首架批产型首飞，1969年开始交付；基本生产型采用外部起动系统，共生产37架。2024年俄军停用，2025年12月最后一架可飞飞机坠毁，2026年全型退役。",
+      "sourceIds": ["f1", "f2", "f5", "f6"]
+    },
+    {
+      "id": "an-22a",
+      "designation": "An-22A",
+      "designationEn": "An-22A",
+      "year": "1973",
+      "status": "retired",
+      "summary": "1973年7月31日首架批产An-22A首飞；改进电气、无线电导航设备并具备自主起动能力，共生产28架（俄文航空资料另给22架口径）。2026年已全部退役。",
+      "sourceIds": ["f1", "f3", "f5"]
+    },
+    {
+      "id": "an-22pz",
+      "designation": "An-22PZ",
+      "designationEn": "An-22PZ (outsize component carrier)",
+      "year": "1980",
+      "status": "retired",
+      "summary": "1980年起改装的2架“驮运者”，用于在机身上方驮运An-124/An-225的机翼和中央翼段；加装第三片垂尾，曾长期用于航空工业部件运输。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-22",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-22",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-22",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Модификации",
+      "publisher": "Moscow Aviation Institute (MAI)",
+      "url": "https://oat.mai.ru/gal_la_2/la20_29/TXT_03.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Antonov An-22PZ Antei, UR-64459",
+      "publisher": "AirHistory.net",
+      "url": "https://www.airhistory.net/photo/835476/UR-64459",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "There’s Likely No Way Back For Russia’s An-22 Turboprop Heavy Transports After Fatal Crash",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/theres-likely-no-way-back-for-russias-an-22-turboprop-heavy-transports-after-fatal-crash",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Russian Antonov An-22s to be retired",
+      "publisher": "AirForces Monthly (Key.Aero)",
+      "url": "https://www.key.aero/article/russian-antonov-22s-be-retired",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}
