@@ -1,0 +1,89 @@
+{
+  "id": "j-7-family",
+  "name": { "zh": "歼-7 系列", "en": "Chengdu J-7 family" },
+  "aliases": ["J-7", "歼-7", "歼-7 系列", "Fishbed", "Fishcan"],
+  "summary": "中国在米格-21 基础上发展而来的单座单发超声速歼击机家族，自 1966 年歼-7 首飞后历经歼-7I、歼-7II、歼-7E、歼-7G 等 30 余种改型和出口型，累计生产超过 2,400 架，长期担任中国空军主力并大量出口；至 2026 年，歼-7 系列已退出中国空军作战序列。",
+  "timeline": [
+    {
+      "id": "j-7i",
+      "designation": "J-7I",
+      "designationEn": "Chengdu J-7I",
+      "year": "1970",
+      "status": "retired",
+      "summary": "歼-7 的首个主要改型，1970 年 4 月 12 日在成都首飞；在基型基础上增加一门 30 mm 机炮、换装涡喷-7 乙型发动机并改进进气道调节与座舱，1981 年停产，已退役。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "j-7ii",
+      "designation": "J-7II",
+      "designationEn": "Chengdu J-7II",
+      "year": "1978",
+      "status": "retired",
+      "summary": "1978 年 12 月 30 日首飞；针对弹射救生装置可靠性和航程不足，在歼-7I 基础上改用抛盖弹射与零高度火箭弹射座椅，机腹副油箱由 480 升增至 720 升，减速伞舱移至垂尾根部；1986 年停产，共生产 375 架，已退役。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "j-7e",
+      "designation": "J-7E",
+      "designationEn": "Chengdu J-7E",
+      "year": "1990",
+      "status": "retired",
+      "aircraftId": "j-7e",
+      "summary": "1990 年 5 月 18 日首飞，1993 年 5 月设计定型并交付部队；由歼-7II 发展而来，采用带前缘机动襟翼的双三角翼、涡喷-13F 发动机和平显火控，取消左侧机炮、翼下挂架增至 4 个，载弹量提高到 1.6 吨；2001 年停产，共生产 260 余架，曾装备“八一”飞行表演队（歼-7EB），已从中国空军退役。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5"]
+    },
+    {
+      "id": "j-7g",
+      "designation": "J-7G",
+      "designationEn": "Chengdu J-7G",
+      "year": "2002",
+      "status": "retired",
+      "summary": "2002 年 6 月 28 日首飞，2004 年 7 月设计定型后交付部队；在歼-7E 基础上重点改进雷达与火控电子设备，换装国产多普勒火控雷达、头盔瞄准具、整片式风挡和 HOTAS，是歼-7 系列最后一个主要自用作战改型，已退役。",
+      "sourceIds": ["f1", "f2", "f4", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Chengdu J-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393958063"
+    },
+    {
+      "id": "f2",
+      "title": "歼7首飞60周年：传奇这样诞生",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/yaowen/2026/01-17/gDa0PNQr.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "歼-7E首飞30周年｜为国造飞机，是他一生最大的心愿",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/kt/9876823.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "歼-7",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "96155779"
+    },
+    {
+      "id": "f5",
+      "title": "传奇落幕：最后一支歼-7部队换装，空军又能多上千架无人备用机？",
+      "publisher": "搜狐号（张天圣）",
+      "url": "https://www.sohu.com/a/977661633_121629194",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

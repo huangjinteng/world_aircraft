@@ -1,0 +1,80 @@
+{
+  "id": "j-8-family",
+  "name": { "zh": "歼-8 系列", "en": "Shenyang J-8 family" },
+  "aliases": ["J-8", "歼-8", "Finback", "长须鲸", "歼-8II"],
+  "summary": "歼-8 是中国沈阳飞机工业公司研制的高空高速截击机家族，从机头进气的歼-8、全天候歼-8A 发展到两侧进气的歼-8B/歼-8II，再衍生出具备空中加油能力的歼-8D 和后续改进型歼-8F。",
+  "timeline": [
+    {
+      "id": "j-8",
+      "designation": "歼-8",
+      "designationEn": "Shenyang J-8",
+      "year": "1969",
+      "status": "retired",
+      "summary": "1969 年 7 月首飞的高空高速截击机原型/基本型，采用机头进气、两台涡喷-7发动机和单座布局，后发展出全天候型。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "j-8a",
+      "designation": "歼-8A / 歼-8I",
+      "designationEn": "Shenyang J-8A",
+      "year": "1979",
+      "status": "retired",
+      "summary": "在歼-8基础上加装机载雷达与全天候作战设备的改进型，仍保留机头进气和双发布局。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "j-8b",
+      "designation": "歼-8B / 歼-8II",
+      "designationEn": "Shenyang J-8B",
+      "year": "1984",
+      "status": "retired",
+      "aircraftId": "j-8b",
+      "summary": "1984 年 6 月 12 日首飞的两侧进气大改型，重新设计前机身并采用雷达罩、翼下七挂点和涡喷-13系列发动机；02 批次后续整合国产 208A 雷达与霹雳-8等武器。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "j-8d",
+      "designation": "歼-8D",
+      "designationEn": "Shenyang J-8D",
+      "year": "1990",
+      "status": "retired",
+      "summary": "在歼-8B基础上发展的受油型，增加空中受油探管并改进航电，是中国最早具备空中加油能力的战斗机之一。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "j-8f",
+      "designation": "歼-8F",
+      "designationEn": "Shenyang J-8F",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "换装改进型脉冲多普勒雷达和涡喷-13B发动机、具备使用主动雷达制导空空导弹能力的后期改型；部分歼-8系列飞机在 2026 年仍用于侦察、训练或二线任务。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Shenyang J-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "歼-8",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "J-8 / J-8II",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/j-8.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

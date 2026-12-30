@@ -1,0 +1,60 @@
+{
+  "id": "b757-family",
+  "name": { "zh": "波音 757 系列", "en": "Boeing 757 family" },
+  "aliases": ["757", "Boeing 757", "757 家族", "波音757系列"],
+  "summary": "波音 1982 年首飞的中大型窄体双发客机家族，以 707 机身截面、六列客舱、两人制玻璃座舱和与 767 通用的型别等级为特征；从 757-200 发展到全货型 -200PF、客货转换型 -200M、加长的 -300 和客改货 -200SF/PCF，共生产 1,050 架。客机生产于 2004 年结束，但大量飞机仍在客运和货运使用。",
+  "timeline": [
+    {
+      "id": "b757-200",
+      "designation": "757-200",
+      "designationEn": "Boeing 757-200",
+      "year": "1982",
+      "status": "in-service",
+      "aircraftId": "b757-200",
+      "summary": "初始型，1982 年 2 月 19 日首飞、1983 年 1 月 1 日由东方航空投入运营；典型两舱 200 座，913 架的产量使其成为 757 最多的型号。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "757-200pf",
+      "designation": "757-200PF",
+      "designationEn": "Boeing 757-200PF",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "全货型，1987 年 9 月由 UPS 投入运营；采用前部主舱货门和无窗客舱，可载 15 个集装板，最大收入商载 87,700 lb（含集装器），共生产 80 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "757-200m",
+      "designation": "757-200M/CB",
+      "designationEn": "Boeing 757-200M Combi",
+      "year": "1988",
+      "status": "retired",
+      "summary": "客货转换型，1988 年由尼泊尔皇家航空投入运营；保留客舱舷窗和舱门，增加前部货门，可载 2–4 个主舱货盘和 123–148 名旅客；仅生产 1 架，尼泊尔航空于 2018–2019 年结束 757 运营。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "757-300",
+      "designation": "757-300",
+      "designationEn": "Boeing 757-300",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "加长型，1996 年启动、1999 年由神鹰航空投入运营；机身长 54.4 m，最多认证 295 座，最大起飞重量 272,500 lb，共生产 55 架；达美和联合航空目前仍有使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "757-200sf",
+      "designation": "757-200SF",
+      "designationEn": "Boeing 757-200 Special Freighter",
+      "year": "2001",
+      "status": "in-service",
+      "summary": "客改货型，2001 年由 DHL 投入服务，拆除客舱设施、加强主舱地板并加装前部货门；后续 Precision Conversions 的 757-200PCF 于 2005 年取证，至 2020 年 4 月已交付 120 架 PCF。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "Boeing 757", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_757", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "757-200 Performance Summary", "publisher": "Boeing", "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/company/about_bca/startup/pdf/historical/757_passenger.pdf", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f3", "title": "Boeing 757-200 Seat Maps, Specs & Amenities", "publisher": "Delta Air Lines", "url": "https://www.delta.com/intl/en/aircraft/boeing/757-200", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "f4", "title": "Nepal Airlines to end B757 ops in mid-1Q19", "publisher": "ch-aviation", "url": "https://www.ch-aviation.com/news/74867-nepal-airlines-to-end-b757-ops-in-mid-1q19", "accessedAt": "2026-12-30", "type": "news" }
+  ]
+}

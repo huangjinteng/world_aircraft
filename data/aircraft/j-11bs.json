@@ -1,0 +1,236 @@
+{
+  "id": "j-11bs",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-11BS",
+    "en": "Shenyang J-11BS",
+    "aliases": ["J-11BS", "歼11BS", "歼-11B双座型", "Flanker-L"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2007",
+  "introduced": "2010",
+  "summary": "歼-11B的串列双座型，2007年首飞，2010年起交付空军和海军航空兵，主要用于换装训练并兼有作战能力。该机沿用国产航电、数字电传和WS-10A发动机，保留歼-11B的10个挂点，可使用霹雳-8、霹雳-12，是歼-16等双座多用途型号发展的重要基础。",
+  "overview": [
+    {
+      "text": "歼-11BS是歼-11B的串列双座型，2007年首飞，2010年起交付空军和海军航空兵，用于替代苏-27UBK，承担换装训练、战斗训练和多用途任务。其研制为后来的歼-15S、歼-16等双座/多用途型号积累了经验。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机沿用歼-11B的1493型雷达、玻璃座舱和综合航电，采用四余度数字式电传飞控；后座飞行员可负责武器系统管理或教学。与单座型相比双座型空重增加，仍为10个挂点，主要使用霹雳-8和霹雳-12，保留30毫米机炮；公开资料未公布双座型详细的载弹量与性能数据。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "截至2025–2026年，歼-11BS仍活跃于空军训练和战备一线：2025年9月央视报道空军西安飞行学院歼-11BS女飞行员；2026年12月第十六届中国航展上，歼-11BS参加飞行表演和适应性训练，中国军网、新华社和央视均发布相关图文。海军航空兵装备的同型机称为歼-11BSH。",
+      "sourceIds": ["s4", "s5", "s6"]
+    }
+  ],
+  "tags": ["双座战斗机", "战斗教练机", "多用途", "侧卫家族", "歼-11B改型", "数字电传", "Flanker", "trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座战斗机，后座为教员或武器系统操作员，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "height": { "value": 5.93, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "note": "取苏-27平台公开值；歼-11BS未单独公布", "sourceIds": ["s7"] },
+    "notes": "尺寸取2015年阅兵报道中的歼-11系列数据；苏-27维基给出的机高为5.92 m。"
+  },
+  "weights": {
+    "empty": {
+      "value": 16380,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-11/苏-27SK平台空重估计；双座型结构增重与设备差异未公布，公开资料多沿用约16,380–16,400 kg",
+      "sourceIds": ["s7"]
+    },
+    "maxTakeoff": { "value": 33000, "unit": "kg", "basis": "reported", "note": "2015年阅兵报道给出的歼-11系列最大起飞重量", "sourceIds": ["s3"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2500, "unit": "km/h", "basis": "estimated", "note": "按歼-11B/歼-11系列公开值；双座型未单独公布", "sourceIds": ["s3"] },
+    "range": { "value": 4000, "unit": "km", "basis": "estimated", "note": "按歼-11系列公开最大航程约值；双座型实际值未公布", "sourceIds": ["s3"] },
+    "combatRadius": { "value": 1500, "unit": "km", "basis": "estimated", "note": "按歼-11系列公开作战半径；双座型实际值未公布", "sourceIds": ["s3"] },
+    "serviceCeiling": {
+      "value": 18500,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按苏-27/歼-11公开升限估计；歼-11BS未单独公布",
+      "sourceIds": ["s7"]
+    },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "estimated", "note": "按苏-27公开值估计", "sourceIds": ["s7"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-11BS的数值化飞行包线；此处按歼-11B/苏-27公开性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10A（早期批次 Saturn AL-31F）",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 132,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "WS-10A公开加力推力约132 kN；早期批次可能沿用AL-31F",
+        "sourceIds": ["s1", "s3"]
+      },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字式电传飞控",
+    "features": ["放宽静稳定性布局", "四余度数字式电传操纵", "三轴控制"],
+    "note": "沿用歼-11B的数字化电传体系；公开资料未披露飞控计算机型号和余度细节。",
+    "sourceIds": ["s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；陆基型，无着舰尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按2015年阅兵报道中歼-11系列最大载弹量8吨估计；歼-11BS未单独公布，双座型实际值可能略低",
+      "sourceIds": ["s3"]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-11B/BS系列使用的近距红外制导格斗导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "主动雷达制导中距空空导弹，歼-11B/BS系列的主要超视距武器",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "后期升级的歼-11BG/BHG可挂载；歼-11BS本型是否完成集成未获官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "公开资料主要在歼-11BG/BHG等升级型上提及；歼-11BS本型未获官方确认",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "歼-11BS的武器配置与歼-11B相近，以霹雳-8、霹雳-12为主；双座型还承担训练任务，实际挂载随任务变化。本档案未把霹雳-10、霹雳-15写成歼-11BS的已集成武器。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-11bs/hero.jpg",
+      "width": 1280,
+      "height": 819,
+      "alt": "歼-11BS双座战斗机在空中飞行。",
+      "caption": "2022年2月26日，台湾国防部发布的解放军歼-11BS双座战斗机飞行照片。",
+      "author": "中華民國國防部",
+      "license": {
+        "name": "GWOIA（政府网站资料开放宣告）",
+        "url": "https://www.mnd.gov.tw/Publish.aspx?p=74608&title=%E7%B6%B2%E7%AB%99%E8%81%B2%E6%98%8E&Types=%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_J-11BS_-_1.jpg",
+      "sourceTitle": "File:PLAAF J-11BS - 1.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-11bs/photo-2.jpg",
+      "width": 800,
+      "height": 533,
+      "alt": "歼-11BS双座战斗机在蓝天中飞行。",
+      "caption": "2025年9月21日，长春空军航空开放活动上进行飞行展示的歼-11BS双座战斗机。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-11BS_at_China%27s_Air_Force_Aviation_Open_Day_20250921.jpg",
+      "sourceTitle": "File:J-11BS at China's Air Force Aviation Open Day 20250921.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "China Expands ‘Flanker’ Family",
+      "publisher": "Aviation International News",
+      "url": "https://www.ainonline.com/aviation-news/defense/2014-02-12/china-expands-flanker-family",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华网（转载新京报）",
+      "url": "http://www.news.cn/mil/2015-09/06/c_128198674_7.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "[东方时空]走近重型战机歼-11BS女飞行员 巾帼驭重器 “空天玫瑰”炫舞长空",
+      "publisher": "央视网",
+      "url": "https://tv.cctv.com/2025/09/21/VIDETU87Uz9xky26EDVn1v9Z250921.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "多图 | 战鹰砺翅！多型空军战机开展航展首场适应性训练",
+      "publisher": "中国军网（来源：南方日报）",
+      "url": "http://www.81.cn/zt/2026nzt/dsljzggjhkhtblh/jt_253569/16503405.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "[军武零距离]歼-11BS飞行表演",
+      "publisher": "央视网",
+      "url": "https://tv.cctv.com/2026/12/07/VIDEqm6GPOSJLZCXpjkS7zFK261207.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,242 @@
+{
+  "id": "b-1a",
+  "familyId": "b-1-family",
+  "name": {
+    "zh": "B-1A“枪骑兵”",
+    "en": "Rockwell B-1A Lancer",
+    "aliases": ["B-1A", "B-1", "Lancer", "枪骑兵", "Bone"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "rockwell-international", "role": "prime", "note": "北美罗克韦尔/罗克韦尔国际研制，军用飞机部门负责B-1A总体设计与总装" }
+  ],
+  "status": "cancelled",
+  "firstFlight": "1974-12-23",
+  "summary": "B-1系列的超音速原型型，1974年12月23日首飞，共建造4架。设计最大速度超过Mach 2，计划携AGM-69 SRAM执行核打击；1977年6月30日项目取消，未量产、未服役。",
+  "overview": [
+    {
+      "text": "B-1A源于1960年代的先进有人战略飞机（AMSA）研究，1970年6月北美罗克韦尔中标。原型机1974年10月26日出厂、12月23日首飞。原计划采购244架，后因单价上涨、AGM-86空射巡航导弹的发展和隐身技术路线而受到质疑；1977年6月30日卡特总统宣布取消B-1A生产。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "B-1A采用翼身融合、可变后掠翼（15°—67.5°）、四台F101加力涡扇和十字形尾翼。机长45.8米、全展翼展41.67米（全后掠时23.84米）、机高10.24米，最大起飞重量179,169千克。乘员4人，前三架原型采用整体式乘员逃逸舱，第四架改用弹射座椅。可变进气道使B-1A具备Mach 2级高空飞行能力，同时保留低空高亚声速突防能力。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "B-1A的试飞在项目取消后仍持续到1981年4月，4架原型机累计完成70架次、378飞行小时，2号原型机达到Mach 2.22。取消后1号机被用于雷达测试，2号和4号机改装为B-1B系统试验机，另有一架原型机于1984年在试飞中损失。1981年里根政府重启项目，改为突出低空突防与核常武器挂载的B-1B。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-1A计划以3个内部弹舱各挂8枚AGM-69 SRAM（共24枚），4个外部挂点可再挂8枚，最大计划载弹量约52,163千克（115,000磅）。B-1A未服役即取消，SRAM没有在B-1A上形成作战能力；该弹后来配装于B-52和FB-111。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-1A", "枪骑兵", "超音速", "可变后掠翼", "试验原型", "bomber"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "飞机指挥官、飞行员、进攻系统官、防御系统官" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "前三架原型机采用整体式乘员逃逸舱，第四架改为四具弹射座椅。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 45.8, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": {
+      "value": 41.67,
+      "unit": "m",
+      "basis": "reported",
+      "note": "全展（翼展前掠至15°）；全后掠（67.5°）时约23.84米",
+      "sourceIds": ["s2", "s3"]
+    },
+    "height": { "value": 10.24, "unit": "m", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 179169,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "FAS列最大起飞重量395,000磅；B-1B增至477,000磅",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2334,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "FAS与博物馆列15,240米高度约Mach 2.3；试飞中2号原型机达到Mach 2.22",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "cruiseSpeed": {
+      "value": 1040,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "FAS列约560—650英里/小时",
+      "sourceIds": ["s2"]
+    },
+    "range": {
+      "value": 9817,
+      "unit": "km",
+      "basis": "reported",
+      "note": "不空中加油，FAS与博物馆列约6,100英里",
+      "sourceIds": ["s2", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "部分公开手册列约12,000米（39,370英尺）；FAS条目只给“超过9,000米”的下限，资料差异较大",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric F101-GE-100",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 133.4,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "FAS列单台“30,000+磅”加力推力；干推力公开值不一",
+        "sourceIds": ["s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械与电传并存的多余度混合飞控，配增稳控制系统（SCAS）和结构模态控制系统（SMCS）",
+    "features": [
+      "采用机械操纵与电传（fly-by-wire）并存的混合体制，两套系统相互独立并各自具备余度",
+      "增稳控制系统（SCAS）提高稳定性和操纵品质",
+      "结构模态控制系统（SMCS）通过机头小翼和下部方向舵抑制低空湍流",
+      "可变后掠翼（15°—67.5°）"
+    ],
+    "notes": "B-1A不是单一的全电传方案，而是机械与电传并存的混合体制；B-1B延续了这一思路并强化低空突防电子战能力。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 52163,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "FAS列计划最大载弹量115,000磅（内部75,000磅＋外部40,000磅）；B-1A未服役，此为设计值",
+      "sourceIds": ["s2"]
+    },
+    "hardpoints": 4,
+    "internalStations": 24,
+    "weapons": [
+      {
+        "weaponId": "agm-69-sram",
+        "roles": ["land-attack"],
+        "integration": "planned",
+        "note": "B-1A计划在3个弹舱各挂8枚SRAM（共24枚），4个外部挂点可再挂8枚（总计32枚）。B-1A未服役即取消，SRAM仅计划配装；该弹后来服役于B-52和FB-111。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "B-1A为核打击设计，计划携带SRAM及核/常规炸弹；项目取消前未形成作战部队。以上为计划挂载能力，不代表实际服役集成。B-1A未配备机炮。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-1a/hero.jpg",
+      "width": 1920,
+      "height": 935,
+      "alt": "B-1A“枪骑兵”原型机，机头有醒目的空速管",
+      "caption": "B-1A“枪骑兵”原型机（2017年摄）。",
+      "author": "Clemens Vasters",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rockwell_B-1A_Lancer_(34327554933).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-1a/photo-2.jpg",
+      "width": 1920,
+      "height": 1275,
+      "alt": "B-1A 在爱德华兹空军基地上空飞行，展示机腹与可变后掠翼",
+      "caption": "B-1A 在爱德华兹空军基地上空飞行；这是其1981年4月停飞后的首次试飞，1982年。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-1A_underside_1982.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/b-1a/photo-3.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "B-1A（74-0160）机头段特写，虚线标出整体式乘员逃逸舱",
+      "caption": "B-1A（74-0160）机头段，虚线标出整体式乘员逃逸舱；丹佛“落基山之上之翼”博物馆。",
+      "author": "LanceBarber",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B1A160wingsmuseum.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Rockwell B-1 Lancer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "B-1A - United States Nuclear Forces",
+      "publisher": "Federation of American Scientists (FAS)",
+      "url": "https://nuke.fas.org/guide/usa/bomber/b-1a.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Rockwell B-1A Lancer Exhibit",
+      "publisher": "Wings Over the Rockies Air & Space Museum",
+      "url": "https://wingsmuseum.org/exhibits/rockwell-b-1a-lancer/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "This Week in Edwards History: B-1A first flight",
+      "publisher": "U.S. Air Force (Edwards Air Force Base)",
+      "url": "https://www.edwards.af.mil/News/Display/Article/1400227/this-week-in-edwards-history/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "B-1 Technology Applications to Advanced Transport Design (SAE 730348)",
+      "publisher": "SAE International",
+      "url": "https://legacy.sae.org/publications/technical-papers/content/730348/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

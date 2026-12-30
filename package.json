@@ -1,7 +1,7 @@
 {
   "name": "world-aircraft-atlas",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "世界飞机大全 — 一架飞机一个技术档案的静态资料库",
   "engines": {

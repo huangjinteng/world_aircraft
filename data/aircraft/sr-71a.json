@@ -1,0 +1,211 @@
+{
+  "id": "sr-71a",
+  "familyId": "sr-71-family",
+  "name": {
+    "zh": "SR-71A“黑鸟”",
+    "en": "Lockheed SR-71A Blackbird",
+    "aliases": ["SR-71A", "SR-71", "Blackbird", "黑鸟", "Habu"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "lockheed",
+      "role": "prime",
+      "note": "由洛克希德“臭鼬工厂”研制；机身大量采用钛合金，以承受持续Mach 3飞行的高温。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1964-12-22",
+  "introduced": "1966-01",
+  "retired": "1990",
+  "summary": "美国空军双座高空高速战略侦察机，由A-12发展而来，1964年12月22日首飞、1966年1月服役。该机以两台J58发动机实现Mach 3级持续飞行，曾创下3,529.6 km/h的速度纪录和25,929 m的平飞高度纪录；1990年从空军退役，NASA使用至1999年。2026年公开报道称NASA正评估重新启用部分SR-71机体与地面设备，但尚无恢复现役的确认。",
+  "overview": [
+    {
+      "text": "SR-71是美国空军在中央情报局A-12“牛车”基础上发展的远程高空高速侦察机，由洛克希德“臭鼬工厂”在凯利·约翰逊领导下研制。美国空军1962年12月订购，1964年7月公开，1964年12月22日首飞，1966年1月首批飞机交付第4200战略侦察联队（后为第9战略侦察联队）驻比尔空军基地。SR-71A是主生产型，与双座教练型SR-71B、混合机体教练型SR-71C合计生产32架；12架在事故中损失，无一是被敌方击落。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "SR-71A采用双座串列座舱，飞行员在前、侦察系统官在后；机身约85%为钛结构，黑色涂装利于散热。两台J58发动机在起飞和加速时使用加力，在Mach 3巡航时与可调进气道、引射喷管共同工作；机身两侧的边条（chines）在大迎角下产生涡升力，也降低了雷达反射。飞机通常以Mach 3.2在约85,000 ft高度巡航，机头、机身和机翼设备舱装载合成孔径雷达、相机和信号/电子情报设备。1976年7月28日，SR-71A分别创下85,068.997 ft的平飞高度纪录和2,193.167 mph（3,529.6 km/h）的速度纪录；后者直到2026年仍未被打破。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "美国空军以维护成本高、任务可由卫星和无人机替代为由，于1989—1990年逐步退役SR-71；部分飞机短暂重新启用后于1998年再次退役。NASA自1991年起使用一架SR-71A和一架SR-71B作为高速高空研究平台，最后一次飞行在1999年10月。2026年9—12月，公开报道称NASA在2026年行业会议上展示过类似SR-71的X-plane构想，并请前SR-71工程师协助评估重新启用NASA 844号机；美国空军国家博物馆同年12月表示正与NASA合作评估部分SR-71机体和地面设备。上述工作仍处于评估阶段，本档案按退役型号记录。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["高空高速侦察机", "SR-71", "Blackbird", "黑鸟", "Mach 3", "钛合金", "战略侦察", "退役"],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员1人、侦察系统官（RSO）1人，串列座舱。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，座舱仅容纳机组2人。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 32.74, "unit": "m", "basis": "reported", "note": "107 ft 5 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 16.94, "unit": "m", "basis": "reported", "note": "55 ft 7 in。", "sourceIds": ["s1"] },
+    "height": { "value": 5.64, "unit": "m", "basis": "reported", "note": "18 ft 6 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 170, "unit": "m²", "basis": "reported", "note": "约1,800 ft²。", "sourceIds": ["s1"] },
+    "notes": "机长和翼展按SR-71A公开规格；A-12的单座机身更短。"
+  },
+  "weights": {
+    "empty": { "value": 30617, "unit": "kg", "basis": "reported", "note": "67,500 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 78018, "unit": "kg", "basis": "reported", "note": "172,000 lb；正常起飞总重约152,000 lb（68,946 kg）。", "sourceIds": ["s1"] },
+    "notes": "机内载油量大，飞行中需多次空中受油以完成长航程任务。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 3540,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 3.3（80,000 ft高度）；1976年7月28日创下3,529.6 km/h的绝对速度纪录。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "range": {
+      "value": 4700,
+      "unit": "km",
+      "basis": "reported",
+      "note": "美国空军博物馆称航程超过2,900 statute miles（约4,667 km）；维基百科规格表仅列转场航程。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "ferryRange": { "value": 5230, "unit": "km", "basis": "reported", "note": "2,824 nmi。", "sourceIds": ["s1"] },
+    "serviceCeiling": {
+      "value": 26000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "约85,000 ft；1976年7月28日实际创下85,068.997 ft（25,929 m）平飞高度纪录。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "rateOfClimb": { "value": 60, "unit": "m/s", "basis": "reported", "note": "11,820 ft/min。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 410, "unit": "kg/m²", "basis": "reported", "note": "约84 lb/ft²。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.44, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "实际速度和航程受大气温度、燃油量及空中受油影响；设计巡航状态见最大速度和升限条目。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限和公开巡航状态生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney J58 (JT11D-20J/K)",
+      "type": "带加力涡轮喷气发动机（高速段与进气道、引射喷管构成整体动力装置）",
+      "thrustDry": {
+        "value": 110,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约25,000 lbf（不带加力）。",
+        "sourceIds": ["s1"]
+      },
+      "thrustAfterburner": {
+        "value": 144.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约32,500 lbf（带加力）；另有资料列34,000 lbf（151 kN）。发动机在低速时因进气道损失，实际安装推力低于台架值。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "J58是专为持续Mach 3飞行设计的涡轮喷气发动机，使用JP-7低挥发性燃油，并以三乙基硼烷助燃起动；发动机与可调进气道、引射喷管共同工作，Mach 3以上进气道贡献了大部分推力。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械式飞行操纵，配模拟增稳系统（SAS）和自动驾驶仪；1980年代起逐步换装数字式自动飞行与进气道控制系统（DAFICS）",
+    "features": [
+      "液压机械操纵，非数字电传飞控",
+      "模拟增稳系统（SAS）抑制荷兰滚和偏航摆动",
+      "自动驾驶仪",
+      "数字式自动飞行与进气道控制系统（DAFICS）降低进气道喘振（unstart）风险",
+      "座舱仪表以传统机电仪表为主"
+    ],
+    "notes": "SR-71的飞行控制以液压机械系统为基础，后续升级集中于增稳、自动飞行和进气道控制；进气道喘振曾导致发动机熄火和剧烈偏航。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；轮胎充氮，降落时释放减速伞以缩短滑跑距离。机翼和机身在地面时因热胀设计会漏油，属预期现象。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/sr-71a/hero.jpg",
+      "width": 1600,
+      "height": 1017,
+      "alt": "SR-71A从雾中的英国米尔登霍尔皇家空军基地起飞，发动机开启加力",
+      "caption": "1983年，美国空军第9战略侦察联队第4分队的SR-71A从雾中的英国米尔登霍尔皇家空军基地起飞，发动机开启加力。",
+      "author": "TSgt. Jose Lopez / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SR-71A_taking_off_with_afterburner_RAF_Mildenhall_1983.JPEG",
+      "sourceTitle": "File:SR-71A taking off with afterburner RAF Mildenhall 1983.JPEG"
+    },
+    {
+      "id": "photo-2",
+      "type": "cockpit",
+      "src": "/media/aircraft/sr-71a/photo-2.png",
+      "width": 1920,
+      "height": 1080,
+      "alt": "美国空军国家博物馆内SR-71A座舱前向视角，可见传统机电仪表板",
+      "caption": "美国空军国家博物馆馆藏SR-71A的座舱前向视角，可见其传统机电仪表布局。",
+      "author": "National Museum of the U.S. Air Force / Lyle Jansma, Aerocapture Images",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71A_Blackbird,_National_Museum_of_the_United_States_Air_Force,_Wright-Patterson_Air_Force_Base,_near_Dayton,_Ohio,_USA,_cockpit,_forward_view.png",
+      "sourceTitle": "File:Lockheed SR-71A Blackbird, National Museum of the United States Air Force, Wright-Patterson Air Force Base, near Dayton, Ohio, USA, cockpit, forward view.png"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/sr-71a/photo-3.png",
+      "width": 1280,
+      "height": 980,
+      "alt": "SR-71A三视图线图，展示机身、三角翼与双发舱布局",
+      "caption": "SR-71A三视图线图（美国空军资料），展示其细长机身、边条三角翼和翼下双发短舱布局。",
+      "author": "United States Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71A_3view.svg",
+      "sourceTitle": "File:Lockheed SR-71A 3view.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed SR-71 Blackbird",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Lockheed SR-71A",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198054/lockheed-sr-71a/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Fact Sheet 3: Lockheed SR-71A (If These Planes Could Talk)",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/06/if-these-planes-could-talk-5-12.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

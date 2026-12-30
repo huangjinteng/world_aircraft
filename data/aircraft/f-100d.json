@@ -1,0 +1,173 @@
+{
+  "id": "f-100d",
+  "familyId": "f-100-family",
+  "name": {
+    "zh": "北美 F-100D“超佩刀”",
+    "en": "North American F-100D Super Sabre",
+    "aliases": ["F-100D", "Super Sabre", "超佩刀", "Hun"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [{ "id": "north-american-aviation", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1956-01-24",
+  "introduced": "1956",
+  "summary": "F-100 家族的单座战斗轰炸型，1956 年首飞。它加大机翼和航电、可挂 AIM-9B 与多种炸弹，是超音速战斗机向对地攻击任务拓展的代表。",
+  "overview": [
+    {
+      "text": "F-100D 是 Super Sabre 家族的最终单座战斗轰炸型，1956 年 1 月 24 日首飞。它在 F-100C 基础上加大机翼和垂尾、增加着陆襟翼与航电，提高了低空投放和近距支援能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机装四门 20 mm M39A1 机炮、六个挂点，可携带 AIM-9B 空空导弹、常规炸弹和核武器；最大外挂约 3,190 kg。F-100D 在越南战争中被大量用于近距空中支援，也服役于法国、土耳其、丹麦、台湾等用户。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["冷战", "美国空军", "F-100", "Super Sabre", "超佩刀", "超音速战斗机", "战斗轰炸机", "Cold War"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 15.24, "unit": "m", "basis": "reported", "note": "50 ft。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.81, "unit": "m", "basis": "reported", "note": "38 ft 9 in。", "sourceIds": ["s1"] },
+    "height": { "value": 4.95, "unit": "m", "basis": "reported", "note": "16 ft 2.75 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 37.16, "unit": "m²", "basis": "reported", "note": "400 ft²。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 9525, "unit": "kg", "basis": "reported", "note": "21,000 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 15800, "unit": "kg", "basis": "reported", "note": "34,832 lb；正常起飞重量约 13,085 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1487,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 924 mph，Mach 1.4（高空）；具体随高度和外挂变化。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 3211, "unit": "km", "basis": "reported", "note": "1,995 mi，带副油箱转场构型。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15240, "unit": "m", "basis": "reported", "note": "50,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 113.8, "unit": "m/s", "basis": "reported", "note": "22,400 ft/min，海平面初始爬升率。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 352, "unit": "kg/m²", "basis": "reported", "note": "72.1 lb/ft²。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.55, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney J57-P-21/21A",
+      "type": "带加力轴流式涡轮喷气发动机",
+      "thrustDry": { "value": 45.4, "unit": "kN", "basis": "reported", "note": "约 10,200 lbf。", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 71.2, "unit": "kN", "basis": "reported", "note": "约 16,000 lbf。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力操纵，配人工感觉",
+    "features": ["液压助力副翼、升降舵与方向舵", "全动水平尾翼", "不可逆助力与人工感觉", "后掠翼（45°）布局"],
+    "notes": "F-100 采用全液压助力操纵；早期型因惯性和稳定性问题发生过多次事故，后续改型通过加大垂尾和增稳措施改善。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前轮可转向，主轮收入机身/机翼",
+    "notes": "机身两侧减速板配合尾部减速伞使用；起落架需承受较高的着陆速度和重量。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3190,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "7,040 lb；六个挂点（含两个翼尖）。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 6,
+    "gun": "4× 20 mm M39A1 转膛机炮，每门 200 发",
+    "weapons": [
+      {
+        "weaponId": "aim-9b-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "翼尖挂架可挂 AIM-9B，通常 2 枚，部分构型可在翼下增至 4 枚；后期 F-100D 完成 AIM-9B 集成。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "四个翼下挂点可挂 500 lb 级常规炸弹（AN-M64 为代表），也可挂其他常规炸弹或核炸弹。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "F-100D 可挂载 Mk 7、Mk 28、Mk 38、B43 等核炸弹，也可挂 AGM-12“小斗牛”和 2.75 in 火箭发射巢；本档案只列出 taxonomy 中已有的常规武器。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-100d/hero.jpg",
+      "width": 1800,
+      "height": 1068,
+      "alt": "美国空军“雷鸟”飞行表演队的 F-100D“超佩刀”",
+      "caption": "美国空军“雷鸟”飞行表演队的 F-100D“超佩刀”，美国空军国家博物馆藏",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_F-100D_Super_Sabre_USAF.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/f-100d/cockpit.jpg",
+      "width": 1800,
+      "height": 1298,
+      "alt": "F-100D“超佩刀”座舱",
+      "caption": "F-100D“超佩刀”座舱（美国空军国家博物馆资料照片）",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_F-100D_Cockpit_060922-F-1234S-014.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "french-1970",
+      "type": "photo",
+      "src": "/media/aircraft/f-100d/french-1970.jpg",
+      "width": 870,
+      "height": 570,
+      "alt": "法国空军第 3/11“科西嘉”中队的 F-100D“超佩刀”（54-2122）",
+      "caption": "法国空军第 3/11“科西嘉”中队的 F-100D（54-2122），1970 年 6 月摄于法国 Toul-Rosières 空军基地",
+      "author": "French L'ARMEE DE L'AIR",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-100D_54-2122,_French_Air_Force,_3-11_%22Corsica%22,_Toul-Rosi%C3%A8res_Air_Base_France,_June_1970.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "North American F-100 Super Sabre",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "North American F-100D Super Sabre",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195798/AFmuseum/north-american-f-100d-super-sabre/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

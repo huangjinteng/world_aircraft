@@ -1,0 +1,95 @@
+{
+  "id": "fa-18-family",
+  "name": { "zh": "F/A-18“大黄蜂”系列", "en": "McDonnell Douglas / Boeing F/A-18 Hornet family" },
+  "aliases": ["F/A-18", "Hornet", "大黄蜂", "Super Hornet", "超级大黄蜂", "Rhino", "Growler"],
+  "summary": "F/A-18“大黄蜂”家族从 F/A-18A/B 制空/攻击两用舰载机起步，经 C/D 的航电与武器升级，发展为放大的 F/A-18E/F“超级大黄蜂”和电子战型 EA-18G“咆哮者”；美国海军自 1983 年使用至今，并出口加拿大、西班牙、澳大利亚、芬兰、瑞士、科威特、马来西亚等国。",
+  "timeline": [
+    {
+      "id": "fa-18a",
+      "designation": "F/A-18A",
+      "designationEn": "McDonnell Douglas F/A-18A Hornet",
+      "year": "1978",
+      "status": "in-service",
+      "aircraftId": "fa-18a",
+      "summary": "单座初始生产型，1978 年 11 月 18 日首飞，1980 年 4 月生产型首飞，1983 年 1 月 7 日随美国海军陆战队 VMFA-314 进入作战服役；可执行舰队防空、对地攻击、近距支援和侦察。美国已退役 A/B 型，但西班牙 EF-18A/M、加拿大 CF-18A 等衍生型仍在服役。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "fa-18c-d",
+      "designation": "F/A-18C/D",
+      "designationEn": "McDonnell Douglas F/A-18C/D Hornet",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "1987 年 Block 升级后投产的单座/双座型，换装改进型脉冲多普勒雷达（后期为 AN/APG-73）、增强型任务计算机并具备 AIM-120 AMRAAM、AGM-84E SLAM 等武器能力，后期加装夜视与精确攻击设备；美国海军 2019 年退役 C/D，陆战队保留并升级为 F/A-18C+，芬兰、瑞士、科威特等仍在用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "fa-18e-f",
+      "designation": "F/A-18E/F“超级大黄蜂”",
+      "designationEn": "Boeing F/A-18E/F Super Hornet",
+      "year": "1995",
+      "status": "in-service",
+      "summary": "1995 年首飞、1999 年进入美国海军舰队服役的放大改进型，换装 F414 发动机、新机翼与矩形进气道，航程、载荷和增长潜力显著提高；F/A-18E 为单座、F/A-18F 为双座，现为美国海军舰载航空兵主力，并出口澳大利亚和科威特。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "ea-18g",
+      "designation": "EA-18G“咆哮者”",
+      "designationEn": "Boeing EA-18G Growler",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "基于双座 F/A-18F 的电子战型，2007 年开始生产，2009 年晚些时候进入美国海军服役，取代 EA-6B“徘徊者”；澳大利亚购买 13 架，2017 年进入服役。",
+      "sourceIds": ["f1", "f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "McDonnell Douglas F/A-18 Hornet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "McDonnell Douglas F/A-18A Hornet",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/McDonnell-Douglas-FA-18-Hornet",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "F/A-18 Hornet",
+      "publisher": "Department of the Navy, Naval Historical Center",
+      "url": "https://permanent.access.gpo.gov/websites/dodandmilitaryejournals/www.history.navy.mil/planes/fa18.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "IFC 2026: Spain to extend Hornets to bridge fifth-generation gap as it reconsiders future options",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/ifc-2026-spain-to-extend-hornets-to-bridge-fifth-generation-gap-as-it-reconsiders-future-options",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Boeing F/A-18E/F Super Hornet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "Boeing EA-18G Growler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_EA-18G_Growler",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

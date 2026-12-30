@@ -37,6 +37,7 @@
       "designationEn": "C-130E Hercules",
       "year": "1962",
       "status": "in-service",
+      "aircraftId": "c-130e",
       "summary": "1962年8月服役的增程型，带翼下外挂油箱和T56-A-7A发动机，并改进结构、航电和最大重量。美军已退役，但截至2025年土耳其等国仍有E型在役。",
       "sourceIds": ["f1", "f13"]
     },
@@ -46,6 +47,7 @@
       "designationEn": "C-130H Hercules",
       "year": "1964",
       "status": "in-service",
+      "aircraftId": "c-130h",
       "summary": "1964年6月引入，换装T56-A-15发动机、重新设计外翼并更新航电。美国空军正以C-130J替换，但截至2025—2026年仍有多国大量使用，并通过延寿和现代化升级继续服役。",
       "sourceIds": ["f1"]
     },

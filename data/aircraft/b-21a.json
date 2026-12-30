@@ -1,0 +1,288 @@
+{
+  "id": "b-21a",
+  "familyId": "b-21-family",
+  "name": {
+    "zh": "B-21A“突袭者”",
+    "en": "Northrop Grumman B-21A Raider",
+    "aliases": ["B-21A", "B-21", "Raider", "突袭者", "LRS-B", "远程打击轰炸机"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "northrop-grumman", "role": "prime", "note": "远程打击轰炸机（LRS-B）项目主承包商，负责设计、试验与生产；项目由空军快速能力办公室管理" }
+  ],
+  "status": "testing",
+  "firstFlight": "2023-11-10",
+  "summary": "美国空军下一代隐身战略轰炸机，由远程打击轰炸机（LRS-B）计划发展，2022年12月公开、2023年11月10日首飞。截至2026年12月仍处于飞行与武器试验阶段，尚未形成作战能力；计划2027年将首架作战型部署到埃尔斯沃思空军基地。",
+  "overview": [
+    {
+      "text": "B-21来自2011年启动的远程打击轰炸机（LRS-B）计划，2015年10月诺斯罗普·格鲁曼中标，2016年命名为B-21“突袭者”。首架试验机2022年12月2日在帕姆代尔公开，2023年11月10日首飞。美国空军计划采购至少100架，以在2040年前逐步替换B-1B和B-2A。",
+      "sourceIds": ["s1", "s7"]
+    },
+    {
+      "text": "B-21采用无尾飞翼/兰姆达翼布局，具备核常兼备打击能力，并采用模块化开放系统架构以支持软件与武器快速升级。诺斯罗普·格鲁曼称其尺寸小于B-2但航程更远；公开分析估计其翼展约46米、机长约19米、最大起飞重量约81.6吨，上述规格并非官方数据。",
+      "sourceIds": ["s1", "s7"]
+    },
+    {
+      "text": "2025年9月11日第二架B-21试验机首飞，试验内容从飞行性能扩展到任务系统与武器集成。2026年2月，诺斯罗普·格鲁曼表示多架B-21正在飞行试验、生产正在加速；同年4月，美空军公开B-21与KC-135加油机完成空中受油试验；11月13日，美空军和诺斯罗普·格鲁曼宣布B-21完成首次常规武器投放试验，但未公布弹种。截至2026年12月，该机仍属试验阶段，官方计划2027年让首架作战型抵达埃尔斯沃思空军基地。",
+      "sourceIds": ["s2", "s3", "s4", "s5"]
+    },
+    {
+      "text": "美国空军公开表示B-21将携B61核炸弹、AGM-181远程防区外（LRSO）核巡航导弹和“下一代穿透弹”（NGP，GBU-57的后继方案）。2026财年预算文件提出的通用武器接口（UAI）计划用于B-21，覆盖JASSM、JDAM、小直径炸弹、LRASM、JSM等弹药；具体集成进度和武器舱容量仍未公开。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-21A", "突袭者", "隐身", "飞翼布局", "第六代", "bomber", "testing"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "公开评估为2名乘员（飞行员与任务指挥官）；官方未披露是否可加装第3席" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-21公开资料显示为双人机组并具备高度自动化，具体座舱布局未公开。",
+    "sourceIds": ["s1", "s7"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 19,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "公开估计值（约61英尺），来自Aviation Week/The War Zone等媒体，官方未确认",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 46,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "公开估计值（约152英尺），官方未确认",
+      "sourceIds": ["s1"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 31751,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开估计值（70,000磅），官方未公布",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 81647,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开估计值（180,000磅），官方未公布",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "公开估计为Mach 0.8以上、约850千米/小时；官方仅称高亚声速",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 15000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "公开估计约50,000英尺，官方未公布",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "官方未公布完整飞行包线；此处仅由公开估计的最大速度与升限生成参考示意，不代表真实性能。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney PW9000（公开推测，未获官方确认）",
+      "type": "涡扇发动机（无加力）",
+      "thrustDry": {
+        "value": 120,
+        "unit": "kN",
+        "basis": "estimated",
+        "note": "单台约27,000磅推力，来自公开估计；发动机型号与推力官方未确认",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（无尾飞翼布局；具体架构与余度未公开）",
+    "features": [
+      "无尾飞翼/兰姆达翼布局，依赖飞控系统持续增稳",
+      "模块化开放系统架构（MOSA），便于任务系统与武器快速升级",
+      "高度自动化，双人机组"
+    ],
+    "notes": "B-21的飞控与任务系统细节多数仍属保密；“数字电传”依据飞翼布局和公开技术描述归纳，官方未公布余度配置。",
+    "sourceIds": ["s1", "s7"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式（公开图像显示主起落架为双轮）",
+    "notes": "从公开地面照片可见前三点式起落架；系统细节未公开。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9100,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开估计主弹舱可携20,000磅（约9,100千克）；美空军称武器舱容量属保密，并指出B-21比B-2约小30%、携载量更少",
+      "sourceIds": ["s1", "s6"]
+    },
+    "hardpoints": 0,
+    "weapons": [
+      {
+        "weaponId": "b61-12",
+        "roles": ["land-attack"],
+        "integration": "planned",
+        "note": "美国空军已公开B-21将携B61系列核炸弹；B61-12是现役现代化型，B-21的核认证与作战集成尚未完成。",
+        "sourceIds": ["s1", "s6"]
+      },
+      {
+        "weaponId": "gbu-57-mop",
+        "roles": ["land-attack"],
+        "integration": "planned",
+        "note": "空军公开列举的B-21穿透弹为“下一代穿透弹”（NGP，GBU-57的后继方案）；部分公开分析预计B-21可携1枚GBU-57。GBU-57的具体B-21集成未获官方确认，故标planned。",
+        "sourceIds": ["s1", "s6"]
+      },
+      {
+        "weaponId": "agm-158-jassm",
+        "roles": ["land-attack"],
+        "integration": "planned",
+        "note": "2026财年通用武器接口（UAI）计划覆盖JASSM并用于B-21；尚未公开B-21携带或试射JASSM的记录。",
+        "sourceIds": ["s6"]
+      },
+      {
+        "weaponId": "agm-158c-lrasm",
+        "roles": ["anti-ship"],
+        "integration": "planned",
+        "note": "UAI公开清单包含LRASM并用于B-21；尚未公开B-21携带或试射LRASM的记录。",
+        "sourceIds": ["s6"]
+      },
+      {
+        "weaponId": "gbu-31-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "UAI公开清单包含JDAM并用于B-21；2026年11月的首次常规武器投放试验未公布弹种，不能据此认定JDAM已集成。",
+        "sourceIds": ["s2", "s6"]
+      },
+      {
+        "weaponId": "gbu-39-sdb",
+        "roles": ["air-to-ground"],
+        "integration": "planned",
+        "note": "UAI公开清单包含小直径炸弹I/II，B-21为计划平台；尚无B-21公开试射记录。",
+        "sourceIds": ["s6"]
+      }
+    ],
+    "notes": "美国空军公开的B-21武器包包括B61核炸弹、AGM-181 LRSO（不在本站目录）和下一代穿透弹；UAI计划清单还覆盖AARGM-ER、SiAW、JSM等。2026年11月13日B-21完成首次常规武器投放试验，但官方未公布弹种；因此具体武器均标planned，B-21尚未形成作战能力。",
+    "sourceIds": ["s2", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-21a/hero.jpg",
+      "width": 1920,
+      "height": 1281,
+      "alt": "B-21“突袭者”在爱德华兹空军基地进行飞行试验",
+      "caption": "B-21“突袭者”在爱德华兹空军基地进行飞行试验，2024年4月。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-21-in-flight.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-21a/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "B-21“突袭者”在帕姆代尔42号工厂首次公开亮相",
+      "caption": "B-21“突袭者”在帕姆代尔42号工厂首次公开亮相，2022年12月。",
+      "author": "Tech. Sgt. William OBrien, U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-21_Raider_front_high.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "cockpit",
+      "src": "/media/aircraft/b-21a/photo-3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": "B-21“突袭者”驾驶舱内部细节",
+      "caption": "B-21“突袭者”驾驶舱细节（2022年首次公开亮相期间公布）。",
+      "author": "Tech. Sgt. William OBrien, U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-21_Raider_cockpit_detail.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Northrop Grumman B-21 Raider",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_B-21_Raider",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "B-21 Raider Advances into Weapons Testing",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/b-21/b-21-raider-advances-into-weapons-testing",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "B-21 Raider accelerates delivery of long-range strike capability",
+      "publisher": "U.S. Strategic Command / Air Force News Service",
+      "url": "https://www.stratcom.mil/Media/News/News-Article-View/Article/4461982/b-21-raider-accelerates-delivery-of-long-range-strike-capability/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Northrop Grumman Advances B-21 Raider Across Test and Production",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/b-21/northrop-grumman-advances-b-21-raider-across-test-and-production",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Northrop Grumman Accelerating B-21 Raider Production",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/b-21/northrop-grumman-accelerating-b-21-raider-production",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Bombers Need Wider Range of Weapons: USAF General",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/bombers-wider-range-of-weapons-armagost/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "What You Need to Know About the B-21 Raider",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/b-21-raider/need-to-know",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

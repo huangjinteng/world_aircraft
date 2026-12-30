@@ -1,0 +1,226 @@
+{
+  "id": "mq-1l",
+  "familyId": "mq-1-family",
+  "name": {
+    "zh": "MQ-1L“捕食者”",
+    "en": "General Atomics MQ-1L Predator",
+    "aliases": ["MQ-1L", "MQ-1", "RQ-1L", "Predator", "捕食者", "Predator A"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "general-atomics", "role": "prime", "note": "通用原子航空系统公司（GA-ASI）研制与生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1994-07-03",
+  "introduced": "1995-07-01",
+  "retired": "2018-03-09",
+  "summary": "通用原子公司 MQ-1“捕食者”系列的生产型飞行器编号，是在 RQ-1 基础上升级的武装侦察无人机；装 Rotax 914 活塞发动机和光电/红外转塔，可在翼下挂 2 枚 AGM-114“地狱火”导弹。美国空军于 2018 年 3 月 9 日将其退役，部分出口用户和 Predator XP 等衍生型此后仍有使用。",
+  "overview": [
+    {
+      "text": "MQ-1L 是 MQ-1“捕食者”系统的生产型飞行器编号。系统以 RQ-1 之名于 1994 年 7 月 3 日首飞、1995 年 7 月 1 日服役；2001 年 2 月，Predator 首次成功试射“地狱火”导弹，2002 年系统改称 MQ-1。侦察型与武装型共用同一机体编号体系，早期侦察型称 RQ-1L，具备武器能力的生产型即为 MQ-1L。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "MQ-1L 采用倒 V 尾、后置两叶推进螺旋桨和可收放前三点起落架，装一台 115 hp Rotax 914F 涡轮增压活塞发动机；MQ-1B Block 10/15 将翼展从 14.8 m 增至 16.8 m，并加装机翼除冰、改进数据链和 AN/AAS-52 多光谱瞄准系统。飞机由 C 波段视距或 Ku 波段卫星数据链遥控，地面控制站通常由飞行员和传感器操作员组成，典型续航约 24 小时。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    {
+      "text": "美国空军在 2018 年 3 月 9 日正式退役 MQ-1，最后一架于 2011 年交付；意大利的最后一架 RQ-1 于 2015 年 10 月完成，意大利空军在 2022 年 12 月退役其 Predator。出口和衍生型并未同步消失：Predator XP 于 2014 年 6 月 27 日首飞，面向中东、北非、南美和亚洲市场；土耳其、摩洛哥、阿联酋等国仍装备或租赁了 MQ-1 系列，其中阿联酋采购的是 Predator XP。",
+      "sourceIds": ["s1", "s4", "s5"]
+    },
+    {
+      "text": "2026 年的公开报道显示，MQ-1 并未完全从美军消失：2019 年约 20 架 MQ-1 被移交美国海军航空武器中心武器部（NAWCWD），改装为 NMQ-1B 测试机，不能再改回作战状态；2026 年 5 月和 9 月波斯湾上空又出现 MQ-1 被击落的报道，但 Defense Express 等媒体指出相关损失也可能属于陆军的 MQ-1C“灰鹰”，MQ-1L 是否恢复一线作战尚无定论。本档案将美国空军 MQ-1L 记为已退役，上述有限使用情况列作待核事项。",
+      "sourceIds": ["s1", "s8"]
+    },
+    {
+      "text": "MQ-1 系列在阿富汗、伊拉克、也门、利比亚和叙利亚等地执行过侦察与精确打击任务，是美军第一代广泛使用的武装察打一体无人机。其机体尺寸、传感器配置和地面站体系后来被更大的 MQ-9“死神”继承，MQ-1C“灰鹰”则成为美国陆军使用的衍生型。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["察打一体无人机", "中空长航时", "美国空军", "通用原子", "捕食者", "Predator", "MALE", "UAV"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "机上无乘员；地面控制站通常由飞行员和传感器操作员等组成" },
+    "passengers": { "typical": 0, "max": 0, "note": "无载人能力" },
+    "notes": "由地面控制站通过视距或卫星数据链遥控；任务控制与武器使用由地面机组监控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.22, "unit": "m", "basis": "reported", "note": "27 ft；史密森尼藏品记录 8.22 m", "sourceIds": ["s1", "s2", "s3"] },
+    "wingspan": { "value": 16.8, "unit": "m", "basis": "reported", "note": "55 ft（MQ-1B Block 10/15）；早期 RQ-1L/Predator A 为 48 ft 7 in（14.8 m）", "sourceIds": ["s1", "s2", "s3"] },
+    "height": { "value": 2.1, "unit": "m", "basis": "reported", "note": "7 ft；史密森尼藏品记录 2.1 m", "sourceIds": ["s1", "s2", "s3"] },
+    "wingArea": { "value": 11.45, "unit": "m²", "basis": "reported", "note": "123.3 sq ft", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 513, "unit": "kg", "basis": "reported", "note": "1,130 lb；美国空军事实清单列 512 kg", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 1020, "unit": "kg", "basis": "reported", "note": "2,249 lb；美国空军事实清单列 2,250 lb", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 217, "unit": "km/h", "basis": "reported", "note": "117 kn/135 mph", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 130, "unit": "km/h", "basis": "reported", "note": "70 kn；公开巡航区间为 130–170 km/h（70–90 kn）", "sourceIds": ["s1"] },
+    "range": { "value": 1250, "unit": "km", "basis": "reported", "note": "675 nmi/777 mi", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 7600, "unit": "m", "basis": "reported", "note": "25,000 ft；美国空军事实清单列 7,620 m", "sourceIds": ["s1", "s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rotax 914F",
+      "type": "四缸风冷涡轮增压水平对置活塞发动机（驱动机尾两叶推进螺旋桨）",
+      "power": { "value": 86, "unit": "kW", "basis": "reported", "note": "115 hp", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "地面控制站遥控与自主飞行相结合的飞行控制体制",
+    "features": [
+      "C 波段视距数据链与 Ku 波段卫星数据链超视距控制",
+      "GPS/惯性导航",
+      "AN/AAS-52 多光谱瞄准系统与激光指示器",
+      "地面控制站飞行员和传感器操作员分工操控",
+      "Block 10/15 改进数据链与航电"
+    ],
+    "notes": "激光指示器既可为机载“地狱火”制导，也可为其他有人机或弹药指示目标。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "全可收放前三点式起落架，可在常规跑道起降；机体可拆解为模块运输。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 90,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "2 × AGM-114“地狱火”按 100 lb 级弹重取整估算的合计值，非官方外挂额定值。",
+      "sourceIds": ["s1", "s2", "s7"]
+    },
+    "hardpoints": 2,
+    "weapons": [
+      {
+        "weaponId": "agm-114-hellfire",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "2001 年 2 月首次试射，2001 年 10 月起投入实战；MQ-1 通常携带 2 枚。",
+        "sourceIds": ["s1", "s3"]
+      }
+    ],
+    "notes": "公开资料还列有 AIM-92“毒刺”空空导弹和 AGM-176“格里芬”等挂载，未列入本目录武器白名单，故不在此登记。",
+    "sourceIds": ["s1", "s2", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mq-1l/hero.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "史蒂文·F·乌德瓦-哈齐中心悬挂展出的 MQ-1L“捕食者”A 无人机实机",
+      "caption": "美国国家航空航天博物馆史蒂文·F·乌德瓦-哈齐中心悬挂展出的 MQ-1L“捕食者”A（Predator A）实机；该机是 9·11 事件后最早飞赴阿富汗执行任务的三架“捕食者”之一。",
+      "author": "BrayLockBoy",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Atomics_MQ-1L_Predator_A_at_the_Steven_F._Udvar-Hazy_Center,_10_February_2024.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flight-hellfire",
+      "type": "photo",
+      "src": "/media/aircraft/mq-1l/flight-hellfire.jpg",
+      "width": 1600,
+      "height": 1079,
+      "alt": "挂载 AGM-114“地狱火”导弹的 MQ-1“捕食者”在阿富汗南部上空飞行",
+      "caption": "2008 年 11 月 29 日，美国空军一架挂载 AGM-114“地狱火”导弹的 MQ-1“捕食者”在阿富汗南部上空执行任务；图中为美国空军编号 MQ-1B 构型，属 MQ-1 家族参考，并非 MQ-1L 实机。",
+      "author": "Lt. Col. Leslie Pratt, U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MQ-1_Predator,_armed_with_AGM-114_Hellfire_missiles.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "mq-1b-three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mq-1l/mq-1b-three-view.jpg",
+      "width": 2824,
+      "height": 1285,
+      "alt": "MQ-1B“捕食者”无人机的三视图与尺寸标注",
+      "caption": "美国空军工程文件中的 MQ-1B“捕食者”三视图与尺寸标注；MQ-1B 为 MQ-1 家族的美国空军编号构型，本图作家族参考，并非 MQ-1L 专属图纸。",
+      "author": "Department of the Air Force (U.S. Air Force)",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MQ-1B_3view.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "General Atomics MQ-1 Predator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392517233"
+    },
+    {
+      "id": "s2",
+      "title": "MQ-1B Predator",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104469/mq-1b-predator/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Hellfire Missile Pylons, General Atomics MQ-1L Predator A",
+      "publisher": "National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/hellfire-missile-pylons-general-atomics-mq-1l-predator/nasm_A20040180005",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "GA-ASI Successfully Executes First Flight of Predator XP",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/ga-asi-successfully-executes-first-flight-of-predator-xp",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Air Force to Retire MQ-1 Predator Drone, Transition to MQ-9 Reaper",
+      "publisher": "Defense Systems Information Analysis Center (DSIAC)",
+      "url": "https://dsiac.dtic.mil/articles/air-force-to-retire-mq-1-predator-drone-transition-to-mq-9-reaper/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "General Atomics RQ-1K Predator",
+      "publisher": "San Diego Air & Space Museum",
+      "url": "https://sandiegoairandspace.org/collection/item/general-atomics-rq-1k-predator",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "AGM-114 Hellfire",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-114_Hellfire",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s8",
+      "title": "Retired in 2018, Lost in 2026: Story of How MQ-1 Predators Quietly Returned to U.S. Military Service",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/analysis/retired_in_2018_lost_in_2026_story_of_how_mq_1_predators_quietly_returned_to_us_military_service-18944.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

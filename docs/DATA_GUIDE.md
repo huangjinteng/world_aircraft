@@ -164,10 +164,13 @@
 
 只能使用以下 ID。未列出的武器不要新建，可在记录备注里用文字补充，或留给后续维护。
 
-- 美国：`aim-9x-sidewinder`、`aim-120-amraam`、`agm-88g-aargm`、`agm-84-harpoon`、`agm-158-jassm`、`agm-158c-lrasm`、`agm-154-jsow`、`agm-179-jagm`、`agm-114-hellfire`、`gbu-31-jdam`、`gbu-32-jdam`、`gbu-38-jdam`、`gbu-39-sdb`、`gbu-57-mop`、`gbu-12-paveway-ii`、`b61-12`、`b83-1`、`mk-82`、`hydra-70`
-- 俄罗斯：`r-73`、`r-77-1`、`r-27`、`kh-31`、`kh-59`、`kh-101`、`kh-102`、`kh-555`、`fab-500`、`9k121-vikhr`、`igla-s`、`s-8`、`kh-25`
-- 中国：`pl-10`、`pl-12`、`pl-15`、`pl-17`、`yj-91`、`ld-10`、`kd-88`、`yj-12`、`kd-20`、`yj-83k`、`ls-6`、`akd-10`、`ty-90`
+- 美国：`aim-9x-sidewinder`、`aim-9b-sidewinder`、`aim-9l-sidewinder`、`aim-120-amraam`、`aim-7e-sparrow`、`aim-7f-sparrow`、`aim-54a-phoenix`、`agm-88g-aargm`、`agm-84-harpoon`、`agm-158-jassm`、`agm-158c-lrasm`、`agm-154-jsow`、`agm-179-jagm`、`agm-114-hellfire`、`agm-65-maverick`、`agm-69-sram`、`agm-86b-alcm`、`gbu-31-jdam`、`gbu-32-jdam`、`gbu-38-jdam`、`gbu-39-sdb`、`gbu-57-mop`、`gbu-12-paveway-ii`、`b61-12`、`b83-1`、`b43`、`mk-82`、`m117`、`an-m64-500lb`、`an-m43-1000lb`、`hvar`、`hydra-70`
+- 俄罗斯/苏联：`r-73`、`r-77-1`、`r-27`、`r-60`、`kh-31`、`kh-59`、`kh-101`、`kh-102`、`kh-555`、`ks-10`、`fab-500`、`fab-250`、`ofab-100`、`9k121-vikhr`、`igla-s`、`s-8`、`kh-25`
+- 中国：`pl-10`、`pl-12`、`pl-15`、`pl-17`、`pl-5`、`pl-8`、`pl-11`、`yj-91`、`ld-10`、`kd-88`、`yj-12`、`kd-20`、`yj-83k`、`ls-6`、`akd-10`、`ty-90`
 - 欧洲：`meteor`、`mica`、`scalp-eg`、`aasm-hammer`、`exocet-am39`、`iris-t`、`brimstone`、`paveway-iv`、`storm-shadow`
+- 德国：`sc-250`、`r4m`
+- 英国：`british-500lb-mc`
+- 日本：`japanese-250kg`
 - 土耳其：`mam-l`、`mam-c`、`cirit`
 
 ## 6. 家族文件

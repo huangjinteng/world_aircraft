@@ -1,0 +1,188 @@
+{
+  "id": "t-45c",
+  "familyId": "t-45-family",
+  "name": {
+    "zh": "T-45C“苍鹰”",
+    "en": "McDonnell Douglas T-45C Goshawk",
+    "aliases": ["T-45C", "T-45", "Goshawk", "苍鹰", "T-45 Goshawk", "Cockpit 21"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["us", "gb"],
+  "organizations": [
+    { "id": "mcdonnell-douglas", "role": "prime", "note": "总承包商与系统集成商（今波音）" },
+    { "id": "bae-systems", "role": "partner", "note": "英国宇航（今 BAE 系统）提供“鹰”60 机体、机翼、尾翼及飞控等分系统，负责部分机体制造" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1988-04-16",
+  "introduced": "1997-12",
+  "summary": "美国海军/海军陆战队使用的舰载喷气教练机，由麦克唐纳-道格拉斯与英国宇航在“鹰”60 基础上改进。T-45C 采用“21 世纪座舱”数字化航电，承担中级/高级喷气训练和航母着舰训练；2025 年起机队进入寿命延长计划，2026 年首架完成延寿的飞机交付。",
+  "overview": [
+    {
+      "text": "T-45 是美国海军 VTXTS（喷气飞行训练系统）计划的产物，由麦克唐纳-道格拉斯担任总承包商、英国宇航（今 BAE 系统）提供“鹰”60 的机体与分系统。首架 T-45A 于 1988 年 4 月 16 日首飞，1991 年进入服役；T-45C 改用“21 世纪座舱”数字化航电，首架于 1994 年 3 月首飞，1997 年起交付（美国海军资料记为 12 月）。2003 年起，现役 T-45A 陆续按航电现代化计划（RAMP）升级到 T-45C 标准，第 221 架（最后一架）于 2009 年 11 月交付。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "该机在“鹰”60 基础上加强机身与起落架，增加弹射拖杆和着舰钩、全展前缘缝翼以及机身两侧减速板，以满足航母弹射和拦阻着舰。单台 F405-RR-401 涡扇发动机额定推力约 26 kN；采用机械操纵（非电传），副翼与方向舵交联并配偏航阻尼器。串列双座通常不装固定武器，机翼挂点可挂练习炸弹架、火箭发射巢或副油箱。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "T-45C 长期承担美国海军/海军陆战队的中级和高级喷气训练，并用于海军飞行军官的虚拟任务训练。机队自 2025 年起进入寿命延长计划（SLEP），首架完成 SLEP 的 T-45 于 2026 年 8 月交付，海军计划让该机继续服役至 2035 年或更晚。",
+      "sourceIds": ["s1", "s2", "s5", "s6"]
+    }
+  ],
+  "tags": ["教练机", "高级教练机", "舰载教练机", "T-45C", "Goshawk", "苍鹰", "trainer", "carrier trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 11.98, "unit": "m", "basis": "reported", "note": "39 ft 4 in；中文资料另有 11.99 m 的说法。", "sourceIds": ["s1", "s4"] },
+    "wingspan": { "value": 9.39, "unit": "m", "basis": "reported", "note": "30 ft 10 in；维基百科记为 30 ft 9.75 in。", "sourceIds": ["s1", "s4"] },
+    "height": { "value": 4.11, "unit": "m", "basis": "reported", "note": "13 ft 6 in；中文资料另有 4.08 m 的说法。", "sourceIds": ["s1", "s4"] },
+    "wingArea": { "value": 17.66, "unit": "m²", "basis": "reported", "note": "190.1 sq ft；中文资料约 17.7 m²。", "sourceIds": ["s1", "s3"] }
+  },
+  "weights": {
+    "empty": { "value": 4261, "unit": "kg", "basis": "official", "note": "9,394 lb（美海军资料卡）；中文资料另列 4,460 kg。", "sourceIds": ["s1", "s3", "s4"] },
+    "maxTakeoff": { "value": 6123, "unit": "kg", "basis": "reported", "note": "13,500 lb；中文资料另列 6,387 kg。", "sourceIds": ["s1", "s3"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1038,
+      "unit": "km/h",
+      "basis": "official",
+      "note": "美海军资料卡为 645 mph；维基百科列 8,000 ft 时 1,006 km/h（543 kn），并称 30,000 ft 时 Mach 0.84。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    "range": { "value": 1288, "unit": "km", "basis": "official", "note": "美海军资料卡为 700 nmi（805 mi）；维基百科取整为 1,300 km。", "sourceIds": ["s1", "s4"] },
+    "serviceCeiling": { "value": 12954, "unit": "m", "basis": "official", "note": "美海军资料卡为 42,500 ft；维基百科取 13,000 m。", "sourceIds": ["s1", "s4"] },
+    "rateOfClimb": { "value": 41, "unit": "m/s", "basis": "reported", "note": "约 8,000 ft/min（海平面）；中文资料为 40.6 m/s。", "sourceIds": ["s1", "s3"] },
+    "wingLoading": { "value": 328, "unit": "kg/m²", "basis": "reported", "note": "67.1 lb/sq ft。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.41, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce Turbomeca F405-RR-401",
+      "type": "涡扇发动机（无加力）",
+      "thrustDry": {
+        "value": 24.59,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "美海军实际使用降额至 5,527 lbf；额定推力约 26.0 kN（5,845 lbf），中文资料取 26 kN。",
+        "sourceIds": ["s1", "s3", "s4"]
+      },
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械操纵（非电传），配偏航阻尼器",
+    "features": ["副翼与方向舵交联", "机械操纵，无电传", "偏航阻尼器", "减速板打开时自动平尾配平", "前缘缝翼仅在起降/着舰时使用"],
+    "note": "BAE 系统公司提供飞控系统与偏航阻尼器计算机；前后座均可操纵。",
+    "sourceIds": ["s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架单轮",
+    "notes": "为航母运行加强：前起落架带弹射拖杆，后机身配着舰钩；主起落架可承受约 7.3 m/s 的下沉率。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/t-45c/hero.jpg",
+      "width": 1600,
+      "height": 1033,
+      "alt": "T-45C“苍鹰”教练机在“德怀特·D·艾森豪威尔”号航空母舰上着舰拦阻",
+      "caption": "2011年8月1日，美国海军第26训练中队（VT-26）的T-45C“苍鹰”在大西洋上“德怀特·D·艾森豪威尔”号航空母舰上着舰拦阻。",
+      "author": "U.S. Navy photo by Mass Communication Specialist 3rd Class Nathan Parde",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_A_T-45C_Goshawk_training_aircraft_makes_an_arrested_landing.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/t-45c/photo-2.jpg",
+      "width": 1280,
+      "height": 954,
+      "alt": "美国海军第86训练中队的两架T-45C“苍鹰”在佛罗里达海岸上空编队飞行",
+      "caption": "2021年3月4日，美国海军第86训练中队（VT-86）的两架T-45C“苍鹰”在佛罗里达州彭萨科拉上空进行空中交接指挥仪式。",
+      "author": "U.S. Navy photo by Capt. Scott Janik",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Training_Squadron_86_(VT-86)_T-45C_Goshawks_off_the_coast_of_Florida_(1).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/t-45c/photo-3.jpg",
+      "width": 1280,
+      "height": 744,
+      "alt": "T-45C“苍鹰”从“约翰·C·斯坦尼斯”号航空母舰上弹射起飞",
+      "caption": "2010年2月4日，美国海军第1训练联队的T-45C“苍鹰”从“约翰·C·斯坦尼斯”号航空母舰上弹射起飞。",
+      "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Josue L. Escobosa",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_100205-N-9928E-178_apt._Joseph_W._Kuzmick,_from_Bremerton,_Wash.,_commanding_officer_of_the_Nimitz-class_aircraft_carrier_USS_John_C._Stennis_(CVN_74),_launches_from_the_ship_in_a_T-45C_Goshawk.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "McDonnell Douglas T-45 Goshawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_T-45_Goshawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "T-45 Goshawk",
+      "publisher": "U.S. Naval Air Systems Command (NAVAIR)",
+      "url": "https://www.navair.navy.mil/product/T-45-Goshawk-0",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "T-45教练机",
+      "publisher": "科普中国（中国科协主办）",
+      "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=332472&business_type=100&classify=0",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "T-45A Goshawk Training Aircraft",
+      "publisher": "United States Navy Fact File",
+      "url": "https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?Article=2166516&ModuleId=724&PortalId=1",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "FRCSE returns first T-45 SLEP aircraft to the Fleet",
+      "publisher": "Fleet Readiness Center Southeast / DVIDS",
+      "url": "https://www.dvidshub.net/news/573869/frcse-returns-first-t-45-slep-aircraft-fleet",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "FRCSE Inducts T-45 Goshawks to Service Life Extension Production Line",
+      "publisher": "Naval Aviation News",
+      "url": "https://navalaviationnews.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=59&ModuleId=75509&Article=4348208",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

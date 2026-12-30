@@ -1,0 +1,79 @@
+{
+  "id": "tu-16-family",
+  "name": { "zh": "图-16“獾”系列", "en": "Tupolev Tu-16 Badger family" },
+  "aliases": ["Tu-16", "图-16", "Badger", "獾", "Tu-16K", "Tu-16K-10"],
+  "summary": "苏联第一种喷气式战略轰炸机家族，1952年首飞，衍生出核/常规轰炸、反舰导弹载机、侦察、电子战与加油等大量改型；苏联/俄罗斯于1990年代退役，中国授权生产的轰-6则延续发展。",
+  "timeline": [
+    {
+      "id": "tu-16",
+      "designation": "Tu-16",
+      "designationEn": "Tupolev Tu-16 Badger A",
+      "year": "1952",
+      "status": "retired",
+      "summary": "1952年4月27日首飞，1954年开始交付，苏联第一种喷气式战略轰炸机；采用两台翼根AM-3系列涡喷、后掠翼和6—7门23毫米机炮，基础型可携约9,000千克炸弹。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "tu-16k-10",
+      "designation": "Tu-16K-10",
+      "designationEn": "Tupolev Tu-16K-10 Badger C",
+      "year": "1958",
+      "status": "retired",
+      "aircraftId": "tu-16k",
+      "summary": "1958年原型完成、1959年开始批产，1961年10月进入苏联海军航空兵；Badger C以1枚半埋于机腹的K-10S（AS-2 Kipper）反舰导弹为主要武器，1958—1963年生产216架。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "tu-16k-11-16",
+      "designation": "Tu-16K-11-16",
+      "designationEn": "Tupolev Tu-16K-11-16 Badger G",
+      "year": "1962",
+      "status": "retired",
+      "summary": "1962年起使用K-11-16导弹系统，翼下可挂2枚KSR-2或反辐射型KSR-11，同时保留弹舱轰炸能力；由Tu-16、Tu-16A和Tu-16KS等早期飞机改装。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "tu-16k-26",
+      "designation": "Tu-16K-26",
+      "designationEn": "Tupolev Tu-16K-26 Badger G",
+      "year": "1969",
+      "status": "retired",
+      "summary": "1969年投入使用的K-26导弹系统载机，翼下可挂2枚KSR-5（AS-6），并兼容KSR-2/KSR-11；由早期图-16系列改装，苏联解体后随图-16机队逐步退役。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Tu-16 BADGER (TUPOLEV)",
+      "publisher": "Federation of American Scientists (FAS)",
+      "url": "https://nuke.fas.org/guide/russia/bomber/tu-16.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Tu-16 BADGER (TUPOLEV) Variants",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/wmd/world/russia/tu-16-variants.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "K-10S",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K-10S",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

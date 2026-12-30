@@ -1,0 +1,172 @@
+{
+  "id": "x-15a-2",
+  "familyId": "x-15-family",
+  "name": {
+    "zh": "X-15A-2 火箭动力高速试验机",
+    "en": "North American X-15A-2",
+    "aliases": ["X-15A-2", "X-15-2", "X-15A2", "X-15", "X-15A"]
+  },
+  "categoryId": "spaceplane",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "north-american-aviation", "role": "prime", "note": "研制机体；X-15-2 在 1962 年着陆事故后由北美航空重建为 X-15A-2" },
+    { "id": "nasa", "role": "partner", "note": "NASA 与美国空军联合运行 X-15 计划，负责高速/高空研究飞行、仪器与试验协调" }
+  ],
+  "status": "retired",
+  "firstFlight": "1964-06-25",
+  "retired": "1967-10",
+  "summary": "北美航空为美国空军和 NASA 研制的 X-15 系列中速度最快的改型，由 1962 年着陆事故受损的 X-15-2 重建而来，加长机身并加装外挂推进剂箱；1964 年 6 月 25 日首飞。1967 年 10 月 3 日，威廉·“皮特”·奈特驾驶该机飞到 Mach 6.72（7,274 km/h），创造并保持有人动力飞机速度纪录；此后停飞，1969 年移交美国空军国家博物馆。",
+  "overview": [
+    {
+      "text": "X-15 是美国空军、海军和 NASA 联合实施的高超声速研究计划，北美航空 1955 年获得机体合同。X-15-2（56-6671）在 1962 年 11 月 9 日的着陆事故中严重受损，北美航空将其重建为 X-15A-2：机身加长约 0.7 m，加装两只可投放的外挂液氨/液氧箱，并敷设烧蚀隔热层，为冲压发动机试验和更高速度飞行做准备。改装后的 X-15A-2 于 1964 年 6 月 25 日首飞，共完成 22 次飞行。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "X-15A-2 由 B-52 母机在空中投放，依靠 Reaction Motors XLR99 液氧/无水氨火箭发动机推进；飞行员穿增压服，机上装有弹射座椅、气动舵面与反作用控制推进器（RCS），投放高度约 45,000 ft。1967 年 10 月 3 日（X-15 计划第 188 次飞行），美国空军少校威廉·“皮特”·奈特驾驶 X-15A-2 达到 Mach 6.72、4,520 mph（7,274 km/h）和 102,100 ft，这是有人动力飞机的官方速度纪录；该机装有冲压发动机试验模型，但从未进行真实冲压发动机飞行。",
+      "sourceIds": ["s1", "s2", "s3", "s5"]
+    },
+    {
+      "text": "记录飞行中，冲压发动机模型下方的隔热罩因严重气动加热而损坏，模型在飞行中脱落，机体多处表面也被高温烧蚀；X-15A-2 此后未再执行飞行，原计划用真实冲压发动机开展的试验未能实施。X-15 计划共完成 199 次飞行，最后一次是 1968 年 10 月 24 日由 X-15-1 实施的。X-15A-2 于 1969 年 10 月移交美国空军国家博物馆，目前陈列在俄亥俄州代顿的研发展厅；X-15 系列的最高高度纪录为 108,000 m，由 X-15-3 于 1963 年 8 月 22 日创造。",
+      "sourceIds": ["s1", "s2", "s3", "s5"]
+    }
+  ],
+  "tags": ["火箭动力", "高超声速", "X 系列试验机", "空天飞机", "Mach 6.72", "NASA", "美国空军", "X-15"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1, "note": "单座，由一名飞行员驾驶" },
+    "passengers": { "typical": 0, "max": 0, "note": "无旅客座位" },
+    "notes": "由 B-52 母机在约 45,000 ft 投放后启动火箭发动机；飞行员穿增压服，机上配有弹射座椅。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 15.97, "unit": "m", "basis": "reported", "note": "52 ft 5 in；X-15A-2 由 X-15-2 加长 28 in（0.71 m）而来，部分资料按基本型长度折算为约 15.7 m", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 6.81, "unit": "m", "basis": "reported", "note": "22 ft 4 in", "sourceIds": ["s1"] },
+    "height": { "value": 3.99, "unit": "m", "basis": "reported", "note": "13 ft 1 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 19, "unit": "m²", "basis": "reported", "note": "200 sq ft", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 6622, "unit": "kg", "basis": "reported", "note": "14,600 lb", "sourceIds": ["s1"] },
+    "launchMass": { "value": 22516, "unit": "kg", "basis": "reported", "note": "NASA 历史专著所列设计发射质量 49,640 lb，含机内与外挂推进剂 32,250 lb；基本型 X-15 的总重约 15,195 kg（33,500 lb）", "sourceIds": ["s1", "s3"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 7274, "unit": "km/h", "basis": "reported", "note": "4,520 mph，Mach 6.72（1967-10-03，威廉·J·“皮特”·奈特）；至今仍为有人动力飞机速度纪录", "sourceIds": ["s1", "s2", "s5"] },
+    "range": { "value": 450, "unit": "km", "basis": "reported", "note": "280 mi；为火箭动力段与滑翔段的任务航程参考，实际航程取决于发射点与任务剖面", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 108000, "unit": "m", "basis": "reported", "note": "354,200 ft；美国空军国家博物馆 X-15A-2 展品卡所列最大高度。该值为 X-15 计划最高试验高度（1963 年由 X-15-3 达到），属于火箭飞机亚轨道试验高度，非常规大气层升限，也非 X-15A-2 自身的高度纪录", "sourceIds": ["s1", "s2"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "reported", "note": "60,000 ft/min", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 2.07, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "unavailable",
+    "note": "X-15A-2 是由 B-52 空中投放的火箭动力试验机，飞行剖面包含弹道式高抛、近空间飞行和无动力滑翔，不适用常规大气层速度—高度包线；公开资料没有完整数值化包线，故不绘制参考示意。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Reaction Motors XLR99-RM-2",
+      "type": "液氧/无水氨液体火箭发动机",
+      "thrustDry": { "value": 250, "unit": "kN", "basis": "reported", "note": "45,000 ft 额定推力约 57,000 lbf（250 kN），海平面约 50,000 lbf；公开规格表另有 70,400 lbf（313 kN）口径，可能对应不同批次或换算条件", "sourceIds": ["s1", "s2", "s3", "s4"] },
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "稳定性增稳系统（SAS）、辅助增稳系统（ASAS）与反作用增稳系统（RAS）组成的增稳体制；气动舵面与反应控制推进器协同",
+    "features": [
+      "三轴稳定性增稳",
+      "气动舵面与 RCS 推进器在稀薄大气中协同工作",
+      "自动增稳与高过载控制辅助",
+      "X-15A-2 沿用 X-15-2 的增稳体制；X-15-3 使用 MH-96 自适应飞控系统"
+    ],
+    "notes": "X-15 系列有两套操纵布局：X-15-1 和 X-15-2 使用常规中心驾驶杆配合左右辅助操纵杆，X-15-3 则用 MH-96 自适应系统把气动操纵与火箭反作用控制自动混合，并简化为单一操纵杆。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "other",
+    "retractable": true,
+    "notes": "前轮起落架可收放，后部为两个滑橇；着陆前须抛掉腹鳍并用降落伞回收。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/x-15a-2/hero.jpg",
+      "width": 1280,
+      "height": 1004,
+      "alt": "1967 年，X-15A-2（56-6671）从 NB-52B 母机投放后点火飞行，机身涂有白色密封层并挂载外挂推进剂箱",
+      "caption": "1967 年，完成烧蚀隔热层与白色密封层改装、挂载两只外挂推进剂箱的 X-15A-2（56-6671）从 NB-52B 母机投放后火箭发动机点火飞行，机腹下可见冲压发动机试验模型。",
+      "author": "NASA",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-15A2_NB-52B_3.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/x-15a-2/cockpit.jpg",
+      "width": 1600,
+      "height": 1057,
+      "alt": "美国空军国家博物馆陈列的 X-15A-2 座舱",
+      "caption": "美国空军国家博物馆展出的 X-15A-2 座舱：单座布局，可见密集的仪表盘、中央驾驶杆与红色座椅。",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_X-15A-2_cockpit_2_USAF.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "ablative-coating",
+      "type": "photo",
+      "src": "/media/aircraft/x-15a-2/ablative-coating.jpg",
+      "width": 1280,
+      "height": 1010,
+      "alt": "1967 年 6 月，涂覆粉红色烧蚀隔热层的 X-15A-2 地面照片",
+      "caption": "1967 年 6 月 21 日，X-15A-2 在加利福尼亚州爱德华兹空军基地涂覆粉红色烧蚀隔热层后、覆盖白色密封层前的地面照片，这层隔热层帮助该机达到 Mach 6.72 的速度纪录。",
+      "author": "NASA",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-15A2_2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "North American X-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_X-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "North American X-15A-2",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195761/north-american-x-15a-2/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "X-15: Extending the Frontiers of Flight",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "XLR99 Engine Operating Experience",
+      "publisher": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/api/citations/19710070145/downloads/19710070145.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "This week in Edwards flight test history",
+      "publisher": "Edwards Air Force Base / United States Air Force",
+      "url": "https://www.edwards.af.mil/News/Display/Article/963220/this-week-in-edwards-flight-test-history/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

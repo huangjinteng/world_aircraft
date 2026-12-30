@@ -1,0 +1,119 @@
+{
+  "id": "b737-max-200",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737 MAX 200",
+    "en": "Boeing 737 MAX 200",
+    "aliases": ["737 MAX 200", "737-8-200", "737-8200", "737 MAX 8-200", "MAX 200", "Boeing 737-8200"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "2019-01-13",
+  "introduced": "2021-06-24",
+  "summary": "面向高密度单舱布局的 MAX 8 衍生型，也称 737-8-200 或 737-8200；增加一对应急出口，2019 年首飞、2021 年 3 月获 FAA 认证，同年 6 月由瑞安航空投入运营，瑞安构型 197 座、最大 210 座。",
+  "overview": [
+    {
+      "text": "737 MAX 200 于 2014 年 9 月由瑞安航空 100 架订单启动，是基于 MAX 8 的高密度版本，也称 737-8-200 或 737-8200。为在单舱布局中容纳约 200 人，飞机在后机身增加一对应急出口；瑞安航空的典型构型为 197 座。首架于 2019 年 1 月 13 日首飞，但因 MAX 全球停飞和出口门设计问题，交付推迟。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "FAA 于 2021 年 3 月 31 日批准该型，首架于 2021 年 6 月 16 日交付瑞安航空，6 月 24 日由都柏林—伦敦斯坦斯特德航线投入商业运营。该机长 39.52 m、翼展 35.9 m，最大起飞重量 82,640 kg，航程 2,700 nmi（5,000 km）；取证最大载客 210 座，典型高密度构型 197 座。2026 年瑞安航空及 Allegiant Air、Akasa Air 等低成本运营商仍在使用。",
+      "sourceIds": ["s1", "s4", "s5", "s6"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 MAX", "波音", "LEAP-1B", "高密度布局", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 197, "max": 210, "note": "瑞安航空单舱 197 座；取证最大 210 座，增加一对翼上应急出口。"},
+    "sourceIds": ["s1", "s4", "s6"]
+  },
+  "dimensions": {
+    "length": {"value": 39.52, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"]},
+    "wingspan": {"value": 35.9, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"]},
+    "height": {"value": 12.3, "unit": "m", "basis": "reported", "note": "与 MAX 8 相同的机身和尾翼布局。", "sourceIds": ["s1"]},
+    "notes": "机身长 129 ft 6 in，与 MAX 8 相同。"
+  },
+  "weights": {
+    "maxTakeoff": {"value": 82640, "unit": "kg", "basis": "reported", "note": "182,200 lb；与 MAX 8 相同，部分资料另列 82,200 kg 口径。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 43.6, "unit": "m³", "basis": "reported", "note": "1,540 ft³；与 MAX 8 相同的下货舱容积。", "sourceIds": ["s1"]},
+    "notes": "高密度单舱布局压缩了客舱服务空间，货舱容量与 MAX 8 相同。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 844, "unit": "km/h", "basis": "reported", "note": "巡航 Mach 0.79；按 35,000 ft 标准大气换算约 844 km/h。", "sourceIds": ["s1"]},
+    "range": {"value": 5000, "unit": "km", "basis": "reported", "note": "2,700 nmi；高密度客舱构型。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 12497, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International LEAP-1B25（可选 1B27/1B28）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 111.2, "unit": "kN", "basis": "reported", "note": "25,000 lbf（LEAP-1B25 基本额定）；MAX 8/8-200 可选 1B25/1B27/1B28，基本额定 25,000–27,900 lbf。", "sourceIds": ["s1", "s3", "s7"]},
+      "sourceIds": ["s1", "s3", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，扩展扰流板电传操纵，配 MCAS",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "扩展扰流板采用电传操纵", "MCAS 机动特性增强系统（事故后修改）", "驾驶盘（yoke）操纵"],
+    "note": "MAX 沿用 737 的机械/液压主操纵体制以保持型别通用性；MCAS 用于补偿更大发动机短舱带来的俯仰特性，在两起空难后由 FAA/EASA 要求修改。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "前起落架为容纳 LEAP-1B 加长约 8 in（约 20 cm），主起落架和支撑结构相应加强；与 MAX 8 共用起落架布局。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-max-200/hero.jpg",
+      "alt": "瑞安航空波音 737-8200（MAX 200，EI-HGZ）在汉堡机场",
+      "caption": "瑞安航空波音 737-8200（MAX 200，EI-HGZ）于 2022 年 5 月在汉堡机场",
+      "author": "MarcelX42",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_Airport_Ryanair_Boeing_737-8200_MAX_EI-HGZ_(DSC06013).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-max-200/photo-2.jpg",
+      "alt": "瑞安航空波音 737 MAX 200（EI-HGZ）在香农机场",
+      "caption": "瑞安航空波音 737 MAX 200（EI-HGZ）于 2023 年 11 月停靠在香农机场",
+      "author": "Zwiadowca21",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shannon_Airport_-_Boeing_737_MAX_200_-_EI-HGZ_-_27.11.2023_15-22-47.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 MAX", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_MAX", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "737 MAX", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/737max", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s4", "title": "FAA certificates Boeing 737 MAX 8-200 variant", "publisher": "FlightGlobal", "url": "https://www.flightglobal.com/airframers/faa-certificates-boeing-737-max-8-200-variant/143145.article", "accessedAt": "2026-12-30", "type": "news"},
+    {"id": "s5", "title": "Ryanair Takes Delivery Of 1st Boeing 737 \"Gamechanger\" Aircraft", "publisher": "Ryanair", "url": "https://corporate.ryanair.com/news/ryanair-takes-delivery-of-1st-boeing-737-gamechanger-aircraft/", "accessedAt": "2026-12-30", "type": "news"},
+    {"id": "s6", "title": "Ryanair Operates The World's First Boeing 737 MAX 8200 Service", "publisher": "Simple Flying", "url": "https://simpleflying.com/ryanair-first-737-max-8200-flight/", "accessedAt": "2026-12-30", "type": "news"},
+    {"id": "s7", "title": "Appraisal: CFM LEAP-1B", "publisher": "ISTAT", "url": "https://www.istat.org/ISTAT-Online/ISTAT-Online/Aircraft-Supporting-Assets/ArtMID/1205/ArticleID/1639/Appraisal-CFM-LEAP-1B", "accessedAt": "2026-12-30", "type": "reference"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

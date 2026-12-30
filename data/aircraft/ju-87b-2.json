@@ -1,0 +1,222 @@
+{
+  "id": "ju-87b-2",
+  "familyId": "ju-87-family",
+  "name": {
+    "zh": "容克斯 Ju 87B-2“斯图卡”",
+    "en": "Junkers Ju 87B-2 Stuka",
+    "aliases": ["Ju 87B-2", "Ju-87B-2", "Ju 87 B-2", "Stuka", "斯图卡"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["de"],
+  "organizations": [{ "id": "junkers", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1940",
+  "introduced": "1940",
+  "summary": "Ju 87B-2 是 Ju 87B 系列的第二重量产型，1940 年起服役，换装 1,200 PS 的 Jumo 211D 发动机。它保留倒鸥翼、固定带整流罩起落架和俯冲减速板，机腹可挂 1 枚 500 kg 或 250 kg 炸弹，是不列颠空战与巴尔干、地中海战役中的德国俯冲轰炸机主力之一。",
+  "overview": [
+    {
+      "text": "Ju 87B 系列是第一种大批量生产的“斯图卡”，以 Jumo 211 发动机取代 A 系列的 Jumo 210，并重新设计机身与带整流罩的固定起落架。B-2 在 B-1 基础上换装 1,200 PS 的 Jumo 211D，增加冷却器百叶窗的液压控制，并于 1940 年起服役；意大利、匈牙利、保加利亚和罗马尼亚等轴心国也使用该系列。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-2 采用倒鸥翼、固定后三点起落架和机翼前缘下方的俯冲减速板；投弹后会通过自动改出系统拉起，飞行员也可人工超控。自卫武器为 2 挺 7.92 mm MG 17 前射机枪和 1 挺 MG 15 后座机枪。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "典型炸弹载荷为机腹 1 枚 250 kg 炸弹加翼下 4 枚 50 kg 炸弹，也可在机腹挂 1 枚 500 kg 炸弹。B-2 在 1940 年的不列颠空战和巴尔干战役中大量使用；当盟军战斗机在场时，B 系列速度较低、自卫火力较弱的缺点暴露，逐步被 Ju 87D/G 取代。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "截至 2026 年，Ju 87 已无现役军事使用，B-2 存世极少。英国皇家空军博物馆的档案记录：贝尔格莱德南斯拉夫航空博物馆藏有 B-2（W.Nr.0870406）修复的后机身/座舱段，德国辛斯海姆技术博物馆展出一架 B-2（W.Nr.1301643）的前机身和机翼；各型 Ju 87 总产量约 5,709 架。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["二战", "德国空军", "Ju 87", "Stuka", "俯冲轰炸机", "活塞攻击机", "WWII", "Luftwaffe"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "1 名飞行员 + 1 名后座机枪手/无线电员" },
+    "passengers": { "typical": 0, "max": 0, "note": "双座俯冲轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 11, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 13.8, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 3.77, "unit": "m", "basis": "reported", "note": "按桅杆顶至地面计；不同资料对机高（含天线/螺旋桨）有不同数值。", "sourceIds": ["s2"] },
+    "wingArea": { "value": 31.9, "unit": "m²", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 3205,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "B-2 资料（War History）；德语维基列 B-1 空重约 2,750 kg，差异可能来自设备与燃油是否计入。",
+      "sourceIds": ["s3"]
+    },
+    "maxTakeoff": {
+      "value": 5000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "B-2 最大起飞重量；正常起飞重量约 4,320 kg。",
+      "sourceIds": ["s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 390,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "4,400 m 高度；德语维基列 B-1 为 390 km/h，B-2 换装 Jumo 211D 但重量增加。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "range": {
+      "value": 500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 500 kg 炸弹；德语维基列 B-1 在典型炸弹载荷下约 550 km。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 8200,
+      "unit": "m",
+      "basis": "reported",
+      "note": "带 500 kg 炸弹；德语维基列 B-1 为 8,000 m。",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Junkers Jumo 211D",
+      "type": "倒置 V12 液冷活塞发动机",
+      "power": {
+        "value": 883,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "起飞功率 1,200 PS（883 kW）。B-1 装 Jumo 211A（1,000 PS）；B-2 换装 Jumo 211D。",
+        "sourceIds": ["s2"]
+      },
+      "notes": "驱动三叶变距螺旋桨；B-2 增加冷却器百叶窗的液压控制。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式主飞控，配俯冲自动改出系统",
+    "features": [
+      "副翼、升降舵和方向舵机械联动",
+      "机翼前缘下方设俯冲减速板",
+      "投弹后自动改出俯冲并拉起，飞行员可人工超控",
+      "配平片可调"
+    ],
+    "notes": "俯冲时飞行员通过座舱地板上的瞄准窗瞄准目标，减速板使俯冲速度稳定；自动改出系统在投弹后接管操纵。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "固定后三点式；主轮带大面积整流罩",
+    "notes": "主起落架固定不收起，尾轮亦为固定式；这种布局维护简单，但阻力较大。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "机腹 1 枚 500 kg 炸弹，或典型的 250 kg + 翼下 4 × 50 kg 组合；德语维基列 B 型过载最大 1,000 kg，但 B-2 常规手册数据以 500 kg 为基准。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "hardpoints": 5,
+    "gun": "2 × 7.92 mm MG 17 前射机枪（翼根）；1 × 7.92 mm MG 15 后座活动机枪",
+    "weapons": [
+      {
+        "weaponId": "sc-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "B-2 的典型挂载为机腹 1 枚 250 kg 炸弹（SC 250）加翼下 4 枚 50 kg 炸弹；机腹也可换挂 1 枚 500 kg 炸弹。",
+        "sourceIds": ["s1", "s2", "s3"]
+      }
+    ],
+    "notes": "1 个机腹主挂架 + 4 个翼下小挂架；挂 500 kg 炸弹时通常不挂翼下炸弹。B 系列的挂载与航程相互制约。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ju-87b-2/ju-87b-2-north-africa.jpg",
+      "width": 800,
+      "height": 590,
+      "alt": "1941 年 12 月在北非迫降后被英军检查的 Ju 87B-2（T6+AN）",
+      "caption": "1941 年 12 月在北非迫降的 Ju 87B-2（T6+AN，第 2 俯冲轰炸机联队第 5 中队），英军士兵正在检查该机（帝国战争博物馆藏，E3900E）",
+      "author": "British Army（帝国战争博物馆藏）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Captured_Ju_87B_in_North_Africa_1941.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "stg101",
+      "type": "photo",
+      "src": "/media/aircraft/ju-87b-2/ju-87b-2-stg101.jpg",
+      "width": 1952,
+      "height": 1200,
+      "alt": "1942–43 年冬季 Ju 87B-2（第 101 俯冲轰炸机联队）",
+      "caption": "Ju 87B-2，第 101 俯冲轰炸机联队（I./StG 101，Kitzingen），1942–43 年冬季",
+      "author": "Unknown author（Polian 家族相册）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junkers_Ju_87_B-2,_I._StG_101_(Stukaschule_Kitzingen),_Wi._1942-43_(1).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/ju-87b-2/three-view.png",
+      "width": 1295,
+      "height": 1521,
+      "alt": "Ju 87B-2 三视图线图",
+      "caption": "Ju 87B-2 三视图线图（Kaboldy 绘）",
+      "author": "Kaboldy",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junkers_Ju_87B-2_Stuka.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Junkers Ju 87",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Ju_87",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Junkers Ju 87",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Junkers_Ju_87",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Ju 87 Stuka Evolution",
+      "publisher": "War History",
+      "url": "https://warhistory.org/@msw/article/ju-87-stuka-evolution",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Junkers Ju 87G-2 494083/8474M – Individual History",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/78-AF-657_Junkers_JU-87.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

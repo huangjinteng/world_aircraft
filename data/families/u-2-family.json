@@ -1,0 +1,79 @@
+{
+  "id": "u-2-family",
+  "name": { "zh": "U-2“蛟龙夫人”高空侦察机系列", "en": "Lockheed U-2 family" },
+  "aliases": ["U-2", "Dragon Lady", "蛟龙夫人", "TR-1", "U-2R", "U-2S", "ER-2"],
+  "summary": "洛克希德“臭鼬工厂”研制的单座高空侦察机家族，1955年U-2A首飞后发展出U-2R、TR-1A和换装F118涡扇的U-2S；其改型至今仍是美国空军的高空持续情报监视侦察平台，2026年围绕U-2S退役与延寿的争论仍在继续。",
+  "timeline": [
+    {
+      "id": "u-2a",
+      "designation": "U-2A",
+      "designationEn": "Lockheed U-2A",
+      "year": "1955",
+      "status": "retired",
+      "summary": "首代生产型，1955年8月4日首飞，单座、装J57涡喷发动机；1956年起交付美国中央情报局和空军，共生产49架，承担冷战早期高空照相侦察任务。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "u-2r",
+      "designation": "U-2R",
+      "designationEn": "Lockheed U-2R",
+      "year": "1967",
+      "status": "retired",
+      "summary": "重新设计的放大机体，1967年首飞，机翼下增加大型设备舱、燃油容量提高；共建造12架，1990年代起陆续换装F118发动机并改为U-2S。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tr-1a",
+      "designation": "TR-1A",
+      "designationEn": "Lockheed TR-1A",
+      "year": "1981",
+      "status": "retired",
+      "summary": "1981年8月首飞的战术侦察型，装ASARS-2侧视雷达和新型航电；共建造33架，1992年统一改称U-2R，随后升级为U-2S。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "u-2s",
+      "designation": "U-2S“蛟龙夫人”",
+      "designationEn": "Lockheed U-2S Dragon Lady",
+      "year": "1994",
+      "status": "in-service",
+      "aircraftId": "u-2s",
+      "summary": "U-2R/TR-1A换装GE F118涡扇、改进传感器并加装GPS后的改型，1994年10月首飞并交付；2026年美国空军仍在用，围绕退役与延寿的争论持续，FY2027拨款草案仅允许退役2架并要求修复4架。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed U-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "U-2S/TU-2S",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104560/u-2stu-2s/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "U-2S Dragon Lady",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/u-2/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "美围绕U-2S退役与延寿争论不休",
+      "publisher": "解放军报",
+      "url": "http://military-app.people.cn/n1/2026/0812/c1011-40778195.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

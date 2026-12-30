@@ -1,0 +1,171 @@
+{
+  "id": "rq-4b",
+  "familyId": "rq-4-family",
+  "name": {
+    "zh": "RQ-4B“全球鹰”",
+    "en": "Northrop Grumman RQ-4B Global Hawk",
+    "aliases": ["RQ-4B", "RQ-4", "Global Hawk", "全球鹰", "Block 20", "Block 30", "Block 40"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "northrop-grumman", "role": "prime", "note": "研制、总装与系统集成；前身 Ryan Aeronautical 负责早期设计" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2007-03-01",
+  "introduced": "2008-06",
+  "summary": "诺斯罗普·格鲁曼研制的高空长航时侦察无人机，是 RQ-4“全球鹰”家族的放大改进型；RQ-4B 加长机身与翼展，可携带约 1,360 kg 任务载荷，依靠合成孔径雷达、光电/红外和信号情报设备执行广域持续监视。2026 年美国空军仍有 9 架在役，国会将其退役禁令延长至 2030 财年结束。",
+  "overview": [
+    {
+      "text": "RQ-4 最初是 DARPA 先进概念技术验证（ACTD）项目，1998 年 2 月 28 日在爱德华兹空军基地首飞，2001 年 11 月起投入作战使用；Block 10 生产型即 RQ-4A。为增大航程与载荷，RQ-4B Block 20 重新设计了机头段并加长机翼，2006 年 8 月 25 日出厂、2007 年 3 月 1 日首飞，2008 年 6 月首架交付比厄尔空军基地的第 9 侦察联队；后续又发展出 Block 30 多情报型和 Block 40 雷达型。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "RQ-4B 采用大展弦比机翼、V 形尾翼和半硬壳铝合金机身，机翼使用复合材料；单台涡扇发动机使其可在约 18,000 m 高度持续飞行 30 小时以上。机载传感器包括合成孔径雷达/地面移动目标指示、光电/红外转塔和信号情报载荷，Block 40 换装 MP-RTIP 有源相控阵雷达；机上可自主飞行，由发射回收单元和任务控制单元通过卫星或视距数据链遥控。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "截至 2026 年，美国空军保有 9 架 RQ-4，并计划授予诺斯罗普·格鲁曼后续保障合同，使其可能继续飞到 2033 年；2026 财年国防授权法案禁止在 2030 财年结束前退役这些飞机，空军表示不再设定退役日期。日本、韩国和北约仍在运营各自型号，其中北约的 5 架为 RQ-4D“凤凰”；2026 年 9 月日本航空自卫队一架 RQ-4B 在海上坠毁。部分退役机体被改装为 SkyRange 高超声速试验测控平台。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["高空长航时无人机", "侦察无人机", "美国空军", "全球鹰", "HALE", "ISR", "UAV"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "机上无乘员；远程机组通常为 3 人，包括发射回收单元飞行员、任务控制单元飞行员和传感器操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "无载人能力" },
+    "notes": "由发射回收单元（LRE）和任务控制单元（MCE）通过卫星或视距数据链实施控制，机上具备自主飞行能力。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 14.5, "unit": "m", "basis": "reported", "note": "47 ft 6 in；美国空军事实清单列 47.6 ft", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 39.9, "unit": "m", "basis": "reported", "note": "130 ft 9 in；美国空军事实清单列 39.8 m；RQ-4A 约 35.4 m", "sourceIds": ["s1", "s3"] },
+    "height": { "value": 4.7, "unit": "m", "basis": "reported", "note": "15 ft 3 in", "sourceIds": ["s1", "s3"] }
+  },
+  "weights": {
+    "empty": { "value": 6781, "unit": "kg", "basis": "reported", "note": "14,950 lb", "sourceIds": ["s1", "s3"] },
+    "maxTakeoff": { "value": 14628, "unit": "kg", "basis": "reported", "note": "32,250 lb", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 629, "unit": "km/h", "basis": "reported", "note": "391 mph/340 kn", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 570, "unit": "km/h", "basis": "reported", "note": "357 mph/310 kn", "sourceIds": ["s1"] },
+    "range": { "value": 22800, "unit": "km", "basis": "reported", "note": "14,200 mi/12,300 nmi（Block 30/40 公开规格）；美国空军 2008 年事实清单另列 RQ-4B 航程 8,700 nmi（约 16,100 km），不同批次与来源口径不一致", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "60,000 ft；美国空军事实清单列约 18,288 m", "sourceIds": ["s1", "s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实任务剖面或飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce F137-RR-100（AE3007H 军用型）",
+      "type": "涡扇发动机",
+      "thrustDry": { "value": 34, "unit": "kN", "basis": "reported", "note": "7,600 lbf；维基百科“设计”段落另列 AE3007H 推力 7,050 lbf（31.4 kN），可能对应早期型或不同批次", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "自主飞行与地面站遥控相结合的飞行控制体制",
+    "features": [
+      "GPS/惯性导航组合导航",
+      "X 波段卫星通信与通用数据链",
+      "发射回收单元（LRE）与任务控制单元（MCE）异地分离",
+      "机上可自主飞行，必要时由地面飞行员接管",
+      "任务规划、指挥控制与图像处理在地面站完成"
+    ],
+    "notes": "RQ-4 的导航由惯导系统与 GPS 更新组成；发射回收单元提供差分 GPS 修正，任务控制单元负责任务规划、指挥控制与图像分发。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，由发射回收单元通过差分 GPS 引导起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/rq-4b/hero.jpg",
+      "width": 1280,
+      "height": 852,
+      "alt": "夜间，美国空军 RQ-4B“全球鹰”高空长航时侦察无人机在跑道上滑行",
+      "caption": "2024 年 8 月 22 日，美国空军第 319 侦察联队的一架 RQ-4B“全球鹰”在英国皇家空军费尔福德基地夜间滑行。",
+      "author": "U.S. Air Force photo by Airman Adam Enbal",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RQ-4B_Arrives_at_RAF_Fairford_(8611826).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "block-40",
+      "type": "photo",
+      "src": "/media/aircraft/rq-4b/block-40.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "地勤人员在意大利锡戈内拉海军航空站检查降落后的 RQ-4B Block 40“全球鹰”",
+      "caption": "2023 年 3 月 18 日，美国空军第 7 侦察联队地勤人员在意大利锡戈内拉海军航空站检查一架降落后的 RQ-4B Block 40“全球鹰”。",
+      "author": "Senior Airman Ashley Richards, U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Air_Force_RQ-4_Global_Hawk_Block_40_at_Sigonella.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "rq-4a-rq-4b-comparison",
+      "type": "other",
+      "src": "/media/aircraft/rq-4b/rq-4a-rq-4b-comparison.png",
+      "width": 964,
+      "height": 620,
+      "alt": "RQ-4A 与 RQ-4B“全球鹰”尺寸对比图",
+      "caption": "美国国防部《无人航空系统路线图》中的 RQ-4A 与 RQ-4B 尺寸对比图，RQ-4B 的机身与翼展均明显放大。",
+      "author": "Office of the Secretary of Defense / Defense Technical Information Center",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RQ-4A_VS_RQ-4B.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Northrop Grumman RQ-4 Global Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1390469888"
+    },
+    {
+      "id": "s2",
+      "title": "Global Hawk",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/global-hawk",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "RQ-4 Global Hawk",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104516/rq-4-global-hawk/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Air Force Plans Support Contract That Could Keep RQ-4s Flying Into 2030s",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-support-contract-rq-4s-flying-into-2030s/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "美空军接收第20批次最新改型全球鹰无人机",
+      "publisher": "新华网/中国国防科技信息网（CCTV 转载）",
+      "url": "http://news.cctv.com/military/20080711/100565.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

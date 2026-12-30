@@ -1,0 +1,142 @@
+{
+  "id": "dc-3-family",
+  "name": { "zh": "DC-3 / C-47“达科他”系列", "en": "Douglas DC-3 / C-47 family" },
+  "aliases": ["DC-3", "C-47", "Dakota", "Skytrain", "Gooney Bird", "达科他", "空中火车", "DC-3家族"],
+  "summary": "从1935年DST/DC-3民用客机发展而来的双发活塞运输机家族。军用型C-47（英联邦称Dakota）在二战中大量生产，苏联Li-2与日本L2D为许可改型；战后数千架剩余机体转入民航和货运，现代Basler BT-67涡桨改装型仍在生产。DC-3作为定期航线主力已退役，但仍有少量机体在特殊商业和极地运输中飞行。",
+  "timeline": [
+    {
+      "id": "dst",
+      "designation": "DST",
+      "designationEn": "Douglas Sleeper Transport",
+      "year": "1935",
+      "status": "retired",
+      "summary": "DC-3的卧铺客机原型；1935年12月17日首飞，1936年由美国航空投入服务，可载14–16名卧铺旅客或24名日间乘客。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "dc-3",
+      "designation": "DC-3",
+      "designationEn": "Douglas DC-3",
+      "year": "1935",
+      "status": "retired",
+      "aircraftId": "dc-3",
+      "summary": "1935年12月17日以DST原型首飞，1936年6月26日投入定期客运；日间型21座、最大32座，民用型生产607架。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "lisunov-li-2",
+      "designation": "Li-2",
+      "designationEn": "Lisunov Li-2",
+      "year": "1939",
+      "status": "retired",
+      "summary": "苏联许可生产的DC-3/C-47改型，1939—1950年生产4,937架，用于苏联及社会主义国家的军民运输。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "showa-l2d",
+      "designation": "L2D",
+      "designationEn": "Showa/Nakajima L2D",
+      "year": "1939",
+      "status": "retired",
+      "summary": "日本昭和/中岛许可生产的DC-3改型，装三菱金星发动机，1939—1945年生产487架，日本海军称“一式输送机”。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c-47",
+      "designation": "C-47",
+      "designationEn": "C-47 Skytrain",
+      "year": "1941",
+      "status": "retired",
+      "summary": "军用型“空中火车”，1941年12月23日首飞；增加大货门、加强地板、吊装装置和滑翔机拖曳用尾锥，二战中大量生产使用。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "c-53",
+      "designation": "C-53",
+      "designationEn": "C-53 Skytrooper",
+      "year": "1941",
+      "status": "retired",
+      "summary": "专用运兵型“空中骑兵”，无C-47的大货门、吊装设备和加强地板；1941年10月开始生产，基本型221架，另有B/C/D改型。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "c-47a",
+      "designation": "C-47A",
+      "designationEn": "C-47A Skytrain",
+      "year": "1942",
+      "status": "retired",
+      "aircraftId": "c-47a",
+      "summary": "C-47采用24V电气系统的改型，1942年起生产，共5,254架（含海军R4D-5），是C-47系列中数量最多的改型之一。",
+      "sourceIds": ["f2", "f4"]
+    },
+    {
+      "id": "c-47b",
+      "designation": "C-47B",
+      "designationEn": "C-47B Skytrain",
+      "year": "1943",
+      "status": "retired",
+      "summary": "为适应中缅印航线的高空性能，换装带两级增压器的R-1830-90发动机，共生产3,364架。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "dc-3s",
+      "designation": "DC-3S",
+      "designationEn": "Super DC-3 (R4D-8/C-117D)",
+      "year": "1949",
+      "status": "retired",
+      "summary": "Super DC-3，机身加长约1米、重新设计外翼和尾翼并换装更大功率发动机；1949年6月23日首飞，民用仅交付5架，美国海军约100架R4D-8/C-117D。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "basler-bt-67",
+      "designation": "BT-67",
+      "designationEn": "Basler BT-67",
+      "year": "1990",
+      "status": "in-service",
+      "summary": "Basler Turbo Conversions对C-47/DC-3机体的现代化改装：换装PT6A-67R涡桨、加长机身并加强结构；1990年首飞，至今仍在生产和使用。",
+      "sourceIds": ["f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Douglas DC-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_DC-3",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Douglas C-47 Skytrain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_C-47_Skytrain",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Douglas DC-3",
+      "publisher": "National Air and Space Museum, Smithsonian Institution",
+      "url": "https://airandspace.si.edu/collection-objects/douglas-dc-3/nasm_A19530075000",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Douglas C-47D Skytrain",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196271/douglas-c-47d-skytrain/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Basler BT-67",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Basler_BT-67",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

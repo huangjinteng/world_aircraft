@@ -1,0 +1,71 @@
+{
+  "id": "he-111-family",
+  "name": { "zh": "亨克尔 He 111 系列", "en": "Heinkel He 111 family" },
+  "aliases": ["He 111", "He111", "Heinkel He 111", "He-111"],
+  "summary": "He 111 家族自 1935 年 V1 首飞，历经 A–F、P 等改型后发展到使用 Jumo 211 的 H 系列；它是德国空军二战中期的中型轰炸机主力，H-6 还承担鱼雷攻击任务。",
+  "timeline": [
+    {
+      "id": "he-111-v1",
+      "designation": "He 111 V1",
+      "designationEn": "Heinkel He 111 V1 prototype",
+      "year": "1935",
+      "status": "prototype",
+      "summary": "1935 年 2 月 24 日首飞的原型，装 BMW VI 液冷 V12；军用原型（V1、V3、V5）翼展 22.6 m，为 B 系列及后续轰炸型奠定基本布局。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "he-111b-1",
+      "designation": "He 111B-1",
+      "designationEn": "Heinkel He 111B-1",
+      "year": "1937",
+      "status": "retired",
+      "summary": "首个量产轰炸型，1937 年 1 月起交付；装 DB 600 系列发动机，最大载弹约 1,500 kg，最大速度约 344 km/h。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "he-111p-2",
+      "designation": "He 111P-2",
+      "designationEn": "Heinkel He 111P-2",
+      "year": "1939",
+      "status": "retired",
+      "summary": "P 系列换装 DB 601 并采用无阶梯式全玻璃机鼻；P-1/P-2 于 1939 年 5 月服役，P-2 加强装甲、增设两侧机枪并装 Lotfernrohr 7 瞄准具。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "he-111h-6",
+      "designation": "He 111H-6",
+      "designationEn": "Heinkel He 111H-6",
+      "year": "1941",
+      "status": "retired",
+      "aircraftId": "he-111h-6",
+      "summary": "H 系列的重要量产改型，1941 年起投产；装 Jumo 211F 系列发动机，可内挂约 2,000 kg 炸弹或外挂 2 枚 LT F5b 鱼雷，兼作水平轰炸机和鱼雷轰炸机。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Heinkel He 111",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heinkel_He_111",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Heinkel He 111",
+      "publisher": "War History",
+      "url": "https://warhistory.org/@msw/article/heinkel-he-111",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Pecios en el Mediterráneo",
+      "publisher": "Revista General de Marina (Armada Española)",
+      "url": "https://armada.defensa.gob.es/archivo/rgm/2016/11/rgmnov2016cap05.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

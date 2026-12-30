@@ -1,0 +1,304 @@
+{
+  "id": "f-16a",
+  "familyId": "f-16-family",
+  "name": {
+    "zh": "F-16A“战隼”",
+    "en": "General Dynamics F-16A Fighting Falcon",
+    "aliases": ["F-16A", "F-16A Block 15", "F-16AM", "战隼", "Viper", "蝰蛇"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "general-dynamics",
+      "role": "prime",
+      "note": "F-16 的原始研制与生产方；1993 年其航空业务出售给洛克希德，后并入洛克希德·马丁"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1976-12-08",
+  "introduced": "1979-01-06",
+  "summary": "F-16A 是 F-16“战隼”家族的单座初始生产型，1976 年 12 月首飞、1979 年起交付美国空军；以四余度电传飞控、9g 过载和单发低成本著称，经 Block 15、OCU/MLU 升级后仍在多国服役。",
+  "overview": [
+    {
+      "text": "F-16A 是 F-16 家族的单座初始生产型，也是轻型战斗机（LWF）计划胜出后的首种量产型。1976 年 10 月 20 日首架全尺寸研制机出厂，12 月 8 日首飞；1978 年 8 月 7 日首架生产标准型首飞，1979 年 1 月 6 日交付美国空军，1980 年 10 月由第 388 战术战斗机联队率先进入作战服役。美国空军共接收 375 架 F-16A 和 125 架 F-16B，交付于 1985 年 3 月完成。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "早期 Block 1/5/10 之间改动有限；Block 15 是首个重大改进，加大了水平尾翼、在进气道下方增加两个挂点并升级 AN/APG-66(V)2 雷达，共生产 983 架（其中 F-16A 900 架），是产量最大的亚型。1980 年代后期起 Block 15 按 OCU 标准改进；荷兰、比利时、挪威、丹麦等欧洲用户又实施 MLU 中期升级，将航电提升到接近 F-16C/D Block 50/52 的水平，并赋予 AIM-120 等武器能力。",
+      "sourceIds": ["s2"]
+    },
+    {
+      "text": "F-16A/B 采用四余度电传飞控、放宽静稳定性、侧杆操纵和 30° 后倾座椅，A/B 型的飞控计算机为模拟式，F-16C/D Block 40 起才改为数字式。其固定武器为 20 mm M61A1 机炮，可挂 AIM-9L“响尾蛇”、Mk 82 炸弹等；Block 15 ADF 是美国唯一具备 AIM-7“麻雀”发射能力的 F-16 亚型。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "美国空军的一线 F-16A/B 已于 1990 年代退役，最后一支 ADF 部队于 2007 年退出现役；但大量 F-16A/B 经 MLU、OCU 和延寿升级后仍在葡萄牙、智利、巴基斯坦、泰国、约旦、委内瑞拉等国使用，阿根廷自 2025 年起接收原丹麦的 F-16A/B MLU。因此本档案按全球范围记为 in-service。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["第四代战斗机", "轻型战斗机", "多用途", "电传飞控", "F-16", "4th generation"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.52,
+      "unit": "m",
+      "basis": "official",
+      "note": "47 ft 8 in（美国海军 F-16A/B 资料）；希尔航空航天博物馆列 49 ft 3.5 in（约 15.02 m）。",
+      "sourceIds": ["s4", "s5"]
+    },
+    "wingspan": {
+      "value": 9.45,
+      "unit": "m",
+      "basis": "official",
+      "note": "31 ft（干净构型）；希尔航空航天博物馆列 32 ft 9.5 in（约 9.99 m）。",
+      "sourceIds": ["s4", "s5"]
+    },
+    "height": {
+      "value": 5.01,
+      "unit": "m",
+      "basis": "official",
+      "note": "16 ft 5 in。",
+      "sourceIds": ["s5"]
+    },
+    "wingArea": {
+      "value": 27.87,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "300 ft²。",
+      "sourceIds": ["s1", "s4"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 7387,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "16,285 lb（希尔航空航天博物馆）；不同批次、设备状态和参考资料之间的空重差异较大。",
+      "sourceIds": ["s4"]
+    },
+    "maxTakeoff": {
+      "value": 17010,
+      "unit": "kg",
+      "basis": "official",
+      "note": "37,500 lb；美国海军资料给出的千克数（16,875 kg）与标准换算有差异，此处按 37,500 lb 换算。",
+      "sourceIds": ["s4", "s5"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2165,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "1,345 mph（美国空军国家博物馆）；其他资料常概括为 Mach 2.0+。",
+      "sourceIds": ["s3"]
+    },
+    "cruiseSpeed": {
+      "value": 929,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "577 mph（希尔航空航天博物馆）。",
+      "sourceIds": ["s4"]
+    },
+    "range": {
+      "value": 2264,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,407 mi（美国空军国家博物馆）；可能为内油/高高度任务口径。",
+      "sourceIds": ["s3"]
+    },
+    "ferryRange": {
+      "value": 3886,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2,415 mi 转场航程（希尔航空航天博物馆）。",
+      "sourceIds": ["s4"]
+    },
+    "combatRadius": {
+      "value": 547,
+      "unit": "km",
+      "basis": "reported",
+      "note": "340 mi 作战半径（希尔航空航天博物馆）。",
+      "sourceIds": ["s4"]
+    },
+    "serviceCeiling": {
+      "value": 16764,
+      "unit": "m",
+      "basis": "reported",
+      "note": "55,000 ft（美国空军国家博物馆）；其他资料常列约 50,000 ft。",
+      "sourceIds": ["s3"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney F100-PW-200",
+      "type": "带加力涡扇发动机",
+      "thrustDry": {
+        "value": 65.3,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "14,670 lbf。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "thrustAfterburner": {
+        "value": 106,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "23,830 lbf；美国空军国家博物馆亦列此值。",
+        "sourceIds": ["s2", "s3"]
+      },
+      "note": "早期 F-16A/B 使用 F100-PW-200，Block 15 OCU 起换装可靠性更高的 F100-PW-220。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度电传飞控（A/B 型采用模拟式飞控计算机）",
+    "features": ["四余度电传，无机械备份", "放宽静稳定性", "侧杆操纵", "迎角与过载限制，最大 9g"],
+    "note": "A/B 型飞控计算机为模拟式；F-16C/D Block 40 起改为数字式。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；可收放，机腹下方装尾钩，用于跑道应急拦阻，不具舰载能力。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6894,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "15,200 lb（1975 年公开的 F-16A 最大外挂载荷）；后期 F-16C 等型号提高到约 17,000 lb，早期 A 型实际可用载荷随挂点、燃油和任务构型变化。",
+      "sourceIds": ["s6"]
+    },
+    "hardpoints": 9,
+    "gun": "1× 20 mm M61A1“火神”六管机炮",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导空空导弹，通常挂翼尖和翼下挂架。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500 lb 级常规炸弹。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "9 个外挂点：2 个翼尖、6 个翼下和 1 个机腹中线挂点。Block 15 ADF 是美国唯一可发射 AIM-7“麻雀”的 F-16 亚型。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-16a/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "葡萄牙蒙特雷尔空军基地门前保存的 F-16A 战斗机",
+      "caption": "葡萄牙蒙特雷尔空军基地门前保存的 F-16A-15-CF（实为前美国空军 83-1090，机身却涂为“15150”），摄于 2022 年基地开放日。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Dynamics_F-16A-15-CF_%E2%80%9815150%E2%80%99_(really_83-1090)_(53705527261).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-16a/photo-2.webp",
+      "width": 1600,
+      "height": 2005,
+      "alt": "葡萄牙空军 F-16A 战斗机接近美国空军 KC-10 加油机准备受油",
+      "caption": "1999 年 3 月，葡萄牙空军一架 F-16A 准备从美国空军 KC-10 加油机接受空中加油。",
+      "author": "SSgt Ken Bergmann, USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F16A_FAP_refuel_KC-10.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view-family",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-16a/three-view-family.png",
+      "width": 1600,
+      "height": 1064,
+      "alt": "F-16“战隼”系列三视图线图",
+      "caption": "F-16“战隼”系列三视图（通用家族线图，并非专门针对 F-16A 改型）。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Dynamics_F-16_Fighting_Falcon_3-view_line_drawing.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "General Dynamics F-16 Fighting Falcon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "General Dynamics F-16 Fighting Falcon variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "General Dynamics F-16A Fighting Falcon",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196735/general-dynamics-f-16a-fighting-falcon/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "F-16A “Fighting Falcon”",
+      "publisher": "Hill Aerospace Museum",
+      "url": "https://www.aerospaceutah.org/f-16a-fighting-falcon/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "F-16A/B Fighting Falcon Fighter",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166130/f-16ab-fighting-falcon-fighter/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Air Force Magazine, October 1975（F-16A 重量与载荷数据）",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/2024/09/AFmag_1975_10.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "b-58a",
+  "familyId": "b-58-family",
+  "name": {
+    "zh": "B-58A“盗贼”",
+    "en": "Convair B-58A Hustler",
+    "aliases": ["B-58A", "B-58", "Hustler", "盗贼", "骗子"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "convair", "role": "prime", "note": "康维尔（通用动力公司旗下）研制并生产B-58，项目采用武器系统总承包模式" }
+  ],
+  "status": "retired",
+  "firstFlight": "1956-11-11",
+  "introduced": "1960-03-15",
+  "retired": "1970-01-31",
+  "summary": "美国空军第一种服役的超音速战略轰炸机，1956年首飞、1960年服役、1970年退役。B-58A以三角翼和四台J79发动机实现Mach 2级飞行，主要依靠机腹组合吊舱和翼下挂架携带核武器，从未用于常规轰炸。",
+  "overview": [
+    {
+      "text": "B-58源于1950年代初美国空军的超音速轰炸机研究，康维尔方案于1952年胜出。原型机1956年11月11日首飞，同年12月30日首次突破Mach 1；共生产116架（含原型、预量产型和B-58A），其中86架为B-58A。B-58A于1960年3月15日进入战略空军司令部服役，同年8月1日宣布形成作战能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-58A采用60°前缘后掠三角翼、四台翼下吊舱内的J79加力涡扇和串列三座舱，乘员为飞行员、雷达领航/轰炸员和防御系统操作员。机身没有内置弹舱，核武器与燃油装在机腹可分离的组合吊舱内；1961—1963年在翼根加装4个挂架，可外挂B43/B61核炸弹。机长29.51米、翼展17.30米、机高9.12米，最大起飞重量80,236千克，最大速度约2,122千米/小时（Mach 2.0），实用升限19,300米。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "B-58A操作复杂、事故率高，使用成本也明显高于B-52；苏联高空防空导弹迫使任务转向低空后，其Mach 2高速优势被大幅削弱。1965年国防部长麦克纳马拉下令在1970年前退役，最后一架于1970年1月31日退役，核打击任务随后由FB-111A接替。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "B-58A创造了多项速度和高度纪录，包括1963年东京—伦敦约12,920千米航线、平均约1,510千米/小时的纪录飞行。B-58B、B-58C等放大改进方案均停留在设计阶段；退役后大部分飞机被拆解，现存8架，多数在博物馆展出或用于展示。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-58A", "盗贼", "超音速", "三角翼", "核打击", "bomber"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员、雷达领航/轰炸员、防御系统操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "三名乘员分坐串列座舱，使用可在高速条件下弹射的封闭式弹射救生舱。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 29.51, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 17.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 9.12, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 143.3, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 25202, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 80236, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2122,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "12,000米高度约Mach 2.0；公开资料另有Mach 2.2以上的纪录飞行",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 980, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 7600, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 3220, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 19300, "unit": "m", "basis": "reported", "note": "约63,400 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 88, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 210, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric J79-GE-5A",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 46, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 67, "unit": "kN", "basis": "reported", "note": "单台约15,000 lbf", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力常规飞控，配自动增稳与自动驾驶系统",
+    "features": [
+      "无尾三角翼布局，升降副翼与方向舵由液压作动",
+      "自动飞行控制系统参与配平、稳定性保持与航向保持",
+      "后期型采用封闭式弹射救生舱"
+    ],
+    "notes": "公开资料对B-58飞控余度细节描述有限；其自动飞行控制系统对配平与速度稳定性十分重要。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架；高着陆速度要求采用高压轮胎并配减速伞。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8820,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大武器载荷19,450磅（8,820千克），为核炸弹与吊舱/挂架组合下的公开值；B-58A从未装备常规炸弹。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 5,
+    "weapons": [
+      {
+        "weaponId": "b43",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "1961—1963年加装翼下挂架后，B-58A可携4枚B43，另可在机腹组合吊舱内携带1枚核武器，总计最多5枚。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "5个外部挂载位置包括1个机腹中心线组合吊舱挂点和4个翼下挂架。B-58A的核武器组合包括机腹吊舱内1枚Mk 39/B53或类似武器，以及翼下4枚B43/B61；本目录只登记B43，B61-12是现役现代化型号，并非B-58A使用的早期B61。B-58A虽研究过常规轰炸能力，但从未装备或投放常规炸弹。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-58a/hero.jpg",
+      "width": 1920,
+      "height": 1229,
+      "alt": "B-58A“呼斯勒”（61-2059“Greased Lightning”）在博物馆展出，三个乘员舱盖打开",
+      "caption": "B-58A“呼斯勒”（61-2059“Greased Lightning”）在战略空军与航空航天博物馆展出，三处乘员舱盖打开。",
+      "author": "Aaron headly",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convair_B-58_Hustler_'Greased_Lightning_-_61-2059.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-58a/photo-2.jpg",
+      "width": 1600,
+      "height": 1252,
+      "alt": "B-58A“呼斯勒”正面特写",
+      "caption": "B-58A“呼斯勒”正面（美国空军资料照片）。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convair_B-58A_Hustler_front_view_061101-F-1234P-021.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/b-58a/photo-3.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": "B-58 外挂核武器与燃油组合吊舱，在卡斯尔航空博物馆展出",
+      "caption": "B-58“呼斯勒”的外挂核武器/燃油组合吊舱，卡斯尔航空博物馆藏。",
+      "author": "Anthony Maw",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-58_weapons_pod_castle.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Convair B-58 Hustler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convair_B-58_Hustler",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Convair B-58A Hustler",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196439/convair-b-58a-hustler/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

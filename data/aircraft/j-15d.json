@@ -1,0 +1,263 @@
+{
+  "id": "j-15d",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-15D（歼-15DH）",
+    "en": "Shenyang J-15D / J-15DH",
+    "aliases": ["J-15D", "J-15DH", "歼15D", "歼-15DH", "飞鲨电子战型", "Flanker-X2"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2016-10",
+  "introduced": "2024-11",
+  "summary": "歼-15系列的双座舰载电子战飞机，2016年10月首飞，2024年11月随歼-15T在珠海航展公开，并被官方称为已批量装备、形成战斗力；2025年9月阅兵中滑跃型官方名称为歼-15DH。该机取消机炮和红外搜索跟踪系统，翼尖装电子战吊舱，翼下和机腹可挂多具干扰吊舱，主要执行编队支援干扰和电子攻击，公开资料多认为其保留空空导弹自卫能力。",
+  "overview": [
+    {
+      "text": "歼-15D是沈飞在歼-15S双座型基础上研制的舰载电子战飞机，2016年10月首飞，2018年进入试飞和作战测试阶段。公开影像显示其取消机头OLS-27红外搜索跟踪系统、30毫米航炮和空速管，换装有源相控阵雷达，并在翼尖、翼下和机腹加装电子战吊舱和天线。",
+      "sourceIds": ["s1", "s7"]
+    },
+    {
+      "text": "与歼-16D类似，歼-15D采用双座布局：前座飞行，后座负责电子战任务。2024年11月国防部称其执行电子战任务，功能类似EA-18G；简氏观察其翼下2具、机腹2具吊舱和翼尖战术干扰接收吊舱，可能覆盖高、中、低不同频段。2025年8月央视报道称其为双座舰载电子战飞机，翼下和翼尖均挂有吊舱，已批量装备海军航空兵。",
+      "sourceIds": ["s4", "s6"]
+    },
+    {
+      "text": "2024年11月，歼-15D首次在珠海航展公开，新华社称其已批量装备海军航空兵并形成战斗力；2025年9月3日阅兵中，官方名称为歼-15DH，与弹射型歼-15DT、歼-15T、歼-35同场受阅。歼-15DH适配辽宁舰、山东舰的滑跃起飞，弹射改进型歼-15DT另档。",
+      "sourceIds": ["s2", "s3", "s5", "s6"]
+    },
+    {
+      "text": "航展公开画面中歼-15D以电子战吊舱为主，未见空空导弹；外界普遍认为其保留霹雳-15等自卫武器，但官方未公布具体空战武器清单。本档案因此将相关空空导弹列为未证实，而不写成已集成。",
+      "sourceIds": ["s1", "s8"]
+    }
+  ],
+  "tags": ["舰载电子战", "电子攻击", "双座", "滑跃起飞", "歼-15DH", "飞鲨", "electronic warfare", "carrier-based"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座电子战飞机，后座为电子战任务操作员，无旅客座位" },
+    "sourceIds": ["s1", "s6"]
+  },
+  "dimensions": {
+    "length": { "value": 22.28, "unit": "m", "basis": "estimated", "note": "按歼-15平台公开尺寸；歼-15D未单独公布", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "estimated", "note": "折叠后约7.4 m；按歼-15平台估计", "sourceIds": ["s1"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "estimated", "note": "按歼-15平台估计", "sourceIds": ["s1"] },
+    "wingArea": { "value": 67.84, "unit": "m²", "basis": "estimated", "note": "按歼-15平台估计", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 17500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-15平台公开估计值；电子战设备会增加空重，实际值未公布",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 33000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-15平台公开估计值；电子战吊舱会占用挂点并增加阻力，实际最大起飞重量未公布",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2300,
+      "unit": "km/h",
+      "basis": "estimated",
+      "note": "按歼-15平台公开估计值；电子战吊舱增加阻力，实际最大速度未公布",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "按歼-15平台公开估计值下调，考虑吊舱阻力和任务载荷；实际航程未公布",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 18000,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "按歼-15平台公开估计值",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-15D的数值化飞行包线；此处按歼-15系列公开估计性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "estimated",
+        "note": "按歼-15系列WS-10B公开值；早期原型机可能使用AL-31F，歼-15D未单独公布发动机型号和推力",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度三轴数字电传飞控",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "四余度飞控系统", "鸭翼三翼面布局"],
+    "note": "沿用歼-15系列的电传体系；电子战任务设备与飞控、导航的交联细节未公开。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，配有着舰尾钩",
+    "notes": "机翼可折叠；歼-15D/歼-15DH为滑跃起飞型，适配辽宁舰、山东舰，不带弹射起飞杆。弹射改进型歼-15DT另档。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-15平台公开值估计；电子战吊舱会占用挂点和载荷，实际任务载荷未公布",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 12,
+    "weapons": [
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "公开资料将霹雳-15列为歼-15D可能的自卫武器；官方未公布集成状态，航展画面以吊舱为主",
+        "sourceIds": ["s1", "s8"]
+      },
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "公开资料认为歼-15D可能保留近距格斗导弹能力，但无官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "unconfirmed",
+        "note": "公开资料将鹰击-91列为歼-15系列可用反辐射武器；歼-15D是否挂载未获官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "unconfirmed",
+        "note": "公开资料将鹰击-83K列为歼-15系列可用反舰武器；歼-15D以电子战任务为主，是否集成该弹未获官方确认",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "作为电子战飞机，歼-15D的主要外挂为翼尖、翼下和机腹电子战吊舱，取消30毫米机炮和红外搜索跟踪系统以腾出设备空间；官方公开画面未展示空空导弹。公开资料多认为其保留霹雳-15/霹雳-10自卫能力，但本档案未把未获官方确认的型号写成integrated。",
+    "sourceIds": ["s1", "s2", "s4", "s8"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-15d/hero.jpg",
+      "width": 5250,
+      "height": 3938,
+      "alt": "两架单座歼-15T与中间的双座歼-15D编队飞行，歼-15D放出伙伴加油软管。",
+      "caption": "2024年11月15日，珠海航展飞行展示中的两架歼-15T（上、下）与一架歼-15D（中间双座机，放出伙伴加油软管）。",
+      "author": "Z3144228",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_J-15Ts_and_a_J-15D_in_Zhuhai_airshow_2024.jpg",
+      "sourceTitle": "File:Two J-15Ts and a J-15D in Zhuhai airshow 2024.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-15d/photo-2.jpg",
+      "width": 1600,
+      "height": 890,
+      "alt": "作为歼-15D家族参考的歼-15T舰载战斗机，停放在福建舰甲板上。",
+      "caption": "2025年11月，中国海军歼-15T舰载战斗机在福建舰上。此图为歼-15D的家族参考图，并非歼-15D。",
+      "author": "中国新闻社",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-15T.jpg",
+      "sourceTitle": "File:J-15T.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "从中国航展看新时代海军航空兵建设发展成就",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/20241112/ca26b652787b41ac92a28fcde9852049/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "歼15D首次亮相！",
+      "publisher": "新华网（来源：航空强国）",
+      "url": "http://www.news.cn/milpro/20241109/1445d368013d4a61a6953f0b373100b3/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Airshow China 2024: China unveils operationalised J-15D electronic warfare aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/airshow-china-2024-china-unveils-operationalised-j-15d-electronic-warfare-aircraft",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "阅兵现场丨舰载机梯队：四型舰载机同时公开亮相",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/politics/20250903/7936d72ad35c4d94afe8faf48cd4c68e/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "未来无形战场上的利剑！我国新质战力打通“空天链路”",
+      "publisher": "新华网（来源：CCTV4）",
+      "url": "https://www.news.cn/milpro/20250815/5c14f4dde87645308b2ac9c7be30461f/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "装备 | 外媒：双座型歼-15或正进行测试",
+      "publisher": "新浪军事（转载参考消息）",
+      "url": "https://mil.news.sina.com.cn/2018-12-24/doc-ihmutuee2264708.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "Electronic warfare version of J-15, CH-7 stealth UAV debut at Zhuhai",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/2024/11/electronic-warfare-version-of-j-15-ch-7-stealth-uav-debut-at-zhuhai/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

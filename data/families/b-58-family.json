@@ -1,0 +1,62 @@
+{
+  "id": "b-58-family",
+  "name": { "zh": "B-58“盗贼”系列", "en": "Convair B-58 Hustler family" },
+  "aliases": ["B-58", "Hustler", "盗贼", "骗子", "B-58A"],
+  "summary": "美国第一种服役的超音速战略轰炸机家族。康维尔B-58A以三角翼、四台J79发动机和机腹核武器/燃油组合吊舱实现Mach 2级飞行，1960—1970年服役；B-58B、B-58C等放大改进方案均未建造。",
+  "timeline": [
+    {
+      "id": "xb-58",
+      "designation": "XB-58",
+      "designationEn": "Convair XB-58",
+      "year": "1956",
+      "status": "prototype",
+      "summary": "两架原型机，1956年11月11日首飞，验证了60°前缘后掠三角翼、四台翼下J79发动机和机腹核武器/燃油组合吊舱布局；1956年12月30日首次突破Mach 1。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-58a",
+      "designation": "B-58A",
+      "designationEn": "Convair B-58A Hustler",
+      "year": "1960",
+      "status": "retired",
+      "aircraftId": "b-58a",
+      "summary": "1960年3月15日进入作战部队，同年8月1日宣布形成作战能力；共生产86架B-58A，1961—1963年加装翼下挂架后可携最多5枚核武器；1970年1月31日退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "b-58b",
+      "designation": "B-58B",
+      "designationEn": "Convair B-58B (proposed)",
+      "status": "cancelled",
+      "summary": "放大机体、换装J79-GE-9并增加鸭翼的改进方案，规划具备常规武器投放能力；原型机订购后在开工前取消，未建造。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-58c",
+      "designation": "B-58C",
+      "designationEn": "Convair B-58C (proposed)",
+      "year": "1961",
+      "status": "cancelled",
+      "summary": "以J58发动机为动力、机体更大的Mach 3级方案，1961年初取消；未建造。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Convair B-58 Hustler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convair_B-58_Hustler",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Convair B-58A Hustler",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196439/convair-b-58a-hustler/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "k-8",
+  "familyId": "k-8-family",
+  "name": {
+    "zh": "教练-8",
+    "en": "Hongdu JL-8 / K-8 Karakorum",
+    "aliases": ["K-8", "Karakorum-8", "Karakoram-8", "JL-8", "教-8", "K-8E", "K-8P", "K-8W"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["cn", "pk"],
+  "organizations": [
+    { "id": "hongdu", "role": "prime", "note": "主承包商，负责设计、总装与主要生产（原南昌飞机厂）" },
+    { "id": "pakistan-aeronautical-complex", "role": "partner", "note": "参与联合研制，并在卡姆拉飞机厂组装/生产巴基斯坦型" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1990-11-21",
+  "introduced": "1994",
+  "summary": "中国洪都航空工业集团与巴基斯坦航空综合企业联合研制的串列双座中级喷气教练/轻型攻击机，1990年首飞。巴基斯坦于1994年接收首批 K-8，中国空军自1998年6月起接收教练-8（JL-8）；该机已出口多国，并发展出 K-8E、K-8P、K-8W 等改型，兼具轻型攻击能力。",
+  "overview": [
+    {
+      "text": "K-8（Karakorum-8）源于1986年中国与巴基斯坦的合作，1987年在南昌飞机厂开始设计，中方总设计师石屏、巴方总设计师尤纳斯分别领导两国团队。首架原型机于1990年11月21日首飞，1992年启动小批量生产，巴基斯坦空军1994年接收首批6架；中国空军自1998年6月起接收教练-8（JL-8）。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "该机为下单翼、串列双座、单发涡扇布局，采用常规拉杆/液压飞行操纵（非电传）和可收放前三点式起落架，配马丁·贝克 MK-10L 零-零弹射座椅。国内型装 AI-25TLK（后国产化为 WS-11）涡扇发动机，出口型 K-8E/K-8P 使用霍尼韦尔 TFE731-2A-2A；机身结构设计寿命约8,000飞行小时。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "K-8 除训练外还可承担近距支援和空战任务：机身中线可挂23 mm机炮吊舱，4个翼下挂点可挂火箭巢、炸弹、副油箱或 PL-5 系列空空导弹，最大外挂约1,000 kg。该机已出口至巴基斯坦、埃及、缅甸、孟加拉国、斯里兰卡、委内瑞拉、玻利维亚、赞比亚、加纳、纳米比亚、苏丹、老挝、安哥拉、津巴布韦等十余国；埃及以中国散件组装并生产 K-8E。2024年5月解放军石家庄飞行学院结束 JL-8 训练，2026年哈萨克斯坦计划采购 K-8 替换 L-39。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["教练机", "中级教练机", "喷气教练机", "K-8", "JL-8", "喀喇昆仑", "trainer", "jet trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 11.6, "unit": "m", "basis": "reported", "note": "38 ft 1 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.63, "unit": "m", "basis": "reported", "note": "31 ft 7 in。", "sourceIds": ["s1"] },
+    "height": { "value": 4.1, "unit": "m", "basis": "reported", "note": "13 ft 5 in；GlobalSecurity 列为 4.21 m。", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 17.02, "unit": "m²", "basis": "reported", "note": "GlobalSecurity 数据。", "sourceIds": ["s3"] }
+  },
+  "weights": {
+    "empty": { "value": 2687, "unit": "kg", "basis": "reported", "note": "5,924 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 4330, "unit": "kg", "basis": "reported", "note": "9,546 lb；AVIC K8W 页面为 4,468 kg。", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 800, "unit": "km/h", "basis": "official", "note": "Mach 0.75；AVIC K8W 与维基百科一致。", "sourceIds": ["s1", "s2"] },
+    "range": {
+      "value": 2250,
+      "unit": "km",
+      "basis": "official",
+      "note": "AVIC K8W 最大航程；GlobalSecurity 列机内航程 1,560 km、带副油箱转场航程 2,140 km。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 13290,
+      "unit": "m",
+      "basis": "official",
+      "note": "AVIC K8W 升限；维基百科列 13,000 m，GlobalSecurity 列 13,600 m。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "rateOfClimb": { "value": 30, "unit": "m/s", "basis": "official", "note": "AVIC K8W 最大爬升率。", "sourceIds": ["s2"] },
+    "wingLoading": { "value": 254.4, "unit": "kg/m²", "basis": "reported", "note": "52.11 lb/sq ft。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Ivchenko-Progress AI-25TLK / 涡扇-11（WS-11）",
+      "type": "涡扇发动机（无加力）",
+      "thrustDry": {
+        "value": 16.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "国内型用 AI-25TLK（16.9 kN），后改用国产化 WS-11；出口型 K-8E/K-8P 用霍尼韦尔 TFE731-2A-2A（15.6 kN）。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压操纵（非电传）",
+    "features": ["刚性拉杆传动", "副翼不可逆液压助力", "升降舵与方向舵可逆拉杆操纵", "前后座联动"],
+    "note": "K-8V 变稳验证机改装模拟电传飞控系统，用于模拟其他机型特性。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "液压刹车并可前轮转向。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 1000, "unit": "kg", "basis": "reported", "note": "外挂燃油与武器合计；4个翼下挂点各250 kg，机身中线挂点可挂23 mm机炮吊舱。", "sourceIds": ["s1"] },
+    "hardpoints": 5,
+    "gun": "可选 1× 23 mm 机炮吊舱（机身中线挂点）",
+    "weapons": [
+      {
+        "weaponId": "pl-5",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "K-8P/K-8W 等出口型可挂 PL-5 系列红外空空导弹；K-8P 资料列 PL-5/PL-7，K-8W 及哈萨克斯坦方案提到 PL-5E。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "K-8NG 方案进一步增加精确制导对地武器与瞄准吊舱；基础型公开武装配置以23 mm机炮吊舱、火箭巢、炸弹和近距空空导弹为主。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/k-8/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "中国空军教-8（JL-8）喷气教练机在2025年长春航空展上",
+      "caption": "2025年9月21日，中国空军教-8（JL-8，K-8的国内型号）在2025空军航空开放活动（长春航空展）上。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JL-8_at_China%27s_Air_Force_Aviation_Open_Activity_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/k-8/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "埃及空军K-8E教练机在2015年马耳他国际航空展上",
+      "caption": "2015年9月26日，埃及空军K-8E“喀喇昆仑”在2015年马耳他国际航空展上进行地面展示。",
+      "author": "Oren Rozen",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MIAS_260915_EAF_K-8E_02.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/k-8/photo-3.jpg",
+      "width": 1600,
+      "height": 1065,
+      "alt": "巴基斯坦空军K-8P“喀喇昆仑”教练机在2010年珠海航展上",
+      "caption": "2010年11月17日，巴基斯坦空军K-8P“喀喇昆仑”在2010年中国国际航空航天博览会（珠海航展）上。",
+      "author": "3GO*CHN-405/mjordan_6",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakistan_Air_Force_Hongdu_K-8P_Karakorum_Jordan.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hongdu JL-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_JL-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "K8W",
+      "publisher": "Aviation Industry Corporation of China (AVIC)",
+      "url": "https://en.avic.com/c/2021-06-24/525810.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "K-8 Karakorum Specifications",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/k-8-specs.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Displacing Russia, China scores aircraft sales in Kazakhstan",
+      "publisher": "Asian Military Review",
+      "url": "https://www.asianmilitaryreview.com/2026/09/displacing-russia-china-scores-aircraft-sales-in-kazakhstan-foc/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "K8基础教练机",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.avic.com/c/2015-08-06/529059.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

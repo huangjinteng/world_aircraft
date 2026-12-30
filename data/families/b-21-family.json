@@ -1,0 +1,70 @@
+{
+  "id": "b-21-family",
+  "name": { "zh": "B-21“突袭者”系列", "en": "Northrop Grumman B-21 Raider family" },
+  "aliases": ["B-21", "B-21A", "Raider", "突袭者", "LRS-B"],
+  "summary": "美国空军新一代隐身战略轰炸机家族，源于远程打击轰炸机（LRS-B）计划。B-21A于2022年12月公开、2023年11月首飞，截至2026年仍处于飞行与武器试验阶段，计划2027年开始交付作战部队，逐步接替B-1B和B-2A。",
+  "timeline": [
+    {
+      "id": "lrsb",
+      "designation": "LRS-B（远程打击轰炸机）",
+      "designationEn": "Long Range Strike Bomber",
+      "year": "2011",
+      "status": "prototype",
+      "summary": "2011年启动的保密计划，2014年7月发布方案征询、2015年10月选定诺斯罗普·格鲁曼，2016年9月命名为B-21“突袭者”；项目由空军快速能力办公室管理。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-21a",
+      "designation": "B-21A",
+      "designationEn": "Northrop Grumman B-21A Raider",
+      "year": "2023",
+      "status": "testing",
+      "aircraftId": "b-21a",
+      "summary": "2022年12月2日首架试验机公开亮相，2023年11月10日首飞；2025年9月11日第二架试验机首飞，2026年4月完成KC-135空中受油试验，11月13日宣布完成首次常规武器投放试验（未公布弹种）。尚未形成作战能力。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "b-21a-initial-fielding",
+      "designation": "B-21A 初始部署（计划）",
+      "designationEn": "B-21A initial operational fielding (planned)",
+      "year": "2027",
+      "status": "planned",
+      "summary": "美空军计划2027年使首架作战型B-21抵达南达科他州埃尔斯沃思空军基地；2026年11月官方仍表示试验与生产正朝该节点推进，实际日期可能受试验进度影响。",
+      "sourceIds": ["f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Northrop Grumman B-21 Raider",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_B-21_Raider",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "B-21 Raider Advances into Weapons Testing",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/b-21/b-21-raider-advances-into-weapons-testing",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "B-21 Raider accelerates delivery of long-range strike capability",
+      "publisher": "U.S. Strategic Command / Air Force News Service",
+      "url": "https://www.stratcom.mil/Media/News/News-Article-View/Article/4461982/b-21-raider-accelerates-delivery-of-long-range-strike-capability/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Northrop Grumman Advances B-21 Raider Across Test and Production",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/b-21/northrop-grumman-advances-b-21-raider-across-test-and-production",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

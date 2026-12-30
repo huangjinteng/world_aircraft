@@ -1,0 +1,232 @@
+{
+  "id": "i-16-type-24",
+  "familyId": "i-16-family",
+  "name": {
+    "zh": "波利卡尔波夫 I-16 Type 24",
+    "en": "Polikarpov I-16 Type 24",
+    "aliases": ["I-16 Type 24", "I-16 24型", "Ishak", "Ishak-24", "Mosca", "伊沙克"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [{ "id": "polikarpov", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1939",
+  "introduced": "1939",
+  "summary": "I-16 Type 24 是苏联波利卡尔波夫 I-16 单翼战斗机的 1939 年改型，也是该系列最后的主要战斗机亚型之一。它装 M-63 星形发动机和四挺 ShKAS 机枪，以独立襟翼、尾轮和加强结构改善了早期型的起降问题；在苏德战争初期仍是苏联空军的主力战斗机之一。",
+  "overview": [
+    {
+      "text": "I-16 是世界上首批批量生产的低单翼、可收放起落架和封闭座舱战斗机之一；TsKB-12 原型于 1933 年 12 月 30 日首飞，1934 年以 I-16 名称服役。Type 24 在 1939 年投产，换装起飞功率 1,100 hp 的 M-63 发动机，并以独立着陆襟翼取代早期型的下垂副翼，增加尾轮和右侧第二座舱门。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Type 24 的标准武器为 4 挺 7.62 mm ShKAS 机枪（2 挺在机头上方同步射击，2 挺在机翼）；翼下可挂 6 枚 RS-82 火箭或 2 枚 100 kg 级炸弹，最大炸弹载荷 200 kg。它在 1941 年苏德战争爆发时仍在苏联空军一线服役；I-16 系列参加过苏芬战争。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "I-16 在西班牙内战、中国战场、哈拉哈河/诺门罕、苏芬战争和卫国战争初期参战。到 1940 年代初，面对 Bf 109 等新式战斗机，I-16 已显落后；Type 24 的起降速度较高，纵向稳定性和操纵特性对飞行员要求较高，但结构简单、产量大。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "截至 2026 年，I-16 已无现役军事使用。多架 Type 24 保存在博物馆或私人手中，其中西班牙 Fundación Infante de Orleans 的 EC-JRK 于 2024 年 2 月恢复飞行；军事航空博物馆的 Type 24（序列号 2421028）于 1939 年底由高尔基第 21 工厂生产，1941/42 年在卡累利阿损失，1991 年回收修复。该馆馆藏机现装现代仿制的 ASz-62 发动机，并非原装 M-63。",
+      "sourceIds": ["s2", "s3"]
+    }
+  ],
+  "tags": ["二战", "苏联空军", "I-16", "Ishak", "活塞战斗机", "低单翼", "WWII", "VVS"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 6.13, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.25, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 14.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "军事航空博物馆按英制列机长 20 ft 1 in（约 6.12 m）、翼展 29 ft 6 in（约 8.99 m）；本档案取英语维基公制规格。"
+  },
+  "weights": {
+    "empty": { "value": 1490, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": {
+      "value": 1941,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量（loaded weight）；不同资料对“正常”和“最大”起飞重量的口径略有差异。",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 489,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "3,000 m 高度；军事航空博物馆馆藏机（现代 ASz-62 发动机）列 303 mph（约 488 km/h）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": {
+      "value": 700,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱；军事航空博物馆列 248 mi（约 399 km），可能为内油或馆藏机数据。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 9700,
+      "unit": "m",
+      "basis": "reported",
+      "note": "军事航空博物馆列 29,530 ft（约 9,000 m）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "rateOfClimb": {
+      "value": 14.7,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "初始爬升率；军事航空博物馆列 2,890 ft/min（约 14.7 m/s）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "wingLoading": { "value": 134, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov M-63",
+      "type": "9 缸星形风冷活塞发动机，带机械增压器",
+      "power": {
+        "value": 820,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "起飞功率 1,100 hp（约 820 kW）；高空/额定功率约 900 hp。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "装两叶变距螺旋桨；军事航空博物馆馆藏机现装现代仿制的 ASz-62（1,000 hp），并非原装 M-63。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式主飞控（无动力助力）",
+    "features": [
+      "副翼沿翼后缘布置，早期型可下垂 15° 兼作襟翼",
+      "Type 24 改用独立着陆襟翼，不再使用下垂副翼",
+      "飞行员通过驾驶杆和脚蹬直接驱动操纵面"
+    ],
+    "notes": "Type 24 的操纵仍为机械传动，无液压助力；主起落架由座舱右侧的手摇绞盘通过钢索收放，系统复杂且可靠性有限。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主轮向内收入机翼，Type 24 起加装尾轮",
+    "notes": "主起落架由飞行员手摇丝杠/钢索收放，结构复杂且易卡滞；Type 24 以固定尾轮取代此前的尾橇，尾轮不收起。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2 个翼下挂架，可带 2 × 100 kg 炸弹。胜利博物馆指出 I-16 的 500 kg 是全机载荷、最大炸弹载荷为 200 kg；DCS 的 Type 24 飞行手册也列炸弹载荷 200 kg。英语维基 Type 24 规格却把 500 kg 写成炸弹载荷，疑为混淆了有效载荷与炸弹载荷。",
+      "sourceIds": ["s4", "s5"]
+    },
+    "hardpoints": 2,
+    "gun": "4 × 7.62 mm ShKAS 机枪（机头上方 2 挺同步、机翼 2 挺）",
+    "weapons": [
+      {
+        "weaponId": "ofab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "I-16 Type 24 的翼下 2 个挂架可各挂 1 枚 100 kg 级炸弹，共 200 kg。公开资料多以 FAB-100 指称这一级别；taxonomy 中的 OFAB-100 为同吨位高爆/破片弹，但检索到的公开资料没有单独列出 I-16 使用 OFAB-100 的记录，具体弹型仍待核实。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "翼下挂架另可挂 6 × RS-82 火箭（火箭导轨不计入炸弹挂架）。英语维基把 500 kg 写成炸弹载荷；本档案按胜利博物馆“全机载荷 500 kg、最大炸弹载荷 200 kg”及 DCS Type 24 手册取 200 kg。",
+    "sourceIds": ["s1", "s4", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/i-16-type-24/i-16-navy-1939.jpg",
+      "width": 1600,
+      "height": 1001,
+      "alt": "1939 年苏联海军航空兵的 I-16 战斗机",
+      "caption": "苏联海军航空兵的 I-16 战斗机（1939 年；Commons 将本图归入 I-16 Type 24 分类）",
+      "author": "Soviet reporter（苏联记者，姓名未详）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_I-16,_Navy_aviation.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "kola-1941",
+      "type": "photo",
+      "src": "/media/aircraft/i-16-type-24/i-16-kola-1941.jpg",
+      "width": 1024,
+      "height": 675,
+      "alt": "1941 年科拉半岛上的 I-16 战斗机",
+      "caption": "1941 年科拉半岛上的 I-16 战斗机（叶夫根尼·哈尔代摄；Commons 归入 I-16 Type 24 分类）",
+      "author": "Yevgeny Khaldei",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%98-16.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/i-16-type-24/i-16-cockpit.jpg",
+      "width": 3073,
+      "height": 2274,
+      "alt": "美国弗吉尼亚军事航空博物馆藏 I-16 Type 24 修复机的座舱",
+      "caption": "美国弗吉尼亚军事航空博物馆所藏 I-16 Type 24 修复机的座舱（2012 年摄）",
+      "author": "aaronx",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-10-18_14-30-27.D200.AirMuseum.hdr.2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Polikarpov I-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polikarpov_I-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Polikarpov I-16",
+      "publisher": "Military Aviation Museum",
+      "url": "https://www.militaryaviationmuseum.org/aircraft/polikarpov-i-16/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Polikarpov returns to flight in Spain",
+      "publisher": "Key.Aero (Key Publishing)",
+      "url": "https://www.key.aero/article/polikarpov-returns-flight-spain",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "DCS: I-16 Flight Manual (Russian)",
+      "publisher": "Eagle Dynamics",
+      "url": "https://www.digitalcombatsimulator.com/upload/iblock/090/s80kkd0lv134texezn7d52ouxv9jigs6/DCS%20I-16%20Flight%20Manual%20RU.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Истребитель И-16 тип 10 (СССР)",
+      "publisher": "Музей Победы (Victory Museum, Moscow)",
+      "url": "https://victorymuseum.ru/external-navigation/bvs-i-protivovozdushnye-sooruzheniya/38006/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

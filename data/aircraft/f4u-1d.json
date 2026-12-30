@@ -1,0 +1,201 @@
+{
+  "id": "f4u-1d",
+  "familyId": "f4u-family",
+  "name": {
+    "zh": "沃特 F4U-1D“海盗”",
+    "en": "Vought F4U-1D Corsair",
+    "aliases": ["F4U-1D", "Corsair", "海盗", "FG-1D", "Corsair Mk IV"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [{ "id": "vought", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1944",
+  "introduced": "1944-04",
+  "summary": "F4U“海盗”的舰载战斗轰炸型，1944 年 4 月推出。它换装注水加力 R-2800 发动机，可挂 3,000 lb 炸弹与 HVAR 火箭，是太平洋战场对地攻击的重要机型。",
+  "overview": [
+    {
+      "text": "F4U-1D 是 1944 年 4 月推出的舰载战斗轰炸型，换装带注水加力的 R-2800-8W 发动机，翼下增加火箭发射轨并保留机腹和翼下共 3 个炸弹/副油箱挂点。它在 F4U-1A 基础上采用单片式气泡座舱，并保留可折叠机翼和着舰钩。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "该机继承倒海鸥翼布局和六挺 .50 机枪，可挂 3 枚 1,000 lb 级炸弹与 8 枚 5 in HVAR，是太平洋战场美国海军和海军陆战队对地攻击的重要机型。战后 F4U-1D 继续在朝鲜战争、法属印度支那等地使用，美国海军陆战队还装备了由 F4U-6 改称的 AU-1 专用攻击型。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "美国海军", "美国海军陆战队", "F4U", "Corsair", "海盗", "舰载战斗机", "WWII"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座舰载战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 10.16, "unit": "m", "basis": "reported", "sourceIds": ["s3"] },
+    "wingspan": { "value": 12.49, "unit": "m", "basis": "reported", "note": "机翼折叠后宽度约 5.19 m。", "sourceIds": ["s3"] },
+    "height": { "value": 4.48, "unit": "m", "basis": "reported", "note": "机翼展开时；折叠后约 4.98 m。", "sourceIds": ["s3"] },
+    "wingArea": { "value": 29.17, "unit": "m²", "basis": "reported", "sourceIds": ["s3"] }
+  },
+  "weights": {
+    "empty": { "value": 4089, "unit": "kg", "basis": "reported", "note": "9,014 lb。", "sourceIds": ["s3"] },
+    "maxTakeoff": {
+      "value": 6350,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "美国海军 F4U-1D 性能手册的最大起飞重量约 14,000 lb；规格表列战斗重量 5,482 kg。",
+      "sourceIds": ["s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 671,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,096 m 高度、无火箭发射轨和挂架的干净构型；带 MK5-1 发射轨和挂架时约 658 km/h。另有注水加力后 425 mph（684 km/h）的记载。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "rateOfClimb": { "value": 17.12, "unit": "m/s", "basis": "reported", "note": "海平面初始爬升率。", "sourceIds": ["s3"] },
+    "range": {
+      "value": 2414,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 1×150 gal 副油箱；带 2×150 gal 副油箱时约 3,050 km。",
+      "sourceIds": ["s3"]
+    },
+    "ferryRange": { "value": 4039, "unit": "km", "basis": "reported", "note": "转场构型，内部燃油加 3 个副油箱共约 712 gal。", "sourceIds": ["s3"] },
+    "serviceCeiling": { "value": 12192, "unit": "m", "basis": "reported", "note": "40,000 ft。", "sourceIds": ["s3"] },
+    "wingLoading": { "value": 188, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney R-2800-8W Double Wasp",
+      "type": "双排 18 缸星形气冷活塞发动机，带注水加力",
+      "power": { "value": 1678, "unit": "kW", "basis": "reported", "note": "注水加力最大约 2,250 bhp；正常额定 2,000 bhp（约 1,491 kW）。", "sourceIds": ["s3"] },
+      "notes": "驱动 3 叶 Hamilton Standard 恒速螺旋桨，直径约 3.99 m。",
+      "sourceIds": ["s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（钢索与推拉杆）",
+    "features": ["副翼与升降舵采用推拉杆操纵", "方向舵采用钢索操纵", "配平片可调", "无动力飞行控制助力"],
+    "notes": "倒海鸥翼使主起落架支柱较长，配合大直径螺旋桨带来较高的座舱位置和起降视界；机械操纵在低速时较为直接。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式，主轮向内收起并旋转平放，尾轮可收放",
+    "notes": "舰载型配有着舰钩；机翼向上折叠以节省航母甲板和机库空间。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1361,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "机腹挂点 1×1,000 lb，两翼下挂点各 1×1,000 lb，共 3,000 lb（1,361 kg）；另可带 8×5 in HVAR，火箭不计入该数值。",
+      "sourceIds": ["s3"]
+    },
+    "hardpoints": 3,
+    "gun": "6× 12.7 mm AN/M2 Browning 机枪，共 2,400 发（每挺约 400 发）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "机腹和翼下挂点可携带 500 lb 级通用炸弹（AN-M64 为代表），也可挂 1,000 lb 级炸弹或副油箱。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "hvar",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "翼下固定火箭发射轨可带 8 枚 5 in HVAR（每侧 4 枚）；与炸弹挂载可同时使用。",
+        "sourceIds": ["s1", "s3"]
+      }
+    ],
+    "notes": "F4U-1D 的固定火箭发射轨带来一定阻力：带发射轨和挂架时最大速度比干净构型低约 13 km/h。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f4u-1d/hero.jpg",
+      "width": 3520,
+      "height": 2319,
+      "alt": "美国国家航空航天博物馆乌德瓦-哈齐中心展出的 F4U-1D“海盗”",
+      "caption": "F4U-1D“海盗”在史蒂文·乌德瓦-哈齐中心展出（2016 年摄）",
+      "author": "Jarek Tuszyński",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASM_-_Vought_F4U-1D_Corsair_-_side.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "kadena-1945",
+      "type": "photo",
+      "src": "/media/aircraft/f4u-1d/kadena-1945.jpg",
+      "width": 1886,
+      "height": 1410,
+      "alt": "1945 年 4 月驻冲绳嘉手纳基地的美国海军陆战队 VMF-322 中队 F4U-1D",
+      "caption": "1945 年 4 月，美国海军陆战队 VMF-322 中队的 F4U-1D 停放在冲绳嘉手纳基地",
+      "author": "U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F4U-1D_of_VMF-322_at_Kadena_1945.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "formation-1945",
+      "type": "photo",
+      "src": "/media/aircraft/f4u-1d/formation-1945.jpg",
+      "width": 1535,
+      "height": 1152,
+      "alt": "1945 年 VBF-6 中队的四架 F4U-1D“海盗”编队飞行",
+      "caption": "1945 年，美国海军 VBF-6 中队的四架 F4U-1D“海盗”编队飞行",
+      "author": "U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_Vought_F4U-1D_Corsair_of_VBF-6_in_flight,_in_1945.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Vought F4U Corsair",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Vought F4U-1D Corsair",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/vought-f4u-1d-corsair/nasm_A19610124000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "F4U (航空機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/F4U_(%E8%88%AA%E7%A9%BA%E6%A9%9F)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "F4U-1D Corsair: Airplane Characteristics & Performance",
+      "publisher": "U.S. Navy / WWII Aircraft Performance",
+      "url": "https://www.wwiiaircraftperformance.org/f4u/f4u-1d-acp.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

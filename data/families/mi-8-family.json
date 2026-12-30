@@ -19,6 +19,7 @@
       "designationEn": "Mi-8T Hip-C",
       "year": "1965",
       "status": "in-service",
+      "aircraftId": "mi-8t",
       "summary": "首个量产型，1965 年开始生产、1967 年进入苏联空军；装 TV2-117 发动机，可载 24 名士兵，可挂火箭巢与机枪。",
       "sourceIds": ["f1"]
     },

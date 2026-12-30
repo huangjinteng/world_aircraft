@@ -1,0 +1,134 @@
+{
+  "id": "b707-320b",
+  "familyId": "b707-family",
+  "name": {
+    "zh": "波音 707-320B",
+    "en": "Boeing 707-320B",
+    "aliases": ["707-320B", "Boeing 707-320B", "707-320B Intercontinental", "707-320B 洲际型"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "波音民用飞机公司研制与生产，1962 年投入航线" }
+  ],
+  "status": "retired",
+  "firstFlight": "1962-01-31",
+  "introduced": "1962-06",
+  "retired": "2007",
+  "summary": "波音 707-320 洲际型的涡扇改进型，1962 年 1 月首飞、同年 6 月由泛美航空投入运营。换装四台 JT3D 涡扇并采用低阻翼尖和新的机翼细节，典型两舱 141 座、最多 189 座，航程约 9,260 km，是 1960 年代跨大西洋和跨太平洋干线的主力。该型 175 架全部新造，民用型最终于 2007 年退出定期客运。",
+  "overview": [
+    {
+      "text": "707-320 洲际型于 1958 年 1 月首飞、1959 年 8 月由泛美航空投入运营；-320B 改用 JT3D 涡扇，并在 -320 基础上增加内侧第二个翼根折点、锯齿形前缘和低阻翼尖，翼展增加约 0.9 m。该型全部为新造，共 175 架；1962 年 5 月取证，6 月起由泛美航空投入运营。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "707-320B 采用 35° 后掠翼、翼下吊挂四台 JT3D 涡扇和三人制驾驶舱，机身宽 3.76 m、六列布局。典型两舱 141 座、最大 189 座；公开规格表列巡航 478–525 kn（约 885–972 km/h）、使用空重 148,800 lb（67,495 kg）、最大起飞重量 333,600 lb（151,318 kg）。NASA 一项以 707-320B 为基准的降噪研究列其标准布局 149 座、巡航 Mach 0.90、使用高度上限 42,000 ft（12,800 m）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "-320B Advanced 从 1965 年起采用 -320C 的三段式前缘襟翼和加强起落架，取消腹鳍，最大起飞重量提高到 335,000 lb（约 152 t）；-320C 为客货转换型，共生产 335 架，是 707 产量最大的改型。泛美等航空公司将 -320B 用于北大西洋和跨太平洋远程航线，1980 年代通过静音改装延长了服役寿命。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "707-320B 的民用运营在 2000 年代结束：阿根廷 LADE 的 707-320B 于 2007 年退出定期航线，整个 707 民航客运则持续到 2013 年 4 月，最后一次民用 707 飞行发生于 2019 年。以 707-320B 为基础改装的 VC-137C 曾长期担任美国总统专机，SAM 26000 现陈列于美国空军国家博物馆；E-3、E-6、E-8 等军用派生型仍以 707 机体为基础。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["喷气客机", "四发客机", "远程客机", "波音707", "涡扇客机", "跨大西洋", "窄体客机", "已退役"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "机长、副驾驶与飞行工程师" },
+    "passengers": { "typical": 141, "max": 189, "note": "典型两舱 141 座（最大航程条件）；最大 189 座；-320C 可增至 219 座；NASA 研究列标准布局 149 座" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 46.61, "unit": "m", "basis": "reported", "note": "152 ft 11 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 44.42, "unit": "m", "basis": "reported", "note": "145 ft 9 in；-320 为 142 ft 5 in，-320B 采用低阻翼尖后加长", "sourceIds": ["s1"] },
+    "height": { "value": 12.8, "unit": "m", "basis": "reported", "note": "42 ft 0 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 283.4, "unit": "m²", "basis": "reported", "note": "3,050 ft²", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 67495, "unit": "kg", "basis": "reported", "note": "148,800 lb，国际布局使用空重；NASA 研究另列 145,000 lb（65,770 kg）基准", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 151318, "unit": "kg", "basis": "reported", "note": "333,600 lb；早期 -320B 为 328,000 lb（约 148,780 kg），后期 Advanced 构型可达 335,000 lb（约 151,950 kg）", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1009, "unit": "km/h", "basis": "reported", "note": "约 627 mph（25,000 ft），公开规格资料值；各来源对最大速度的测量条件不完全一致", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 900, "unit": "km/h", "basis": "reported", "note": "公开规格表列 478–525 kn（约 885–972 km/h），随高度与构型变化", "sourceIds": ["s1"] },
+    "range": { "value": 9260, "unit": "km", "basis": "reported", "note": "5,000 nmi，141 座两舱；具体随发动机和业载变化", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12800, "unit": "m", "basis": "reported", "note": "42,000 ft；NASA 研究列使用高度上限 42,000 ft", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney JT3D-3B",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": { "value": 80.1, "unit": "kN", "basis": "reported", "note": "单台 18,000 lbf；-320C 可选 JT3D-7（19,000 lbf，约 84.5 kN）", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "传统液压助力飞行操纵（非电传）",
+    "features": ["液压助力副翼、升降舵与方向舵", "偏航阻尼器（yaw damper）", "35° 后掠翼"],
+    "note": "707 是第一代喷气客机，采用常规三轴操纵和偏航阻尼器，未采用电传飞控；早期型曾因荷兰滚问题加大垂直尾翼并加装腹鳍。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架；主起落架每侧双轮，前起落架双轮。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b707-320b/hero.jpg",
+      "alt": "泛美航空波音 707-321B（N761PA）在杜塞尔多夫机场滑行，1973 年",
+      "caption": "泛美航空波音 707-321B（N761PA）在杜塞尔多夫机场，1973 年 7 月；707-321B 是泛美航空采用的 707-320B 客户型号。",
+      "author": "Udo K. Haafke",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PAN_AM_Boeing_707-321B_N761PA.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "pan-am-freer",
+      "type": "photo",
+      "src": "/media/aircraft/b707-320b/pan-am-freer.jpg",
+      "alt": "泛美航空波音 707-321B“Clipper Yankee Ranger”（N418PA）在米尔登霍尔皇家空军基地进近",
+      "caption": "泛美航空波音 707-321B“Clipper Yankee Ranger”（N418PA）降落于英国米尔登霍尔皇家空军基地，执行军事包机任务。",
+      "author": "Mike Freer",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_707-321B_Pan_Am_Freer.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b707-320b/three-view.png",
+      "alt": "波音 707 三视图（侧视、俯视、前视）黑白线图",
+      "caption": "波音 707 家族三视图（Farmer Jan 据 Otomaciej 的图稿改绘为 SVG），作为 707 系列参考图，并非 707-320B 专属图纸。",
+      "author": "Farmer Jan（原图：Otomaciej）",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_707_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Boeing 707", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_707", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Program on ground test of modified quiet, clean, JT3D and JT8D turbofan engines in their respective nacelles (NASA CR-134553)", "publisher": "NASA", "url": "https://ntrs.nasa.gov/citations/19740015236", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "Boeing VC-137C SAM 26000", "publisher": "National Museum of the United States Air Force", "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195807/boeing-vc-137c-sam-26000/", "accessedAt": "2026-12-30", "type": "reference" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "mi-26",
+  "familyId": "mi-26-family",
+  "name": {
+    "zh": "Mi-26“光环”",
+    "en": "Mil Mi-26 Halo",
+    "aliases": ["Mi-26", "Halo", "光环", "米-26", "Mi-26T"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mil", "role": "designer", "note": "米尔莫斯科直升机厂（现属俄罗斯直升机）设计" },
+    { "id": "russian-helicopters", "role": "manufacturer", "note": "由罗斯托夫直升机厂（Rostvertol）生产，民用型由俄罗斯直升机公司销售" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1977-12-14",
+  "introduced": "1983",
+  "summary": "世界上仍在批量生产的最重型运输直升机，采用单副八叶主旋翼和两台 D-136 涡轴发动机，最大起飞重量 56 吨，货舱或外挂可载 20 吨，可运送装甲车辆、大型装备和 90 名士兵。",
+  "overview": [
+    {
+      "text": "Mi-26 是苏联米里设计局为取代 Mi-6 和 Mi-12 研制的重型运输直升机，1977 年 12 月 14 日首飞，1980 年 10 月首架生产型下线，1983 年完成研制并交付使用，1985 年起批量进入苏联军方和民航。它是首型采用单副八叶主旋翼的量产直升机。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该型装 2 台 8,500 kW 的 D-136 涡轴发动机，最大起飞重量 56,000 kg，货舱长 12.1 m、宽 3.25 m、高 3.17 m，可载 20 吨货物、90 名士兵或 60 副担架；主减速器可承受约 14,700 kW 功率，单发失效时仍可继续飞行。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Mi-26 广泛用于军事运输、灾难救援、大型设备吊装和极地作业，曾执行切尔诺贝利事故救援和重型直升机回收任务；俄罗斯空天军在 2020 年代继续接收现代化的 Mi-26T2V，民用型 Mi-26T/T2 仍在多国运营。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["运输直升机", "重型直升机", "Mi-26", "光环", "Halo", "米-26", "heavy-lift"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "2 名飞行员、领航员、飞行工程师、飞行技术员" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用重型运输构型，按兵员或担架计算" },
+    "troops": { "typical": 90, "max": 90, "note": "也可载 60 副担架；民用客运型 Mi-26P 可载 63 名乘客" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 40.025, "unit": "m", "basis": "reported", "note": "含旋翼；131 ft 4 in", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 32, "unit": "m", "basis": "reported", "note": "105 ft；单副八叶主旋翼", "sourceIds": ["s1"] },
+    "height": { "value": 8.145, "unit": "m", "basis": "reported", "note": "26 ft 9 in", "sourceIds": ["s1"] },
+    "notes": "货舱长 12.1 m、宽 3.25 m、高 3.17 m；Mi-26T2V 货舱容积 120 m³。"
+  },
+  "weights": {
+    "empty": { "value": 28200, "unit": "kg", "basis": "reported", "note": "62,170 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 56000, "unit": "kg", "basis": "reported", "note": "正常起飞重量 49,600 kg", "sourceIds": ["s1", "s2"] },
+    "notes": "最大有效载荷 20,000 kg。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 20000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "货舱内部或外部吊挂",
+      "sourceIds": ["s1", "s2"]
+    },
+    "volume": { "value": 120, "unit": "m³", "basis": "reported", "note": "Mi-26T2V 货舱容积", "sourceIds": ["s2"] },
+    "notes": "货舱可容纳装甲车辆、大型工程机械和导弹发射设备。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 295, "unit": "km/h", "basis": "reported", "note": "Mi-26 与 Mi-26T2V 官方数据均为 295 km/h", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 255, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 500, "unit": "km", "basis": "reported", "note": "载 7,700 kg 货物；Mi-26T2V 官方数据为载 20 t 时 590 km", "sourceIds": ["s1", "s2"] },
+    "ferryRange": { "value": 1920, "unit": "km", "basis": "reported", "note": "带辅助油箱", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 4600, "unit": "m", "basis": "reported", "note": "Mi-26 与 Mi-26T2V 官方数据均为 4,600 m", "sourceIds": ["s1", "s2"] },
+    "notes": "最大起飞重量下无地效悬停升限约 1,524 m。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "ZMKB Progress D-136",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 8500,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "每台约 11,400 shp；VR-26 主减速器可传递约 14,700 kW",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械主操纵，配自动驾驶仪与飞行导航系统",
+    "features": ["单副八叶主旋翼", "两台 D-136 发动机经 VR-26 主减速器驱动", "四通道自动驾驶仪与自动增稳", "Mi-26T2V 换装 NPK90-2V 综合航电，可按航线自动飞行"],
+    "notes": "Mi-26T2V 的航电可自动完成航线飞行、进场和返航；救援、消防和吊装型另配专用任务设备。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "wheelConfig": "前三点式：三个起落架各装双轮",
+    "notes": "不可收放；支柱长度可液压调节以便后舱门装卸，尾部有可收放尾橇。",
+    "sourceIds": ["s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-26/hero.jpg",
+      "width": 2079,
+      "height": 1169,
+      "alt": "苏联民航涂装的 Mi-26 重型直升机在1984年法恩伯勒航展上",
+      "caption": "苏联民航（Aeroflot）涂装的 Mi-26（CCCP-06141）在1984年法恩伯勒航展上展出（1984年9月7日）。",
+      "author": "MilborneOne",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CCCP-06141-Mi26-1348.jpg",
+      "sourceTitle": "File:CCCP-06141-Mi26-1348.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-26/photo-2.jpg",
+      "width": 2860,
+      "height": 1890,
+      "alt": "一架 Mi-26 直升机降落在索马里基斯马尤的海岸上",
+      "caption": "联合国索马里行动第二阶段（UNOSOM II）期间，一架 Mi-26 降落在索马里基斯马尤海岸，用于向摩加迪沙以外地区运送物资和人员（1993年11月30日）。",
+      "author": "SGT. G. D. Robinson",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UNOSOM_II_Mi-26_landed_on_the_shores_of_Kismayo.jpg",
+      "sourceTitle": "File:UNOSOM II Mi-26 landed on the shores of Kismayo.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mi-26/three-view.png",
+      "width": 1280,
+      "height": 859,
+      "alt": "米尔 Mi-26 重型运输直升机三视线图",
+      "caption": "米尔 Mi-26 三视线图（Jetijones 绘制），展示其八叶主旋翼与双发重型运输布局。",
+      "author": "Jetijones",
+      "license": { "name": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-26_Line_Drawing.svg",
+      "sourceTitle": "File:Mil Mi-26 Line Drawing.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-26",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-26",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mi-26T2V",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/military-transport-assault-transport-and-multipurpose-helicopters/mi-26t2v/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "俄国防部：俄罗斯陆军航空兵机队正积极更新",
+      "publisher": "Sputnik",
+      "url": "https://sputniknews.cn/20251028/1068099065.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Mi-26 HALO (Mil)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/mi-26.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -10,6 +10,7 @@
       "designationEn": "Rockwell B-1A",
       "year": "1974",
       "status": "cancelled",
+      "aircraftId": "b-1a",
       "summary": "1974年12月23日首飞，共4架原型，采用可变进气道，最大速度可达Mach 2.2；1977年因成本、隐身技术路线和AGM-86巡航导弹的发展而取消，未量产。",
       "sourceIds": ["f1"]
     },

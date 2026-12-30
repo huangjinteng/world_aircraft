@@ -2,7 +2,7 @@
   "id": "737-family",
   "name": { "zh": "波音 737 系列", "en": "Boeing 737 family" },
   "aliases": ["737", "737 家族", "Boeing 737", "737 Original/Classic/NG/MAX"],
-  "summary": "波音 737 是 1967 年首飞的单通道客机家族，经历 Original、Classic、Next Generation 和 MAX 四代；MAX 8 与 MAX 9 已投入运营，MAX 7 于 2026 年 8 月取证并在同年 12 月交付首架，MAX 10 于 2026 年 10 月取证。",
+  "summary": "波音 737 是 1967 年首飞的单通道客机家族，经历 Original、Classic、Next Generation 和 MAX 四代；MAX 8、MAX 9 与 MAX 200 已投入运营，MAX 7 于 2026 年 8 月 3 日取证、12 月 15 日交付首架但截至 2026 年 12 月 30 日尚未投运，MAX 10 于 2026 年 10 月 20 日取证、交付与投运预计从 2027 年开始。",
   "timeline": [
     {
       "id": "737-100",
@@ -10,6 +10,7 @@
       "designationEn": "Boeing 737-100",
       "year": "1967",
       "status": "retired",
+      "aircraftId": "b737-100",
       "summary": "家族原始型，1967 年 4 月 9 日首飞，1968 年 2 月 10 日由汉莎航空投入商业运营；仅生产 30 架，已全部退役。",
       "sourceIds": ["f1"]
     },
@@ -19,6 +20,7 @@
       "designationEn": "Boeing 737-200",
       "year": "1967",
       "status": "in-service",
+      "aircraftId": "b737-200",
       "summary": "1967 年 8 月 8 日首飞，1968 年 4 月 28 日由联合航空投入运营；1971 年推出 200 Advanced 增程型，共生产 1,114 架（含 Advanced），2026 年仍有少量在加拿大等地执行特殊航线。",
       "sourceIds": ["f1"]
     },
@@ -26,10 +28,11 @@
       "id": "737-300",
       "designation": "737-300",
       "designationEn": "Boeing 737-300",
-      "year": "1981",
+      "year": "1984",
       "status": "in-service",
-      "summary": "Classic 系列首型，1981 年 2 月 24 日首飞，1984 年 11 月 28 日由西南航空投入运营；换装 CFM56-3 发动机和大尺寸机翼，共生产 1,113 架。生产线于 1999 年结束，2026 年仍有货机和少量客机在役。",
-      "sourceIds": ["f3"]
+      "aircraftId": "b737-300",
+      "summary": "Classic 系列首型，1984 年 2 月 24 日首飞，同年 11 月 28 日首架交付 US Air，12 月 7 日由西南航空率先投入客运；换装 CFM56-3 发动机并加大机翼，共生产 1,113 架。生产线于 1999 年结束，2026 年仍有货机和少量客机在役。",
+      "sourceIds": ["f3", "f9"]
     },
     {
       "id": "737-400",
@@ -37,7 +40,8 @@
       "designationEn": "Boeing 737-400",
       "year": "1988",
       "status": "in-service",
-      "summary": "1988 年 2 月 19 日首飞，1988 年 10 月 15 日由皮埃蒙特航空投入运营；机身加长约 3 m，共生产 486 架，目前主要作为货机使用。",
+      "aircraftId": "b737-400",
+      "summary": "1988 年 2 月 19 日首飞，同年 9 月 15 日由皮埃蒙特航空投入运营；机身加长约 3 m，共生产 486 架，目前主要作为货机使用。",
       "sourceIds": ["f3"]
     },
     {
@@ -46,6 +50,7 @@
       "designationEn": "Boeing 737-500",
       "year": "1989",
       "status": "in-service",
+      "aircraftId": "b737-500",
       "summary": "1989 年 6 月 30 日首飞，1990 年 2 月 28 日由西南航空投入运营；缩短机身以取代 737-200，共生产 389 架，2026 年仍有少量在役。",
       "sourceIds": ["f3"]
     },
@@ -55,8 +60,9 @@
       "designationEn": "Boeing 737-700",
       "year": "1997",
       "status": "in-service",
-      "summary": "Next Generation 家族首个投产改型，1997 年 2 月 9 日首飞，1998 年由西南航空投入运营；后续衍生 737-700ER（2006 年）和 BBJ/BBJ1 公务机。",
-      "sourceIds": ["f4"]
+      "aircraftId": "b737-700",
+      "summary": "Next Generation 家族首个投产改型，1997 年 2 月 9 日首飞，1998 年 1 月由西南航空投入运营；后续衍生 737-700ER（2006 年）和 BBJ/BBJ1 公务机。",
+      "sourceIds": ["f4", "f13"]
     },
     {
       "id": "737-800",
@@ -64,6 +70,7 @@
       "designationEn": "Boeing 737-800",
       "year": "1997",
       "status": "in-service",
+      "aircraftId": "b737-800",
       "summary": "1997 年 7 月 31 日首飞，1998 年 4 月由哈帕格·劳埃德航空投入运营；是 NG 家族产量最大的成员，并衍生 737-800BCF 货机改装型。",
       "sourceIds": ["f4"]
     },
@@ -73,8 +80,9 @@
       "designationEn": "Boeing 737-600",
       "year": "1998",
       "status": "in-service",
-      "summary": "1998 年 1 月 22 日首飞，1998 年由北欧航空投入运营；共生产 69 架，2026 年仅剩阿尔及利亚航空等少量用户在役。",
-      "sourceIds": ["f4"]
+      "aircraftId": "b737-600",
+      "summary": "1998 年 1 月 22 日首飞，1998 年 10 月 25 日由北欧航空投入运营；共生产 69 架，2026 年仅剩阿尔及利亚航空等少量用户在役。",
+      "sourceIds": ["f4", "f12"]
     },
     {
       "id": "737-900",
@@ -82,8 +90,9 @@
       "designationEn": "Boeing 737-900",
       "year": "2000",
       "status": "in-service",
-      "summary": "2000 年 8 月 3 日首飞，2001 年 5 月由阿拉斯加航空投入运营；加长机身但沿用与 737-800 相同的应急出口布局，载客量受到限制。",
-      "sourceIds": ["f4"]
+      "aircraftId": "b737-900",
+      "summary": "2000 年 8 月 3 日首飞，2001 年 5 月由阿拉斯加航空投入运营；加长机身但沿用 737-800 的应急出口布局，载客量受限。共生产 52 架，阿拉斯加航空于 2025 年退役最后一架，2026 年联合航空等仍有少量在役。",
+      "sourceIds": ["f4", "f10", "f11"]
     },
     {
       "id": "737-900er",
@@ -91,6 +100,7 @@
       "designationEn": "Boeing 737-900ER",
       "year": "2006",
       "status": "in-service",
+      "aircraftId": "b737-900er",
       "summary": "2006 年 9 月 1 日首飞，2007 年由狮子航空投入运营；增加后机身应急出口和辅助油箱，是 737 MAX 9 之前载客量最大的 737。",
       "sourceIds": ["f4"]
     },
@@ -110,6 +120,7 @@
       "designationEn": "Boeing 737 MAX 9",
       "year": "2017",
       "status": "in-service",
+      "aircraftId": "b737-max-9",
       "summary": "2017 年 4 月 13 日首飞，2018 年投入商业运营；机身较 MAX 8 加长，最大载客 220 人。2024 年 1 月阿拉斯加航空 1282 航班门塞事故后曾短暂停飞并接受检查。",
       "sourceIds": ["f2"]
     },
@@ -119,7 +130,8 @@
       "designationEn": "Boeing 737 MAX 7",
       "year": "2018",
       "status": "testing",
-      "summary": "2018 年 3 月 16 日首飞，是 MAX 家族最短机身型；2026 年 8 月 3 日获 FAA 型号合格证，12 月 15 日首架交付西南航空，计划 2027 年一季度投入商业运营。",
+      "aircraftId": "b737-max-7",
+      "summary": "2018 年 3 月 16 日首飞，是 MAX 家族最短机身型；2026 年 8 月 3 日获 FAA 型号合格证，12 月 15 日首架交付西南航空。截至 2026 年 12 月 30 日尚未投入商业运营，西南航空计划 2027 年一季度开始载客。",
       "sourceIds": ["f2", "f7", "f8"]
     },
     {
@@ -128,6 +140,7 @@
       "designationEn": "Boeing 737 MAX 200",
       "year": "2019",
       "status": "in-service",
+      "aircraftId": "b737-max-200",
       "summary": "面向高密度单舱布局的 MAX 8 衍生型，2019 年 1 月 13 日首飞，2021 年 3 月 31 日获 FAA 认证，2021 年 6 月首架交付瑞安航空；单舱最多 210 座，需增加一对应急出口。",
       "sourceIds": ["f2"]
     },
@@ -137,7 +150,8 @@
       "designationEn": "Boeing 737 MAX 10",
       "year": "2021",
       "status": "testing",
-      "summary": "MAX 家族机身最长、载客最多的成员，2021 年 6 月 18 日首飞；2026 年 10 月 20 日获 FAA 型号合格证，首架交付预计在 2026 年底至 2027 年初。",
+      "aircraftId": "b737-max-10",
+      "summary": "MAX 家族机身最长、载客最多的成员，2021 年 6 月 18 日首飞；2026 年 10 月 20 日获 FAA 型号合格证。截至 2026 年 12 月 30 日尚未交付，交付与商业运营预计从 2027 年开始。",
       "sourceIds": ["f2", "f6"]
     }
   ],
@@ -203,6 +217,46 @@
       "title": "Boeing delivers first 737-7 to Southwest Airlines",
       "publisher": "Boeing",
       "url": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "First 737-300 in Assembly",
+      "publisher": "Boeing Images",
+      "url": "https://secure.boeingimages.com/archive/First-737-300-in-Assembly-2F3XC5M1AKC.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f10",
+      "title": "No Regrets: Why Alaska Airlines Easily Got Rid Of The Boeing 737-900",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/why-alaska-airlines-got-rid-of-the-boeing-737-900/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f11",
+      "title": "United Airlines Is The Only US Carrier Holding On To A Jet That Failed The Market 25 Years Ago",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/united-airlines-only-carrier-holding-on-jet-failed-market-25-years-ago/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f12",
+      "title": "Boeing Delivers First 737-600 To Launch Customer SAS",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/1998-09-18-Boeing-Delivers-First-737-600-To-Launch-Customer-SAS",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f13",
+      "title": "CFM56-7-Powered 737-700 Enters Service in U.S. and Europe",
+      "publisher": "GE Aerospace",
+      "url": "https://www.geaerospace.com/news/press-releases/joint-ventures/cfm56-7-powered-737-700-enters-service-us-and-europe",
       "accessedAt": "2026-12-30",
       "type": "official"
     }

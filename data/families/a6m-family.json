@@ -1,0 +1,71 @@
+{
+  "id": "a6m-family",
+  "name": { "zh": "三菱 A6M 零式舰上战斗机系列", "en": "Mitsubishi A6M Zero family" },
+  "aliases": ["A6M", "Zero", "零式战斗机", "零战", "Reisen"],
+  "summary": "A6M 零式家族从 1939 年的 A6M1 原型发展而来，A6M2 以长航程和强机动性成为太平洋战争初期的主力，A6M3 缩短翼展追求速度，A6M5 则是后期主要量产型。",
+  "timeline": [
+    {
+      "id": "a6m1",
+      "designation": "A6M1 零式 11 型",
+      "designationEn": "Mitsubishi A6M1 Type 0 Model 11",
+      "year": "1939",
+      "status": "prototype",
+      "summary": "1939 年 4 月首飞，装 Zuisei 13（瑞星 13）发动机和 2 挺 7.7 mm 机枪；因动力不足，量产型改用 Sakae 12。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "a6m2",
+      "designation": "A6M2 零式 21 型",
+      "designationEn": "Mitsubishi A6M2 Type 0 Model 21",
+      "year": "1940",
+      "status": "retired",
+      "summary": "1940 年服役，装 Sakae 12（荣 12）发动机，带折叠翼尖和副油箱，是珍珠港及太平洋战争初期日本海军的主力战斗机。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "a6m3",
+      "designation": "A6M3 零式 32 型",
+      "designationEn": "Mitsubishi A6M3 Type 0 Model 32",
+      "year": "1942",
+      "status": "retired",
+      "summary": "1942 年推出，Model 32 缩短翼展并取消折叠翼尖，装 Sakae 21 发动机以提高速度；后期 Model 22 恢复长翼展和翼内油箱。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "a6m5",
+      "designation": "A6M5 零式 52 型",
+      "designationEn": "Mitsubishi A6M5 Type 0 Model 52",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "a6m5",
+      "summary": "1943 年 8 月首飞、当年秋服役；改进排气系统和机翼，最大速度约 565 km/h，是零式后期的主要量产型。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mitsubishi A6M Zero",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mitsubishi A6M5 Reisen (Zero Fighter) Model 52 ZEKE",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/mitsubishi-a6m5-reisen-zero-fighter-model-52-zeke/nasm_A19600335000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Mitsubishi A6M2 Zero",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196313/mitsubishi-a6m2-zero/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

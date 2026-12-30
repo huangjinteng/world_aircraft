@@ -1,0 +1,227 @@
+{
+  "id": "b747-200",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747-200",
+    "en": "Boeing 747-200",
+    "aliases": ["747-200", "B747-200", "747-200B"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "研制、总装与客户支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1970-10-11",
+  "introduced": "1971-02-14",
+  "summary": "747-200 是 747-100 的增程增载改型，1970 年 10 月 11 日首飞、1971 年 2 月 14 日由荷兰皇家航空投入运营；通过更大推力发动机和更高起飞重量，将典型航程提高到约 12,000 km。系列共交付 393 架，客运已于 2016 年结束，但少量货机和美国空军 VC-25A/E-4B 仍在役。",
+  "overview": [
+    {
+      "text": "为提升航程和业载，波音在 -100 基础上发展 -200，换装推力更大的发动机并提高最大起飞重量。747-200B 原型机于 1970 年 10 月 11 日首飞，首架于 1971 年 1 月 16 日交付启动客户荷兰皇家航空，1971 年 2 月 14 日投入阿姆斯特丹—纽约航线。747-200 系列共交付 393 架，1991 年停产。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该系列包括 -200B 客机、-200F 货机、-200C 客货转换型和 -200M 客货混装型，也是首个可选装普惠、通用电气和罗尔斯·罗伊斯三家发动机的 747 改型；-200B 上层舱最多可布置 16 个客座。美国空军 VC-25A 与 E-4B 均基于 747-200B。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "客运型最后一架由伊朗航空于 2016 年 5 月退役；截至 2019 年仍有 5 架货运型在役，美军 VC-25A/E-4B 继续使用该平台。因此，尽管商业客运已经结束，747-200 作为型号仍在军用和货运领域保持有限服役。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["宽体客机", "四发客机", "洲际客机", "波音747", "经典747", "747-200"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员 2 人、随机工程师 1 人" },
+    "passengers": {
+      "typical": 366,
+      "max": 550,
+      "note": "典型三舱 366 座；EASA TCDS 认证上限 550 人（5 对 A 型主舱门），上层舱另有容量限制。EUROCONTROL APD 列 366–452 座。"
+    },
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 70.6, "unit": "m", "basis": "official", "sourceIds": ["s3"] },
+    "wingspan": { "value": 59.6, "unit": "m", "basis": "official", "sourceIds": ["s3"] },
+    "height": { "value": 19.3, "unit": "m", "basis": "official", "sourceIds": ["s3"] },
+    "notes": "EASA TCDS 取 70.6 × 59.6 × 19.3 m；EUROCONTROL APD 列机长 70.7 m，为取整差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 170142,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "375,100 lb，对应规格表中的 JT9D-7R4G2、MTOW 833,000 lb 构型；使用空重随客舱构型、发动机与设备变化。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 377842,
+      "unit": "kg",
+      "basis": "official",
+      "note": "EASA TCDS 初始认证值 833,000 lb；不同批型和客户选项的最大起飞重量另见飞行手册。",
+      "sourceIds": ["s3"]
+    }
+  },
+  "cargo": {
+    "volume": {
+      "value": 175,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "维基百科规格表所列 5 个货板加 14 个集装箱、合计约 6,190 ft³（175 m³）的货舱容积；实际随构型变化。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.92,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "EASA TCDS 的 VMO/MMO 为 375 KCAS / Mach 0.92。",
+      "sourceIds": ["s3"]
+    },
+    "cruiseSpeed": {
+      "value": 0.83,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "EUROCONTROL 性能数据库列巡航 Mach 0.83、TAS 约 495 kt。",
+      "sourceIds": ["s4"]
+    },
+    "range": {
+      "value": 12150,
+      "unit": "km",
+      "basis": "reported",
+      "note": "6,560 nmi；变体章节称满载航程随发动机从 5,000 nmi 增至 6,000 nmi。EUROCONTROL APD 另列 6,857 nmi（约 12,700 km）。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "serviceCeiling": {
+      "value": 13750,
+      "unit": "m",
+      "basis": "official",
+      "note": "45,100 ft 压力高度。",
+      "sourceIds": ["s3"]
+    },
+    "notes": "航程与巡航速度受发动机型号、业载、燃油与气象条件影响；以上为公开典型值。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s3", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney JT9D-7R4G2、GE CF6-50E2 或 Rolls-Royce RB211-524D4（三选一）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 243.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "此处按 JT9D-7R4G2 列单台推力约 243.5 kN；CF6-50E2 约 233.5 kN、RB211-524D4 约 236.5 kN，具体以交付构型为准。",
+        "sourceIds": ["s4"]
+      },
+      "sourceIds": ["s3", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规钢索-液压助力主操纵（非电传飞控）",
+    "features": [
+      "副翼、升降舵、方向舵和扰流板由液压作动",
+      "多重液压与操纵面冗余",
+      "三缝后缘襟翼与前缘克鲁格襟板",
+      "三人制驾驶舱，机电式模拟仪表"
+    ],
+    "notes": "747 Classic 未采用全电传主操纵，飞控系统以钢索传递指令、液压作动。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，每侧四组四轮主起落架小车",
+    "notes": "可收放前三点式起落架，经典型采用钢制刹车。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-200/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "汉莎航空 747-230「Schleswig-Holstein」在德国施派尔技术博物馆展出",
+      "caption": "汉莎航空 747-230「Schleswig-Holstein」在施派尔技术博物馆展出",
+      "author": "Kozuch",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-230_Schleswig-Holstein_06.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/b747-200/cockpit.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "荷兰皇家航空 747-200（PH-BUK）驾驶舱",
+      "caption": "荷兰皇家航空 747-200（PH-BUK）驾驶舱，现藏于阿维奥德罗姆航空博物馆",
+      "author": "Felix Stember",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_of_Boeing_747-200_(PH-BUK)_at_Aviodrome_Lelystad.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/b747-200/cabin.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "泰国国际航空 747-200 经济舱座椅",
+      "caption": "泰国国际航空 747-200 经济舱",
+      "author": "Mattes",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thai_Airways_Boeing_747-200_aircraft_seats_economy.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "List of Boeing 747 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Boeing_747_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Type Certificate Data Sheet No. IM.A.196 — Boeing 747",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/es/downloads/7250/en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Aircraft Performance Database — B742, Boeing 747-200",
+      "publisher": "EUROCONTROL",
+      "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=3&ICAO=B742",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,279 @@
+{
+  "id": "fa-18a",
+  "familyId": "fa-18-family",
+  "name": {
+    "zh": "F/A-18A“大黄蜂”",
+    "en": "McDonnell Douglas F/A-18A Hornet",
+    "aliases": ["F/A-18A", "Hornet", "大黄蜂", "F/A-18A Hornet"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "mcdonnell-douglas",
+      "role": "prime",
+      "note": "F/A-18 的主承包商与总装方；诺斯罗普为主要分包商，后并入波音"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1978-11-18",
+  "introduced": "1983-01-07",
+  "summary": "F/A-18A 是“大黄蜂”家族的单座初始生产型，1978 年首飞、1983 年随美国海军陆战队服役；以双发 F404、数字电传飞控和均衡的制空/对地能力著称，美国已退役，但西班牙 EF-18A/M、加拿大 CF-18A 等衍生型仍在服役。",
+  "overview": [
+    {
+      "text": "F/A-18A 是“大黄蜂”的单座初始生产型，由麦克唐纳·道格拉斯与诺斯罗普以 YF-17 为基础研制。1978 年 9 月 13 日出厂，11 月 18 日首飞；1980 年 4 月 12 日首架生产型首飞，1983 年 1 月 7 日随美国海军陆战队 VMFA-314 首次进入作战服役，1984 年 7 月起美国海军 VFA-113 和 VFA-25 换装。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该型采用双发 F404-GE-400、四余度数字电传飞控、边条翼、外倾双垂尾和可折叠机翼，配脉冲多普勒雷达、数字任务计算机与多功能显示器，可执行舰队防空、对地攻击、近距支援和侦察。固定武器为机头 20 mm M61A1 机炮，9 个外挂点可携带 AIM-7F“麻雀”、AIM-9L“响尾蛇”、AGM-84“鱼叉”等。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "美国海军于 2019 年 2 月退役 F/A-18C/D，但陆战队仍保留 C/D 并计划使用到 2030 年前后；F/A-18A/B 更早退出美军一线，转由西班牙 EF-18A/M 和加拿大 CF-18A 等衍生型继续使用。2026 年报道称，西班牙计划将其部分“大黄蜂”的退役时间从 2030 年推迟到 2035–2040 年分阶段进行，以填补第五代战斗机形成规模前的空缺，因此本档案按全球范围记为 in-service。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["第四代战斗机", "舰载战斗机", "多用途", "双发", "数字电传", "F/A-18", "Hornet"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 17.07,
+      "unit": "m",
+      "basis": "official",
+      "note": "56 ft。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "wingspan": {
+      "value": 12.31,
+      "unit": "m",
+      "basis": "official",
+      "note": "40 ft 4.75 in（含翼尖导弹挂架）；海军历史中心列 37 ft 5 in（约 11.4 m，干净构型）。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "height": {
+      "value": 4.66,
+      "unit": "m",
+      "basis": "official",
+      "note": "15 ft 3.5 in。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "wingArea": {
+      "value": 37.16,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "400 ft²（F/A-18A/B）；F/A-18C/D 公开值为 410 ft²。",
+      "sourceIds": ["s2"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 10455,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "23,050 lb（飞行博物馆）；波音澳大利亚产品卡列 10,660 kg（23,500 lb）。",
+      "sourceIds": ["s2", "s5"]
+    },
+    "maxTakeoff": {
+      "value": 25401,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "56,000 lb（飞行博物馆列毛重）；海军历史中心另列攻击任务起飞重量 49,224 lb（约 22,328 kg），两者口径不同。",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1915,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 1.8（40,000 ft）；飞行博物馆列 1,370 mph（约 2,205 km/h）并注 Mach 1.8，与标准 Mach 1.8 换算值存在差异。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "combatRadius": {
+      "value": 740,
+      "unit": "km",
+      "basis": "reported",
+      "note": "400 nmi（防空任务）；海军历史中心另列攻击任务 575 nmi（约 1,065 km）。",
+      "sourceIds": ["s3"]
+    },
+    "ferryRange": {
+      "value": 3860,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2,400 mi（飞行博物馆）；海军历史中心列超过 2,000 nmi。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 15240,
+      "unit": "m",
+      "basis": "reported",
+      "note": "约 50,000 ft。",
+      "sourceIds": ["s3"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric F404-GE-400",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 71.17,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台 16,000 lbf（带加力）；本档案未填干推力。",
+        "sourceIds": ["s2", "s3"]
+      },
+      "note": "F/A-18A/B 使用 F404-GE-400；F/A-18C/D 自 1992 年起换装推力更大的 F404-GE-402。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控",
+    "features": ["四余度数字电传飞控", "放宽静稳定性", "边条翼涡流增升与大迎角控制", "多功能显示器与数字数据总线"],
+    "note": "F/A-18 是首型采用四余度数字电传飞控的量产战斗机；飞控计算机可根据空速调整舵面偏度。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；可收放，舰载型配尾钩、弹射牵引与拦阻装置，机翼可折叠。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6210,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "13,700 lb，为外挂燃油与弹药合计能力（F/A-18A 与 F-18L 对照资料列出）。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 9,
+    "gun": "1× 20 mm M61A1“火神”六管机炮（机头安装）",
+    "weapons": [
+      {
+        "weaponId": "aim-7f-sparrow",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中距半主动雷达制导空空导弹，翼下挂点。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导空空导弹，翼尖挂架。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "agm-84-harpoon",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "反舰导弹，翼下或进气道下挂点。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "9 个外挂点：2 个翼尖导弹挂架、4 个翼下、3 个机腹挂点，可挂副油箱及瞄准/电子战吊舱等。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/fa-18a/hero.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "博物馆内展出的 F/A-18A“大黄蜂”战斗机",
+      "caption": "美国密歇根州卡拉马祖航空动物园（Air Zoo）展出的 F/A-18A“大黄蜂”。",
+      "author": "Michael Barera",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Zoo_December_2019_007_(McDonnell_Douglas_F-A-18A_Hornet).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/fa-18a/photo-2.webp",
+      "width": 1600,
+      "height": 901,
+      "alt": "得克萨斯州斯拉顿航空博物馆内涂有 VMFA-531 中队标识的 F/A-18A",
+      "caption": "得克萨斯州斯拉顿航空博物馆内涂有 VMFA-531“灰鬼”中队标识的 F/A-18A。",
+      "author": "Sclemmons",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FA-18A_at_the_TAM.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view-family",
+      "type": "orthographic",
+      "src": "/media/aircraft/fa-18a/three-view-family.png",
+      "width": 1600,
+      "height": 1073,
+      "alt": "F/A-18“大黄蜂”系列三视图线图",
+      "caption": "F/A-18“大黄蜂”系列三视图（通用家族线图，并非专门针对 F/A-18A 改型）。",
+      "author": "U.S. Army",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_F-A-18_Hornet_3-view_line_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "McDonnell Douglas F/A-18 Hornet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "McDonnell Douglas F/A-18A Hornet",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/McDonnell-Douglas-FA-18-Hornet",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "F/A-18 Hornet",
+      "publisher": "Department of the Navy, Naval Historical Center",
+      "url": "https://permanent.access.gpo.gov/websites/dodandmilitaryejournals/www.history.navy.mil/planes/fa18.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "IFC 2026: Spain to extend Hornets to bridge fifth-generation gap as it reconsiders future options",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/ifc-2026-spain-to-extend-hornets-to-bridge-fifth-generation-gap-as-it-reconsiders-future-options",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "F/A-18A/B Classic Hornet — Technical Data",
+      "publisher": "Boeing Australia",
+      "url": "https://www.boeing.com.au/resources/en-au/pdf/RAAF-100-Years/Classic-Hornet-PC.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

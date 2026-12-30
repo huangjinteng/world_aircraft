@@ -1,0 +1,217 @@
+{
+  "id": "ju-52-3m",
+  "familyId": "ju-52-family",
+  "name": {
+    "zh": "容克斯 Ju 52/3m",
+    "en": "Junkers Ju 52/3m",
+    "aliases": ["Ju 52/3m", "Ju 52", "Tante Ju", "Auntie Ju", "容姨", "三发容克"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["de"],
+  "organizations": [{ "id": "junkers", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1932-03-07",
+  "introduced": "1932-05",
+  "summary": "Ju 52/3m 是容克斯在单发 Ju 52 基础上发展的三发全金属客机/运输机，1932 年 3 月首飞。它以波纹铝蒙皮、固定后三点起落架和良好的短距起降性能著称，1930 年代是汉莎航空的主力客机，二战期间被德国空军广泛用作运输机，战后在法国和西班牙继续生产到 1950 年代。",
+  "overview": [
+    {
+      "text": "Ju 52/3m 由 Ju 52/1m 单发原型发展而来；增加两台翼下发动机后，三发原型于 1932 年 3 月 7 日首飞，最初装 3 台 Pratt & Whitney R-1340 Wasp。1932 年 5 月汉莎航空接收首架，随后 Hornet 或 BMW 132 成为主要动力，1930 年代该型成为汉莎的标准客机并出口多国。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用波纹杜拉铝蒙皮、钢管骨架和固定后三点起落架；主翼后缘的“Doppelflügel”（双翼面）控制面把外侧副翼与内侧襟翼结合在同一窄条面上。民航布局通常为 17 座，也可载约 3 吨货物；军用运输型可载 18 名全副武装士兵或 12 副担架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "Ju 52/3m 以坚固、维护简便和短距起降能力强著称，但速度较低、自卫火力弱。美国国家航空航天博物馆统计总产量约 4,835 架（含西班牙 CASA 和法国 AAC 的许可生产），德意志博物馆则称约 5,000 架；战后法国 AAC.1 Toucan 和西班牙 CASA 352 继续生产到 1950 年代。",
+      "sourceIds": ["s2", "s3"]
+    },
+    {
+      "text": "该型在二战中承担运输、空降、拖曳滑翔机和伤员后送等任务。截至 2026 年，Ju 52/3m 已退出现役和定期民航，少量保存在博物馆或作为历史飞机出现：NASM 陈列一架西班牙制造的 CASA 352L，德意志博物馆则保存在法国制造的机体。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["运输机", "客机", "Ju 52", "Tante Ju", "容克斯", "三发", "二战", "Luftwaffe"],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 4,
+      "note": "民航型/ g3e 客机规格列 2 名飞行员；g3e 轰炸型为 4 人制（含机枪手）；德意志博物馆列 2–4 人。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "本档案按军用运输机构型记录，不设旅客座位；民航客机型通常为 17 座（德意志博物馆列 14–19 座，见 overview）。"
+    },
+    "troops": { "typical": 18, "max": 18, "note": "军用运输型可载 18 名全副武装士兵或 12 副担架。" },
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 18.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 29.25, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.55, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 110.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "德语维基 g3e 规格：翼展 96 ft（29.26 m）、机长 62 ft（18.90 m）、机高 18.2 ft（5.55 m）、翼面积 1,189.4 ft²（110.5 m²）。德意志博物馆列翼展 29.25 m、机长 18.50 m、机高 6.10 m，NASM 馆藏 CASA 352L 列翼展 29 m、机长 18.5 m、机高 4.5 m，构型与量测点不同。"
+  },
+  "weights": {
+    "empty": {
+      "value": 5720,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "g3e 空重 12,610 lb；NASM 馆藏 CASA 352L 空重 5,346 kg，不同构型/发动机差异明显。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 10500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "g3e 最大起飞重量；正常总重约 9,500 kg（20,944 lb）。德意志博物馆列起飞质量约 10 t，NASM 馆藏 CASA 352L 列总重 9,200 kg。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 265.5,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面；约 900 m 高度为 276.8 km/h。德意志博物馆列最高约 250 km/h（馆藏战后型），NASM 馆藏 CASA 352L 列 290 km/h，差异来自型号、发动机与测量条件。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 246,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 900 m 最大连续巡航；经济巡航约 209 km/h。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "g3e 规格；德意志博物馆列最大约 1,300 km。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 5900, "unit": "m", "basis": "reported", "note": "19,360 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 3.9, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 83.35, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "BMW 132A-3",
+      "type": "9 缸星形风冷活塞发动机",
+      "power": {
+        "value": 510,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "起飞功率约 690 PS（510 kW）；早期与出口型使用 Pratt & Whitney Hornet、BMW 132 其他亚型或 Hispano-Suiza 等。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "g3e 装 2 叶定距螺旋桨；中央发动机装于机鼻，两侧发动机装在翼下。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式主飞控（钢索/拉杆，无动力助力）",
+    "features": [
+      "Doppelflügel：翼后缘窄条控制面外侧为副翼、内侧为襟翼",
+      "全展长副翼与襟翼共用同一后缘区域的“双翼面”布局",
+      "水平安定面可在飞行中调整",
+      "升降舵为角式平衡，控制角带有突出翼尖",
+      "无液压助力"
+    ],
+    "notes": "副翼差动工作，内侧襟翼下偏以降低失速速度；全机控制面由飞行员通过机械传动直接驱动。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "固定后三点式；主轮带或不带整流罩，尾轮（早期为尾橇）",
+    "notes": "部分飞机可换装浮筒或雪橇；主起落架固定不收起。",
+    "sourceIds": ["s1"]
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 3000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "NASM 称可载约 3 吨货物；该馆未注明吨制，也未说明对应的燃油与构型，使用时应按具体任务核对。",
+      "sourceIds": ["s2"]
+    },
+    "notes": "客舱/货舱容积约 590 ft³（约 16.7 m³）；运输时可通过机身侧门装载，军用型可载 18 名士兵或 12 副担架。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ju-52-3m/ju-52-3m-duxford.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2008 年 Duxford 航展上停放的 Ju 52/3m（D-CDLH）",
+      "caption": "Ju 52/3m（D-CDLH）在 2008 年英国 Duxford Flying Legends 航展",
+      "author": "Rror",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junkers_Ju_52-3mg2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/ju-52-3m/ju-52-3m-hb-hos.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "Ju-Air 运营的 Ju 52/3m HB-HOS 在奥地利上空飞行",
+      "caption": "Ju-Air 运营的 Ju 52/3m HB-HOS 在奥地利上空飞行（2013 年）",
+      "author": "Bernd K",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ju-Air_Junkers_Ju-52_in_flight_over_Austria.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/ju-52-3m/three-view.png",
+      "width": 1066,
+      "height": 1571,
+      "alt": "Ju 52 三视图线图",
+      "caption": "Ju 52 三视图线图（Kaboldy 绘；为 Ju 52 系列参考图）",
+      "author": "Kaboldy",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junkers_Ju_52_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Junkers Ju 52",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Ju_52",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Junkers Ju52",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/junkers-ju52/nasm_A19880044000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Die letzte Reise der „Tante Ju“",
+      "publisher": "Deutsches Museum",
+      "url": "https://www.deutsches-museum.de/museum/aktuell/die-letzte-reise-der-tante-ju",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "c-5-family",
+  "name": { "zh": "C-5“银河”系列", "en": "Lockheed C-5 Galaxy family" },
+  "aliases": ["C-5", "Galaxy", "银河", "Super Galaxy", "超级银河"],
+  "summary": "美国空军最大的战略运输机家族。C-5A于1968年首飞、1970年达到初始作战能力，经C-5B/C改进和C-5M航电/换发升级后，现役50架C-5M与2架C-5M-SCM计划服役至2040年代以后。",
+  "timeline": [
+    {
+      "id": "c-5a",
+      "designation": "C-5A",
+      "designationEn": "C-5A Galaxy",
+      "year": "1968",
+      "status": "retired",
+      "aircraftId": "c-5a",
+      "summary": "1968年6月30日首飞，1969—1973年交付81架，1970年9月达到初始作战能力；1970年代机翼裂纹后限载并实施换翼，最后一架一线C-5A于2017年9月退役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "c-5b",
+      "designation": "C-5B",
+      "designationEn": "C-5B Galaxy",
+      "year": "1985",
+      "status": "retired",
+      "aircraftId": "c-5b",
+      "summary": "1982年获批、1985年首飞，1986—1989年交付50架；整合C-5A全部改进，换装TF39-GE-1C并更新航电，2018年8月前全部改装为C-5M。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "c-5c",
+      "designation": "C-5C",
+      "designationEn": "C-5C Galaxy (Space Cargo Modified)",
+      "year": "1989",
+      "status": "retired",
+      "summary": "两架C-5A改装的太空货运型（Space Cargo Modified），1989年和1990年交付；拆除后部人员舱、改装后货门和隔板以容纳航天器大件，后均改为C-5M-SCM。",
+      "sourceIds": ["f2", "f3"]
+    },
+    {
+      "id": "c-5d",
+      "designation": "C-5D",
+      "designationEn": "C-5D Galaxy (proposed)",
+      "year": "1995",
+      "status": "cancelled",
+      "summary": "1990年代NDAA计划中提出的C-5B改进方案，拟换装F138-GE-100发动机并改进航电；1995年11月被放弃，改为增购C-17。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c-5m",
+      "designation": "C-5M",
+      "designationEn": "C-5M Super Galaxy",
+      "year": "2006",
+      "status": "in-service",
+      "aircraftId": "c-5m",
+      "summary": "经AMP航电现代化和RERP换发升级，2006年6月19日首飞，2008年12月起交付，2014年2月达到初始作战能力；截至2026年美国空军保有50架C-5M和2架C-5M-SCM。",
+      "sourceIds": ["f2", "f3", "f4", "f5", "f6", "f7"]
+    },
+    {
+      "id": "l-500",
+      "designation": "L-500",
+      "designationEn": "Lockheed L-500 (proposed)",
+      "year": "1968",
+      "status": "cancelled",
+      "summary": "C-5的民用客运/货运衍生方案，1960年代末曾与客户洽谈但未获订单，洛克希德因L-1011项目而放弃。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed C-5 Galaxy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "C-5 Galaxy",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/c-5/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "C-5 A/B/C Galaxy and C-5M Super Galaxy",
+      "publisher": "Air Mobility Command",
+      "url": "https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/977534/c-5-abc-galaxy-and-c-5m-super-galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "C-5M Super Galaxy",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/article/104492/c-5m-super-galaxy/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "C-5 still going strong after 38 years",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/130656/c-5-still-going-strong-after-38-years/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "C-5 Galaxy",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/c-5.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "Lockheed Martin Delivers First C-5M Super Galaxy",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2008-12-09-Lockheed-Martin-Delivers-First-C-5M-Super-Galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

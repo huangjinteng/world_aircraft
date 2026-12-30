@@ -1,0 +1,256 @@
+{
+  "id": "p-3c",
+  "familyId": "p-3-family",
+  "name": {
+    "zh": "P-3C“猎户座”",
+    "en": "Lockheed P-3C Orion",
+    "aliases": ["P-3C", "P-3", "Orion", "猎户座", "P-3C Orion"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "lockheed",
+      "role": "prime",
+      "note": "P-3由洛克希德加州公司以L-188“伊莱克特拉”为基础研制；1995年并入洛克希德·马丁，后者继续提供P-3C的现代化与延寿支持。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1968-09-18",
+  "introduced": "1969",
+  "summary": "美国海军P-3“猎户座”系列的主要反潜巡逻型，1968年9月18日首飞、1969年开始服役。该机以L-188“伊莱克特拉”客机为基础，装4台T56-A-14涡桨发动机，配备尾梁磁异探测、声呐浮标、搜索雷达和数字化任务系统，可携带“鱼叉”反舰导弹、AGM-65、鱼雷和水雷。美国海军一线P-3C已于2020年退役、VQ-1于2025年2月退役最后的P-3C；日本、韩国等出口用户仍在服役。",
+  "overview": [
+    {
+      "text": "P-3“猎户座”是美国洛克希德公司以L-188“伊莱克特拉”四发涡桨客机为基础研制的岸基反潜巡逻机。气动原型YP3V-1于1958年8月19日首飞，首架生产型P-3A于1961年4月15日首飞，1962年8月起交付美国海军。P-3C于1968年9月18日首飞，1969年开始交付；其核心是用AN/ASQ-114数字计算机把导航、声学、雷达和电子支援数据集中处理，并采用AQA-7声呐浮标定位/分析系统。后续Update I/II/III升级逐步增加声学处理能力、红外探测、AGM-84“鱼叉”发射能力和新型计算机。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "P-3C的标准任务机组为11人，包括3名飞行员、2名海军飞行军官和6名士兵机组；机尾玻璃钢“尾梁”内装磁异探测（MAD）设备，机身和翼下可投放声呐浮标。机头下方有内部弹舱，翼下共10个外挂点，可混合挂载AGM-84“鱼叉”、AGM-65“小牛”、Mk 46/50/54鱼雷、深水炸弹、水雷和声呐浮标。主要传感器还包括搜索雷达、逆合成孔径雷达、电子支援措施、光电/红外设备和声学处理系统；P-3C的武器与传感器升级持续到21世纪，澳大利亚AP-3C、加拿大CP-140等改型均以此为基础。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "美国海军自2012年起以P-8A“海神”替换P-3C，2020年5月第40巡逻中队完成换装，标志一线P-3C全部退役；VQ-1于2025年2月退役最后一架P-3C/EP-3E，此后海军仅VX-30、VXS-1等测试和科研单位继续使用少量P-3系列。澳大利亚、新西兰、挪威的P-3也在2023年前后退役，但日本、韩国、台湾地区、巴基斯坦、德国、葡萄牙等仍有P-3C在役。洛克希德·马丁称全球仍有400余架P-3由17个国家的21个用户使用，其P-3延寿/MLU方案可增加约15,000飞行小时。",
+      "sourceIds": ["s1", "s3", "s5"]
+    }
+  ],
+  "tags": ["反潜巡逻机", "海上巡逻", "反潜战", "P-3C", "Orion", "猎户座", "声呐浮标", "MAD"],
+  "occupancy": {
+    "crew": {
+      "min": 11,
+      "max": 11,
+      "note": "美国海军P-3C标准机组11人：3名飞行员、2名海军飞行军官（战术协调员、领航/通信员）、6名士兵机组（2名飞行工程师、3名传感器操作员、1名飞行技术员）。出口型和不同任务编制略有差异。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，机内为任务工作站、声学操作台和休息区。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 35.61, "unit": "m", "basis": "reported", "note": "116 ft 10 in；美国海军资料列116.7 ft（35.57 m）。", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 30.38, "unit": "m", "basis": "reported", "note": "99 ft 8 in；美国海军资料列99.6 ft（30.38 m）。", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 10.27, "unit": "m", "basis": "reported", "note": "33 ft 8.5 in。", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 120.77, "unit": "m²", "basis": "reported", "note": "约1,300 ft²。", "sourceIds": ["s1"] },
+    "notes": "P-3C沿用P-3家族的机身和翼展；机尾有突出的磁异探测尾梁，机头下方为内部弹舱。"
+  },
+  "weights": {
+    "empty": { "value": 27892, "unit": "kg", "basis": "reported", "note": "61,491 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 64410,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "142,000 lb，最大允许起飞重量；正常最大起飞重量为135,000 lb（61,235 kg）。",
+      "sourceIds": ["s1"]
+    },
+    "maxLanding": { "value": 47119, "unit": "kg", "basis": "reported", "note": "103,880 lb。", "sourceIds": ["s1"] },
+    "notes": "机内可用燃油容量较大，任务航程和续航受载油与发动机工作状态影响。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 761,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "411 kn（473 mph），15,000 ft高度、105,000 lb重量条件下。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 607,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "328 kn（377 mph），25,000 ft高度、110,000 lb重量条件下。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 2491,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,345 nmi，含在1,500 ft高度巡逻3小时。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 8950, "unit": "km", "basis": "reported", "note": "4,830 nmi。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 8600, "unit": "m", "basis": "reported", "note": "28,300 ft；单发失效升限约5,791 m。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 9.9, "unit": "m/s", "basis": "reported", "note": "1,950 ft/min。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 507, "unit": "kg/m²", "basis": "reported", "note": "约103.8 lb/ft²。", "sourceIds": ["s1"] },
+    "notes": "巡逻任务常关闭部分发动机以节省燃油；公开规格列有在巡逻高度以两台发动机工作时的长续航数据。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Allison T56-A-14",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 3430,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约4,600 shp（美国海军资料）；维基百科规格表列4,910 shp等效功率（约3,660 kW）。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "配4叶Hamilton Standard 54H60-77恒速全顺桨可逆桨螺旋桨，直径4.11 m；T56-A-14自P-3B起替代早期的T56-A-10W。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械式飞行操纵，配自动驾驶仪（非电传飞控）",
+    "features": [
+      "常规液压机械操纵",
+      "自动驾驶仪和飞行指引系统",
+      "P-3C升级重点是数字任务计算机、声学处理和传感器，飞控保持常规液压机械体制",
+      "低速巡逻和反潜任务要求长时间稳定配平"
+    ],
+    "notes": "P-3C沿用P-3家族的常规飞行操纵布局，未改装电传飞控；主要改型差异集中在任务系统、武器和发动机。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；无舰载拦阻钩，采用陆基/岸基起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "20,000 lb，指翼下10个挂点与内部弹舱8个挂点的合计载荷能力；不同来源对内部弹舱与翼下挂点的分别容量描述不一。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 10,
+    "internalStations": 8,
+    "weapons": [
+      {
+        "weaponId": "agm-84-harpoon",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "P-3C Update II起具备AGM-84“鱼叉”发射能力，维基百科规格列最多6枚；美国海军和多个出口用户均已使用。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": ["air-to-ground", "anti-ship"],
+        "integration": "integrated",
+        "note": "P-3C可挂载AGM-65“小牛”；2011年利比亚行动中美国海军P-3C曾发射AGM-65攻击一辆海岸警卫队船只。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "P-3C还可携带Mk 46/50/54鱼雷、深水炸弹、水雷和声呐浮标；这些武器不在本目录的武器ID白名单内，故仅以文字说明。AGM-12“斗牛犬”等已退役武器不再列入。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/p-3c/hero.jpg",
+      "width": 1710,
+      "height": 1260,
+      "alt": "日本海上自卫队P-3C反潜巡逻机在陆地上空飞行",
+      "caption": "2009年11月，日本海上自卫队P-3C巡逻机在千叶县下总航空基地附近空域飞行。",
+      "author": "Namazu-tron",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan_P-3C_JMSDF-Maritime_patrol_aircraft.jpg",
+      "sourceTitle": "File:Japan P-3C JMSDF-Maritime patrol aircraft.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/p-3c/photo-2.jpg",
+      "width": 1100,
+      "height": 785,
+      "alt": "美国海军第8巡逻中队的P-3C Orion在冲绳起飞前接受地勤人员敬礼",
+      "caption": "2005年3月，冲绳，美国海军第8巡逻中队（VP-8）的一架P-3C在起飞前接受地勤人员敬礼。",
+      "author": "U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-3C_Orion2.jpg",
+      "sourceTitle": "File:P-3C Orion2.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "cockpit",
+      "src": "/media/aircraft/p-3c/photo-3.jpg",
+      "width": 1920,
+      "height": 1920,
+      "alt": "P-3C Update II驾驶舱内景，可见传统仪表板和中央操纵台",
+      "caption": "P-3C Update II的驾驶舱，影像来自荷兰国防部图像档案，该机1981年至2006年间服役。",
+      "author": "Negatieven en Dia's voormalig Instituut voor Maritieme Historie / Netherlands Ministry of Defence",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_van_een_Lockheed_P-3C_(Update_II)_Orion_lange_afstand_maritiem_patrouillevliegtuig_(2097_044_077915).jpg",
+      "sourceTitle": "File:Cockpit van een Lockheed P-3C (Update II) Orion lange afstand maritiem patrouillevliegtuig (2097 044 077915).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed P-3 Orion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "P-3C Orion",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=724&Article=2166367",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "P-3 Orion: Maritime Patrol Aircraft",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/p-3.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "History of the Lockheed Martin P-3 Orion",
+      "publisher": "P-3 Orion Research Group",
+      "url": "https://www.p3orion.nl/history.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "The Last Goodbye to the P-3C Orion from NASWI",
+      "publisher": "U.S. Navy / DVIDS",
+      "url": "https://www.dvidshub.net/image/8881300/last-goodbye-p-3c-orion-naswi",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "rq-4-family",
+  "name": { "zh": "RQ-4“全球鹰”系列", "en": "Northrop Grumman RQ-4 Global Hawk family" },
+  "aliases": ["RQ-4", "RQ-4A", "RQ-4B", "RQ-4D", "Global Hawk", "全球鹰", "Euro Hawk", "EQ-4B"],
+  "summary": "诺斯罗普·格鲁曼为美国空军研制的高空长航时侦察无人机系列：RQ-4A 于 1998 年首飞、2001 年服役；RQ-4B 加大机身和翼展，2007 年首飞并发展出 Block 20/30/40 及 EQ-4B 通信中继型；RQ-4D“凤凰”装备北约 AGS。美国空军原计划 2027 年退役，但国会将退役禁令延长至 2030 财年结束，2026 年空军表示不再设定退役日期；NASA 的早期 RQ-4A 仍用于科研与 SkyRange 试验。",
+  "timeline": [
+    {
+      "id": "rq-4a",
+      "designation": "RQ-4A（Block 10）",
+      "designationEn": "RQ-4A Global Hawk (Block 10)",
+      "year": "1998",
+      "status": "in-service",
+      "summary": "1998 年 2 月 28 日首飞，2001 年 11 月起投入作战使用；翼展约 35.4 m，任务载荷约 910 kg。美国空军 Block 10 机队于 2011 年前退役，海军 BAMS-D 于 2022 年结束部署；NASA 保留的两架早期型仍用于地球科学和 SkyRange 高超声速试验测控。",
+      "sourceIds": ["f1", "f3", "f6"]
+    },
+    {
+      "id": "rq-4b",
+      "designation": "RQ-4B（Block 20/30/40）",
+      "designationEn": "RQ-4B Global Hawk",
+      "year": "2007",
+      "status": "in-service",
+      "aircraftId": "rq-4b",
+      "summary": "Block 20 于 2007 年 3 月 1 日首飞、2008 年 6 月交付，机身和翼展加大，任务载荷增至约 1,360 kg；Block 30 增加信号情报载荷，Block 40 换装 MP-RTIP 雷达，另有 EQ-4B 战场机载通信节点型。2026 年美国空军保有 9 架，国会禁止在 2030 财年结束前退役。",
+      "sourceIds": ["f1", "f4", "f7"]
+    },
+    {
+      "id": "rq-4b-block-30-40",
+      "designation": "RQ-4B Block 30 / Block 40",
+      "designationEn": "RQ-4B Block 30 and Block 40",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "Block 30 多情报型于 2011 年 8 月达到初始作战能力，集成 ASIP 信号情报载荷；Block 40 配 MP-RTIP 有源相控阵雷达，2013 年 9 月首次执行战时飞行，突出广域地面移动目标监视。两种构型仍是美国空军 RQ-4B 机队的核心。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "rq-4d-phoenix",
+      "designation": "RQ-4D“凤凰”",
+      "designationEn": "RQ-4D Phoenix",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "北约联盟地面监视（AGS）型，基于 RQ-4B Block 40；2017 年获 RQ-4D 编号，首架于 2019 年 11 月 21 日抵达意大利锡戈内拉基地。截至 2026 年，北约 NISRF 使用 5 架 RQ-4D 执行合成孔径雷达侦察与监视任务。",
+      "sourceIds": ["f1", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Northrop Grumman RQ-4 Global Hawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1390469888"
+    },
+    {
+      "id": "f2",
+      "title": "Global Hawk",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/global-hawk",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "RQ-4 Global Hawk",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104516/rq-4-global-hawk/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Air Force Plans Support Contract That Could Keep RQ-4s Flying Into 2030s",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-support-contract-rq-4s-flying-into-2030s/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "NATO Intelligence, Surveillance and Reconnaissance Force (NISRF)",
+      "publisher": "NATO",
+      "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/nato-intelligence-surveillance-and-reconnaissance-force-nisrf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Global Hawk SkyRange Program JOFOC",
+      "publisher": "NASA / SAM.gov",
+      "url": "https://sam.gov/workspace/contract/opp/9b0d59e4bb084ed0bfea8086d5696719/view",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "美空军接收第20批次最新改型全球鹰无人机",
+      "publisher": "新华网/中国国防科技信息网（CCTV 转载）",
+      "url": "http://news.cctv.com/military/20080711/100565.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

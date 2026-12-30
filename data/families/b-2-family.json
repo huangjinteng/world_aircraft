@@ -24,11 +24,30 @@
       "sourceIds": ["f1", "f2"]
     },
     {
+      "id": "b-2a-block-10",
+      "designation": "B-2A Block 10",
+      "designationEn": "B-2A Block 10 configuration",
+      "year": "1993",
+      "status": "retired",
+      "summary": "最初交付的10架B-2A按Block 10标准交付，主要用于训练与初始作战能力建设；该构型随后全部返回工厂改装至Block 30标准，作为独立构型已不再保留。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "b-2a-block-20",
+      "designation": "B-2A Block 20",
+      "designationEn": "B-2A Block 20 configuration",
+      "year": "1997",
+      "status": "retired",
+      "summary": "Block 20 是Block 10与Block 30之间的过渡构型，1997年4月达到初始作战能力，具备核武器投放与GPS辅助瞄准/弹药（GATS/GAM）近精确制导能力；后续同样全部升级为Block 30。",
+      "sourceIds": ["f6"]
+    },
+    {
       "id": "b-2a-block-30",
       "designation": "B-2A Block 30",
       "designationEn": "B-2A Block 30 configuration",
       "year": "2003",
       "status": "in-service",
+      "aircraftId": "b-2a-block-30",
       "summary": "B-2A的服役构型标准：全部生产机按Block 30标准完成交付后改装（PDCI），2003年9月完成最后改装，同年12月具备完全作战能力；该构型具备JDAM等精确制导武器的使用能力。",
       "sourceIds": ["f1", "f5"]
     }
@@ -73,6 +92,14 @@
       "url": "http://mil.news.sina.com.cn/2003-11-27/166597.html",
       "accessedAt": "2026-12-30",
       "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "B-2 Bomber: Status of Efforts to Acquire 21 Operational Aircraft",
+      "publisher": "U.S. General Accounting Office",
+      "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-99-97/html/GAOREPORTS-NSIAD-99-97.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
     }
   ]
 }

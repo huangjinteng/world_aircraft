@@ -1,0 +1,119 @@
+{
+  "id": "b737-900er",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-900ER",
+    "en": "Boeing 737-900ER",
+    "aliases": ["737-900ER", "B737-900ER", "Boeing 737-900ER", "737-900X"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "2006-09-01",
+  "introduced": "2007-05",
+  "summary": "737 NG 家族载客量最大的型号，增加一对应急出口、平整后压力隔框和最多两个辅助油箱；2006 年首飞、2007 年由狮子航空投入运营，最大 220 座，共交付 505 架。",
+  "overview": [
+    {
+      "text": "737-900ER（最初称 737-900X）于 2005 年 7 月 18 日由狮子航空 30 架订单启动，旨在弥补 757-200 停产后留下的航程与运力空缺。2006 年 9 月 1 日首飞，首架于 2007 年 4 月 27 日交付狮子航空，并于同年 5 月投入运营。它在 737-900 基础上增加后机身一对应急出口、改用平整后压力隔框，并在货舱内可选装最多两个辅助油箱，同时标配翼梢小翼。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "该机长 42.11 m、翼展 35.79 m，典型两舱 180 座、最大 220 座；下货舱 1,826 ft³，最大起飞重量 85,139 kg，航程约 2,950 nmi（5,463 km）。共交付 505 架，是 737 MAX 9 之前的 737 最大载客型号；2026 年仍在全球多条干线运营。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 NG", "波音", "CFM56-7B", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 180, "max": 220, "note": "典型两舱 180 座；增加后机身应急出口后单舱最多 220 座。"},
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {"value": 42.11, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 35.79, "unit": "m", "basis": "reported", "note": "含翼梢小翼；基本翼展 34.32 m。", "sourceIds": ["s1"]},
+    "height": {"value": 12.57, "unit": "m", "basis": "reported", "note": "约 41 ft 3 in；NG 系列各亚型略有差异。", "sourceIds": ["s1"]},
+    "wingArea": {"value": 124.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m。"
+  },
+  "weights": {
+    "empty": {"value": 44677, "unit": "kg", "basis": "reported", "note": "98,495 lb；使用空重。", "sourceIds": ["s1"]},
+    "maxTakeoff": {"value": 85139, "unit": "kg", "basis": "reported", "note": "187,700 lb。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 51.7, "unit": "m³", "basis": "reported", "note": "1,826 ft³；下货舱容积（含辅助油箱占用前的总容积）。", "sourceIds": ["s1"]},
+    "notes": "可选装最多两个货舱辅助油箱，会增加航程但减少货舱可用容积。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 837, "unit": "km/h", "basis": "reported", "note": "典型巡航约 452 kn（837 km/h）。", "sourceIds": ["s1"]},
+    "range": {"value": 5463, "unit": "km", "basis": "reported", "note": "2,950 nmi；178 座布局。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 12497, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International CFM56-7B24/26/27",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 117.0, "unit": "kN", "basis": "reported", "note": "26,300 lbf（-7B26）；家族额定范围约 24,000–27,000 lbf。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，扩展扰流板电传操纵",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "扩展扰流板采用电传操纵", "数字化 EFIS 与自动飞行系统"],
+    "note": "737 NG 沿用 737 的机械/液压主操纵体制以保持型别通用性，未采用全数字电传和侧杆。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门；机身加长、最大起飞重量增加后加强起落架与结构。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-900er/hero.jpg",
+      "alt": "阿拉斯加航空波音 737-900ER（N408AS）在机场地面",
+      "caption": "阿拉斯加航空波音 737-900ER（N408AS）地面照片（2026 年 2 月）",
+      "author": "Oleg Yunakov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-900ER_-_Alaska_Airlines_-_N408AS_-_01.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-900er/photo-2.jpg",
+      "alt": "阿拉斯加航空波音 737-900ER（N408AS）另一角度的地面照片",
+      "caption": "阿拉斯加航空波音 737-900ER（N408AS）另一角度的地面照片（2026 年 2 月）",
+      "author": "Oleg Yunakov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-900ER_-_Alaska_Airlines_-_N408AS_-_02.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 Next Generation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "Boeing Delivers First 737-900ER to Launch Customer Lion Air", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2007-04-27-Boeing-Delivers-First-737-900ER-to-Launch-Customer-Lion-Air", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s4", "title": "Boeing Launches New Higher Capacity, Longer Range 737", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2005-07-18-Boeing-Launches-New-Higher-Capacity-Longer-Range-737", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s5", "title": "Lion Air to Receive 1st Boeing 737-900ER in April", "publisher": "China.org.cn / Xinhua", "url": "http://www.china.org.cn/archive/2007-01/15/content_1196142.htm", "accessedAt": "2026-12-30", "type": "news"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

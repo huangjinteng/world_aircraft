@@ -1,0 +1,184 @@
+{
+  "id": "t-38c",
+  "familyId": "t-38-family",
+  "name": {
+    "zh": "T-38C“禽爪”",
+    "en": "Northrop T-38C Talon",
+    "aliases": ["T-38C", "T-38", "Talon", "Talon II", "禽爪", "T-38C Talon II"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "northrop", "role": "prime", "note": "原诺斯罗普公司，今诺斯罗普·格鲁曼，负责研制与生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1959-04-10",
+  "introduced": "2001",
+  "summary": "美国诺斯罗普公司在 N-156 轻型战斗机基础上研制的串列双座超声速教练机，T-38C 是其经航电升级和结构延寿的现代化型号。该机长期承担美国空军高级教练、试飞员训练与 NASA 航天员训练任务，2026 年仍在一线服役。",
+  "overview": [
+    {
+      "text": "T-38“禽爪”源自诺斯罗普 N-156 轻型战斗机项目，是美国空军为取代 T-33 而选定的超声速教练机。YT-38 原型机于 1959 年 4 月 10 日首飞，T-38A 于 1961 年 3 月 17 日进入美国空军服役，至 1972 年停产共生产 1,187 架。T-38C 是在 T-38A/AT-38B 基础上实施航电升级计划（AUP）的型号，增加平显、GPS/惯性导航、交通防撞系统和玻璃座舱；美国空军教育与训练司令部从 2001 年开始接收，并配合结构延寿和推进系统现代化。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "该机采用串列双座、双发、后掠翼和前三点式起落架布局，装两台带加力的通用电气 J85-GE-5 涡喷发动机；主操纵面由两套独立液压系统驱动，没有机械回退。T-38A/C 不装武器，主要用于超声速飞行、编队、仪表和夜间训练，也被美国海军试飞员学校、NASA 用于试飞、伴飞和航天员训练；只有 AT-38B 武器训练型配有瞄准具和机身中线练习炸弹投放器。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "截至 2024 年 12 月，美国空军仍有约 485 架 T-38、海军约 10 架，NASA 另有约 32 架。由于 T-7A“红鹰”的交付和形成战斗力进度推迟，美国空军在 2026 年表示计划让 T-38 继续执行训练任务至 2037–2038 年，并继续推进机翼更换和结构延寿；公开报道同时指出，机队任务可用率仅约一半，维持老化机队仍面临压力。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["教练机", "高级教练机", "超声速教练机", "T-38C", "Talon", "禽爪", "trainer", "supersonic trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 14.135, "unit": "m", "basis": "reported", "note": "46 ft 4.5 in；美空军资料卡取整为 46 ft 4 in（约 14.1 m）。", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 7.7, "unit": "m", "basis": "reported", "note": "25 ft 3 in（约 7.7 m）；美空军资料卡取整为 7.6 m。", "sourceIds": ["s1", "s3"] },
+    "height": { "value": 3.924, "unit": "m", "basis": "reported", "note": "12 ft 10.5 in；资料卡为 12 ft 10 in（约 3.9 m）。", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 16, "unit": "m²", "basis": "reported", "note": "170 sq ft（约 15.8 m²）；维基百科取整为 16 m²。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 3266, "unit": "kg", "basis": "reported", "note": "7,200 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 5485, "unit": "kg", "basis": "reported", "note": "12,093 lb；维基百科另列正常起飞重量 11,820 lb（5,361 kg）。", "sourceIds": ["s1", "s3"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1307,
+      "unit": "km/h",
+      "basis": "official",
+      "note": "美空军资料卡为 812 mph（海平面 Mach 1.08）；维基百科给出高空最大 Mach 1.3（约 1,382 km/h）。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "range": {
+      "value": 1759,
+      "unit": "km",
+      "basis": "official",
+      "note": "美空军资料卡为 1,093 mi；维基百科列 991 nmi（1,835 km）。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 16764,
+      "unit": "m",
+      "basis": "official",
+      "note": "美空军资料卡称 55,000 ft 以上；维基百科列 50,000 ft（15,000 m）。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "rateOfClimb": { "value": 171, "unit": "m/s", "basis": "reported", "note": "33,600 ft/min。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 339.5, "unit": "kg/m²", "basis": "reported", "note": "69.53 lb/sq ft。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.65, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric J85-GE-5（部分资料写作 J85-5A）",
+      "type": "带加力燃烧室的涡喷发动机",
+      "thrustDry": { "value": 11.9, "unit": "kN", "basis": "reported", "note": "单台 2,680 lbf；旧版美空军资料卡为 2,050 lbf（约 9.1 kN）。", "sourceIds": ["s1", "s3"] },
+      "thrustAfterburner": { "value": 17.1, "unit": "kN", "basis": "reported", "note": "单台 3,850 lbf；旧版资料卡为 2,900 lbf（约 12.9 kN），推进现代化（PMP）后为 3,300 lbf（约 14.7 kN）。", "sourceIds": ["s1", "s3"] },
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力操纵（无机械回退）",
+    "features": ["两套独立液压系统", "驱动副翼、方向舵等主操纵面", "无机械回退", "串列双座均设操纵装置"],
+    "note": "T-38 未采用电传飞控；液压系统失去压力时无法人工回退操纵。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "前轮可转向；T-38A/C 未设机翼外挂点。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/t-38c/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "美国空军第416飞行试验中队的T-38C“禽爪”双座教练机在莫哈韦沙漠上空飞行",
+      "caption": "2016年12月9日，美国空军第416飞行试验中队（第412试验联队）的T-38C“禽爪”飞越加利福尼亚州爱德华兹空军基地附近的莫哈韦沙漠。",
+      "author": "Donald R. \"FONS\" Allen / U.S. Air Force",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:161209-F-BU402-1641.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/t-38c/photo-2.jpg",
+      "width": 1024,
+      "height": 654,
+      "alt": "从一架T-38C座舱内拍摄的另一架T-38C“禽爪”教练机",
+      "caption": "2006年，美国空军第479战斗机训练大队（佐治亚州穆迪空军基地）的T-38C：从另一架T-38C座舱中拍摄的空中训练照片。",
+      "author": "U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:479ftg-t38cs.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/t-38c/cockpit.jpg",
+      "alt": "T-38C“禽爪”串列双座驾驶舱",
+      "caption": "T-38C“禽爪”的串列双座驾驶舱，可见升级后的多功能显示仪表。",
+      "author": "U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-38C_cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Northrop T-38 Talon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "T-38 Talon",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/t-38-talon",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "T-38 TALON (U.S. Air Force Fact Sheet)",
+      "publisher": "United States Air Force（经 GPO 存档）",
+      "url": "https://permanent.access.gpo.gov/websites/dodandmilitaryejournals/www.af.mil/information/factsheets/factsheet_print.asp-fsID=126&page=1.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Trainees Will Fly T-38s Another Decade While T-7 Matures",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/aetc-boss-t-38-late-2030s-t-7/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Northrop T-38 Talon",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/fuselage-northrop-t-38-talon/nasm_A20040215000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

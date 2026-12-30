@@ -1,0 +1,162 @@
+{
+  "id": "mig-21bis",
+  "familyId": "mig-21-family",
+  "name": {
+    "zh": "米格-21bis“鱼窝N”",
+    "en": "Mikoyan-Gurevich MiG-21bis",
+    "aliases": ["MiG-21bis", "米格-21比斯", "Fishbed N", "Fishbed L", "鱼窝N"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mikoyan-gurevich", "role": "designer", "note": "苏联米高扬-古列维奇设计局研制，苏联及印度许可生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1972",
+  "introduced": "1972",
+  "summary": "米格-21bis 是米格-21 系列最后一个、也是最成熟的批产改型，换装推力更大的 R-25-300 发动机、增加翼下挂点并兼容 R-60 近距空空导弹，兼顾截击与对地攻击。它从 1972 年起生产并广泛出口，截至 2026 年仍有少数国家在使用。",
+  "overview": [
+    {
+      "text": "米格-21 是苏联米高扬-古列维奇设计局研制的单座单发超音速战斗机，采用机头进气道、三角翼和单垂尾布局，1955 年原型机首飞，是产量最大的超音速战斗机之一。bis 是继 F-13、PF、MF 等改型之后的最后一代主要批产型，约 1972 年首飞并投产，在苏联高尔基工厂制造，印度斯坦航空有限公司也按许可生产了 225 架。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "bis 换装图曼斯基 R-25-300 加力涡喷发动机，干推力 40.18 kN，加力推力 69.58 kN，并设有短时应急功率（约 97.4 kN，限 2 分钟）。与早期型相比，它增加了翼下挂点（共 4 个翼下挂点，另 1 个机腹挂点通常用于副油箱），可携带 R-60 近距空空导弹及 250 kg、500 kg 级炸弹，机炮为 1 门 23 mm GSh-23L。该机结构简单、维护门槛低，但航程和航电水平有限。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "截至 2026 年，公开资料仍列出利比亚（12 架）、马里（9 架）、莫桑比克（8 架，其中 6 架为 bis）和朝鲜（26 架）等米格-21 使用国。印度空军的米格-21 于 2025 年 9 月正式退役，克罗地亚于 2024 年 11 月退役最后一批，罗马尼亚于 2023 年退役，显示该系列正逐步退出，但尚未完全消失。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["第二代战斗机", "超音速", "轻型截击机", "三角翼", "米格-21改型", "出口型", "Fishbed"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 14.7, "unit": "m", "basis": "reported", "note": "不含机头空速管；圣迭戈航空博物馆列全长约 15.77 m（51 ft 9 in，可能含空速管）。", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 7.154, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 23, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 5850, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 8800, "unit": "kg", "basis": "reported", "note": "未铺装或金属板跑道状态；铺装跑道标准机轮为 9,800 kg，换装大轮胎后可达 10,400 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2175, "unit": "km/h", "basis": "reported", "note": "13,000 m 高空，约 Mach 2.05；海平面约 1,300 km/h（Mach 1.06）。", "sourceIds": ["s1"] },
+    "range": { "value": 660, "unit": "km", "basis": "reported", "note": "11,000 m 高空、干净构型；挂 2 枚 R-3S 时约 604 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17500, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 235, "unit": "m/s", "basis": "reported", "note": "公开正文列战斗挂载状态约 235 m/s；使用应急功率时另有约 254 m/s 说法。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.76, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Tumansky R-25-300",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 40.18, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 69.58, "unit": "kN", "basis": "reported", "note": "短时应急功率约 97.4 kN（2,000 m 以下，限 2 分钟）。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械/液压式飞行操纵",
+    "features": ["液压助力操纵", "无电传飞控", "三角翼布局", "操纵简单、维护门槛低"],
+    "notes": "米格-21 系列采用传统机械/液压操纵，未装电传飞控。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；配减速伞以缩短着陆滑跑距离。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 2000, "unit": "kg", "basis": "reported", "note": "圣迭戈航空博物馆列 4,400 lb（约 2,000 kg）外挂能力；5 个挂点中机腹挂点通常用于副油箱。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 5,
+    "gun": "1× 23 mm GSh-23L 双管机炮，200 发",
+    "weapons": [
+      { "weaponId": "r-60", "roles": ["air-to-air"], "integration": "integrated", "note": "bis 的主要近距红外制导空空导弹，可挂于翼下挂架。", "sourceIds": ["s1"] },
+      { "weaponId": "fab-250", "roles": ["air-to-ground"], "integration": "integrated", "note": "250 kg 级无制导炸弹，常与 500 kg 级炸弹混挂。", "sourceIds": ["s1"] }
+    ],
+    "notes": "5 个挂点（4 个翼下、1 个机腹）；机腹挂点通常保留给副油箱，典型对地构型为 2×500 kg + 2×250 kg 炸弹。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mig-21bis/hero.png",
+      "width": 1600,
+      "height": 1200,
+      "alt": "赫尔辛基一处商场屋顶展出的芬兰退役米格-21bis 战斗机",
+      "caption": "芬兰空军退役的 MiG-21bis 在赫尔辛基 Verkkokauppa 商场屋顶展出。",
+      "author": "JoonasJJ",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-21_BIS_on_display_in_Helsinki.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mig-21bis/photo-2.webp",
+      "width": 1600,
+      "height": 994,
+      "alt": "停放在奥地利采尔特韦格的匈牙利空军米格-21bis 战斗机",
+      "caption": "匈牙利空军的一架 MiG-21bis 到访奥地利采尔特韦格（Zeltweg）。",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-21Bis_(12865733883).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit-family",
+      "type": "cockpit",
+      "src": "/media/aircraft/mig-21bis/cockpit-family.jpg",
+      "width": 1600,
+      "height": 2133,
+      "alt": "米格-21 战斗机座舱内部，可见仪表板与弹射座椅",
+      "caption": "捷克空军 MiG-21 的座舱（原图未注明具体改型，此处作为 MiG-21 家族座舱参考）。",
+      "author": "Petr Kadlec",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MiG-21_cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mikoyan-Gurevich MiG-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mikoyan-Gurevich MiG-21",
+      "publisher": "San Diego Air & Space Museum",
+      "url": "https://sandiegoairandspace.org/collection/item/mikoyan-gurevich-mig-21",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

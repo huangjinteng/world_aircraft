@@ -1,0 +1,60 @@
+{
+  "id": "tu-154-family",
+  "name": { "zh": "图波列夫 Tu-154 系列", "en": "Tupolev Tu-154 family" },
+  "aliases": ["Tu-154", "Tupolev Tu-154", "图-154", "Tu-154 家族"],
+  "summary": "苏联/俄罗斯图波列夫设计局 1968 年首飞的中程窄体三发客机家族，以 T 型尾翼、尾部三台涡扇、S 导管进气道和适应简陋跑道的六轮主起落架著称；从初始 Tu-154、A、B、B-1、B-2 发展到换装 D-30KU 的 Tu-154M 和货型 Tu-154S，共生产 1,026 架，曾是苏联民航的骨干机型；民航定期客运已基本结束，少量飞机仍在政府/军队使用。",
+  "timeline": [
+    {
+      "id": "tu-154",
+      "designation": "Tu-154",
+      "designationEn": "Tupolev Tu-154",
+      "year": "1968",
+      "status": "retired",
+      "summary": "初始型，1968 年 10 月 4 日首飞、1972 年 2 月 7 日由苏联民航投入运营；装 NK-8-2 涡扇，可载 164 人，约生产 42 架。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "tu-154b",
+      "designation": "Tu-154B",
+      "designationEn": "Tupolev Tu-154B",
+      "year": "1975",
+      "status": "retired",
+      "summary": "针对早期型机翼裂纹换装加强机翼，并增加机身油箱和尾段应急出口；1975 年投产，最大起飞重量提高到 98 t，共生产 111 架，多数早期 Tu-154/A 也改装为该标准。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tu-154b-2",
+      "designation": "Tu-154B-2",
+      "designationEn": "Tupolev Tu-154B-2",
+      "year": "1978",
+      "status": "retired",
+      "aircraftId": "tu-154b-2",
+      "summary": "B-1 的小改型，1978 年起生产，共约 311 架；换装兼容西方导航系统，可按三人制机组运行，并能由 160 座转换为 180 座布局；已退出民航定期客运。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "tu-154s",
+      "designation": "Tu-154S",
+      "designationEn": "Tupolev Tu-154S",
+      "year": "1984",
+      "status": "retired",
+      "summary": "Tu-154B 的全货型，加强地板并在前部左侧增加货舱门，可载 9 个 PAV-3 集装板、最大商载 20 t；仅改装 9 架，1984 年获准定期运营，1997 年前全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tu-154m",
+      "designation": "Tu-154M",
+      "designationEn": "Tupolev Tu-154M",
+      "year": "1982",
+      "status": "in-service",
+      "summary": "1982 年首飞、1984 年投产的最终主要型，换装 Soloviev D-30KU-154 涡扇并改进机翼和系统，燃油经济性和航程提高，约生产 320 架；目前仅在政府/军队部门有限使用。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "Tupolev Tu-154", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "Tu-154", "publisher": "Tupolev PJSC (United Aircraft Corporation)", "url": "https://web.archive.org/web/20161220231020/http://www.tupolev.ru/en/civil_aviation/tu-154", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f3", "title": "Aircraft Performance Database — T154 (Tu-154)", "publisher": "EUROCONTROL", "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=4&ICAO=T154", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f4", "title": "History: Tu-154 Transport Aircraft (Decommissioned in 2007)", "publisher": "Ministry of Defence of the Czech Republic", "url": "https://mocr.mo.gov.cz/scripts/detail.php?id=6228", "accessedAt": "2026-12-30", "type": "official" }
+  ]
+}

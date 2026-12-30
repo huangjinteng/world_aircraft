@@ -1,0 +1,198 @@
+{
+  "id": "ch-53e",
+  "familyId": "ch-53-family",
+  "name": {
+    "zh": "CH-53E“超级种马”",
+    "en": "Sikorsky CH-53E Super Stallion",
+    "aliases": ["CH-53E", "Super Stallion", "超级种马", "S-80", "H-53E"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "sikorsky",
+      "role": "prime",
+      "note": "西科斯基飞机公司（现属洛克希德·马丁）研制；公司代号 S-80"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1974",
+  "introduced": "1981-02",
+  "summary": "CH-53“海上种马”系列的三发重型运输型，采用七叶主旋翼和后倾尾桨，可内载约 14.5 吨、外挂约 16.3 吨，长期是美国海军陆战队最大的重型运输直升机，正由 CH-53K 逐步替换。",
+  "overview": [
+    {
+      "text": "CH-53E 由 CH-53D 发展而来，1974 年 YCH-53E 首飞，1980 年 12 月首架生产型首飞，1981 年 2 月进入美国海军陆战队服役。与双发型相比，它增加第三台 T64 发动机、七叶主旋翼和 20° 后倾尾桨，机身加长约 1.88 m，并采用数字飞行控制系统。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该型最大起飞重量 33,339 kg，最大速度 310 km/h，航程约 1,000 km；可内载 37 名士兵（加中央座椅最多 55 名）或约 14.5 吨货物，外挂吊运可达 16.3 吨，能吊运 LAV-25、M198 榴弹炮等重型装备，也可回收与自身尺寸相当的飞机。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "美国海军陆战队计划让 CH-53E 服役至 2030 年前后，CH-53K“国王种马”正在逐步替换；海军 MH-53E“海龙”扫雷型按计划于 2025 年 3 月举行退役仪式，但 CH-53E 本身在 2026 年仍处于现役并继续获得后勤与延寿支持。",
+      "sourceIds": ["s1", "s4", "s5"]
+    }
+  ],
+  "tags": ["运输直升机", "重型直升机", "CH-53E", "超级种马", "Super Stallion", "heavy-lift", "three-engine"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 5, "note": "NAVAIR 列 4 人（飞行员、副驾驶、机务长、机械师/机枪手）；维基百科列战斗构型 5 人（2 名飞行员、机务长/右机枪手、左机枪手、尾机枪手）" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用重型运输构型，按兵员或担架计算" },
+    "troops": { "typical": 37, "max": 55, "note": "默认折叠座椅 37 名；加中央座椅最多 55 名；抗坠毁座椅构型为 31 名" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 30.188, "unit": "m", "basis": "reported", "note": "99 ft 0.5 in", "sourceIds": ["s1", "s2"] },
+    "rotorDiameter": { "value": 24.08, "unit": "m", "basis": "reported", "note": "79 ft；主旋翼七叶", "sourceIds": ["s1"] },
+    "height": { "value": 8.46, "unit": "m", "basis": "reported", "note": "27 ft 9 in；NAVAIR 页面列 28 ft 4 in（约 8.64 m）", "sourceIds": ["s1", "s2"] },
+    "notes": "尾桨四叶，尾桨轴后倾 20°；机身两侧有大型浮筒式短翼。"
+  },
+  "weights": {
+    "empty": { "value": 15071, "unit": "kg", "basis": "reported", "note": "33,226 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 33339, "unit": "kg", "basis": "reported", "note": "73,500 lb；NAVAIR 页面列外挂状态最大总重 69,750 lb（31,638 kg）", "sourceIds": ["s1", "s2"] },
+    "notes": "不同任务构型和外挂状态下的最大允许重量不同。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 16329,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "外挂吊运 36,000 lb（16,329 kg）；内部载荷 32,000 lb（14,515 kg）",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 310, "unit": "km/h", "basis": "reported", "note": "170 kn；为公开的不可超越速度与最大速度同值", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 280, "unit": "km/h", "basis": "reported", "note": "150 kn", "sourceIds": ["s1"] },
+    "range": { "value": 1000, "unit": "km", "basis": "reported", "note": "540 nmi", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 330, "unit": "km", "basis": "reported", "note": "180 nmi 作战半径", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 1830, "unit": "km", "basis": "reported", "note": "990 nmi，带副油箱", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 5600, "unit": "m", "basis": "reported", "note": "18,500 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 13, "unit": "m/s", "basis": "reported", "note": "2,500 ft/min", "sourceIds": ["s1"] },
+    "notes": "航程、升限和爬升率为通用规格；实际性能随外挂、燃油和温度高度条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "General Electric T64-GE-416 / T64-GE-416A / T64-GE-419",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 3270,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 4,380 shp；NAVAIR 页面列 T64-GE-419 单台 4,750 shp",
+        "sourceIds": ["s1", "s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字自动飞行控制系统（AFCS）",
+    "features": ["数字飞行控制与增稳", "三发动力与单发失效后的继续飞行能力", "七叶全铰接主旋翼", "后倾尾桨提供部分升力并平衡扭矩"],
+    "notes": "数字飞控可防止飞行员使机体超过结构限制；CH-53K 才改用全权电传飞控。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架每侧双轮",
+    "notes": "可收放；主起落架收入机身两侧浮筒，适合两栖舰艇甲板起降。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ch-53e/hero.jpg",
+      "width": 1600,
+      "height": 1056,
+      "alt": "第22海军陆战队远征队的一架 CH-53E“超级种马”直升机在红海上空飞向加油机",
+      "caption": "第22海军陆战队远征队的一架 CH-53E“超级种马”在红海上空接近第352空中加油中队的 C-130 加油机（2016年7月30日）。",
+      "author": "Sgt. Seth Starr / U.S. Marine Corps",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_CH-53E_Super_Stallion_with_the_22nd_Marine_Expeditionary_Unit.jpg",
+      "sourceTitle": "File:A CH-53E Super Stallion with the 22nd Marine Expeditionary Unit.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ch-53e/photo-2.jpg",
+      "width": 1690,
+      "height": 1188,
+      "alt": "美国海军陆战队 HMM-466 中队的一架 CH-53E 直升机在南加州海岸上空飞行",
+      "caption": "美国海军陆战队 HMM-466 中队的一架 CH-53E“超级种马”在南加州海岸上空飞行，参加“Kernel Blitz '97”演习（1997年6月21日）。",
+      "author": "PHC(NAC) Douglas S. Bean, USN",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-53E_Super_Stallion_HMM-466_in_flight_1997.JPEG",
+      "sourceTitle": "File:CH-53E Super Stallion HMM-466 in flight 1997.JPEG"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/ch-53e/three-view.png",
+      "width": 1600,
+      "height": 801,
+      "alt": "西科斯基 CH-53E“超级种马”直升机三视线图",
+      "caption": "西科斯基 CH-53E“超级种马”三视线图，展示其三发、七叶主旋翼与倾斜尾桨布局。",
+      "author": "Jetijones",
+      "license": { "name": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sikorsky_CH-53E_Super_Stallion_Drawing.svg",
+      "sourceTitle": "File:Sikorsky CH-53E Super Stallion Drawing.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sikorsky CH-53E Super Stallion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_CH-53E_Super_Stallion",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "CH-53E Super Stallion",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/product/CH-53E-Super-Stallion",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Sikorsky Wins $717 Million Award to Sustain Super Stallion and Sea Dragon Aircraft for the U.S. Marine Corps and U.S. Navy",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2018-11-05-Sikorsky-Wins-717-Million-Award-to-Sustain-Super-Stallion-and-Sea-Dragon-Aircraft-for-the-U-S-Marine-Corps-and-U-S-Navy",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "FRCE delivers CH-53E 12 days ahead of schedule, boosting fleet readiness",
+      "publisher": "U.S. Navy / DVIDS",
+      "url": "https://www.dvidshub.net/news/579651/frce-delivers-ch-53e-12-days-ahead-schedule-boosting-fleet-readiness",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Naval Aviation News — Winter 2025",
+      "publisher": "U.S. Navy",
+      "url": "https://navalaviationnews.navy.mil/Portals/59/Documents/2025_Winter01.pdf?ver=CFSjuZughwEedjDAyTY5NA%3D%3D",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Sikorsky CH-53E (S-65E) Super Stallion",
+      "publisher": "Vertical Flight Society (Vertipedia)",
+      "url": "https://vertipedia.vtol.org/aircraft/getAircraft?aircraftid=196",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

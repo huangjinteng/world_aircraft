@@ -1,0 +1,237 @@
+{
+  "id": "b-29a",
+  "familyId": "b-29-family",
+  "name": {
+    "zh": "B-29A“超级堡垒”",
+    "en": "Boeing B-29A Superfortress",
+    "aliases": ["B-29A", "B-29", "Superfortress", "超级堡垒"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "B-29系列主承包商；B-29A全部在波音伦顿工厂生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1943",
+  "introduced": "1944",
+  "retired": "1954-11-04",
+  "summary": "B-29A是B-29“超级堡垒”的改进量产型，由波音伦顿工厂生产1,119架，采用改进的机翼结构、增压座舱和遥控炮塔，是二战末期对日战略轰炸与战后核打击的主力。A型在朝鲜战争中继续服役，SAC最后一架B-29A轰炸机于1954年11月退役。",
+  "overview": [
+    {
+      "text": "B-29是波音为美国陆军航空军研制的四发重型轰炸机，XB-29原型于1942年9月21日首飞，1944年5月8日投入使用。B-29A是B-29的改进量产型，全部1,119架在波音伦顿工厂生产，生产持续到1946年5月；A型改用更坚固的三段式机翼结构，前上部遥控炮塔自第20生产批次起由2挺机枪增为4挺，以应对正面攻击。",
+      "sourceIds": ["s1", "s5"]
+    },
+    {
+      "text": "B-29A采用4台Wright R-3350-23“双旋风”18缸涡轮增压星形活塞发动机，单台2,200马力；乘员11人，机长30.18米、翼展43.05米、机高8.46米，空重33,793千克，最大起飞重量60,555千克。公开规格给出的最大速度为574千米/小时，巡航速度354千米/小时，航程5,230千米，转场航程9,012千米，实用升限9,708米。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "B-29A的防御武器为10挺12.7毫米M2机枪（分布在机身遥控炮塔）加尾部2挺12.7毫米机枪和1门20毫米机炮，20毫米尾炮后来被撤除。弹舱最大载弹量20,000磅（短程低空），中空1,600英里半径时约12,000磅，高空1,600英里半径时约5,000磅；典型弹药包括AN-M64 500磅与AN-M43 1,000磅通用炸弹。经过Silverplate改装的B-29可携带原子弹，并拆除或简化了防御武器。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "B-29系列于1944年从中国、印度和马里亚纳群岛投入对日战略轰炸，B-29A是二战末期的主力型号。战后该机继续用于朝鲜战争，1954年11月4日SAC最后一架B-29A轰炸机退役；B-29系列还衍生出KB-29加油机、WB-29气象侦察机、RB-29侦察机和B-50等型号。",
+      "sourceIds": ["s1", "s4", "s6"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-29A", "超级堡垒", "Superfortress", "二战", "朝鲜战争", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 11,
+      "max": 11,
+      "note": "机长、副驾驶、投弹手、飞行工程师、领航员、无线电员、雷达员、左右炮塔射手、中央火控操作员、尾部射手"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-29A的Silverplate核改装型会拆除部分防御武器并调整乘员配置。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 30.18, "unit": "m", "basis": "reported", "note": "99英尺", "sourceIds": ["s1"] },
+    "wingspan": { "value": 43.05, "unit": "m", "basis": "reported", "note": "141英尺3英寸；部分资料称A型翼展略增", "sourceIds": ["s1"] },
+    "height": { "value": 8.46, "unit": "m", "basis": "reported", "note": "27英尺9英寸", "sourceIds": ["s1"] },
+    "wingArea": { "value": 161.3, "unit": "m²", "basis": "reported", "note": "约1,736平方英尺", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 33793, "unit": "kg", "basis": "reported", "note": "约74,500磅", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 60555,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约133,500磅；作战超载可达135,000磅（约61,235千克）",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 574, "unit": "km/h", "basis": "reported", "note": "约357英里/小时", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 354, "unit": "km/h", "basis": "reported", "note": "约220英里/小时", "sourceIds": ["s1"] },
+    "range": { "value": 5230, "unit": "km", "basis": "reported", "note": "约3,250英里；随载弹量和任务剖面变化", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 9012, "unit": "km", "basis": "reported", "note": "约5,600英里", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 9708, "unit": "m", "basis": "reported", "note": "约31,850英尺", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 4.57, "unit": "m/s", "basis": "reported", "note": "约900英尺/分钟", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 337.4, "unit": "kg/m²", "basis": "reported", "note": "约69.12磅/平方英尺", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Wright R-3350-23“Duplex-Cyclone”（双旋风）",
+      "type": "18缸涡轮增压星形活塞发动机",
+      "power": {
+        "value": 1641,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约2,200马力",
+        "sourceIds": ["s1"]
+      },
+      "notes": "配四叶恒速全顺桨螺旋桨。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式主飞控，配自动驾驶仪与中央火控系统",
+    "features": [
+      "副翼、升降舵和方向舵常规机械操纵",
+      "配自动驾驶仪",
+      "机身各炮塔由中央火控系统（CFCS）遥控"
+    ],
+    "notes": "B-29的飞行操纵为直接机械传动，液压主要用于刹车；乘员通过遥控炮塔与中央火控制执行防御。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "主起落架收入机翼，前起落架收入机头；B-29机体较大，起落架采用多轮布局。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9072,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约20,000磅，短程低空最大载弹；中空1,600英里半径约12,000磅，高空同半径约5,000磅。",
+      "sourceIds": ["s1"]
+    },
+    "gun": "10×12.7毫米M2机枪（机身遥控炮塔）＋2×12.7毫米M2尾枪＋1×20毫米尾炮（20毫米炮后撤除）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅通用炸弹，二战美军标准弹药，B-29弹舱的典型挂载之一。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "an-m43-1000lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "1,000磅通用炸弹，B-29弹舱的典型挂载之一。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "B-29A的防御火力分置在机身遥控炮塔和尾部炮塔；Silverplate核改装型拆除或简化了防御武器，并取消了部分投弹设备。弹舱可经改装挂载两枚22,000磅“大满贯”炸弹或一枚T-12 Cloudmaker，但这些属于特殊试验/改装，不代表标准作战挂载。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-29a/hero.jpg",
+      "width": 1600,
+      "height": 998,
+      "alt": "英国皇家空军第90中队的 B-29A“华盛顿”B.1（WF502）在霍顿公园航展上",
+      "caption": "英国皇家空军第90中队的 B-29A“华盛顿”B.1（WF502，原44-62231）在1952年霍顿公园航展上展示。",
+      "author": "RuthAS",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-29A_Washington_B.1_WF502_90_Sqn_Hooton_20.09.52_edited-2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-29a/photo-2.jpg",
+      "width": 1600,
+      "height": 428,
+      "alt": "第307轰炸大队的 B-29A-75-BN（44-62328）",
+      "caption": "第307轰炸大队的 B-29A-75-BN（44-62328）在1948年柏林空运期间驻扎英国拉肯希思。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:307th_Bombardment_Group_Boeing_B-29A-75-BN_Superfortress_44-62328_1948.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/b-29a/photo-3.jpg",
+      "width": 1600,
+      "height": 445,
+      "alt": "第43轰炸大队的 B-29A-75-BN（44-62310）",
+      "caption": "第43轰炸大队的 B-29A-75-BN（44-62310）在亚利桑那州戴维斯-蒙森空军基地，1946年。",
+      "author": "U.S. Army Air Forces",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:43d_Bombardment_Group_Boeing_B-29A-75-BN_Superfortress_44-62310_1946.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing B-29 Superfortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Boeing B-29 Superfortress",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196252/boeing-b-29-superfortress/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Boeing B-29 Superfortress",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-29-superfortress",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "General-purpose bomb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General-purpose_bomb",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "Boeing B-29 Superfortress variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s6",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (Knaack, DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

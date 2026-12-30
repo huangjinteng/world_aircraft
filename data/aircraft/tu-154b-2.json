@@ -1,0 +1,141 @@
+{
+  "id": "tu-154b-2",
+  "familyId": "tu-154-family",
+  "name": {
+    "zh": "图波列夫 Tu-154B-2",
+    "en": "Tupolev Tu-154B-2",
+    "aliases": ["Tu-154B-2", "Ту-154Б-2", "图-154B-2", "Tu-154 B-2"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "tupolev", "role": "prime", "note": "图波列夫设计局研制，Aviakor 等工厂生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1978",
+  "introduced": "1978",
+  "summary": "图波列夫 Tu-154B-1 的小改型，1978 年起生产、共建造约 311 架。换装兼容西方导航系统的设备，可由机长、副驾驶和飞行工程师三人机组运行，并能通过拆除厨房在 160 座与 180 座布局之间转换。三台 NK-8-2U 涡扇、T 型尾翼、S 导管中线进气道和六轮主起落架是其标志；B-2 已退出民航定期客运，但少量 Tu-154 各型仍在政府/军用部门使用。",
+  "overview": [
+    {
+      "text": "Tu-154 是苏联 1960 年代中期研制的中程窄体三发，1968 年 10 月 4 日首飞、1972 年 2 月 7 日由苏联民航投入运营，用以取代 Tu-104 和 Il-18。早期 Tu-154、Tu-154A 的机翼在使用数年后出现裂纹，图波列夫因此推出加强机翼的 Tu-154B（1975 年投产）；B-1 于 1977–1978 年生产 64 架，B-2 是其小改型，1978 年开始生产，共建造约 311 架（含 VIP 型）。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "B-2 沿用 35° 后掠翼（带下反角）、T 型尾翼和三台尾部涡扇，中线发动机通过 S 导管进气。机身长 48.0 m，六列客舱以 160 座为基准，拆除厨房后可改为 180 座；机组通常包括机长、副驾驶、飞行工程师，早期还配有领航员，公开规格表列 Tu-154B 机组为 5 人，而 B-2 可按三人制运行。前起落架双轮、主起落架每侧六轮的三轴小车便于在碎石等简陋跑道起降。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "B-2 装三台 Kuznetsov NK-8-2U 涡扇，单台约 103 kN；机长 48.0 m、翼展 37.55 m、高 11.4 m、翼面积 201.45 m²；空重 50,700 kg，最大起飞重量由 98,000 kg 提高到 100,000 kg。最大速度 913 km/h（Mach 0.86），巡航约 850 km/h，满载航程 3,460 km、最大燃油航程 5,280 km，升限 12,100 m。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "除客运型外，Tu-154S 全货型（1984 年投入运营，最大商载 20 t）和 Tu-154M（1982 年首飞、换装 D-30KU-154、生产至 2006 年）是重要衍生型。Tu-154B-2 的民航定期客运已结束，捷克空军的 Tu-154 于 2007 年退役；截至 2025 年 8 月，全球仍有约 25 架各型 Tu-154 在最多五个国家用于政府或军队服务。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["窄体客机", "三发客机", "中程客机", "图波列夫Tu-154", "苏联客机", "T型尾翼", "已退役"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 5, "note": "B-2 可按机长、副驾驶、飞行工程师三人制运行；俄方传统机组可含领航员等，公开规格表列 Tu-154B 为 5 人，EUROCONTROL 列 4 人" },
+    "passengers": { "typical": 160, "max": 180, "note": "B-2 以 160 座为基准，拆除厨房后可改为 180 座；设计章节列两舱 128、单舱 164、高密度 180 座；捷克空军资料列其政府/贵宾布局为 108 座" },
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 48, "unit": "m", "basis": "reported", "note": "Tu-154B-2 规格表值；-154M 资料多列 47.9 m", "sourceIds": ["s1", "s4"] },
+    "wingspan": { "value": 37.55, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 11.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 201.45, "unit": "m²", "basis": "reported", "note": "Tu-154B-2；Tu-154M 约 202 m²", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 50700, "unit": "kg", "basis": "reported", "note": "Tu-154B-2 空重；Tu-154M 为 55,300 kg", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 100000, "unit": "kg", "basis": "reported", "note": "B-2 由 98,000 kg 提高到 100,000 kg；部分资料列 102,000–104,000 kg，可能包含 Tu-154M；EUROCONTROL 列 100,000 kg", "sourceIds": ["s1", "s3"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 20000, "unit": "kg", "basis": "reported", "note": "Tu-154S 全货型最大商载，使用加强地板和前部左侧货舱门，可载 9 个 PAV-3 集装板；仅改装 9 架，1997 年前全部退役", "sourceIds": ["s1"] },
+    "notes": "本档机型为 Tu-154B-2 客机，货舱数据对应其全货型改型 Tu-154S。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 913, "unit": "km/h", "basis": "reported", "note": "Mach 0.86", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 850, "unit": "km/h", "basis": "reported", "note": "图波列夫资料列 850 km/h；EUROCONTROL 列巡航 Mach 0.82、TAS 475 kn（约 880 km/h）", "sourceIds": ["s2", "s3"] },
+    "range": { "value": 3460, "unit": "km", "basis": "reported", "note": "满载航程；最大燃油航程 5,280 km", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 5280, "unit": "km", "basis": "reported", "note": "最大燃油状态航程，用于近似转场能力", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12100, "unit": "m", "basis": "reported", "note": "EUROCONTROL 将巡航上限列为 FL410（约 12,500 m），本档采用图波列夫/规格表的 12,100 m", "sourceIds": ["s1", "s2", "s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "Kuznetsov NK-8-2U",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": { "value": 103, "unit": "kN", "basis": "reported", "note": "单台约 103 kN（约 10,500 kgf）；维基百科规格表列 90 kN，另有资料按 10,500 daN 记作 105 kN，本档采用捷克国防部等所列 103 kN", "sourceIds": ["s1", "s2", "s4"] },
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞行操纵（非电传）",
+    "features": ["液压助力操纵面", "常规双驾驶盘（yoke）", "常规机械/液压操纵体制", "自动驾驶仪与自动油门（后期型进一步升级）"],
+    "note": "Tu-154 的操纵面由液压驱动，驾驶舱采用传统双驾驶盘，未采用电传飞控。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧六轮（三轮轴小车）",
+    "notes": "可收放前三点式起落架；主起落架为六轮小车，支腿收进机翼后缘的整流舱内，适合碎石和简陋跑道。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-154b-2/hero.jpg",
+      "alt": "乌拉尔航空图波列夫 Tu-154B-2 三发客机飞行中",
+      "caption": "乌拉尔航空图波列夫 Tu-154B-2 客机，Igor Dvurekov 摄。",
+      "author": "Igor Dvurekov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ural_Airlines_Tupolev_Tu-154B-2_Dvurekov-1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "balkan",
+      "type": "photo",
+      "src": "/media/aircraft/tu-154b-2/balkan.jpg",
+      "alt": "保加利亚巴尔干航空图波列夫 Tu-154B-2（LZ-BTS）在法兰克福机场，1986 年",
+      "caption": "巴尔干保加利亚航空 Tu-154B-2（LZ-BTS）在法兰克福机场，1986 年 7 月。",
+      "author": "Kambui",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balkan_-_Bulgarian_Airlines_Tupolev_Tu-154B-2_LZ-BTS_(28752960391).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit-tu-154m",
+      "type": "cockpit",
+      "src": "/media/aircraft/tu-154b-2/cockpit-tu-154m.jpg",
+      "alt": "图波列夫 Tu-154M 驾驶舱内景，可见密集的指针式仪表与中央操纵台",
+      "caption": "图波列夫 Tu-154M 驾驶舱；Tu-154M 为 Tu-154 系列的后期改型，并非 Tu-154B-2，本图仅作同系列驾驶舱参考。",
+      "author": "Aleksandr Markin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TU-154m._Cockpit._(3926436610).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Tupolev Tu-154", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Tu-154", "publisher": "Tupolev PJSC (United Aircraft Corporation)", "url": "https://web.archive.org/web/20161220231020/http://www.tupolev.ru/en/civil_aviation/tu-154", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "Aircraft Performance Database — T154 (Tu-154)", "publisher": "EUROCONTROL", "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=4&ICAO=T154", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s4", "title": "History: Tu-154 Transport Aircraft (Decommissioned in 2007)", "publisher": "Ministry of Defence of the Czech Republic", "url": "https://mocr.mo.gov.cz/scripts/detail.php?id=6228", "accessedAt": "2026-12-30", "type": "official" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

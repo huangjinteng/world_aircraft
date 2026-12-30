@@ -1,0 +1,208 @@
+{
+  "id": "c-5m",
+  "familyId": "c-5-family",
+  "name": {
+    "zh": "C-5M“超级银河”",
+    "en": "Lockheed Martin C-5M Super Galaxy",
+    "aliases": ["C-5M", "Super Galaxy", "超级银河", "C-5M 超级银河"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed-martin", "role": "prime", "note": "C-5M的AMP/RERP升级由洛克希德·马丁实施；C-5系列最初由洛克希德公司设计" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2006-06-19",
+  "introduced": "2008-12-09",
+  "summary": "C-5经航电现代化（AMP）和可靠性增强/换发（RERP）升级而成的现役型，换装F138-GE-100涡扇、采用玻璃化座舱；2006年6月19日首飞，2014年2月达到初始作战能力。截至2026年，美国空军保有50架C-5M和2架C-5M-SCM，计划服役至2040年代以后。",
+  "overview": [
+    {
+      "text": "C-5M由C-5A/B/C升级而来。航电现代化计划（AMP）始于1998年，内容包括玻璃座舱、全球空域导航设备、通信和新自动驾驶仪；可靠性增强与换发计划（RERP）始于2006年，换装F138-GE-100发动机、新吊挂和辅助动力装置，并改进机体结构、起落架和增压系统。首架C-5M于2006年5月完成改装、6月19日首飞，2008年12月起交付，2014年2月达到初始作战能力；最后一架（第52架）于2018年8月交付。",
+      "sourceIds": ["s1", "s3", "s5", "s6"]
+    },
+    {
+      "text": "C-5M保留上单翼、T形尾翼、前后全宽货舱门和28轮跪式起落架，最大起飞重量840,000磅。新发动机单台推力约50,580–51,250磅，使起飞距离缩短约30%、初始爬升率提高约38%，并增加载重和航程。货舱可载36个463L托盘、最多281,000–285,000磅货物；上层舱可载75名士兵，主货舱可载270名士兵，典型机组7人。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "截至2026年，美国空军空运司令部和空军预备役司令部共保有50架C-5M及2架C-5M-SCM（原C-5C改装的太空货运型），全部C-5A/B均已退役或改装。C-5M任务可执行率偏低（A&SF 2026年报道低于46%），空军正通过备件、大修和换装升级提升可用性；下一代重型运输机（NGAL）计划从2038财年开始采购，C-5M预计继续服役至2040年代以后，并可能在2050财年前后才被完全替换。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "C-5M", "超级银河", "洛克希德·马丁", "F138", "玻璃座舱", "strategic airlift"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 8, "note": "典型7人：正副驾驶、2名飞行工程师和3名装载员；最少4人，增补时8人" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座椅；上层舱后部可布置75个座椅用于人员运输" },
+    "troops": { "typical": 81, "max": 270, "note": "与36个463L托盘同时可载81名士兵（A&SF 2026口径）；上层舱可载75人，主货舱最大270人" },
+    "notes": "典型货装为36个463L托盘；可载7辆MRAP、6架AH-64、4辆M2或2辆M1；可运载超尺寸货物。",
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 75.31, "unit": "m", "basis": "reported", "note": "247 ft 1 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 67.89, "unit": "m", "basis": "reported", "note": "222 ft 9 in", "sourceIds": ["s1"] },
+    "height": { "value": 19.84, "unit": "m", "basis": "reported", "note": "65 ft 1 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 580, "unit": "m²", "basis": "reported", "note": "6,200 sq ft", "sourceIds": ["s1"] },
+    "notes": "C-5M沿用C-5A/B/C的机体外形尺寸。"
+  },
+  "weights": {
+    "empty": { "value": 172365, "unit": "kg", "basis": "reported", "note": "380,000 lb；换发和航电升级后空重高于C-5B", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 381018, "unit": "kg", "basis": "reported", "note": "840,000 lb", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 127459,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "281,000 lb；A&SF 2026年资料列285,000 lb（约129,274 kg）",
+      "sourceIds": ["s1", "s3"]
+    },
+    "volume": { "value": 880, "unit": "m³", "basis": "reported", "note": "主货舱约31,000 ft³；货舱长约37 m、宽5.8 m、高4.1 m", "sourceIds": ["s1"] },
+    "notes": "货舱可容纳36个463L托盘；机头与尾部均有全宽装卸门，配合跪式起落架可从两端同时装卸。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 856, "unit": "km/h", "basis": "reported", "note": "462 kn / 532 mph，Mach 0.79", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 830, "unit": "km/h", "basis": "reported", "note": "450 kn，Mach 0.77", "sourceIds": ["s1"] },
+    "range": { "value": 8900, "unit": "km", "basis": "reported", "note": "54,431 kg（120,000 lb）商载时4,800 nmi", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 13000, "unit": "km", "basis": "reported", "note": "7,000 nmi，无商载转场", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12000, "unit": "m", "basis": "reported", "note": "41,000 ft（750,000 lb重量时）；A&SF 2026年资料列45,000 ft", "sourceIds": ["s1", "s3"] },
+    "rateOfClimb": { "value": 11, "unit": "m/s", "basis": "reported", "note": "约2,100 ft/min", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.26, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "性能为C-5M公开规格；实际载重—航程随任务构型、燃油和高度变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric F138-GE-100（CF6-80C2）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 225, "unit": "kN", "basis": "reported", "note": "约50,580 lbf（A&SF 2026）；Wikipedia列51,000 lbf，USAF fact sheet列51,250 lbf", "sourceIds": ["s1", "s3", "s4"] },
+      "notes": "RERP换发后单台推力比TF39提高约22%，并换装新吊挂和辅助动力装置。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "全液压动力机械操纵，配现代化数字自动飞行控制系统",
+    "features": ["副翼、方向舵和升降舵由液压作动器驱动，属全动力操纵", "设机械人力备份操纵（MFCS）", "增稳系统与主动载荷分布控制（ALDCS）", "AMP升级的数字式自动飞行控制系统和玻璃座舱", "升降舵人工感觉（Q-feel）"],
+    "notes": "C-5M的飞控作动架构沿用C-5A/B的全动力液压方案；升级重点在航电、自动驾驶和座舱显示。",
+    "sourceIds": ["s1", "s4", "s7"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架4轮，4组主起落架每组6轮，共28轮",
+    "notes": "主起落架可旋转90度收入机身两侧整流罩；起落架可“跪式”降低货舱地板，便于车辆装卸；可在未铺装跑道起降。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-5m/hero.jpg",
+      "width": 1600,
+      "height": 1073,
+      "alt": "美国空军C-5M“超级银河”战略运输机（87-0035）在威斯康星州沃尔克机场参加紧急部署战备演习",
+      "caption": "2021年7月，美国空军C-5M“超级银河”（87-0035）在威斯康星州沃尔克机场参加紧急部署战备演习",
+      "author": "Kevin Clark / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-5M_Super_Galaxy_87-0035.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/c-5m/cockpit.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "C-5M“超级银河”运输机驾驶舱内景，可见多功能显示屏和升起的机头",
+      "caption": "停放在内利斯空军基地2019年“航空国家”航展静态展示区的C-5M“超级银河”驾驶舱",
+      "author": "Noah Wulf",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-5M_Super_Galaxy_Cockpit_-_Aviation_Nation_2019.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "interior",
+      "type": "cabin",
+      "src": "/media/aircraft/c-5m/interior.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "C-5M“超级银河”运输机宽阔的货舱内部",
+      "caption": "2019年“航空国家”航展上C-5M“超级银河”的货舱内部",
+      "author": "Noah Wulf",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-5M_Super_Galaxy_Interior_-_Aviation_Nation_2019.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed C-5 Galaxy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C-5 Galaxy",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/c-5.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "C-5 Galaxy",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/c-5/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "C-5M Super Galaxy",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/article/104492/c-5m-super-galaxy/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "C-5 still going strong after 38 years",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/130656/c-5-still-going-strong-after-38-years/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Lockheed Martin Delivers First C-5M Super Galaxy",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2008-12-09-Lockheed-Martin-Delivers-First-C-5M-Super-Galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Validation of MIL-F-9490D. General Specification for Flight Control System for Piloted Military Aircraft. Volume III. C-5A Heavy Logistics Transport Validation",
+      "publisher": "Defense Technical Information Center",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA062620.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

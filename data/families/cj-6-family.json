@@ -1,0 +1,94 @@
+{
+  "id": "cj-6-family",
+  "name": { "zh": "初教-6系列", "en": "Nanchang CJ-6 family" },
+  "aliases": ["CJ-6", "初教-6", "初教六", "PT-6", "红专502", "CJ-6A"],
+  "summary": "南昌飞机厂（今航空工业洪都）研制的单发活塞式初级教练机家族。1958 年“红专502”首飞，1962 年初教-6 定型服役；CJ-6A 换装 285 马力 HS-6A 发动机成为主力，CJ-6B 为少量生产的武装边境巡逻型，PT-6/PT-6A 为出口编号。初教-6 至今仍在中国军用与民用领域使用。",
+  "timeline": [
+    {
+      "id": "hongzhuan-502",
+      "designation": "“红专502”",
+      "designationEn": "Hongzhuan-502 (CJ-6 prototype)",
+      "year": "1958",
+      "status": "prototype",
+      "summary": "初教-6 的原型代号，1958 年 8 月 27 日首飞（中国军网记为 7 月 27 日）；仅用 72 天完成从设计到首飞。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "cj-6",
+      "designation": "初教-6",
+      "designationEn": "Nanchang CJ-6",
+      "year": "1962",
+      "status": "in-service",
+      "aircraftId": "cj-6",
+      "summary": "1962 年定型服役的量产型，装 260 马力 HS-6 发动机；1964 年统一命名为初教-6。长期作为解放军初级教练机，并发展出民用型。",
+      "sourceIds": ["f1", "f2", "f4", "f6"]
+    },
+    {
+      "id": "cj-6a",
+      "designation": "初教-6甲（CJ-6A）",
+      "designationEn": "CJ-6A",
+      "year": "1965",
+      "status": "in-service",
+      "summary": "1965 年起换装 285 马力 HS-6A 发动机的改进型，是产量最大、使用最广的型号；大量装备解放军并出口，退役后成为海外民用特技与收藏飞机。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "cj-6b",
+      "designation": "初教-6乙（CJ-6B）",
+      "designationEn": "CJ-6B",
+      "status": "unknown",
+      "summary": "双座武装边境巡逻型，装 300 马力 HS-6D 发动机，可挂武器，仅少量生产；公开资料未提及其当前服役状态。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Nanchang CJ-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanchang_CJ-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "“宝刀不老”的初教-6教练机：72天研制，60年传奇",
+      "publisher": "中国军网-中国国防报",
+      "url": "http://photo.81.cn/bqtk/2019-03/28/content_9461502.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "蓝天共舞！初教-6传承经典续写传奇",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.avic.com/c/2025-11-02/630598.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "初教六飞机",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.avic.com/c/2015-08-08/529058.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "初教6",
+      "publisher": "中国经济网",
+      "url": "http://adimg.ce.cn/aero/aircraft/avic/cj6/201204/09/t20120409_549326.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "教练机的“多重身份”",
+      "publisher": "看航空（《中国航空报》新媒体）/ 腾讯新闻",
+      "url": "https://view.inews.qq.com/k/20260910A06S8L00?no-redirect=1&scene=wap",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

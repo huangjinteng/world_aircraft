@@ -1,0 +1,63 @@
+{
+  "id": "f-4-family",
+  "name": { "zh": "F-4“鬼怪II”系列", "en": "McDonnell Douglas F-4 Phantom II family" },
+  "aliases": ["F-4", "Phantom II", "鬼怪II", "鬼怪", "Rhino"],
+  "summary": "F-4“鬼怪II”由美国海军舰队防空截击机发展为空军、海军和海军陆战队通用的双座双发多用途战斗机，1958 年首飞，1960–1970 年代大量生产并出口，经 F-4C、F-4E、F-4G 等改型持续演进，在越南战争、中东战争和 1991 年海湾战争中广泛使用；美国已全部退役，希腊、土耳其等国仍有 F-4E 改进型服役。",
+  "timeline": [
+    {
+      "id": "f-4a",
+      "designation": "F-4A（F4H-1F）",
+      "designationEn": "McDonnell F-4A Phantom II",
+      "year": "1958",
+      "status": "retired",
+      "summary": "海军早期型，最初编号 F4H-1F；F-4 原型机于 1958 年 5 月首飞，F-4A 共生产 45 架，主要用作试验、训练和记录飞行，未参加作战。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-4c",
+      "designation": "F-4C",
+      "designationEn": "McDonnell Douglas F-4C Phantom II",
+      "year": "1963",
+      "status": "retired",
+      "summary": "美国空军首种量产型，1963 年 5 月首飞并开始交付，1964 年服役，共生产 583 架；在越南战争中承担制空、对地攻击和侦察任务，1989 年前后全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-4e",
+      "designation": "F-4E",
+      "designationEn": "McDonnell Douglas F-4E Phantom II",
+      "year": "1967",
+      "status": "in-service",
+      "aircraftId": "f-4e",
+      "summary": "加装内置 20 mm 机炮的空军主力多用途型，1967 年 6 月首飞、同年 12 月开始交付，共生产约 1,387 架（含出口），1972 年起加装前缘缝翼；美军已退役，希腊、土耳其等国仍有改进型在役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-4g",
+      "designation": "F-4G“野鼬鼠V”",
+      "designationEn": "McDonnell Douglas F-4G Wild Weasel V",
+      "year": "1978",
+      "status": "retired",
+      "summary": "由 F-4E 改装的防空压制（SEAD）专用型，配备 AN/APR-38 等电子战设备，可挂 AGM-45、AGM-88 反辐射导弹；1978 年交付，1996 年从美国空军退役。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "McDonnell Douglas F-4 Phantom II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "McDonnell Douglas F-4E Phantom II",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/designation/f-4e/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

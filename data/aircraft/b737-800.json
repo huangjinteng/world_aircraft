@@ -1,0 +1,118 @@
+{
+  "id": "b737-800",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-800",
+    "en": "Boeing 737-800",
+    "aliases": ["737-800", "B737-800", "Boeing 737-800", "737-800BCF"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "1997-07-31",
+  "introduced": "1998-04",
+  "summary": "737 NG 家族产量最大的型号，也是全球保有量最大的窄体客机之一；1997 年首飞、1998 年由哈帕格·劳埃德航空投入运营，典型两舱 162 座、最大 189 座，并可改装为 737-800BCF 货机。",
+  "overview": [
+    {
+      "text": "737-800 于 1994 年 9 月 5 日启动，是 737-700 的加长型。1997 年 7 月 31 日首飞，首架于 1998 年 4 月 23 日交付德国哈帕格·劳埃德航空。它直接取代 737-400，并在北美广泛替换 727-200；至 2019 年 5 月波音已交付近 5,000 架 737-800，是 NG 家族最畅销的型号。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该机长 39.47 m、翼展 35.79 m（含翼梢小翼）、翼面积 124.6 m²，典型两舱 162 座、最大 189 座，下货舱约 44 m³。它采用 CFM56-7B26（26,300 lbf）发动机，航程约 2,935 nmi（5,436 km）。2026 年 737-800 仍是全球在役主力，同时大量旧机被改装为 737-800BCF/SF 货机。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 NG", "波音", "CFM56-7B", "BCF", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 162, "max": 189, "note": "典型两舱 162 座；单舱最多 189 座。"},
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {"value": 39.47, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 35.79, "unit": "m", "basis": "reported", "note": "含融合式翼梢小翼；基本翼展 34.32 m。", "sourceIds": ["s1"]},
+    "height": {"value": 12.56, "unit": "m", "basis": "reported", "note": "41 ft 2 in；NG 系列各亚型略有差异。", "sourceIds": ["s1"]},
+    "wingArea": {"value": 124.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m。"
+  },
+  "weights": {
+    "empty": {"value": 41413, "unit": "kg", "basis": "reported", "note": "91,300 lb；使用空重。", "sourceIds": ["s1"]},
+    "maxTakeoff": {"value": 79016, "unit": "kg", "basis": "reported", "note": "174,200 lb。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 44.1, "unit": "m³", "basis": "reported", "note": "1,555 ft³；下货舱容积（另有机型规格表列 1,591 ft³）。", "sourceIds": ["s1"]},
+    "notes": "737-800BCF 为波音官方客改货型号，737-800SF 为第三方改装型号。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 837, "unit": "km/h", "basis": "reported", "note": "典型巡航约 452 kn（837 km/h）；规格表另列 39,000 ft 长航程巡航 452 kn。", "sourceIds": ["s1"]},
+    "range": {"value": 5436, "unit": "km", "basis": "reported", "note": "2,935 nmi；162 座布局。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 12497, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International CFM56-7B26",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 117.0, "unit": "kN", "basis": "reported", "note": "26,300 lbf；同系列可选 -7B24/26/27，额定范围约 24,000–27,000 lbf。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，扩展扰流板电传操纵",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "扩展扰流板采用电传操纵", "数字化 EFIS 与自动飞行系统"],
+    "note": "737 NG 沿用 737 的机械/液压主操纵体制以保持型别通用性，未采用全数字电传和侧杆。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门；可选融合式翼梢小翼。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-800/hero.jpg",
+      "alt": "达美航空波音 737-800（N371DA）从波士顿洛根国际机场起飞",
+      "caption": "达美航空波音 737-800（注册号 N371DA）于 2025 年 6 月从波士顿洛根国际机场起飞",
+      "author": "4300streetcar",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_737-800_N371DA_departing_Boston_June_2025.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "cockpit",
+      "src": "/media/aircraft/b737-800/photo-2.jpg",
+      "alt": "波音 737-800 驾驶舱，可见主仪表板、遮光罩与驾驶盘",
+      "caption": "波音 737-800 驾驶舱（2009 年罗克福德航展静态展示）",
+      "author": "Cory W. Watts",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_737-800_Flight_Deck_(3852492599).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 Next Generation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "First Boeing Next-Generation 737-800 Goes To Hapag-Lloyd", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/1998-04-23-First-Boeing-Next-Generation-737-800-Goes-To-Hapag-Lloyd", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s4", "title": "737 Next Generation", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/737ng", "accessedAt": "2026-12-30", "type": "official"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

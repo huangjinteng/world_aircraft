@@ -1,0 +1,63 @@
+{
+  "id": "mig-15-family",
+  "name": { "zh": "米高扬-格列维奇 MiG-15 系列", "en": "Mikoyan-Gurevich MiG-15 family" },
+  "aliases": ["MiG-15", "米格-15", "Fagot", "米格-15比斯"],
+  "summary": "MiG-15 家族从 1947 年的 I-310 原型发展而来，MiG-15 于 1948 年服役，换装 VK-1 发动机的 MiG-15bis 成为朝鲜战争中的主力，MiG-15UTI 双座教练型则长期在多个国家服役。",
+  "timeline": [
+    {
+      "id": "i-310",
+      "designation": "I-310（S-01）",
+      "designationEn": "Mikoyan-Gurevich I-310 prototype",
+      "year": "1947",
+      "status": "prototype",
+      "summary": "1947 年 12 月 30 日首飞，采用 35 度后掠翼和仿制 Rolls-Royce Nene 的 RD-45 发动机，是 MiG-15 系列的原型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-15",
+      "designation": "MiG-15",
+      "designationEn": "Mikoyan-Gurevich MiG-15",
+      "year": "1948",
+      "status": "retired",
+      "summary": "1948 年开始交付，装 RD-45F 发动机，1×37 mm 和 2×23 mm 机炮；朝鲜战争初期对 F-86A 形成性能优势。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mig-15bis",
+      "designation": "MiG-15bis",
+      "designationEn": "Mikoyan-Gurevich MiG-15bis",
+      "year": "1949",
+      "status": "retired",
+      "aircraftId": "mig-15bis",
+      "summary": "1949 年首飞、1950 年投产，换装 VK-1 发动机和加大减速板；可挂 2×100 kg 炸弹或副油箱，是 MiG-15 系列最主要的生产型。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mig-15uti",
+      "designation": "MiG-15UTI",
+      "designationEn": "Mikoyan-Gurevich MiG-15UTI",
+      "year": "1949",
+      "status": "retired",
+      "summary": "双座教练型（ST-2），1949 年首飞，装 1 挺 12.7 mm 机枪，广泛出口并长期用作高级教练机。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan-Gurevich MiG-15bis",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196115/USAFmuseum/mikoyan-gurevich-mig-15bis/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

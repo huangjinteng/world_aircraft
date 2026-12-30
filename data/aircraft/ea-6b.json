@@ -1,0 +1,208 @@
+{
+  "id": "ea-6b",
+  "familyId": "ea-6-family",
+  "name": {
+    "zh": "EA-6B“徘徊者”",
+    "en": "Grumman EA-6B Prowler",
+    "aliases": ["EA-6B", "Prowler", "徘徊者", "EA-6B Prowler", "ICAP II", "ICAP III"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "grumman",
+      "role": "prime",
+      "note": "由格鲁曼飞机工程公司研制；格鲁曼1994年并入诺斯罗普·格鲁曼，后者承担后期升级和生产支持。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1968-05-25",
+  "introduced": "1971-07",
+  "retired": "2019-03",
+  "summary": "美国海军和海军陆战队的舰载四座电子战飞机，由A-6“入侵者”攻击机发展而来，1968年5月25日首飞、1971年7月服役。该机以AN/ALQ-99战术干扰吊舱、AN/ALQ-218接收机和AGM-88 HARM执行压制敌防空与电子情报任务；美国海军2015年、海军陆战队2019年全部退役，由EA-18G“咆哮者”接替。",
+  "overview": [
+    {
+      "text": "EA-6B“徘徊者”源自格鲁曼A-6“入侵者”，其前身EA-6A是A-6A的双座电子战改装型。1966年格鲁曼获得EA-6B研制合同，1968年5月25日原型机首飞；1971年7月，VAQ-132成为首个换装EA-6B的作战中队，次年随“美国”号航母首次参战。EA-6B在生产期共制造170架，1991年停产；其四座座舱、加长的前机身和垂尾尖端的电子设备整流罩是最显著的外观特征。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "EA-6B机组成员为1名飞行员和3名电子对抗军官（ECMO），后座2名ECMO负责干扰设备，右前座ECMO负责导航、通信和自卫电子对抗。飞机装2台J52-P-408A涡喷发动机，翼下和机身中线可挂5个AN/ALQ-99战术干扰吊舱或副油箱；1985年起具备AGM-88 HARM反辐射导弹发射能力。ICAP III升级换装AN/ALQ-218接收机、多功能信息分发系统（MIDS/Link 16）和新型干扰软件，可进行选择性反应式干扰和精确威胁定位；该机同时具备战术电子情报收集能力。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "美国海军在2015年5月27日进行最后一次作战飞行，6月举行退役仪式，EA-6B在海军一线由EA-18G替代；海军陆战队继续使用至2019年，VMAQ-2于2019年3月8日解散，3月14日最后一架EA-6B飞抵史密森尼国家航空航天博物馆的乌德瓦-哈齐中心。至2026年，EA-6B已无现役用户，存留机体主要分布在博物馆和静态展示点；其电子攻击任务由EA-18G及后续无人/有人平台体系承担。",
+      "sourceIds": ["s1", "s5", "s6"]
+    }
+  ],
+  "tags": ["舰载电子战", "电子战飞机", "EA-6B", "Prowler", "徘徊者", "SEAD", "ALQ-99", "退役"],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 4,
+      "note": "1名飞行员和3名电子对抗军官（ECMO）；后座2名ECMO负责干扰，右前座ECMO负责导航、通信和自卫电子对抗。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，座舱内布置4个弹射座椅。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 18.24, "unit": "m", "basis": "reported", "note": "59 ft 10 in；比A-6长约1.5 m。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 16.15, "unit": "m", "basis": "reported", "note": "53 ft；机翼可折叠以适配航母。", "sourceIds": ["s1"] },
+    "height": { "value": 5.08, "unit": "m", "basis": "reported", "note": "16 ft 8 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 49.14, "unit": "m²", "basis": "reported", "note": "528.9 ft²。", "sourceIds": ["s1"] },
+    "notes": "EA-6B沿用A-6的中单翼布局，前机身加长以容纳四座座舱，垂尾顶端加装电子设备整流罩。"
+  },
+  "weights": {
+    "empty": { "value": 14134, "unit": "kg", "basis": "reported", "note": "31,160 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 27896, "unit": "kg", "basis": "reported", "note": "61,500 lb。", "sourceIds": ["s1"] },
+    "notes": "翼下和机身中线挂点可携带干扰吊舱、副油箱或反辐射导弹，具体挂载随任务构型变化。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 1048, "unit": "km/h", "basis": "reported", "note": "566 kn（651 mph），高空。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 774, "unit": "km/h", "basis": "reported", "note": "418 kn（481 mph）。", "sourceIds": ["s1"] },
+    "range": { "value": 3745, "unit": "km", "basis": "reported", "note": "2,022 nmi（保留副油箱）；副油箱投掉后约3,900 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 11500, "unit": "m", "basis": "reported", "note": "37,600 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 66, "unit": "m/s", "basis": "reported", "note": "12,900 ft/min。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.34, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 570, "unit": "kg/m²", "basis": "reported", "note": "约116 lb/ft²。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney J52-P-408A",
+      "type": "无加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 46,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约10,400 lbf。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "J52-P-408A是EA-6B后期标准发动机；ADVCAP验证机曾换装推力更大的J52-P-409。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械式飞行操纵，配自动飞行控制系统",
+    "features": [
+      "常规液压机械操纵",
+      "自动飞行控制系统",
+      "ADVCAP验证机换装数字式标准自动飞控系统并改进横向-航向稳定性",
+      "未采用数字电传飞控"
+    ],
+    "notes": "EA-6B的飞行操纵沿用A-6家族的液压机械体制；ADVCAP虽验证了数字自动飞控和机翼前缘边条等改进，但未全面投产。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；按舰载使用设计，可从航母弹射起飞并拦阻降落，机翼可折叠。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ea-6b/hero.jpg",
+      "width": 1920,
+      "height": 1251,
+      "alt": "两架美国海军EA-6B电子战飞机编队飞越土耳其因吉尔利克空军基地上空",
+      "caption": "2002年4月，美国海军第142电子攻击中队的EA-6B双机编队飞过土耳其因吉尔利克空军基地上空，支援“北方守望”行动。",
+      "author": "TSGT CECIL D DAWE JR / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EA-6B_Prowlers_supporting_Northern_Watch.jpg",
+      "sourceTitle": "File:EA-6B Prowlers supporting Northern Watch.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ea-6b/photo-2.jpg",
+      "width": 1920,
+      "height": 1280,
+      "alt": "美国海军EA-6B电子战飞机准备在乔治·H·W·布什号航母甲板上降落",
+      "caption": "2014年7月，美国海军第134电子攻击中队的EA-6B在阿拉伯湾准备降落于“乔治·H·W·布什”号航空母舰。",
+      "author": "Mass Communication Specialist 3rd Class Joshua Card / U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Prowler_lands_aboard_USS_George_H.W._Bush..jpg",
+      "sourceTitle": "File:A Prowler lands aboard USS George H.W. Bush..jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/ea-6b/photo-3.png",
+      "width": 1413,
+      "height": 2200,
+      "alt": "EA-6B三视图线图，展示加长的前机身和垂尾顶端的电子设备整流罩",
+      "caption": "EA-6B三视图线图，出自美国海军航空系统司令部1971年12月的标准飞机特性资料。",
+      "author": "Naval Air Systems Command / U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grumman_EA-6B_Prowler_3-view_line_drawing.png",
+      "sourceTitle": "File:Grumman EA-6B Prowler 3-view line drawing.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Grumman EA-6B Prowler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_EA-6B_Prowler",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "EA-6B Prowler",
+      "publisher": "National Naval Aviation Museum",
+      "url": "https://navalaviationmuseum.org/ea-6b-prowler/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "EA-6B Prowler Aircraft Profile",
+      "publisher": "U.S. Navy, VT-86 Sabrehawks",
+      "url": "https://www.cnatra.navy.mil/tw6/vt86/aircraft-EA6B.asp",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Today in Naval History: May 25",
+      "publisher": "Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/content/history/nhhc/today-in-history/may-25.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Point Mugu welcomes last Navy EA-6B Prowler",
+      "publisher": "U.S. Naval Air Systems Command",
+      "url": "https://www.navair.navy.mil/node/22621",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "VMAQ-2 prepares for final flight",
+      "publisher": "U.S. Marine Corps, 2nd Marine Aircraft Wing",
+      "url": "https://www.2ndmaw.marines.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=7&ModuleId=1098&Article=1770336",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "ah-1-family",
+  "name": { "zh": "AH-1“眼镜蛇”系列", "en": "Bell AH-1 Cobra family" },
+  "aliases": ["AH-1", "Cobra", "眼镜蛇", "HueyCobra", "SeaCobra", "SuperCobra", "Viper"],
+  "summary": "贝尔在 UH-1 动力、传动和旋翼系统基础上发展的专用攻击直升机家族，1965 年 AH-1G 首飞后衍生出双发 AH-1J/T/W 和四叶旋翼 AH-1Z，是第一种量产专用攻击直升机。",
+  "timeline": [
+    {
+      "id": "ah-1g",
+      "designation": "AH-1G",
+      "designationEn": "Bell AH-1G HueyCobra",
+      "year": "1965",
+      "status": "retired",
+      "summary": "首个量产攻击型，1965 年 9 月首飞，1967 年开始交付美国陆军；采用单发、两叶主旋翼和机头转塔机枪，曾在越南战争大量使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ah-1j",
+      "designation": "AH-1J“海眼镜蛇”",
+      "designationEn": "Bell AH-1J SeaCobra",
+      "year": "1969",
+      "status": "in-service",
+      "summary": "应美国海军陆战队要求发展的双发型，1969 年首飞；装两台 T400 涡轴发动机和 20 mm M197 三管机炮，伊朗等用户仍在使用改进型。",
+      "sourceIds": ["f2", "f3"]
+    },
+    {
+      "id": "ah-1w",
+      "designation": "AH-1W“超级眼镜蛇”",
+      "designationEn": "Bell AH-1W SuperCobra",
+      "year": "1986",
+      "status": "in-service",
+      "aircraftId": "ah-1w",
+      "summary": "AH-1T 的改进型，1983 年 11 月首飞、1986 年 3 月开始交付美国海军陆战队；换装 T700 发动机和改进火控，可挂地狱火、响尾蛇和火箭弹，美军 2020 年退役，台湾和土耳其仍有使用。",
+      "sourceIds": ["f2", "f4", "f5"]
+    },
+    {
+      "id": "ah-1z",
+      "designation": "AH-1Z“蝰蛇”",
+      "designationEn": "Bell AH-1Z Viper",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "H-1 升级计划的产物，2000 年 12 月首飞，采用四叶复合旋翼、双发 T700 发动机和新型瞄准系统；2007 年开始交付，2011 年达到初始作战能力，2020 年接替 AH-1W。",
+      "sourceIds": ["f6", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Bell AH-1 Cobra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1_Cobra",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Bell AH-1 SuperCobra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1_SuperCobra",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "AH-1W Super Cobra",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/product/AH-1W-Super-Cobra",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Marines' AH-1W Super Cobra turns 20",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/4866",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "AH-1W “Whiskey” Sundown",
+      "publisher": "U.S. Marine Corps",
+      "url": "https://www.marines.mil/News/Marines-TV/videoid/769755/dvpTag/Reserves/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Bell AH-1Z Viper",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f7",
+      "title": "AH-1Z Viper",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/product/AH-1Z-Viper",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

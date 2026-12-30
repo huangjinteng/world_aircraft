@@ -1,0 +1,173 @@
+{
+  "id": "f-15c",
+  "familyId": "f-15-family",
+  "name": {
+    "zh": "F-15C“鹰”",
+    "en": "McDonnell Douglas F-15C Eagle",
+    "aliases": ["F-15C", "Eagle", "鹰", "F-15", "MSIP II Eagle"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "mcdonnell-douglas", "role": "prime", "note": "由麦克唐纳·道格拉斯公司圣路易斯工厂生产，后并入波音" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1979-02-26",
+  "introduced": "1979",
+  "summary": "F-15C 是 F-15A 的改进型单座制空战斗机，1979 年首飞，增加了内油、结构寿命和挂载能力，并经 MSIP II 等升级换装先进雷达与 AIM-120 空空导弹。美国空军一线部队已于 2025 年前后退役 F-15C，但空军国民警卫队、沙特阿拉伯等国仍有飞机在役，计划保留至约 2030 年。",
+  "overview": [
+    {
+      "text": "F-15C 与双座 F-15D 于 1978 年投产，1979 年 2 月首飞，在 F-15A 基础上增加约 910 kg 内油、预留保形油箱挂点，最大起飞重量提高到约 30,800 kg，并加强了起落架和结构。F-15C 是 F-15 家族数量最多的单座制空改型，1979–1985 年生产 483 架。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "1983 年启动的 MSIP II 升级为 F-15C 换装可编程信号处理器雷达、改进型中央计算机、可编程武器控制装置和增强的战术电子战系统，使其能够使用 AIM-120A 等先进导弹；后期又陆续换装 AN/APG-63(V)1、AN/APG-63(V)2/3 有源相控阵雷达。F-15C 的典型武器为 4 枚 AIM-7 + 4 枚 AIM-9，或 6–8 枚 AIM-120 与 2 枚 AIM-9 的组合。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "美国空军一线部队的 F-15C 已于 2025 年前后全部退役，但空军国民警卫队仍在使用，2026 年 1 月加利福尼亚州空军国民警卫队第 144 战斗机联队仍有 F-15C 训练飞行的公开照片；美国国防部 2025 年报告计划在 2030 年前后逐步退役 F-15C/D，由 F-35 等接替。沙特阿拉伯空军也仍保有一定数量 F-15C/D。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["第四代战斗机", "制空战斗机", "单座", "重型战斗机", "F-15改型", "MSIP", "鹰", "Eagle"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 19.43, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 13.06, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.64, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 56.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 13154, "unit": "kg", "basis": "reported", "note": "29,000 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 30844, "unit": "kg", "basis": "reported", "note": "68,000 lb。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2655, "unit": "km/h", "basis": "reported", "note": "高空 Mach 2.5；海平面约 1,482 km/h（Mach 1.2）。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 919, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 3971, "unit": "km", "basis": "reported", "note": "带 3 个外挂副油箱。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1085, "unit": "km", "basis": "reported", "note": "带 1 个副油箱执行 counter-air 任务；带 4 枚 AIM-7、内油区域截击约 870 km。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 5600, "unit": "km", "basis": "reported", "note": "带保形油箱和 3 个外挂副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 20000, "unit": "m", "basis": "reported", "note": "65,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 340.6, "unit": "m/s", "basis": "reported", "note": "最大状态（带 3 个挂架）。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.07, "unit": "ratio", "basis": "reported", "note": "正常挂载；半内油/轻载状态约 1.26。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 357, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney F100-PW-220",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 64.9, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 105.7, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "控制增稳系统（CAS）",
+    "features": ["三轴模拟式控制增稳", "机械/液压备份", "无电传飞控"],
+    "notes": "F-15C 沿用 F-15A 的模拟式控制增稳系统，未采用数字电传飞控。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；非舰载型，机翼不可折叠。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 7300, "unit": "kg", "basis": "reported", "note": "16,000 lb。", "sourceIds": ["s1"] },
+    "hardpoints": 9,
+    "gun": "1× 20 mm M61A1“火神”六管机炮，940 发",
+    "weapons": [
+      { "weaponId": "aim-7f-sparrow", "roles": ["air-to-air"], "integration": "integrated", "note": "机身半埋挂架挂载 4 枚 AIM-7 系列中距空空导弹。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼下挂架挂载 AIM-9 系列近距空空导弹，后期型使用 AIM-9L/M。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "integrated", "note": "仅适用于 MSIP II 及后续升级批次（含可编程信号处理器、可编程武器控制装置和相应软件）；1991 年后形成作战能力，早期 F-15C 不具备该能力。", "sourceIds": ["s1"] }
+    ],
+    "notes": "标准空战构型为 4 枚 AIM-7 + 4 枚 AIM-9，或 6–8 枚 AIM-120 + 2 枚 AIM-9；MSIP II 后期及升级型可用 AIM-120。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-15c/hero.jpg",
+      "width": 1600,
+      "height": 1121,
+      "alt": "美国空军第 44 战斗机中队的 F-15C 战斗机飞行中",
+      "caption": "2019 年 4 月 15 日，美国空军第 44 战斗机中队的 F-15C 从日本嘉手纳基地起飞进行例行训练。",
+      "author": "Airman 1st Class Matthew Seefeldt / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15,_2019.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-15c/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "美国空军 F-15C 战斗机在荷兰吕伐登参加“弗里斯兰旗帜”演习",
+      "caption": "2015 年 4 月 14 日，美国空军 F-15C 在荷兰吕伐登参加“弗里斯兰旗帜”联合演习。",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15C_Florida_(17149377921).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view-family",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-15c/three-view-family.png",
+      "width": 1600,
+      "height": 916,
+      "alt": "F-15“鹰”系列三视图线图",
+      "caption": "F-15“鹰”系列三视图（通用家族线图，并非专门针对 F-15C 改型）。",
+      "author": "U.S. Army（原图）；Malyszkz（矢量重绘）",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_F-15_Eagle_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "McDonnell Douglas F-15 Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Air Force Fighter Force Structure: Background and Issues for Congress (R49338)",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs-product/R49338",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "144th FW F-15C Hazy Morning Takeoff",
+      "publisher": "Defense Visual Information Distribution Service (DVIDS)",
+      "url": "https://www.dvidshub.net/image/9503976/144th-fw-f-15c-hazy-morning-takeoff",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

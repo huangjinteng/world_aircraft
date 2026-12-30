@@ -1,0 +1,167 @@
+{
+  "id": "f-14a",
+  "familyId": "f-14-family",
+  "name": {
+    "zh": "F-14A“雄猫”",
+    "en": "Grumman F-14A Tomcat",
+    "aliases": ["F-14A", "Tomcat", "雄猫", "F-14", "AIM-54载机"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "grumman", "role": "prime", "note": "由格鲁曼公司在纽约长岛贝斯佩奇生产" }
+  ],
+  "status": "unknown",
+  "firstFlight": "1970-12-21",
+  "introduced": "1974-09",
+  "summary": "F-14A 是美国海军首种装备的变后掠翼舰载战斗机，围绕 AWG-9 雷达与 AIM-54“不死鸟”远程空空导弹设计，负责航母编队远程防空并为攻击机群护航，1970 年首飞、1974 年起随舰部署。美国海军于 2006 年退役全部 F-14，伊朗是唯一曾有的出口用户，其剩余 F-14A 在 2026 年战争后的状态无法确认。",
+  "overview": [
+    {
+      "text": "F-14 源于美国海军在 F-111B 项目失败后启动的 VFX 计划，1969 年 1 月选定格鲁曼方案。F-14A 于 1970 年 12 月 21 日首飞，1972 年 6 月起交付海军，1974 年首次随“企业”号航母部署，承担舰队防空、制空和空中侦察任务。1969–1991 年共生产 712 架，其中 F-14A 为 478 架美国海军型，另有 79 架交付伊朗。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F-14A 采用双座、双发、双垂尾、变后掠翼布局，机翼后掠角可在 20° 至 68° 之间自动调节；装 AN/AWG-9 雷达和火控系统，可同时跟踪多个目标并引导最多 6 枚 AIM-54“不死鸟”导弹进行超视距拦截，也可携带 AIM-7“麻雀”、AIM-9“响尾蛇”和 1 门 20 mm M61 机炮。两台 TF30 加力涡扇发动机使 F-14A 具备超过 Mach 2 的速度，但早期 TF30 的可靠性和抗喘振能力曾是使用中的主要问题。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "美国海军于 2006 年 9 月 22 日正式退役 F-14。伊朗在 1975–1978 年接收 79 架 F-14A，此后成为该机唯一仍可能保有可飞飞机的用户；公开资料在 2026 年 3 月 24 日仍记录其约 10 架可用机，但在 2026 年伊朗战争后的实际状态不明，无法确认是否还有具备作战能力的飞机。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["第三代战斗机", "舰载机", "变后掠翼", "远程截击", "F-14改型", "雄猫", "Tomcat"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座舰载战斗机，无旅客座位" },
+    "notes": "飞行员与雷达拦截官（RIO）各一名。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.2, "unit": "m", "basis": "reported", "note": "博物馆列 63 ft；另有 19.13 m 说法。", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 19.53, "unit": "m", "basis": "reported", "note": "翼展 64.08 ft 为机翼完全展开状态；后掠 68° 时约 11.65 m。", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 4.88, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 52.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 18191, "unit": "kg", "basis": "reported", "note": "40,104 lb。", "sourceIds": ["s2", "s3"] },
+    "maxTakeoff": { "value": 33724, "unit": "kg", "basis": "reported", "note": "74,348 lb；海军资料所列 F-14A 数值。", "sourceIds": ["s3"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2485, "unit": "km/h", "basis": "reported", "note": "博物馆列 1,544 mph，约 Mach 2.34（高空）；海平面约 Mach 1.2。", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 982, "unit": "km/h", "basis": "reported", "note": "博物馆列 610 mph；海军资料列巡航 576 mph。", "sourceIds": ["s2", "s3"] },
+    "range": { "value": 3862, "unit": "km", "basis": "reported", "note": "博物馆列 2,400 miles，未注明构型。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 17069, "unit": "m", "basis": "reported", "note": "海军资料列“超过 56,000 ft”。", "sourceIds": ["s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney TF30-P-412A（后期 F-14A 使用 TF30-P-414A）",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": { "value": 93, "unit": "kN", "basis": "reported", "note": "单台 20,900 lb；早期 TF30 的可靠性和抗喘振性能有限。", "sourceIds": ["s1", "s2", "s3"] },
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "模拟式飞行控制，配增稳与可变后掠翼自动调度",
+    "features": ["模拟式控制增稳", "机翼后掠角 20°–68° 自动调度", "中央大气数据计算机控制后掠", "无电传飞控（F-14A）"],
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式舰载起落架，配弹射牵引杆和拦阻钩；停放时翼尖可“过掠”至约 75° 以节省甲板空间。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 6600, "unit": "kg", "basis": "reported", "note": "14,500 lb，为公开 F-14D 规格所列 10 个挂点的外挂与副油箱总能力；F-14A 挂点布局相同，具体载荷随机型和升级而异。", "sourceIds": ["s1"] },
+    "hardpoints": 10,
+    "gun": "1× 20 mm M61A1“火神”六管机炮，675 发",
+    "weapons": [
+      { "weaponId": "aim-54a-phoenix", "roles": ["air-to-air"], "integration": "integrated", "note": "F-14A 的主要远程拦截武器，最多挂 6 枚，由 AWG-9 火控系统引导。", "sourceIds": ["s1", "s2", "s3"] },
+      { "weaponId": "aim-7f-sparrow", "roles": ["air-to-air"], "integration": "integrated", "note": "1976 年起以 AIM-7F 取代早期 AIM-7E-4，用于中距拦射。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "1979 年起由 AIM-9J/H 换装 AIM-9L，用于近距空战。", "sourceIds": ["s1"] }
+    ],
+    "notes": "10 个挂点分布在机身腹部、发动机短舱下和翼根整流罩下；机翼可动部分不设挂点。F-14A 后期还可携带 LANTIRN 瞄准吊舱执行对地打击。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-14a/hero.jpg",
+      "width": 1600,
+      "height": 841,
+      "alt": "美国海军 VF-84 中队的 F-14A 战斗机在空中飞行",
+      "caption": "美国海军 VF-84“海盗旗”中队的 F-14A（BuNo 160391）在 1978 年前后飞行。",
+      "author": "U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grumman_F-14A_Tomcat_of_VF-84_in_flight,_circa_in_1978.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-14a/photo-2.webp",
+      "width": 1600,
+      "height": 1276,
+      "alt": "美国海军 VF-211 中队的 F-14A 战斗机机腹视角，可见六枚 AIM-54“不死鸟”导弹",
+      "caption": "美国海军 VF-211 中队的一架 F-14A 战斗机，机腹下挂满六枚 AIM-54“不死鸟”远程空空导弹。",
+      "author": "PHC(Ac) Bix Wallace, USN",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIM-54_Phoenix_full_load.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/f-14a/photo-3.png",
+      "width": 1600,
+      "height": 1200,
+      "alt": "格鲁曼纪念公园陈列的 F-14A 展机",
+      "caption": "纽约格鲁曼纪念公园陈列的 F-14A 展机。",
+      "author": "The Wordsmith",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-14A_at_Grumman_Memorial_Park.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Grumman F-14 Tomcat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Grumman F-14A Tomcat",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/exhibits-and-events/aircraft/grumman-f-14a-tomcat",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "F-14 Tomcat",
+      "publisher": "Department of the Navy, Naval Historical Center",
+      "url": "https://permanent.access.gpo.gov/websites/dodandmilitaryejournals/www.history.navy.mil/planes/f14.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

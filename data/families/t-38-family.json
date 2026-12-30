@@ -1,0 +1,95 @@
+{
+  "id": "t-38-family",
+  "name": { "zh": "T-38“禽爪”系列", "en": "Northrop T-38 Talon family" },
+  "aliases": ["T-38", "Talon", "禽爪", "T-38 Talon", "T-38C"],
+  "summary": "诺斯罗普研制的串列双座超声速教练机家族。1959 年 YT-38 首飞，T-38A 自 1961 年起大批装备美国空军；AT-38B 自 1975 年起承担战斗入门（LIFT）武器训练，T-38C 则通过玻璃座舱和推进系统升级延续服役。该家族还衍生出土耳其 T-38M、NASA T-38N 等改型，截至 2026 年仍在美空军、海军和 NASA 使用。",
+  "timeline": [
+    {
+      "id": "yt-38",
+      "designation": "YT-38",
+      "designationEn": "Northrop YT-38 Talon prototype",
+      "year": "1959",
+      "status": "prototype",
+      "summary": "T-38 原型机，1959 年 4 月 10 日首飞；由诺斯罗普 N-156 轻型战斗机方案发展而来，共制造 3 架 YT-38 原型机和 2 架 N-156T 原型机。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "t-38a",
+      "designation": "T-38A",
+      "designationEn": "T-38A Talon",
+      "year": "1961",
+      "status": "in-service",
+      "summary": "生产型高级教练机，1961 年 3 月 17 日进入美国空军服役，共生产 1,139 架；无武装，装两台 J85-GE-5 加力涡喷发动机，至今仍有一部分在美空军、海军和 NASA 使用。",
+      "sourceIds": ["f1", "f3", "f5"]
+    },
+    {
+      "id": "at-38b",
+      "designation": "AT-38B",
+      "designationEn": "AT-38B Talon",
+      "year": "1975",
+      "status": "in-service",
+      "summary": "为战斗入门训练（LIFT）计划改装的武器训练型，1975 年起由 T-38 改装，配瞄准具和机身中线挂点，可挂机炮吊舱、练习炸弹或火箭。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "t-38c",
+      "designation": "T-38C“禽爪”",
+      "designationEn": "T-38C Talon",
+      "year": "2001",
+      "status": "in-service",
+      "aircraftId": "t-38c",
+      "summary": "经航电升级计划（AUP）改装的玻璃座舱型，2001 年起交付美国空军，配备平显、GPS/惯性导航、交通防撞系统和综合航电显示器；同时接受结构延寿与推进现代化。2026 年美国空军计划让该机继续使用至 2037–2038 年。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Northrop T-38 Talon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_T-38_Talon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "T-38 Talon",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/t-38-talon",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "T-38 TALON (U.S. Air Force Fact Sheet)",
+      "publisher": "United States Air Force（经 GPO 存档）",
+      "url": "https://permanent.access.gpo.gov/websites/dodandmilitaryejournals/www.af.mil/information/factsheets/factsheet_print.asp-fsID=126&page=1.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Trainees Will Fly T-38s Another Decade While T-7 Matures",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/aetc-boss-t-38-late-2030s-t-7/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Northrop T-38 Talon",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/fuselage-northrop-t-38-talon/nasm_A20040215000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f6",
+      "title": "Northrop AT-38B Talon",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196733/northrop-at-38b-talon/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

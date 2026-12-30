@@ -1,0 +1,209 @@
+{
+  "id": "kc-135r",
+  "familyId": "kc-135-family",
+  "name": {
+    "zh": "KC-135R“同温层加油机”",
+    "en": "Boeing KC-135R Stratotanker",
+    "aliases": ["KC-135R", "Stratotanker", "同温层加油机", "KC-135"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "KC-135由波音以367-80/707为基础研制；CFM56换发和后续升级由波音、CFM国际及美国政府机构共同完成。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1982-08-04",
+  "introduced": "1984-07",
+  "summary": "美国空军KC-135系列的主力换发型，以4台CFM56（军用编号F108-CF-100）涡扇发动机替换早期的J57/JT3D发动机。KC-135R于1982年8月4日首飞、1984年7月起交付，燃油外输能力和经济性较KC-135A明显提高；截至2026年仍是美国空军加油机队的主体，正由KC-46A逐步替换。",
+  "overview": [
+    {
+      "text": "KC-135是美国空军第一种喷气式空中加油机，由波音367-80（“Dash 80”）验证机发展而来，1956年8月首飞、1957年6月交付，用于取代活塞动力的KC-97。KC-135R是KC-135A和部分KC-135E的换发型：4台CFM56-2B1（军用编号F108-CF-100）涡扇替代原J57涡喷或TF33涡扇，1982年8月4日首飞，1984年7月起交付，超过417架完成改装；另有54架供SR-71使用的KC-135Q改为KC-135T。与A型相比，R型单台推力接近翻倍，远程任务最多可多外输约50%的燃油，耗油率降低约25%。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "KC-135R保留35°后掠翼和4台翼下发动机布局。主要加油设备是装在机尾的硬管，由俯卧在尾舱的加油员通过观察窗操作；机尾可加装软管-锥套适配器，部分飞机还可加装MPRS翼下软管吊舱，以同时为海军、海军陆战队和北约的受油探管飞机加油。货舱甲板位于加油系统上方，可混装货物与人员。Block 45升级换装玻璃座舱、数字自动驾驶仪、数字飞行指引和无线电高度表；Pacer CRAG升级则以GPS/雷达/罗盘组合取代领航员位置。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "截至2026年6月，美国空军仍保有约375架KC-135（现役157架、空军预备役62架、空中国民警卫队156架），土耳其等国外用户也使用KC-135R；KC-46A正逐步接替，但部分KC-135计划用到2030年代。2026年伊朗战争期间，KC-135机队为美军和盟军的大规模空中行动提供加油支援；据公开报道，至少1架KC-135在伊朗对沙特苏丹王子基地的袭击中受损或毁坏，五角大楼监察长报告被援引称共有12架KC-135被毁伤。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["空中加油", "加油机", "KC-135R", "Stratotanker", "同温层加油机", "CFM56", "硬管加油", "战略投送"],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 4,
+      "note": "标准机组3人：正驾驶、副驾驶、加油员（boom operator）；部分任务需增加1名领航员。Pacer CRAG升级后大多数任务不再设专职领航员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "本档案按专用空中加油任务构型记0，无固定旅客座位；KC-135R的货舱甲板具备混载人员的能力，但不属于常规定期客运布局。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 41.53, "unit": "m", "basis": "reported", "note": "136 ft 3 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 39.88, "unit": "m", "basis": "reported", "note": "130 ft 10 in。", "sourceIds": ["s1"] },
+    "height": { "value": 12.7, "unit": "m", "basis": "reported", "note": "41 ft 8 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 226.0, "unit": "m²", "basis": "reported", "note": "2,433 ft²。", "sourceIds": ["s1"] },
+    "notes": "KC-135机体与波音707相似但机身更窄、更短，二者并非同一飞机；R型尺寸与A型相同。"
+  },
+  "weights": {
+    "empty": { "value": 44630, "unit": "kg", "basis": "reported", "note": "98,392 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 146284, "unit": "kg", "basis": "reported", "note": "322,500 lb。", "sourceIds": ["s1", "s2"] },
+    "notes": "机内可转移燃油量很大；最大外输量和航程随载油、受油机类型和任务剖面变化，相关公开数值口径不一。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 933,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "504 kn（580 mph），约Mach 0.9。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "460 kn（530 mph），30,000 ft高度。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 2400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "携带150,000 lb（68,039 kg）可转移燃油时的任务航程约1,300 nmi；转场航程另见ferryRange。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 17727, "unit": "km", "basis": "reported", "note": "9,572 nmi。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 15000, "unit": "m", "basis": "reported", "note": "50,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 25, "unit": "m/s", "basis": "reported", "note": "4,900 ft/min。", "sourceIds": ["s1"] },
+    "notes": "机组可在飞行中接受空中加油以延长滞空时间；加油机本身的航程和可外输燃油量取决于自身载油与任务构型。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "CFM International F108-CF-100（CFM56-2B1）",
+      "type": "涡轮风扇发动机",
+      "thrustDry": {
+        "value": 96.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台21,600 lbf；正文常简列为22,000 lbf（约98 kN）。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "换发后单台推力明显高于原J57；F108由GE与赛峰合作的CFM国际生产，是KC-135R/T及部分KC-135E改装方案的动力。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械式飞行操纵，配数字式自动驾驶仪（非电传飞控）",
+    "features": [
+      "常规液压机械操纵",
+      "Block 45升级换装数字自动驾驶仪、数字飞行指引仪和玻璃座舱",
+      "Pacer CRAG航电升级以GPS/雷达/罗盘组合替代传统领航设备",
+      "保留空中受油能力（KC-135R(RT)为受油型）"
+    ],
+    "notes": "KC-135R的升级重点为发动机、加油系统、航电和座舱，飞行操纵仍沿用机械/液压体制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；无舰载拦阻钩，采用陆基起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kc-135r/hero.jpg",
+      "width": 1920,
+      "height": 1275,
+      "alt": "四架美国空军KC-135R空中加油机在艾奥瓦州苏城机场滑行准备起飞",
+      "caption": "2009年9月，美国空军艾奥瓦州空军国民警卫队第185空中加油联队的KC-135R在苏城机场滑行，准备执行本地空中加油任务。",
+      "author": "Master Sgt. Vincent De Groot / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KC-135R-Taxi.JPG",
+      "sourceTitle": "File:KC-135R-Taxi.JPG"
+    },
+    {
+      "id": "photo-2",
+      "type": "cockpit",
+      "src": "/media/aircraft/kc-135r/photo-2.jpg",
+      "width": 1920,
+      "height": 1281,
+      "alt": "KC-135机组在完成Block 45玻璃座舱升级的驾驶舱内飞行",
+      "caption": "2017年8月，第185空中加油联队的KC-135机组驾驶完成Block 45航电升级的飞机返场。Block 45以新数字仪表板替换无线电高度表、自动驾驶仪和数字飞行指引仪，是KC-135R/T机队的现代化项目。",
+      "author": "Master Sgt. Vincent De Groot / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KC-135_Block_45_glass_cockpit_2017.jpg",
+      "sourceTitle": "File:KC-135 Block 45 glass cockpit 2017.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/kc-135r/photo-3.jpg",
+      "width": 1600,
+      "height": 963,
+      "alt": "KC-135R空中加油机在飞行中为F-15C战斗机加油",
+      "caption": "2010年2月，嘉手纳空军基地第909空中加油中队的KC-135R为第67战斗机中队的F-15C进行空中加油。",
+      "author": "Tech. Sgt. Angelique Perez / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15C_Eagle_from_the_67th_Fighter_Squadron_at_Kadena_AB_is_refueled_by_a_KC-135R_Stratotanker_from_the_909th_Air_Refueling_Squadron_.jpg",
+      "sourceTitle": "File:F-15C Eagle from the 67th Fighter Squadron at Kadena AB is refueled by a KC-135R Stratotanker from the 909th Air Refueling Squadron .jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing KC-135 Stratotanker",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "KC-135 Fact Sheet",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1338706/kc-135-fact-sheet/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "KC-135 Stratotanker",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/kc-135/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "New tankers in old memories",
+      "publisher": "U.S. Air Force Air Mobility Command",
+      "url": "https://www.amc.af.mil/News/Features/Display/Article/787595/new-tankers-in-old-memories/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,304 @@
+{
+  "id": "b-2a-block-30",
+  "familyId": "b-2-family",
+  "name": {
+    "zh": "B-2A“幽灵”Block 30",
+    "en": "Northrop Grumman B-2A Spirit Block 30",
+    "aliases": ["B-2A Block 30", "B-2 Block 30", "Block 30 B-2", "幽灵Block 30"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "northrop-grumman", "role": "prime", "note": "B-2A主承包商，负责飞翼布局、隐身系统与机队现代化" },
+    { "id": "boeing", "role": "partner", "note": "机体、航电与生产合作方" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1989-07-17",
+  "introduced": "2003-12",
+  "summary": "B-2A“幽灵”的最终统一构型标准。全部21架B-2A按Block 30标准完成升级，2003年12月达到完全作战能力；该构型可内挂B61-12核炸弹、GBU-57巨型钻地弹、JDAM、JSOW等，并已完成JASSM-ER与LRASM的公开试验。",
+  "overview": [
+    {
+      "text": "Block 30是B-2A的最终批次/构型标准，而不是新造机型。最后一架B-2（原为试验机）在1996年获准按Block 30全作战标准改装；按Block 30标准实施的PDCI改装于2003年完成，全部21架B-2A统一到该构型，2003年12月机队形成完全作战能力。为避免把批次升级误作新机型，本档案首飞日期沿用B-2A原型机首飞日（1989年7月17日），introduced采用机队达到完全作战能力的2003年12月。",
+      "sourceIds": ["s1", "s9"]
+    },
+    {
+      "text": "Block 30沿用B-2A的无尾飞翼布局、4台不带加力的F118-GE-100涡扇发动机和2人乘员布局（可加装第3席）。翼展52.4米、机长21米、机高5.18米，最大起飞重量170,600千克；两个内部弹舱的官方挂载限制为40,000磅（约18吨），无外部挂点，以保持低可探测性。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "在该构型下，B-2A可携B61-12核炸弹（B61-11等早期型逐步退出）、最多2枚GBU-57巨型钻地弹、JDAM和JSOW等；JASSM-ER于2021年完成5次投放试验，LRASM于2026年6月“英勇盾牌2026”演习中首次公开实弹发射并击沉靶船。2025年6月对伊朗核设施的打击中使用了GBU-57。",
+      "sourceIds": ["s1", "s5", "s6", "s7", "s8"]
+    },
+    {
+      "text": "截至2026年，美空军有19架B-2A，2026年决定为B-2机队投入约13.5亿美元（2027—2031财年）实施延寿与现代化，使其在B-21形成规模前继续服役，最终退役时间尚未确定。B-21首批作战型计划2027年部署埃尔斯沃思空军基地。",
+      "sourceIds": ["s4"]
+    }
+  ],
+  "tags": ["隐身轰炸机", "B-2A", "Block 30", "幽灵", "飞翼布局", "GBU-57", "核常兼备", "stealth bomber"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "飞行员（左座）与任务指挥官（右座）" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "机身内设有第三个乘员席位，可按任务加装。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 52.4, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.18, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 478, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 71700, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 170600, "unit": "kg", "basis": "reported", "note": "维基百科所引规格值；美国空军资料单列336,500磅（152,634千克），口径差异未说明", "sourceIds": ["s1", "s3"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1010,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "12,000米高度约630英里/小时；海平面约Mach 0.95",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 900,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约12,000米高度",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 11000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "不空中加油约6,900英里；空中加油一次可飞超过19,000千米",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 15200, "unit": "m", "basis": "reported", "note": "约50,000英尺", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.205, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 329, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric F118-GE-100",
+      "type": "涡扇发动机（无加力）",
+      "thrustDry": { "value": 77, "unit": "kN", "basis": "reported", "note": "单台约17,300磅；无加力以降低红外特征", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控（quadruplex fly-by-wire）",
+    "features": [
+      "无尾飞翼布局，静不稳定，依赖飞控计算机持续增稳",
+      "四余度飞控与四余度液压作动系统",
+      "无垂直尾翼，靠分裂式阻力舵与差动推力控制偏航",
+      "飞控计算机协调多组升降副翼与阻力舵，持续修正姿态"
+    ],
+    "notes": "B-2的飞翼布局没有常规尾翼，必须依靠自动化电传系统持续修正姿态；飞控作动系统为四余度液压系统。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架；起落架舱门和舱盖按隐身要求设计。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 18000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "官方限制40,000磅（约18吨）；历史最大作战挂载约60,000磅（27吨），不同构型差异较大。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 0,
+    "internalStations": 16,
+    "weapons": [
+      {
+        "weaponId": "b61-12",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "核重力炸弹；B-2A可携B61-11、B61-12等核炸弹，最多16枚。",
+        "sourceIds": ["s1", "s8"]
+      },
+      {
+        "weaponId": "gbu-57-mop",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "巨型钻地弹，每架可携2枚；2025年6月对伊朗核设施的行动中使用。",
+        "sourceIds": ["s7"]
+      },
+      {
+        "weaponId": "gbu-31-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "2,000磅级JDAM，1999年科索沃行动中首次实战使用。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "gbu-38-jdam",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅级JDAM，可大量内挂。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-154-jsow",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "防区外滑翔弹药，B-2A公开规格表列为可用武器。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅级通用炸弹；理论上可挂80枚，通常与JDAM类制导组件配合使用。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-158-jassm",
+        "roles": ["land-attack"],
+        "integration": "tested",
+        "note": "2021年8—12月B-2A完成5次JASSM-ER投放试验，诺斯罗普·格鲁曼于2022年8月公开；尚无作战使用公开记录。",
+        "sourceIds": ["s5"]
+      },
+      {
+        "weaponId": "agm-158c-lrasm",
+        "roles": ["anti-ship"],
+        "integration": "tested",
+        "note": "2026年6月“英勇盾牌2026”演习中B-2A首次公开实弹发射LRASM并击沉靶船；是否已形成常态作战能力尚未公开。",
+        "sourceIds": ["s6"]
+      }
+    ],
+    "notes": "Block 30的2个内部弹舱各配1部8联装旋转发射器（共16个内部挂位），也可改用弹架挂载最多80枚500磅级炸弹。其核重力弹以B61-11/B61-12为主，B83-1按2022年《核态势评估》进入退役程序。Block 30是B-2A的批次标准，后期JASSM-ER/LRASM试验不改变其已形成的核常武器基础构型。",
+    "sourceIds": ["s1", "s2", "s8"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-2a-block-30/hero.jpg",
+      "width": 1920,
+      "height": 1272,
+      "alt": "B-2A“幽灵”在太平洋上空接受 KC-135 空中加油",
+      "caption": "B-2A“幽灵”在太平洋上空接受 KC-135“同温层加油机”空中加油，2004年。",
+      "author": "U.S. Air Force / Master Sgt. Val Gempis",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_050404-F-1740G-001.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "detail",
+      "src": "/media/aircraft/b-2a-block-30/photo-2.jpg",
+      "width": 1920,
+      "height": 1272,
+      "alt": "B-2A 弹舱内，地勤人员正在装填 BDU-56 训练弹",
+      "caption": "B-2A 弹舱与 BDU-56 训练弹装载作业，2004年关岛安德森空军基地。",
+      "author": "USAF / Master Sgt. Val Gempis",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-2_bomb_bay_050411-F-1740G-005.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/b-2a-block-30/photo-3.png",
+      "width": 1600,
+      "height": 1129,
+      "alt": "B-2A“幽灵”三视图线图",
+      "caption": "B-2A“幽灵”三视图线图；Block 30 是统一的机队升级标准，外观与早期 B-2A 没有可辨识差异。",
+      "author": "Stahlkocher",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northrop_B-2_3-view_line_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Northrop B-2 Spirit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "B-2 Spirit Stealth Bomber",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/b-2-stealth-bomber",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "B-2 Spirit",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104482/b-2-spirit/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Air Force Plans to Keep B-1s Through 2037, Fly B-2s Longer",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-plans-to-fly-b-1s-b-2s-through-2037/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "B-2 Crew Successfully Tested Long-Range Cruise Missile, Northrop Grumman Says",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-2-crew-successfully-tested-long-range-cruise-missile-northrop-gumman-says/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "U.S. Airmen and Sailors Conduct B-2 LRASM Live-Fire Sinking Exercise",
+      "publisher": "U.S. Air Force (Kadena Air Base)",
+      "url": "https://www.kadena.af.mil/News/Article/4529308/us-airmen-and-sailors-conduct-b-2-lrasm-live-fire-sinking-exercise/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "US B-2 bombers and bunker-busters used in Iran strike",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-b-2-bombers-bunker-busters-alternatives-2025-06-18/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "United States nuclear weapons, 2026",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/premium/2026-03/united-states-nuclear-weapons-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s9",
+      "title": "美国空军B-2轰炸机PDCI改装计划圆满完成(附图)",
+      "publisher": "新浪军事",
+      "url": "http://mil.news.sina.com.cn/2003-11-27/166597.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

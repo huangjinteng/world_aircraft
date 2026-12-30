@@ -1,0 +1,246 @@
+{
+  "id": "b747-8f",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747-8F",
+    "en": "Boeing 747-8F",
+    "aliases": ["747-8F", "B747-8F", "747-8 Freighter", "747-8 货机"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "研制、总装与客户支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-02-08",
+  "introduced": "2011-10-12",
+  "summary": "747-8F 是 747-8 的首个型号，2010 年 2 月 8 日首飞、2011 年 10 月 12 日交付卢森堡国际货运航空。它采用加长机身、新机翼、GEnx-2B67 涡扇和电传扰流板/外段副翼，最大结构业载约 132.6 t；最后一架 747（第 1574 架）即 747-8F，于 2023 年 1 月交付阿特拉斯航空，747 生产线随之关闭。",
+  "overview": [
+    {
+      "text": "747-8 项目于 2005 年 11 月 14 日启动，先发展货机 747-8F。首架 747-8F 于 2010 年 2 月 8 日首飞，2011 年 8 月 19 日获得 FAA 与 EASA 联合修订型号合格证，2011 年 10 月 12 日交付启动客户卢森堡国际货运航空。最后一架 747 是 747-8F，2022 年 12 月下线、2023 年 1 月 31 日交付阿特拉斯航空。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "747-8F 的机身比 747-400F 加长约 5.6 m，采用重新设计的机翼、后掠翼尖和四台 GEnx-2B67 高涵道比涡扇；它保留上翻式机头货门，并设主舱侧货门和下货舱侧门。按波音机场规划文件，主货舱容积 693 m³、下货舱集装箱 166 m³、散货舱 14.7 m³，最大结构业载 132,630 kg。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "747-8 共交付 155 架，其中 107 架为货机、48 架为客机。747-8F 的主要客户包括卢森堡国际货运航空、阿特拉斯航空、UPS、大韩航空货运和国泰航空货运等；随着最后一架交付，747 系列结束长达 50 余年的生产，但已交付的 747-8F 在 2026 年仍在服役。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["全货机", "宽体货机", "四发货机", "波音747", "747-8F", "GEnx"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组" },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "全货型，无旅客座位。EASA TCDS 允许上层舱最多 6 名随机人员，但不计入旅客座位。"
+    },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 76.3,
+      "unit": "m",
+      "basis": "official",
+      "note": "EASA TCDS 取 76.3 m；波音机场规划文件与维基百科通常列 76.25 m。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "wingspan": {
+      "value": 68.5,
+      "unit": "m",
+      "basis": "official",
+      "note": "EASA TCDS 取 68.5 m；波音机场规划文件/Wikipedia 列 68.4 m，Cargolux 列 68.45 m。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    "height": { "value": 19.4, "unit": "m", "basis": "official", "sourceIds": ["s3", "s4"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 197131,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "434,600 lb；波音机场规划文件注明为所示发动机/机体构型的估算使用空重，实际随机身与客户配置变化。",
+      "sourceIds": ["s2"]
+    },
+    "maxTakeoff": {
+      "value": 447695,
+      "unit": "kg",
+      "basis": "official",
+      "note": "987,000 lb，EASA TCDS 与波音 ACAP 的较高重量构型；同表另列 442,252 kg（975,000 lb）构型。",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 132630,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "987,000 lb 起飞重量构型的最大结构业载 292,400 lb；975,000 lb 构型为 131,723 kg（290,400 lb）。Cargolux 公布的典型最大商业业载为 134,000 kg；早期宣传口径常提 140 t，统计口径和构型不同。",
+      "sourceIds": ["s2", "s4"]
+    },
+    "volume": {
+      "value": 873.7,
+      "unit": "m³",
+      "basis": "calculated",
+      "note": "波音 ACAP 列主货舱 693 m³、下货舱集装箱 166 m³、散货舱 14.7 m³，合计 873.7 m³；Cargolux 按典型配置列约 858.1 m³，差异来自下货舱/集装箱配置。",
+      "sourceIds": ["s2", "s4"]
+    },
+    "notes": "保留 747-400F 的上翻式机头货门，并设主舱侧货门和下货舱侧货门，可装载超大货物。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.9,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "EASA TCDS 的 VMO/MMO 为 365 KCAS / Mach 0.90。",
+      "sourceIds": ["s3"]
+    },
+    "cruiseSpeed": {
+      "value": 0.845,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "波音机场规划文件列 747-8F 巡航 Mach 0.845。",
+      "sourceIds": ["s2"]
+    },
+    "range": {
+      "value": 8130,
+      "unit": "km",
+      "basis": "reported",
+      "note": "4,390 nmi，最大业载航程；不同重量构型与业载下另有 7,590–8,010 km 的设计航程数据。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 13137,
+      "unit": "m",
+      "basis": "official",
+      "note": "43,100 ft 压力高度。",
+      "sourceIds": ["s3"]
+    },
+    "notes": "货机航程随业载、重量构型和航段变化；以上为公开的典型/最大设计值。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric GEnx-2B67",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 295.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台约 66,500 lbf（约 296 kN）。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压主操纵，扰流板与外段副翼采用电传操纵",
+    "features": [
+      "扰流板与外段副翼电传操纵",
+      "内段副翼、升降舵和方向舵仍为钢索/液压机械操纵",
+      "双人玻璃座舱，与 747-400 保持型号通用性",
+      "发动机全权限数字控制（FADEC）"
+    ],
+    "notes": "747-8 在 747-400 基础上把大部分横向控制改为电传，但没有采用全包线电传飞控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，每侧四组四轮主起落架小车",
+    "notes": "可收放前三点式起落架，采用碳刹车。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-8f/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "UPS 航空 747-8F（N611UP）",
+      "caption": "UPS 航空 747-8F（N611UP），2019 年",
+      "author": "Melv_L - MACASR",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UPS_Boeing_747-8F_N611UP.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "in-flight",
+      "type": "photo",
+      "src": "/media/aircraft/b747-8f/in-flight.jpg",
+      "width": 1600,
+      "height": 1105,
+      "alt": "卢森堡货运航空涂装的 747-8F（N5573S）在弗雷斯诺上空试飞",
+      "caption": "卢森堡货运航空涂装的 747-8F（N5573S）在弗雷斯诺上空试飞（2010 年）",
+      "author": "Dusty_73",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cargolux_747-8F_N5573S_over_Fresno.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cargo-hold",
+      "type": "cabin",
+      "src": "/media/aircraft/b747-8f/cargo-hold.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "波音 747-8F 主货舱，装有可移动地板",
+      "caption": "波音 747-8F 主货舱（装有可移动地板的货运系统）",
+      "author": "Logistikainsener",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-8F_liikuvp%C3%B5randaga_lastiruum.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "747-8/747-8F Airplane Characteristics for Airport Planning (D6-58326-3, Rev E)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Type Certificate Data Sheet No. IM.A.196 — Boeing 747",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/es/downloads/7250/en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "747-8F specifications",
+      "publisher": "Cargolux",
+      "url": "https://www.cargolux.com/fleet-equipment/aircraft/747-8f-specifications/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

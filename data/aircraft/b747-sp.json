@@ -1,0 +1,221 @@
+{
+  "id": "b747-sp",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747SP",
+    "en": "Boeing 747SP",
+    "aliases": ["747SP", "B747SP", "747-SP", "Special Performance"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "研制、总装与客户支持" }
+  ],
+  "status": "retired",
+  "firstFlight": "1975-07-04",
+  "introduced": "1976-04",
+  "summary": "747SP（Special Performance）是 747-100 的缩短增程型，1975 年 7 月 4 日首飞、1976 年由泛美航空投入运营，共生产 45 架。它缩短机身、简化襟翼并加大尾翼，以牺牲容量换取更长航程；商业客运已于 2016 年结束，截至 2026 年仍有 2 架作为普惠加拿大的发动机测试平台在役。",
+  "overview": [
+    {
+      "text": "747SP 源于泛美航空和伊朗航空对高载客量远程客机的需求：既要与 DC-10、L-1011 竞争，又要覆盖纽约—德黑兰等超长航线。项目 1973 年随泛美航空订单启动，1975 年 7 月 4 日首飞，1976 年 2 月 4 日获 FAA 型号合格证，同年由泛美航空投入运营。生产持续到 1982 年，为阿布扎比政府订单于 1987 年重开生产线，共建造 45 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "与 747-100 相比，747SP 机身缩短约 14.7 m，每侧主舱门减少一对，采用简化的单缝襟翼，并加高垂直尾翼、加长水平尾翼和采用双铰方向舵以补偿缩短机身带来的操纵力矩变化。上述改动使它成为当时航程最长的客机之一，也保持了与 747 家族的通用性。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "747SP 的商业客运逐步萎缩，伊朗航空最后一架于 2016 年退役。此后大部分飞机被封存、拆解或进入博物馆；NASA/德国航空航天中心改装的 SOFIA 空中望远镜飞机于 2022 年停飞，现存于皮马航空博物馆。公开资料显示截至 2026 年 8 月仍有两架 747SP 为普惠加拿大执行发动机测试任务。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["宽体客机", "四发客机", "远程客机", "波音747", "747SP", "Special Performance"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员 2 人、随机工程师 1 人" },
+    "passengers": {
+      "typical": 331,
+      "max": 400,
+      "note": "典型三舱 331 座；部分资料列 343 座；EASA TCDS 的载客上限为 400 人，上层舱容量另有限制。"
+    },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 56.25,
+      "unit": "m",
+      "basis": "official",
+      "note": "EASA TCDS 为 56.25 m；维基百科正文另作 56.31 m、规格表作 55.85 m，系不同资料与单位换算差异。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "wingspan": { "value": 59.6, "unit": "m", "basis": "official", "sourceIds": ["s3"] },
+    "height": {
+      "value": 20.2,
+      "unit": "m",
+      "basis": "official",
+      "note": "EASA TCDS 值；维基百科规格表另列 20.06 m。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 152906,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "337,100 lb；使用空重随客舱与设备配置变化。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 315700,
+      "unit": "kg",
+      "basis": "official",
+      "note": "EASA TCDS 初始认证值 696,000 lb；维基百科规格表列 700,000 lb（317,515 kg）的增重构型。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "cargo": {
+    "volume": {
+      "value": 110,
+      "unit": "m³",
+      "basis": "reported",
+      "note": "维基百科规格表所列 3,900 ft³ 货舱容积；与客舱构型相关。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.92,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "EASA TCDS 的 VMO/MMO 为 375 KCAS / Mach 0.92；维基百科规格表亦列最大 Mach 0.92。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "range": {
+      "value": 10800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "5,830 nmi，典型三舱 276 座构型。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 13750,
+      "unit": "m",
+      "basis": "official",
+      "note": "45,100 ft；维基百科列 13,700 m（45,000 ft）。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "notes": "速度以最大使用马赫数表示；航程和升限随构型与发动机批型变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处由最大速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney JT9D-7J（另有 JT9D-7/7A/7F 与 Rolls-Royce RB211-524 选项）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 220,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "JT9D-7J 单台约 50,000 lbf（220 kN）。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规钢索-液压助力主操纵，采用简化单缝襟翼",
+    "features": [
+      "单缝后缘襟翼（简化高升力系统）",
+      "加高垂直尾翼、加长水平尾翼与双铰方向舵",
+      "副翼、升降舵和方向舵由液压作动",
+      "三人制驾驶舱，机电式模拟仪表"
+    ],
+    "notes": "为补偿缩短机身造成的航向力矩臂下降，747SP 的尾翼和方向舵经过专门加强。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，每侧四组四轮主起落架小车",
+    "notes": "可收放前三点式起落架，经典型采用钢制刹车。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-sp/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "沙特阿拉伯王室 747SP（HZ-HM1C）在纽约肯尼迪国际机场滑行",
+      "caption": "沙特阿拉伯王室 747SP-68（HZ-HM1C）在纽约肯尼迪国际机场滑行（2017 年）",
+      "author": "Quintin Soloviev",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saudi_Royal_Boeing_747SP_at_KJFK_in_2017.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "sofia",
+      "type": "photo",
+      "src": "/media/aircraft/b747-sp/sofia.jpg",
+      "width": 3000,
+      "height": 1928,
+      "alt": "由 747SP 改装的 SOFIA 红外天文台飞机",
+      "caption": "NASA 与德国航空航天中心（DLR）的 SOFIA 红外天文台，由 747SP 改装并在机背加装望远镜舱门",
+      "author": "NASA / Jim Ross",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SOFIA_ED10-0182-01_full.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/b747-sp/cockpit.jpg",
+      "width": 1600,
+      "height": 1185,
+      "alt": "SOFIA（747SP）航电升级后的驾驶舱",
+      "caption": "SOFIA（747SP）2012 年航电升级后的驾驶舱",
+      "author": "NASA / Tom Tschida",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SOFIA_Boeing_747SP_cockpit_(after_upgrade).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747SP",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747SP",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "List of Boeing 747 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Boeing_747_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Type Certificate Data Sheet No. IM.A.196 — Boeing 747",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/es/downloads/7250/en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

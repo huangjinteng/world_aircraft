@@ -1,0 +1,79 @@
+{
+  "id": "mi-26-family",
+  "name": { "zh": "Mi-26“光环”系列", "en": "Mil Mi-26 Halo family" },
+  "aliases": ["Mi-26", "Halo", "Mi-26T", "Mi-26T2", "Mi-26T2V", "光环", "米-26"],
+  "summary": "米里设计局研制的重型运输直升机家族，以单副八叶主旋翼、20 吨级有效载荷和 56 吨最大起飞重量著称；民用 Mi-26T、现代化 Mi-26T2/T2V 仍在生产和使用。",
+  "timeline": [
+    {
+      "id": "mi-26",
+      "designation": "Mi-26",
+      "designationEn": "Mil Mi-26 Halo-A",
+      "year": "1977",
+      "status": "in-service",
+      "aircraftId": "mi-26",
+      "summary": "基础军用运输型，1977 年 12 月 14 日首飞，1980 年首架生产型下线，1983 年完成研制并交付；可载 90 名士兵、60 副担架或 20 吨货物。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-26t",
+      "designation": "Mi-26T",
+      "designationEn": "Mil Mi-26T Halo",
+      "year": "1985",
+      "status": "in-service",
+      "summary": "民用货运型，1985 年起生产；拆除军用任务设备，主要用于大型货物、工程吊装和森林消防，部分改型可载 63 名乘客。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-26t2",
+      "designation": "Mi-26T2",
+      "designationEn": "Mil Mi-26T2 Halo",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "Mi-26T 的现代化型，换装 BREO-26 综合航电，可昼夜全天候飞行；2015 年 5 月 22 日开始批量生产。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mi-26t2v",
+      "designation": "Mi-26T2V",
+      "designationEn": "Mil Mi-26T2V Halo",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "俄军新一代重型运输型，2018 年 8 月首飞；采用 NPK90-2V 航电、Vitebsk 机载防御系统和抗爆座椅，2023 年起陆续交付。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-26",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-26",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mi-26T2V",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/military-transport-assault-transport-and-multipurpose-helicopters/mi-26t2v/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "俄国防部：俄罗斯陆军航空兵机队正积极更新",
+      "publisher": "Sputnik",
+      "url": "https://sputniknews.cn/20251028/1068099065.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "«Вертолеты России» покажут обновленный Ми-26Т2В на выставке «Армия-2018»",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/news/vertolety-rossii-predstavyat-obnovlennyy-mi-26t2v-na-vystavke-armiya-2018/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

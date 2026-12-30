@@ -46,6 +46,7 @@
       "designationEn": "Boeing B-52D",
       "year": "1956",
       "status": "retired",
+      "aircraftId": "b-52d",
       "summary": "1956年5月14日首飞，共170架；越南战争期间承担“Arc Light”常规轰炸，后期“Big Belly”改装大幅提高了载弹量，1983年退役。",
       "sourceIds": ["f1", "f4"]
     },
@@ -73,6 +74,7 @@
       "designationEn": "Boeing B-52G",
       "year": "1958",
       "status": "retired",
+      "aircraftId": "b-52g",
       "summary": "1958年8月31日首飞、1959年2月服役，共生产193架；采用整体湿翼、翼下副油箱并取消副翼，1991年海湾战争后逐步退役，1994年全部退出现役。",
       "sourceIds": ["f1"]
     },

@@ -1,0 +1,206 @@
+{
+  "id": "il-76md",
+  "familyId": "il-76-family",
+  "name": {
+    "zh": "伊尔-76MD",
+    "en": "Ilyushin Il-76MD",
+    "aliases": ["Il-76MD", "Il-76", "Candid-B", "伊尔-76", "伊留申-76"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "ilyushin", "role": "prime", "note": "伊留申设计局研制；批量生产曾在塔什干飞机制造厂进行" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1981-03-06",
+  "introduced": "1984-06",
+  "summary": "苏联伊留申设计局研制的四发涡扇重型军用运输机，1981年3月6日首飞、1984年6月加入苏军；较Il-76M增加燃油和航程、改进设备，最大商载48吨，可载125名伞兵或单层145人。至今仍是俄罗斯等国防空运主力，也是伊尔-78加油机和A-50预警机的平台。",
+  "overview": [
+    {
+      "text": "Il-76于1967年启动，1971年3月25日首飞，1974年开始交付苏军；Il-76M加强机体结构并将商载提高到42吨。Il-76MD在1981年3月6日首飞、1984年6月开始服役，增加燃油和航程并改进机载设备，最大商载48吨，成为苏联/俄罗斯军事空运的主力并出口多国。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "Il-76MD采用上单翼、T形尾翼、四台D-30KP-2涡扇和液压收放的20轮起落架，货舱长约20米、宽3.4米、高3.4米，尾部有货桥和可开启尾门。可载48吨货物、装甲车辆和伞兵装备；货舱可按单层145人或双层225人布置，伞降构型可载125名伞兵。",
+      "sourceIds": ["s1", "s3", "s7", "s9"]
+    },
+    {
+      "text": "Il-76MD及其民用型TD广泛用于军事空运、人道救援和超重货物包机，参加过阿富汗战争、车臣行动和叙利亚行动等。截至2026年初，俄罗斯仍保有约110架各型Il-76（含较老的MD和新的MD-90A），乌里扬诺夫斯克工厂继续生产MD-90A；中国、印度、阿尔及利亚、伊朗等国也使用MD/TD系列，许多用户正实施延寿、航电升级或以MD-90A替换。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "tags": ["军用运输机", "战略运输机", "Il-76MD", "伊尔-76", "伊留申", "D-30KP", "重型运输机", "strategic airlift"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 7, "note": "标准7人：正副驾驶、领航员、飞行工程师、无线电员和2名装载员；部分现代化/出口构型减至5人" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座椅；货舱可按单层145人或双层225人布置座椅" },
+    "troops": { "typical": 125, "max": 225, "note": "可空降125名伞兵（部分资料给126–140名）；单层可载145人（部分资料140人），双层225人" },
+    "notes": "最大商载48,000 kg；货舱可载装甲车辆和伞兵装备；单层/双层人员构型可快速转换。",
+    "sourceIds": ["s1", "s3", "s5", "s7"]
+  },
+  "dimensions": {
+    "length": { "value": 46.6, "unit": "m", "basis": "reported", "note": "另有46.59 m口径", "sourceIds": ["s1"] },
+    "wingspan": { "value": 50.5, "unit": "m", "basis": "reported", "note": "165 ft 8 in", "sourceIds": ["s1"] },
+    "height": { "value": 14.42, "unit": "m", "basis": "reported", "note": "另有14.76 m口径", "sourceIds": ["s1"] },
+    "wingArea": { "value": 300, "unit": "m²", "basis": "reported", "note": "3,200 sq ft", "sourceIds": ["s1"] },
+    "notes": "尺寸为Il-76系列（MD）通用数据；MD-90A换装新翼，机翼细节和部分尺寸略有变化。"
+  },
+  "weights": {
+    "empty": { "value": 89000, "unit": "kg", "basis": "reported", "note": "GlobalSecurity对MD型给89,000 kg；其他资料给约92,000–92,500 kg", "sourceIds": ["s4"] },
+    "maxTakeoff": { "value": 190000, "unit": "kg", "basis": "reported", "note": "418,878 lb；MD-90A提高到210,000 kg", "sourceIds": ["s4", "s5"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 48000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "105,820 lb；Il-76M为42,000 kg，Il-76MD-90A为60,000 kg。",
+      "sourceIds": ["s3", "s4", "s1"]
+    },
+    "notes": "货舱长约20 m、宽3.4 m、高3.4 m；尾门/货桥可在飞行中打开空投，也可载装甲车辆。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 850, "unit": "km/h", "basis": "reported", "note": "乌克兰海军2017年手册给850 km/h；Wikipedia/部分资料给约900 km/h（Mach 0.82）", "sourceIds": ["s5", "s1"] },
+    "cruiseSpeed": { "value": 750, "unit": "km/h", "basis": "reported", "note": "另有760–800 km/h（约800 km/h）口径", "sourceIds": ["s5", "s4"] },
+    "range": { "value": 3800, "unit": "km", "basis": "reported", "note": "最大商载48 t时；部分资料给4,400 km（约52 t商载）", "sourceIds": ["s4"] },
+    "ferryRange": { "value": 7800, "unit": "km", "basis": "reported", "note": "最大燃油航程；部分资料给7,500 km", "sourceIds": ["s4"] },
+    "serviceCeiling": { "value": 12100, "unit": "m", "basis": "reported", "note": "约39,700 ft；另有13,000 m口径", "sourceIds": ["s5", "s1"] },
+    "notes": "性能为Il-76MD公开参数；实际载重—航程随发动机型、寿命改进、跑道和任务构型变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Soloviev D-30KP-2",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": { "value": 117.9, "unit": "kN", "basis": "reported", "note": "约26,500 lbf；Il-76MD早期装D-30KP，后期/出口型多用D-30KP-2", "sourceIds": ["s4", "s7"] },
+      "notes": "D-30KP系列单台约12,000 kgf；Il-76MD-90A换装PS-90A-76（约156.9 kN）。",
+      "sourceIds": ["s1", "s4", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "不可逆液压助力机械操纵，配自动飞行控制",
+    "features": ["副翼、方向舵和升降舵采用不可逆液压助力器（бустерная схема）", "驾驶杆和脚蹬经机械连杆驱动各助力器", "扰流板（升力衰减板）同属液压助力操纵", "配自动飞行控制和导航系统"],
+    "notes": "Il-76MD未采用电传飞控；Il-76MD-90A才引入综合飞行控制系统。",
+    "sourceIds": ["s8"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架4轮，4组主起落架每组4轮，共20轮",
+    "notes": "多轮低压轮胎和可收放式起落架适应未铺装跑道；主起落架收入机身两侧整流罩。",
+    "sourceIds": ["s7", "s9"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-76md/hero.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "俄罗斯空军一架伊尔-76MD大型运输机（RF-76779）停在契卡洛夫斯基机场",
+      "caption": "俄罗斯空军伊尔-76MD（RF-76779）在契卡洛夫斯基机场（2017年7月）",
+      "author": "Papas Dos",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RF-76779_IL76(MD)_Russian_Air_Force_CKL_UUMU_(35986335806).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cargo",
+      "type": "cabin",
+      "src": "/media/aircraft/il-76md/cargo.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "伊尔-76MD运输机货舱内部，可见宽阔的货舱地板与舱壁",
+      "caption": "伊尔-76MD（RA-78809）货舱内部（2009年）",
+      "author": "User№101 (Wikimedia Commons)",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:In_Ilyushin_Il-76MD.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-76",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Сегодня — очередная годовщина первого полета Ил-76МД",
+      "publisher": "Авиация России",
+      "url": "https://aviation21.ru/segodnya-ocherednaya-godovshhina-pervogo-poleta-il-76md/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "ИЛ-76МД ВОЕННО-ТРАНСПОРТНЫЙ САМОЛЁТ",
+      "publisher": "Rosgvardia (National Guard of Russia)",
+      "url": "https://rosguard.gov.ru/page/index/il76md-voennotransportnyj-samolt-1?print=True",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Il-76 CANDID — Specifications",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/il-76-specs.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Посібник ТАКТИКА ВМС 2017",
+      "publisher": "Ministry of Defence of Ukraine / Naval Institute",
+      "url": "https://ivms.mil.gov.ua/wp-content/uploads/2020/10/%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%A2%D0%90%D0%9A%D0%A2%D0%98%D0%9A%D0%90-%D0%92%D0%9C%D0%A1-2017.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Russia Falls Short of Military Goals With Only 7 New Il-76 Aircraft Built in 2025",
+      "publisher": "United24 Media",
+      "url": "https://united24media.com/latest-news/russia-falls-short-of-military-goals-with-only-7-new-il76-aircraft-built-in-2025-15123",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Il-76 Candid (Air Force Magazine Almanac, September 1998)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/1998/09/0998_Sept1998.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s8",
+      "title": "Система управления воздушным судном Ил-76 (учебное пособие)",
+      "publisher": "Ульяновский институт гражданской авиации",
+      "url": "http://lib.uvauga.ru/disk/2017/DavydovDYU_LE_i_BP_ofo_2017.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s9",
+      "title": "Введение в профессию (шасси Ил-76ТД), учебное пособие",
+      "publisher": "Московский государственный технический университет гражданской авиации",
+      "url": "http://storage.mstuca.ru/jspui/bitstream/123456789/9130/1/%d0%92%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5%20%d0%b2%20%d0%bf%d1%80%d0%be%d1%84%d0%b5%d1%81%d1%81%d0%b8%d1%8e%20%28%d0%bf%d1%80.%d0%b7.%29..pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

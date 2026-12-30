@@ -1,0 +1,95 @@
+{
+  "id": "yak-130-family",
+  "name": { "zh": "Yak-130 系列", "en": "Yakovlev Yak-130 family" },
+  "aliases": ["Yak-130", "Yak-130M", "Yak-131", "雅克-130", "Mitten"],
+  "summary": "雅科夫列夫（现属联合航空制造集团）研制的双座高级教练/轻型攻击机家族。Yak-130 于 1996 年首飞、2010 年进入俄空军服役并出口多国；Yak-131 轻型攻击型于 2011 年终止，2024 年公开的 Yak-130M 升级型于 2026 年 6 月首飞，计划 2028 年交付。",
+  "timeline": [
+    {
+      "id": "yak-aem-130d",
+      "designation": "Yak/AEM-130D",
+      "designationEn": "Yakovlev/Aermacchi Yak-130D",
+      "year": "1996",
+      "status": "prototype",
+      "summary": "雅科夫列夫与意大利阿埃尔马基联合研制的原型机，1996 年 4 月 25 日在茹科夫斯基首飞；2000 年合作终止后，双方分别发展为 Yak-130 和 M-346。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "yak-130",
+      "designation": "Yak-130",
+      "designationEn": "Yakovlev Yak-130",
+      "year": "2009",
+      "status": "in-service",
+      "aircraftId": "yak-130",
+      "summary": "俄罗斯空军选定的串列双座高级教练/轻型攻击型，2009 年 12 月完成国家试验，2010 年 2 月首架量产机交付利佩茨克训练中心；由伊尔库茨克航空工厂批量生产并出口多国。",
+      "sourceIds": ["f1", "f2", "f5"]
+    },
+    {
+      "id": "yak-131",
+      "designation": "Yak-131",
+      "designationEn": "Yakovlev Yak-131",
+      "year": "2011",
+      "status": "cancelled",
+      "summary": "以 Yak-130 为基础发展的轻型攻击机方案，拟配机炮、装甲和雷达，但未满足俄空军飞行员安全要求，计划于 2011 年底终止。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "yak-130m",
+      "designation": "Yak-130M",
+      "designationEn": "Yakovlev Yak-130M",
+      "year": "2026",
+      "status": "testing",
+      "summary": "2024 年 8 月首次公开的现代化升级型，配 BRLS-130R 有源相控阵雷达、SOLT-130K 瞄准吊舱、President-S130 自卫系统并扩展武器谱系；首架原型机 2026 年 6 月 25 日首飞，计划 2028 年开始交付。",
+      "sourceIds": ["f1", "f3", "f4", "f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-130",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-130",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Як-130 (Yak-130)",
+      "publisher": "Объединённая авиастроительная корпорация (UAC)",
+      "url": "https://uacrussia.ru/ru/aircraft/lineup/military/yak-130/aircraft-specific",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Yakovlev presented Yak-130M project for the first time",
+      "publisher": "Yakovlev",
+      "url": "https://eng.yakovlev.ru/press-centre/releases/yakovlev-presented-yak-130m-project-for-the-first-time/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Первый полет Як-130М прошел на скорости до 600 километров в час",
+      "publisher": "Телеканал «Звезда»",
+      "url": "https://tvzvezda.ru/news/2026625102-zuJHp.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Yak-130",
+      "publisher": "Federal Service for Military-Technical Cooperation (FSVTS)",
+      "url": "https://en.fsvts.gov.ru/catalog/692.en.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Russia's Yak-130M combat trainer aircraft has equipment more than 50% upgraded — document",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2164941",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "b737-900",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-900",
+    "en": "Boeing 737-900",
+    "aliases": ["737-900", "B737-900", "Boeing 737-900", "737 NG"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "2000-08-03",
+  "introduced": "2001-05",
+  "summary": "737-800 的进一步加长型，但沿用 -800 的应急出口、燃油和最大起飞重量，载客量受限；2000 年首飞、2001 年由阿拉斯加航空投入运营，仅生产 52 架。阿拉斯加航空已于 2025 年退役最后一架，2026 年联合航空等仍有少量在役。",
+  "overview": [
+    {
+      "text": "737-900 于 1997 年 11 月由阿拉斯加航空订单启动，2000 年 8 月 3 日首飞，2001 年 5 月 15 日首架交付阿拉斯加航空。它比 737-800 加长约 2.65 m，但保留后者的应急出口配置、燃油容量和最大起飞重量，因此最大载客被限制在 189 座，航程也因空重增加而缩短；共生产 52 架，随后被增加出口和油箱的 737-900ER 取代。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该机长 42.12 m、翼展 35.79 m，典型两舱 177 座、最大 189 座，下货舱与 737-800 相近（约 44 m³）；装 CFM56-7B 系列发动机，典型航程约 5,084 km（177 座）。阿拉斯加航空的 737-900 于 2025 年 4 月至 9 月全部退役，2026 年联合航空仍运营少量该型机。",
+      "sourceIds": ["s1", "s4", "s5", "s6"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 NG", "波音", "CFM56-7B", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 177, "max": 189, "note": "典型两舱 177 座；单舱最多 189 座，受 -800 应急出口布局限制。"},
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": {"value": 42.12, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 35.79, "unit": "m", "basis": "reported", "note": "含融合式翼梢小翼；基本翼展 34.32 m。", "sourceIds": ["s1"]},
+    "height": {"value": 12.57, "unit": "m", "basis": "reported", "note": "41 ft 3 in；NG 系列各亚型略有差异。", "sourceIds": ["s1"]},
+    "wingArea": {"value": 124.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m；机身截面和货舱布局与 737-800 相同。"
+  },
+  "weights": {
+    "maxTakeoff": {"value": 79016, "unit": "kg", "basis": "reported", "note": "174,200 lb；与 737-800 相同。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 44.1, "unit": "m³", "basis": "estimated", "note": "按与 737-800 相同的机身截面和货舱布局估算，约 1,555 ft³；具体以构型为准。", "sourceIds": ["s1"]},
+    "notes": "载客量受应急出口限制，货舱容量未随客舱加长而显著增加。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 837, "unit": "km/h", "basis": "reported", "note": "典型巡航约 452 kn（837 km/h）。", "sourceIds": ["s1"]},
+    "range": {"value": 5084, "unit": "km", "basis": "reported", "note": "Boeing 2001 年新闻稿：177 座布局设计航程 3,159 statute miles（约 5,084 km）；FlightGlobal 另列 2,745 nmi。", "sourceIds": ["s4", "s6"]},
+    "serviceCeiling": {"value": 12497, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International CFM56-7B24/26/27",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 117.0, "unit": "kN", "basis": "reported", "note": "26,300 lbf（-7B26）；家族额定范围约 24,000–27,000 lbf。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，扩展扰流板电传操纵",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "扩展扰流板采用电传操纵", "数字化 EFIS 与自动飞行系统"],
+    "note": "737 NG 沿用 737 的机械/液压主操纵体制以保持型别通用性，未采用全数字电传和侧杆。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门；机身加长后保留 737-800 的起落架布局。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-900/hero.jpg",
+      "alt": "阿拉斯加航空波音 737-900（N306AS）在安克雷奇国际机场",
+      "caption": "阿拉斯加航空波音 737-900（N306AS）于 2019 年 2 月在安克雷奇国际机场",
+      "author": "Quintin Soloviev",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_-_Boeing_737-900_(N306AS)_-_Anchorage.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-900/photo-2.jpg",
+      "alt": "阿拉斯加航空波音 737-900（N318AS）迪士尼主题彩绘涂装",
+      "caption": "阿拉斯加航空波音 737-900（N318AS）迪士尼主题彩绘涂装，2011 年进近温哥华国际机场",
+      "author": "Biggerben",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_737-900_with_Disneyworld_livery.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/b737-900/photo-3.jpg",
+      "alt": "阿拉斯加航空波音 737-900（N435AS）从圣何塞国际机场起飞",
+      "caption": "阿拉斯加航空波音 737-900（N435AS）于 2017 年 7 月从圣何塞国际机场起飞",
+      "author": "DonFB",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Boeing_737-900_takeoff.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 Next Generation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "Boeing Next-Generation 737-900 Takes First Flight", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2000-08-03-Boeing-Next-Generation-737-900-Takes-First-Flight", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s4", "title": "Korean Air Becomes First Asian Carrier To Receive Boeing 737-900", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2001-11-21-Korean-Air-Becomes-First-Asian-Carrier-To-Receive-Boeing-737-900", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s5", "title": "No Regrets: Why Alaska Airlines Easily Got Rid Of The Boeing 737-900", "publisher": "Simple Flying", "url": "https://simpleflying.com/why-alaska-airlines-got-rid-of-the-boeing-737-900/", "accessedAt": "2026-12-30", "type": "news"},
+    {"id": "s6", "title": "United Airlines Is The Only US Carrier Holding On To A Jet That Failed The Market 25 Years Ago", "publisher": "Simple Flying", "url": "https://simpleflying.com/united-airlines-only-carrier-holding-on-jet-failed-market-25-years-ago/", "accessedAt": "2026-12-30", "type": "news"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

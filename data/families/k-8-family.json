@@ -1,0 +1,87 @@
+{
+  "id": "k-8-family",
+  "name": { "zh": "K-8/JL-8“喀喇昆仑”系列", "en": "Hongdu K-8 Karakorum family" },
+  "aliases": ["K-8", "Karakorum-8", "JL-8", "教练-8", "K-8E", "K-8P", "K-8W"],
+  "summary": "中国洪都航空工业集团与巴基斯坦航空综合企业联合研制的双座中级喷气教练/轻型攻击机家族。1990 年首飞，K-8/JL-8 先后在巴基斯坦、中国服役并出口多国，衍生出埃及组装的 K-8E、巴基斯坦 K-8P、出口型 K-8W、变稳验证机 K-8V 以及 2021 年公布的 K-8NG 等改型。",
+  "timeline": [
+    {
+      "id": "k-8",
+      "designation": "K-8“喀喇昆仑”",
+      "designationEn": "Hongdu K-8 Karakorum",
+      "year": "1990",
+      "status": "in-service",
+      "aircraftId": "k-8",
+      "summary": "基础型，1990 年 11 月 21 日首飞，1992 年开始小批量生产；巴基斯坦空军 1994 年接收首批 6 架，出口型使用 TFE731-2A-2A 发动机。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "jl-8",
+      "designation": "教练-8（JL-8）",
+      "designationEn": "JL-8",
+      "year": "1994",
+      "status": "in-service",
+      "summary": "中国空军型，1994 年 12 月首飞，改用 AI-25TLK 涡扇发动机和中国航电，1998 年 6 月起交付首批 6 架。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "k-8e",
+      "designation": "K-8E",
+      "designationEn": "K-8E (Egypt)",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "埃及型，1999 年启动，按 33 项机体与航电修改研制；由中方提供散件在埃及组装，完成 80 架散件组装后又许可生产 40 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "k-8w",
+      "designation": "K-8W",
+      "designationEn": "K-8W",
+      "year": "2010",
+      "status": "in-service",
+      "summary": "改进座舱和平显的出口型，不使用美国管制部件；2010 年 3 月首批交付委内瑞拉，后续交付孟加拉国、缅甸等国。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Hongdu JL-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_JL-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "K8W",
+      "publisher": "Aviation Industry Corporation of China (AVIC)",
+      "url": "https://en.avic.com/c/2021-06-24/525810.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "K-8 Karakorum Specifications",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/k-8-specs.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Displacing Russia, China scores aircraft sales in Kazakhstan",
+      "publisher": "Asian Military Review",
+      "url": "https://www.asianmilitaryreview.com/2026/09/displacing-russia-china-scores-aircraft-sales-in-kazakhstan-foc/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "K8基础教练机",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.avic.com/c/2015-08-06/529059.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

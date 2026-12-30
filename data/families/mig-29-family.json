@@ -1,0 +1,95 @@
+{
+  "id": "mig-29-family",
+  "name": { "zh": "MiG-29“支点”系列", "en": "Mikoyan MiG-29 Fulcrum family" },
+  "aliases": ["MiG-29", "Fulcrum", "支点", "MiG-35", "MiG-29K", "MiG-29UB"],
+  "summary": "MiG-29“支点”是苏联米科扬设计局研制的双发前线战斗机家族，1977 年首飞后衍生出 9.12/9.13、UB 教练型、S/SMT 升级型、K 舰载型、M 多用途型和 MiG-35；出口超过 30 个国家，2026 年仍有约 728 架 MiG-29/35 系列在役。",
+  "timeline": [
+    {
+      "id": "mig-29a",
+      "designation": "MiG-29（产品 9.12，“支点-A”）",
+      "designationEn": "Mikoyan-Gurevich MiG-29 (Product 9.12) Fulcrum-A",
+      "year": "1977",
+      "status": "in-service",
+      "aircraftId": "mig-29a",
+      "summary": "初始生产型（产品 9.12），1977 年 10 月 6 日首飞，1983 年进入苏联空军服役；装 N019 雷达、OEPS-29 光电系统和头盔瞄准具，配 R-27 中距弹与 R-73 近距弹。出口型 9.12A/9.12B 按用户降低配置；原产国已退役，多国仍有 A 型在役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "mig-29smt",
+      "designation": "MiG-29SMT",
+      "designationEn": "MiG-29SMT (Product 9.17/9.19R)",
+      "year": "1997",
+      "status": "in-service",
+      "summary": "由 9.12/9.13 机体升级而来的多用途型，1997 年 11 月 29 日首架 SMT 原型首飞；增加背脊油箱、Zhuk-ME 雷达、玻璃座舱和精确对地武器能力，载弹量约 4,500 kg，俄罗斯和塞尔维亚等使用或升级至该标准。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "mig-29k",
+      "designation": "MiG-29K",
+      "designationEn": "Mikoyan MiG-29K (Product 9.31/9.41)",
+      "year": "1988",
+      "status": "in-service",
+      "summary": "舰载型，1988 年首飞；苏联解体后项目一度停滞，2004 年印度订购后重启，2009 年起交付印度海军，俄罗斯海军亦采用，2020 年停产。具备折叠翼、尾钩、加强起落架和数字电传飞控，可挂 R-27、R-73、RVV-AE 及反舰/反辐射导弹。",
+      "sourceIds": ["f4"]
+    },
+    {
+      "id": "mig-35",
+      "designation": "MiG-35",
+      "designationEn": "Mikoyan MiG-35 (Product 9.41SR)",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "MiG-29M/M2 和 MiG-29K/KUB 的进一步发展，2017 年莫斯科航展首次正式公开，2019 年首批两架量产型进入俄罗斯服役；换装新航电与光电定位系统，量产型采用机械扫描雷达并可选装 AESA，但外销订单有限。",
+      "sourceIds": ["f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan MiG-29",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan-Gurevich MiG-29A",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197174/mikoyan-gurevich-mig-29a/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "MiG-29 Fulcrum Fighter Bomber",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mig29/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Mikoyan MiG-29K",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "Mikoyan MiG-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-35",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "MiG-29SMT Program",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/russia/mig-29smt-program.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

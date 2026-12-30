@@ -1,0 +1,87 @@
+{
+  "id": "c-141-family",
+  "name": { "zh": "C-141“运输星”系列", "en": "Lockheed C-141 Starlifter family" },
+  "aliases": ["C-141", "Starlifter", "运输星", "C-141家族"],
+  "summary": "美国空军的喷气式战略运输机家族。C-141A于1963年首飞、1965年服役，C-141B加长机身并增加空中受油能力，C-141C升级航电；2006年5月全部退役。",
+  "timeline": [
+    {
+      "id": "c-141a",
+      "designation": "C-141A",
+      "designationEn": "C-141A Starlifter",
+      "year": "1963",
+      "status": "retired",
+      "summary": "1963年12月17日首飞，1965年投入使用；共生产284架，可载154名士兵、123名伞兵或80副担架。因货舱容积先于重量达到上限，后来催生加长型C-141B。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "c-141b",
+      "designation": "C-141B",
+      "designationEn": "C-141B Starlifter",
+      "year": "1977",
+      "status": "retired",
+      "aircraftId": "c-141b",
+      "summary": "1977年3月24日首架YC-141B首飞，1979年12月开始交付；270架C-141A被加长7.11米并增加空中受油，可载205名士兵、168名伞兵、103副担架或13个463L托盘。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "soll-ii",
+      "designation": "C-141B SOLL II",
+      "designationEn": "C-141B Special Operations Low-Level II",
+      "year": "1994",
+      "status": "retired",
+      "summary": "1994年13架C-141B改装为SOLL II特种作战低空型，增加夜间低空飞行、导航和自卫设备，由空运司令部与空军特种作战司令部联合使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "c-141c",
+      "designation": "C-141C",
+      "designationEn": "C-141C Starlifter",
+      "year": "2001",
+      "status": "retired",
+      "summary": "1990年代起63架升级为C-141C，改进航电、导航和玻璃座舱，2001年末完成交付；最后一批C-141C于2006年退役，其中“Hanoi Taxi”进入美国空军国家博物馆。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed C-141 Starlifter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-141_Starlifter",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Lockheed C-141C Starlifter \"Hanoi Taxi\"",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196748/lockheed-c-141c-starlifter-hanoi-taxi/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Requiem for a Prototype",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/requiemforaprototype/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Air University Review",
+      "publisher": "U.S. Air Force / HathiTrust",
+      "url": "https://babel.hathitrust.org/cgi/ssd?id=uc1.b3506812;page=ssd;view=plaintext;seq=456;num=38",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Aircraft Performance Database: C141 — C-141 Starlifter",
+      "publisher": "Eurocontrol",
+      "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=C141&NameFilter=S",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

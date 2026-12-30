@@ -1,0 +1,140 @@
+{
+  "id": "dc-10-30",
+  "familyId": "dc-10-family",
+  "name": {
+    "zh": "麦道 DC-10-30",
+    "en": "McDonnell Douglas DC-10-30",
+    "aliases": ["DC-10-30", "McDonnell Douglas DC-10-30", "DC-10 Series 30", "DC-10 远程型"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "mcdonnell-douglas", "role": "prime", "note": "麦克唐纳-道格拉斯公司研制生产，原道格拉斯公司设计" }
+  ],
+  "status": "retired",
+  "firstFlight": "1972-07-03",
+  "introduced": "1972-12-15",
+  "summary": "麦道 DC-10 的远程主力型，1972 年 7 月 3 日首飞、同年 12 月 15 日由瑞士航空投入运营。换装三台 GE CF6-50 涡扇、加大机翼和燃油，并在主起落架后增设中央起落架，典型 270 座、最多 399 座（FAA 出口限制 380 座），航程约 9,630 km。共生产 163 架，客运型已退出；截至 2024 年底仍有少量 DC-10-30 用于灭火和空中加油，MD-10-30F 用于货运和飞行医院。",
+  "overview": [
+    {
+      "text": "DC-10 是麦道在 1960 年代末为美国国内高密度航线研制的宽体三发，1970 年 8 月 29 日首飞、1971 年 8 月 5 日由美国航空投入运营。远程型 DC-10-30 于 1972 年 7 月 3 日首飞，采用更大的机翼（翼展 165 ft 4 in）和燃油容量、三台 GE CF6-50C 涡扇，并增加双轮中央主起落架以承载 555,000 lb 的最大起飞重量；1972 年 11 月 21 日交付荷兰皇家航空和瑞士航空，12 月 15 日由瑞士航空投入运营。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "DC-10-30 采用后掠翼、前缘缝翼和三缝襟翼、液压助力操纵面与三人制驾驶舱；机身宽 6.02 m，客舱为双通道布局，典型 270 座（222 经济舱 + 48 商务舱），高密度最多 399 座，FAA 出口限制 380 座。机长 55.35 m，翼展 50.39 m，高 17.55 m；使用空重约 120,742 kg，最大起飞重量 251,744 kg，最大商载约 46,180 kg；三台 CF6-50C 单台推力 51,000 lbf（约 227 kN）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "DC-10-30CF 客货转换型（27 架，1973 年起交付）、-30ER 增程型（1981 年起交付 6 架，另有 5 架 -30 改装，最大起飞重量 590,000 lb，航程增加约 700 mi/1,100 km）、-30F 全货型（1984 年起交付 10 架给联邦快递）。DC-10-30 共生产 163 架，交付 38 家客户，是 DC-10 最常见的远程型。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "随着更高效的双发宽体客机普及，DC-10 客运在 2000 年代陆续结束；最后一个商业客运运营人比曼孟加拉航空于 2014 年 2 月执行了 DC-10 最后一班载客航班。截至 2024 年 12 月，仍有 10 架适航：4 架 10 Tanker 的 DC-10-30 灭火机、3 架 Omega 的 KDC-10 加油机，以及 3 架 MD-10-30F（货运或 Orbis 飞行医院）。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["宽体客机", "三发客机", "远程客机", "麦道DC-10", "DC-10-30", "灭火机", "已退役"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "机长、副驾驶与飞行工程师" },
+    "passengers": { "typical": 270, "max": 380, "note": "典型 270 座（222 经济舱 + 48 商务舱）；高密度布局可列 399 座，但 FAA 出口限制为 380 座" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 55.35, "unit": "m", "basis": "reported", "note": "181 ft 7.2 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 50.39, "unit": "m", "basis": "reported", "note": "165 ft 4 in；-10 为 155 ft 4 in", "sourceIds": ["s1"] },
+    "height": { "value": 17.55, "unit": "m", "basis": "reported", "note": "57 ft 7 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 338.8, "unit": "m²", "basis": "reported", "note": "3,647 ft²；-10 为 3,550 ft²", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 120742, "unit": "kg", "basis": "reported", "note": "266,191 lb，使用空重（OEW）", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 251744, "unit": "kg", "basis": "reported", "note": "555,000 lb；-30ER 提高到 590,000 lb（约 267.6 t）", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 46180, "unit": "kg", "basis": "reported", "note": "101,809 lb，最大商载（客机含旅客和行李）；主货舱可装 22 个 88×125 in 或 30 个 88×108 in 集装板，腹舱 26 个 LD3", "sourceIds": ["s1"] },
+    "notes": "DC-10-30 客货转换型 -30CF 与全货型 -30F 分别于 1973 年和 1984 年投入使用。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 940, "unit": "km/h", "basis": "calculated", "note": "MMo Mach 0.88；按 35,000 ft 标准声速换算约 940 km/h", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 875, "unit": "km/h", "basis": "calculated", "note": "典型巡航 Mach 0.82；按 35,000 ft 标准声速换算约 875 km/h", "sourceIds": ["s1"] },
+    "range": { "value": 9630, "unit": "km", "basis": "reported", "note": "5,200 nmi，270 座、Mach 0.82 条件；-30ER 约 10,620 km", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12800, "unit": "m", "basis": "reported", "note": "42,000 ft", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "General Electric CF6-50C",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 226.85, "unit": "kN", "basis": "reported", "note": "单台 51,000 lbf；-30ER 换装 CF6-50C2B（54,000 lbf，约 240 kN）", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞行操纵（非电传）",
+    "features": ["液压助力操纵面", "前缘缝翼和三缝襟翼", "常规三轴操纵（非电传）"],
+    "note": "DC-10 采用常规液压助力操纵和增稳/自动飞行系统，未采用电传飞控；-30 增设中央主起落架是增大重量后的关键结构变化。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮，DC-10-30 另设双轮中央主起落架",
+    "notes": "可收放前三点式起落架；DC-10-30 为承载更高起飞重量增设中央起落架，这是它与 -10 的主要区别之一。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/dc-10-30/hero.jpg",
+      "alt": "巴基斯坦国际航空道格拉斯 DC-10-30（AP-AYM）在法兰克福机场，1977 年",
+      "caption": "巴基斯坦国际航空 DC-10-30（AP-AYM）在法兰克福机场，1977 年 5 月 8 日。",
+      "author": "RuthAS",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_DC-10-30_AP-AYM_PIA_FRA_08.05.77.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "swissair",
+      "type": "photo",
+      "src": "/media/aircraft/dc-10-30/swissair.jpg",
+      "alt": "瑞士航空道格拉斯 DC-10-30（HB-IHH）“巴塞尔城”号进近苏黎世机场，1981 年",
+      "caption": "瑞士航空 DC-10-30（HB-IHH）“巴塞尔城”号进近苏黎世-克洛滕机场，1981 年 5 月。",
+      "author": "Kambui",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swissair_McDonnell_Douglas_DC-10-30_HB-IHH_%22Basel-Stadt%22_(26090378125).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "monarch",
+      "type": "cabin",
+      "src": "/media/aircraft/dc-10-30/monarch.jpg",
+      "alt": "英国君主航空道格拉斯 DC-10-30 客舱内景，可见蓝色座椅、头顶行李架与舱内显示屏",
+      "caption": "英国君主航空（Monarch Airlines）DC-10-30 客舱内景，Dale Coleman 摄。",
+      "author": "Dale Coleman",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_DC-10-30,_Monarch_Airlines_JP342549.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "McDonnell Douglas DC-10", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-10", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Airplane Characteristics for Airport Planning (DC-10)", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/airports/plan-manuals", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "First flight of McDonnell Douglas DC-10 Series 30", "publisher": "Boeing Images", "url": "https://secure.boeingimages.com/archive/First-flight-of-McDonnell-Douglas-DC-10-Series-30-2JRSXLJLJ82V.html", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s4", "title": "DC-10 takes off for the last time", "publisher": "BBC News", "url": "https://www.bbc.com/news/av/uk-26328577", "accessedAt": "2026-12-30", "type": "news" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

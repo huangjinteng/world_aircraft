@@ -1,0 +1,189 @@
+{
+  "id": "bf-109e-3",
+  "familyId": "bf-109-family",
+  "name": {
+    "zh": "梅塞施密特 Bf 109E-3",
+    "en": "Messerschmitt Bf 109E-3",
+    "aliases": ["Bf 109E-3", "Me 109E-3", "Bf 109 E-3", "Emil", "埃米尔"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["de"],
+  "organizations": [{ "id": "messerschmitt", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1939",
+  "introduced": "1939",
+  "summary": "Bf 109E-3 是 Bf 109E“Emil”系列中率先装用翼炮的批量改型，1939 年末开始服役。它装 DB 601A-1 直喷发动机、2 挺 MG 17 机枪和 2 门 MG FF 20 mm 机炮，是不列颠空战前后德国空军的主力战斗机之一；E-3/B 战斗轰炸构型最多可挂 250 kg 炸弹。",
+  "overview": [
+    {
+      "text": "Bf 109E 系列在 1938 年末投产，以 DB 601A 直喷发动机取代 Jumo 210，并把主散热器移到机翼下方。E-3 以 V16/V17 原型为基础，保留机头上方 2 挺 7.92 mm MG 17 机枪，在每侧机翼安装 1 门 20 mm MG FF 机炮；共生产 1,276 架，其中 83 架为 E-3a 出口型。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "E-3 于 1939 年末开始服役，是德国空军在波兰、法国和 1940 年不列颠空战期间的重要装备，也出口到瑞士、南斯拉夫等用户。20 mm MG FF 每门备弹 60 发，仅够约 7 秒连续射击，但爆炸弹使 E-3 的火力明显强于此前仅装机枪的 B/C 系列。",
+      "sourceIds": ["s2"]
+    },
+    {
+      "text": "E-3/B 是 E-3 的战斗轰炸（Jagdbomber）构型，公开资料称其最多可携带 250 kg 炸弹；标准 E-3 为纯战斗机，不能把这一挂载视为所有 E-3 的制式配置。英国皇家空军博物馆所藏的 W/Nr.4101 是战地加装挂架、可带 250 kg 炸弹的实例，但馆方档案将其定名为 E-4/B，而飞机铭牌和部分资料称其为 E-3/B，型别归属仍有出入。",
+      "sourceIds": ["s2", "s3"]
+    },
+    {
+      "text": "作为 1940 年代前期的机型，Bf 109E-3 早已退出现役；截至 2026 年无现役军事使用。德意志博物馆藏有 1938 年由 Erla 在莱比锡许可生产的 E-3（W.Nr.790）；西雅图飞行博物馆的 E-3 展示机则由西班牙 Hispano HA 1112 机体改装，装 DB 605 而非原装 DB 601，不能作为原厂 E-3 规格的依据。",
+      "sourceIds": ["s4", "s5"]
+    }
+  ],
+  "tags": ["二战", "德国空军", "Bf 109", "Emil", "活塞战斗机", "战斗轰炸机", "WWII", "Luftwaffe"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.64, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 9.87, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 2.6, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 16.2, "unit": "m²", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "empty": { "value": 2010, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 2505, "unit": "kg", "basis": "reported", "note": "E-3 满载起飞质量；不同任务构型与燃油状态略有差异。", "sourceIds": ["s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 570, "unit": "km/h", "basis": "reported", "note": "5,000 m 高度；德意志博物馆同列 570 km/h（5,000 m）。", "sourceIds": ["s2", "s4"] },
+    "range": { "value": 800, "unit": "km", "basis": "reported", "note": "德语维基 E-3 规格；实际随高度、巡航速度和副油箱使用情况变化。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 10500, "unit": "m", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Daimler-Benz DB 601A-1",
+      "type": "倒置 V12 液冷活塞发动机，缸内直喷",
+      "power": { "value": 728, "unit": "kW", "basis": "reported", "note": "起飞功率 990 PS（约 728 kW）；E-3a 及部分 E-3 装 DB 601Aa（1,050 PS），不同批次略异。", "sourceIds": ["s2"] },
+      "notes": "驱动三叶 VDM 变距螺旋桨；E 系列将主散热器移至机翼下方，机头保留较小的滑油冷却器。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式主飞控（推拉杆与钢索）",
+    "features": ["自动前缘缝翼", "副翼与升降舵采用推拉杆操纵，方向舵采用钢索", "无动力助力"],
+    "notes": "自动缝翼在低速大迎角时自动伸出，改善低速操纵品质；主操纵力由飞行员体力提供。",
+    "sourceIds": ["s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主轮向外收入机翼",
+    "notes": "主轮距窄，起飞和着陆时方向控制要求高；主起落架可收放，尾轮为后三点布置。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 250,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "仅 E-3/B 战斗轰炸构型；标准 E-3 为纯战斗机。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "hardpoints": 1,
+    "gun": "2 × 7.92 mm MG 17 同步机枪（各 1,000 发）；2 × 20 mm MG FF 翼炮（各 60 发）",
+    "weapons": [
+      {
+        "weaponId": "sc-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "E-3/B 战斗轰炸构型可挂 1 枚 250 kg 级炸弹，通常即 SC 250；德国维基将其列为 E-3 的 Jagdbomber 亚型。标准 E-3 不带此挂架，不能视为全 E-3 机队的普遍配置。RAF Museum 的 W/Nr.4101 曾以 250 kg 炸弹执行任务，但馆方档案定名为 E-4/B（详见 overview）。",
+        "sourceIds": ["s2", "s3"]
+      }
+    ],
+    "notes": "E-3 的标准固定武装为 2 挺 MG 17 与 2 门 MG FF；E-3/B 的 250 kg 炸弹挂载属于战斗轰炸构型，公开资料对其型别与使用数量的说明有限。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/bf-109e-3/bf-109e-3-in-flight.jpg",
+      "width": 1000,
+      "height": 681,
+      "alt": "1940 年飞行中的 Bf 109E-3 战斗机，螺旋桨桨毂与翼炮清晰可见",
+      "caption": "1940 年飞行中的 Bf 109E-3（帝国战争博物馆照片）；螺旋桨桨毂整流罩与翼炮是该型的识别特征",
+      "author": "Unknown author（帝国战争博物馆照片）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bf_109E-3_in_flight_(1940).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "swiss-e3",
+      "type": "photo",
+      "src": "/media/aircraft/bf-109e-3/swiss-e3.jpg",
+      "width": 3142,
+      "height": 1932,
+      "alt": "瑞士空军涂装的 Bf 109E-3 战斗机俯视左侧视角",
+      "caption": "瑞士空军 1939–1948 年使用的 Bf 109E-3（J-355），杜本多夫航空博物馆（Flieger-Flab-Museum）藏机",
+      "author": "Sandstein",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swiss_Messerschmitt_Bf_109-E3_top_left_view.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/bf-109e-3/three-view.jpg",
+      "width": 6307,
+      "height": 4408,
+      "alt": "Bf 109E 系列三视图线图",
+      "caption": "Bf 109E 三视图线图（Björn Huber 绘；为 Bf 109E 系列参考图，原图未细分至 E-3）",
+      "author": "Björn Huber (B. Huber)",
+      "license": { "name": "CC BY-SA 2.0 de", "url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Bf_109_E_3-seiten.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Messerschmitt Bf 109 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Messerschmitt Bf 109",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Messerschmitt Bf 109E-4/B W/Nr.4101/DG200/8477M – Individual History",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/78-AF-624_Bf109E_4101.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Flugzeug Messerschmitt Bf 109 E-3 (Inventarnr. 74814)",
+      "publisher": "Deutsches Museum Digital",
+      "url": "https://digital.deutsches-museum.de/de/digital-catalogue/collection-object/74814/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Messerschmitt Bf 109E-3 (Emil)",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/exhibits-and-events/aircraft/messerschmitt-bf-109e-3",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

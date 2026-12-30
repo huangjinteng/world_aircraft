@@ -1,0 +1,243 @@
+{
+  "id": "b-47e",
+  "familyId": "b-47-family",
+  "name": {
+    "zh": "B-47E“同温层喷气”",
+    "en": "Boeing B-47E Stratojet",
+    "aliases": ["B-47E", "B-47", "Stratojet", "同温层喷气", "同温层喷气机"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "B-47系列原研与主承包商，B-47E在波音威奇托工厂生产691架" },
+    { "id": "lockheed", "role": "licensee", "note": "洛克希德玛丽埃塔工厂按许可生产B-47E 386架" },
+    { "id": "douglas-aircraft", "role": "licensee", "note": "道格拉斯塔尔萨工厂按许可生产B-47E 264架" }
+  ],
+  "status": "retired",
+  "firstFlight": "1953-01-30",
+  "introduced": "1953",
+  "retired": "1966",
+  "summary": "B-47E是B-47“同温层喷气”的最后量产型，采用后掠翼、6台翼下吊舱涡喷发动机和自行车式起落架，以高亚音速高空突防执行战略核轰炸任务。E型共生产1,341架，换装J47-GE-25发动机、恢复弹射座椅并将尾炮改为双20毫米机炮；1960年代中期退出SAC轰炸任务，特种改型服役更久。",
+  "overview": [
+    {
+      "text": "B-47源于1944年美国陆军航空军对喷气轰炸机的探索，XB-47原型于1947年12月17日首飞。B-47E于1953年1月30日首飞，是最后量产型，共生产1,341架（波音691架、洛克希德386架、道格拉斯264架），分四个生产批次；E-IV型加固起落架与机体、增加燃油，并将最大载弹量提高到25,000磅。B-47轰炸型从1963年起逐步退役，1966年前全部退出SAC，特种改型服役到1969年甚至1977年。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "B-47E采用35°后掠翼、脊背式机身和6台翼下吊舱涡喷发动机，机长32.64米、翼展35.36米、机高8.53米、翼面积132.7平方米；空重约36,287千克，最大起飞重量100,245千克（美国空军飞行手册值，国家博物馆旧版资料列226,000磅）。乘员3人，起落架为自行车式纵列主轮加翼尖辅助轮。公开规格给出的最大速度为977千米/小时，巡航速度896千米/小时，实用升限12,344米，转场航程7,478千米。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-47E尾部装有2门20毫米M24A1机炮，由雷达遥控炮塔操作；最大载弹量25,000磅（约11,340千克），可携28枚500磅级常规炸弹，或Mk 15、B28、B41、B53等核炸弹。B43核炸弹自1961年入役，公开载机名单明确包括B-47系列；但针对B-47E型的具体挂载认证未见单独公开文件，故B43条目按系列级资料记录并作注记。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "B-47E是B-47家族中服役时间最长、用途最广的轰炸型，除核轰炸外还衍生出RB-47E侦察机、EB-47E电子战机、WB-47E气象侦察机、ETB-47E教练机等。B-47的后掠翼与翼下吊舱发动机布局深刻影响了B-52和KC-135，后者成为美国空军喷气加油机的核心。最后一架WB-47E于1969年退役，B-47轰炸型则于1966年前退出SAC。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-47E", "同温层喷气", "Stratojet", "后掠翼", "喷气轰炸机", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "飞行员、副驾驶、领航员/投弹手；尾部炮塔由机组成员远程操纵"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-47A/B早期型曾采用不同的乘员逃生方案；B-47E恢复弹射座椅，仍为3人制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 32.64, "unit": "m", "basis": "reported", "note": "107英尺1英寸", "sourceIds": ["s1"] },
+    "wingspan": { "value": 35.36, "unit": "m", "basis": "reported", "note": "116英尺", "sourceIds": ["s1"] },
+    "height": { "value": 8.53, "unit": "m", "basis": "reported", "note": "28英尺", "sourceIds": ["s1"] },
+    "wingArea": { "value": 132.7, "unit": "m²", "basis": "reported", "note": "约1,428平方英尺", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 36287, "unit": "kg", "basis": "reported", "note": "约80,000磅", "sourceIds": ["s1"] },
+    "maxTakeoff": {
+      "value": 100245,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约221,000磅，美国空军飞行手册值；国家博物馆资料列226,000磅（约102,512千克）",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 977, "unit": "km/h", "basis": "reported", "note": "约607英里/小时", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 896, "unit": "km/h", "basis": "reported", "note": "约557英里/小时", "sourceIds": ["s1"] },
+    "combatRadius": {
+      "value": 3239,
+      "unit": "km",
+      "basis": "reported",
+      "note": "约2,013英里，携带20,000磅炸弹",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 7478, "unit": "km", "basis": "reported", "note": "约4,647英里，带翼下副油箱", "sourceIds": ["s1"] },
+    "serviceCeiling": {
+      "value": 12344,
+      "unit": "m",
+      "basis": "reported",
+      "note": "约40,500英尺；国家博物馆旧版资料列39,300英尺",
+      "sourceIds": ["s1", "s2"]
+    },
+    "rateOfClimb": { "value": 23.67, "unit": "m/s", "basis": "reported", "note": "约4,660英尺/分钟", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.22, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 454.8, "unit": "kg/m²", "basis": "reported", "note": "约93.16磅/平方英尺", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 6,
+      "designation": "General Electric J47-GE-25/-25A",
+      "type": "涡喷发动机（翼下吊舱安装）",
+      "thrustDry": {
+        "value": 32.0,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "带水-甲醇喷射时单台约7,200磅力（约32.0千牛）；早期J47-GE-25干推力约5,970磅力",
+        "sourceIds": ["s1"]
+      },
+      "notes": "翼下6台发动机分置于内侧双发吊舱与外侧单发吊舱，早期型还可使用JATO助推。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞控，配常规机械备份",
+    "features": [
+      "各操纵面由独立液压助力器驱动",
+      "副翼、升降舵和方向舵由钢索/连杆传递指令",
+      "采用自行车式起落架布局"
+    ],
+    "notes": "B-47的操纵面为动力驱动，以减轻高亚音速飞行时飞行员的操纵负载；机翼柔性较大，最大速度受副翼反效限制。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "wheelConfig": "自行车式纵列主起落架＋翼尖辅助轮",
+    "notes": "主起落架沿机身纵列布置，翼尖辅助轮在起降时支撑机翼；B-47起降时常使用减速伞。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 11340,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约25,000磅；B-47E-IV型公开最大载弹量，可携28枚500磅级常规炸弹或多种核炸弹。",
+      "sourceIds": ["s1"]
+    },
+    "gun": "2×20毫米M24A1机炮（尾部雷达遥控炮塔）",
+    "weapons": [
+      {
+        "weaponId": "b43",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "B43自1961年入役，公开载机名单明确包括B-47系列；B-47E为最后量产轰炸型，当时仍在SAC服役。未见针对E型的单独挂载认证文件，此处按系列级公开资料记录。",
+        "sourceIds": ["s4"]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "B-47E公开规格仅确认可携28枚500磅级常规炸弹；Mk 82是否在E型服役末期完成型号级挂载认证未见权威资料，故按同口径常规炸弹列目并标为未证实。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "B-47E的最大载弹量为25,000磅，典型核弹包括Mk 15、B28、B41、B53；常规炸弹为500磅级（28枚）。B43公开载机名单包含B-47系列，但E型与B43的逐型号集成证据有限；Mk 82的型号级挂载亦未获证实，两项均已加注。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-47e/hero.jpg",
+      "width": 1800,
+      "height": 1144,
+      "alt": "B-47E-50-LM“同温层喷气”（52-3363）飞行中",
+      "caption": "B-47E-50-LM“同温层喷气”（52-3363）飞行中。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B47E_in_flight.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-47e/photo-2.jpg",
+      "width": 1411,
+      "height": 1075,
+      "alt": "B-47E“同温层喷气”黑白照片",
+      "caption": "B-47E“同温层喷气”照片（美国空军）。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-47E.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/b-47e/photo-3.png",
+      "width": 1920,
+      "height": 1316,
+      "alt": "B-47A“同温层喷气”三视图线图",
+      "caption": "B-47 家族参考图：B-47A“同温层喷气”三视图线图（NASA 德莱顿飞行研究中心），并非 B-47E 专属图纸。",
+      "author": "NASA Dryden Flight Research Center",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-47A_Stratojet_3-View_line_art.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing B-47 Stratojet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Boeing B-47E Stratojet",
+      "publisher": "National Museum of the U.S. Air Force (archived fact sheet)",
+      "url": "https://web.archive.org/web/20090806043852/http://www.nationalmuseum.af.mil/factsheets/factsheet.asp?id=2605",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "B-47 Stratojet",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/history/products/b-47-stratojet.page",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "B43 nuclear bomb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/B43_nuclear_bomb",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (Knaack, DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

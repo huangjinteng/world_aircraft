@@ -1,0 +1,139 @@
+{
+  "id": "l-1049",
+  "familyId": "l-1049-family",
+  "name": {
+    "zh": "洛克希德 L-1049“超级星座”",
+    "en": "Lockheed L-1049 Super Constellation",
+    "aliases": ["L-1049", "Super Constellation", "Super Connie", "超级星座", "洛克希德超级星座"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed", "role": "prime", "note": "洛克希德公司研制与生产，1951 年开始交付" }
+  ],
+  "status": "retired",
+  "firstFlight": "1950-10-13",
+  "introduced": "1951-12",
+  "retired": "1993",
+  "summary": "洛克希德在 L-049/L-749 基础上加长机身发展的四发远程活塞客机，1950 年 10 月由改装的 XC-69 原型首飞，1951 年 12 月由东方航空投入运营。初始 L-1049 装四台 2,700 马力 Wright R-3350 星形发动机，典型 88 座、最多 102 座，是 1950 年代跨美国大陆和跨大西洋航线的重要机型，后被喷气客机取代。",
+  "overview": [
+    {
+      "text": "1943 年起洛克希德就规划加长型“星座”，以应对道格拉斯 DC-6B 的竞争。公司回购 XC-69 原型机，将机身加长约 18 ft（5.5 m），换用 Wright R-3350 发动机，并增加燃油、改用矩形舷窗、放大驾驶舱风挡、改进加温与增压，共约 550 项改进。原型机于 1950 年 10 月 13 日首飞；生产型 L-1049 于 1951 年 7 月 14 日首飞、11 月取证，12 月交付东方航空，初始型共生产 24 架。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "初始 L-1049 由东方航空率先投入纽约—迈阿密等航线，TWA 于 1952 年加入；后续 C/G/H 型被荷兰皇家航空、法国航空、西北航空等用于跨大西洋和跨太平洋航线。初始型典型布局为东方航空 88 座、TWA 65 座（越洋）或 75 座（国内），高密度可达 102 座，配三名飞行机组和两名客舱乘务员。喷气客机到来后，美国主要航空公司的超级星座客运在 1960 年代后期退出，最后使用该系列的多米尼加运营商维持到 1993 年。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "L-1049 家族随后发展出 L-1049C（1953 年 2 月 17 日首飞，首个采用涡轮复合 R-3350 的民航型，单台 3,250 hp）、全货型 D、增重型 E、增加翼尖油箱的 G 以及客货转换型 H；军用型包括 C-121、R7V 和 EC-121 预警机。超级星座与道格拉斯 DC-7 同属远程活塞客机的末期代表，1958 年后被波音 707、DC-8 等喷气客机迅速取代。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "本档以初始 L-1049 为基准：机长 34.62 m、翼展 37.49 m（123 ft）、高 7.54 m，翼面积约 153 m²；使用空重约 31,393 kg，最大起飞重量约 54,434 kg。四台 Wright R-3350-956-C18CA-1 星形活塞发动机各约 2,700 hp；最大速度 481 km/h，巡航 410 km/h，升限 7,620 m，载 2,767 kg 时航程约 6,840 km。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["活塞客机", "远程客机", "四发客机", "超级星座", "洛克希德", "跨大西洋", "piston airliner", "Super Constellation"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行机组 3 人（两名飞行员和一名飞行工程师）；另配两名客舱乘务员，全机机组 5 人" },
+    "passengers": { "typical": 88, "max": 102, "note": "东方航空 88 座；TWA 65 座（越洋）或 75 座（国内）；FlugRevue 列典型 69–92 座，史密森尼学会指出高密度可达 102 座" },
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 34.62, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 37.49, "unit": "m", "basis": "reported", "note": "123 ft；维基百科概略取整为 37 m", "sourceIds": ["s2"] },
+    "height": { "value": 7.54, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 153, "unit": "m²", "basis": "reported", "note": "1,650 ft²；维基百科规格表所列 L-1049C 机翼面积，初始型机翼相同", "sourceIds": ["s1"] },
+    "notes": "尺寸为初始 L-1049；部分资料将 123 ft 翼展取整为 37.0 m。"
+  },
+  "weights": {
+    "empty": { "value": 31393, "unit": "kg", "basis": "reported", "note": "FlugRevue 所列初始型使用空重", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 54434, "unit": "kg", "basis": "reported", "note": "120,000 lb；C 型起最大起飞重量提高到约 60,300 kg", "sourceIds": ["s2"] },
+    "notes": "初始 L-1049 装 2,700 hp 发动机；L-1049C 起换装涡轮复合发动机，空重与载重相应提高。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 481, "unit": "km/h", "basis": "reported", "note": "FlugRevue 所列初始 L-1049 数据", "sourceIds": ["s2"] },
+    "cruiseSpeed": { "value": 410, "unit": "km/h", "basis": "reported", "sourceIds": ["s2"] },
+    "range": { "value": 6840, "unit": "km", "basis": "reported", "note": "载 2,767 kg 时；L-1049C 公开资料列 8,290 km，本档采用初始型数据", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 7620, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "初始 L-1049 数据；L-1049C 换装涡轮复合发动机后，公开资料列最大 530 km/h、巡航 489 km/h、升限 7,800 m、航程 8,290 km。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Wright R-3350-956-C18CA-1 Duplex-Cyclone",
+      "type": "18 缸风冷星形活塞发动机",
+      "power": { "value": 2013, "unit": "kW", "basis": "calculated", "note": "单台约 2,700 hp，按 1 hp = 0.7457 kW 换算；L-1049C 起改用 3,250 hp 涡轮复合型（约 2,420 kW）", "sourceIds": ["s1", "s2", "s4"] },
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "传统液压助力飞行操纵（非电传）",
+    "features": ["液压动力操纵面", "常规机械/液压操纵体制", "无电传飞控"],
+    "note": "星座系列采用液压动力操纵，L-1049 沿用传统的多人驾驶体制。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架；L-1049 相对早期星座加强了起落架结构。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/l-1049/hero.jpg",
+      "alt": "美国东方航空的洛克希德 L-1049“超级星座”（N6207C）停放在劳德代尔堡机场",
+      "caption": "美国东方航空的洛克希德 L-1049“超级星座”（N6207C，MSN 4007）存放于劳德代尔堡-好莱坞国际机场，1973 年 6 月 10 日摄；该机自 1968 年 6 月起在此存放。",
+      "author": "Michael Bernhard",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Air_Lines_Lockheed_L-1049_Super_Constellation_N6207C.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "qantas",
+      "type": "photo",
+      "src": "/media/aircraft/l-1049/qantas.jpg",
+      "alt": "澳洲航空的洛克希德 L-1049“超级星座”四发客机抵达伦敦希思罗机场",
+      "caption": "澳洲航空 L-1049“超级星座”（VH-EAK）抵达伦敦希思罗机场，1955 年摄；该机属 L-1049 系列，来源未细分具体子型。",
+      "author": "RuthAS",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_L1049_VH-EAK_Qantas_LAP_04.06.55_edited-2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/l-1049/cabin.jpg",
+      "alt": "陈列展示的洛克希德“超级星座”客舱内景，可见舷窗、座椅与行李架",
+      "caption": "澳洲航空“超级星座”客舱陈列；作为 L-1049 系列的客舱参考图，来源未细分具体子型。",
+      "author": "VolgaDnper1488",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Super_Constellation_Cabin.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Lockheed L-1049 Super Constellation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lockheed_L-1049_Super_Constellation", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Lockheed L-1049 Super Constellation", "publisher": "Flug Revue", "url": "https://www.flugrevue.de/klassiker/model-1049-lockheed-super-constellation/", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "s3", "title": "Lockheed 1049G Super Constellation", "publisher": "The Museum of Flight", "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed1049g-super-constellation", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "s4", "title": "Lockheed 1049F-55-96, “Constellation”", "publisher": "Smithsonian National Air and Space Museum", "url": "https://airandspace.si.edu/collection-objects/lockheed-1049f-55-96-quotconstellationquot/nasm_A19880371000", "accessedAt": "2026-12-30", "type": "reference" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

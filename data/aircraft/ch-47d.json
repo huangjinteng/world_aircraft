@@ -1,0 +1,203 @@
+{
+  "id": "ch-47d",
+  "familyId": "ch-47-family",
+  "name": {
+    "zh": "CH-47D“支奴干”",
+    "en": "Boeing CH-47D Chinook",
+    "aliases": ["CH-47D", "Chinook", "支奴干", "CH-47", "H-47"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "boeing",
+      "role": "prime",
+      "note": "波音防务、空间与安全部门（前身为波音 Vertol）研制并生产；CH-47D 多由早期 A/B/C 型升级而来"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1979-05",
+  "introduced": "1982",
+  "summary": "CH-47“支奴干”系列的重型升级型，换装更大功率 T55 发动机、复合材料旋翼、重新设计的座舱与先进飞控，1982 年进入美国陆军服役；美国陆军已由 CH-47F 接替，但多国用户仍在飞行。",
+  "overview": [
+    {
+      "text": "CH-47D 是 CH-47C 的大规模现代化升级，1979 年 5 月首飞，1982 年开始交付美国陆军。它采用 T55-L-712 发动机、复合材料旋翼桨叶、重新设计的座舱、冗余电气与航电系统以及先进飞控，最大起飞重量 22,680 kg。",
+      "sourceIds": ["s1", "s2", "s3", "s5"]
+    },
+    {
+      "text": "该型可载 33 名士兵（最多约 44 名）、24 副担架或 10,886 kg 内部货物，三个吊钩可外挂约 11,793 kg 货物；最大速度约 315 km/h，航程约 426 km，实用升限约 5,791 m。",
+      "sourceIds": ["s1", "s2", "s4", "s7"]
+    },
+    {
+      "text": "美国陆军共将 472 架 A/B/C 型改装为 CH-47D，最后一架于 2002 年交付；此后美国陆军转向 CH-47F。荷兰、希腊、埃及等用户曾或仍使用 CH-47D/SD，部分飞机被升级或由 CH-47F 替换。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["运输直升机", "重型直升机", "纵列双旋翼", "CH-47D", "支奴干", "Chinook", "heavy-lift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "飞行员、副驾驶、飞行工程师/装载员；战术任务可按 4 人编组增加机组组长" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用运输构型，按兵员或担架计算" },
+    "troops": { "typical": 33, "max": 44, "note": "波音资料列 44 名坐姿士兵或 24 副担架；部分资料按 33 名全副武装士兵计算" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 30.142, "unit": "m", "basis": "reported", "note": "含旋翼；机身长 15.6 m", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 18.29, "unit": "m", "basis": "reported", "note": "两副纵列三叶旋翼，每副直径 18.29 m", "sourceIds": ["s1"] },
+    "height": { "value": 5.685, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "机身宽 3.78 m；货舱长 9.3 m、宽 2.29 m、高 1.98 m。"
+  },
+  "weights": {
+    "empty": { "value": 10615, "unit": "kg", "basis": "reported", "note": "23,401 lb", "sourceIds": ["s4"] },
+    "maxTakeoff": { "value": 22680, "unit": "kg", "basis": "reported", "note": "50,000 lb", "sourceIds": ["s1", "s4"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 11793,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "外部吊挂 26,000 lb（11,793 kg）；内部载荷约 24,000 lb（10,886 kg）",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 315, "unit": "km/h", "basis": "reported", "note": "170 kn", "sourceIds": ["s1", "s7"] },
+    "cruiseSpeed": { "value": 241, "unit": "km/h", "basis": "reported", "note": "130 kn；最大起飞重量下的巡航速度约为 143 kn（265 km/h）", "sourceIds": ["s4", "s7"] },
+    "range": { "value": 426, "unit": "km", "basis": "reported", "note": "海平面、标准大气、50,000 lb，230 nmi", "sourceIds": ["s4"] },
+    "serviceCeiling": { "value": 5791, "unit": "m", "basis": "reported", "note": "19,000 ft", "sourceIds": ["s7"] },
+    "rateOfClimb": { "value": 7.73, "unit": "m/s", "basis": "reported", "note": "1,522 ft/min，50,000 lb", "sourceIds": ["s4"] },
+    "notes": "不同批次、外挂构型和温度高度条件下的航程与巡航速度差异较大。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Lycoming T55-L-712（后期部分飞机换装 T55-GA-714A）",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 2796,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 3,750 shp；后期 T55-GA-714A 为 4,733 shp（3,529 kW）",
+        "sourceIds": ["s1", "s6"]
+      },
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "自动飞行控制系统（AFCS），液压机械主操纵",
+    "features": ["纵列双旋翼，无尾桨", "自动飞行控制与增稳", "复合材料旋翼桨叶", "三吊钩外部载荷系统"],
+    "notes": "CH-47D 未采用全电传飞控；后续 CH-47F 才换装 DAFCS 数字飞控和 CAAS 玻璃座舱。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "other",
+    "retractable": false,
+    "wheelConfig": "四点式：前二后二，均为单轮",
+    "notes": "不可收放的四轮式起落架；可在非铺装场地和舰船甲板起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ch-47d/hero.jpg",
+      "width": 3717,
+      "height": 2091,
+      "alt": "加拿大国家空军博物馆展出的 CH-47D“支奴干”直升机",
+      "caption": "加拿大国家空军博物馆展出的 CH-47D“支奴干”（序列号 147201；加拿大编号 CH-147D）。",
+      "author": "JustSomePics",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-47D_Chinook_NAFMC_1.jpg",
+      "sourceTitle": "File:CH-47D Chinook NAFMC 1.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ch-47d/photo-2.jpg",
+      "width": 1600,
+      "height": 2686,
+      "alt": "西班牙陆军的一架 CH-47D“支奴干”在桑坦德航空展上空悬停，人员沿绳索下降",
+      "caption": "西班牙陆军的一架 CH-47D“支奴干”在桑坦德举行的航空展上悬停并进行绳索速降演示（2009年5月29日）。",
+      "author": "Pablo Lanza",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-47D_Chinook_spanish_army.jpg",
+      "sourceTitle": "File:CH-47D Chinook spanish army.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/ch-47d/three-view.png",
+      "width": 1600,
+      "height": 1074,
+      "alt": "波音 CH-47“支奴干”直升机三视线图",
+      "caption": "波音 CH-47“支奴干”三视线图（Jetijones 绘制）；为家族通用外形参考，不专指 CH-47D。",
+      "author": "Jetijones",
+      "license": { "name": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_CH-47_Chinook_3-view_line_drawing.svg",
+      "sourceTitle": "File:Boeing CH-47 Chinook 3-view line drawing.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing CH-47 Chinook",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "CH-47D Chinook — product overview",
+      "publisher": "Boeing",
+      "url": "http://www.boeing.co.in/resources/en-in/media/BoeingIndia/Products-and-Services/Defense-Space-and-Security/BDS-in-India/CH-47D_overview.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "CH-47 Modernization — Army Weapon Systems Handbook 1991",
+      "publisher": "U.S. Army Acquisition Support Center",
+      "url": "https://asc.army.mil/docs/wsh2/1991-wsh.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "CH-47D Chinook — specifications",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/ch-47d-specs.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "CH-47 Chinook (Boeing-Vertol Models 114/234) — Milestone Chronology",
+      "publisher": "Defense Technical Information Center",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA194386.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Model, Static, Boeing CH-47D Chinook, U.S. Army",
+      "publisher": "National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/model-static-boeing-ch-47d-chinook-us-army/nasm_A20030042000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "Columbia Model CH-47D Chinook — specifications",
+      "publisher": "Columbia Helicopters",
+      "url": "http://www.colheli.com/download/2919/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

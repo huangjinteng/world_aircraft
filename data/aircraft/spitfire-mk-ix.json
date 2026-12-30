@@ -1,0 +1,195 @@
+{
+  "id": "spitfire-mk-ix",
+  "familyId": "spitfire-family",
+  "name": {
+    "zh": "超级马林“喷火”Mk IX",
+    "en": "Supermarine Spitfire Mk IX",
+    "aliases": ["Spitfire Mk IX", "Spitfire IX", "喷火IX", "喷火Mk IX", "Mk IX"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["gb"],
+  "organizations": [{ "id": "supermarine", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1942",
+  "introduced": "1942-06",
+  "summary": "为对抗 Fw 190 而紧急发展的高空改进型，1942 年 6 月服役。它装双速双级增压 Merlin 发动机，是“喷火”产量第二大的型号，兼具截击、护航与战斗轰炸能力。",
+  "overview": [
+    {
+      "text": "Mk IX 是 Supermarine 在 1942 年以 Mk V 机体结合 Merlin 60 系列双级增压发动机发展的过渡型，用来应对性能占优的 Fw 190。1942 年 6 月起在皇家空军第 64 中队率先服役，共生产 5,656 架，是“喷火”家族产量第二大的主要型号。",
+      "sourceIds": ["s1", "s4", "s3"]
+    },
+    {
+      "text": "该机保留椭圆机翼与后三点起落架，C 翼装 2 门 20 mm Hispano 机炮和 4 挺 .303 机枪，E 翼改为 2 门 20 mm 机炮和 2 挺 12.7 mm 机枪；翼下和机腹挂点可带 250/500 lb 炸弹。Mk IX 在二战各战场承担截击、护航和对地攻击任务，并大量出口至英联邦及盟国空军。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "英国皇家空军", "喷火", "Spitfire", "活塞战斗机", "截击机", "WWII", "RAF"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 9.47, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 11.23, "unit": "m", "basis": "reported", "note": "标准翼展；LF Mk IXe 截短翼尖后约 9.9 m。", "sourceIds": ["s2"] },
+    "height": { "value": 3.86, "unit": "m", "basis": "reported", "note": "LF Mk IXe 规格值；意大利空军页面另记为 3.60 m。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 22.48, "unit": "m²", "basis": "reported", "note": "标准翼数据；LF Mk IXe 截短翼规格表为 21.46 m²。", "sourceIds": ["s2"] },
+    "notes": "Mk IX 各批次采用不同机翼与发动机，尺寸和重量存在小幅差异；此处以标准翼 Mk IX 为主，并注明 LF Mk IXe 的差异。"
+  },
+  "weights": {
+    "empty": { "value": 2561, "unit": "kg", "basis": "reported", "note": "意大利空军 Mk IX 数据；LF Mk IXe 规格表为空重 2,309 kg。", "sourceIds": ["s2"] },
+    "maxTakeoff": {
+      "value": 3400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "常见公开值；LF Mk IXe 规格表列满载重量 3,354 kg，意大利空军页面另载 4,318 kg，可能对应含外挂或更高过载条件。",
+      "sourceIds": ["s1", "s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 650,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "LF Mk IXe 在 6,400 m 高度、+25 lb/in² 增压与 150 号燃油条件下的数据；意大利空军页面同样列 650 km/h。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": {
+      "value": 400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "内油作战航程（LF Mk IXe）；Mk IX 内油容量有限，航程短是其持续作战的主要限制。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 1577, "unit": "km", "basis": "reported", "note": "LF Mk IXe 转场航程（980 mi）。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12954, "unit": "m", "basis": "reported", "note": "42,500 ft（LF Mk IXe）。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 24.1, "unit": "m/s", "basis": "reported", "note": "10,000 ft 高度（LF Mk IXe）。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 149, "unit": "kg/m²", "basis": "reported", "note": "LF Mk IXe 规格表。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce Merlin 61/63/66（LF Mk IXe 装 Merlin 66）",
+      "type": "液冷 V12 活塞发动机，双速双级机械增压器",
+      "power": { "value": 1283, "unit": "kW", "basis": "reported", "note": "Merlin 66 在 11,000 ft、+25 lb/in² 增压下为 1,720 hp；不同批次的 Merlin 61/63/66 功率略有差异。", "sourceIds": ["s1"] },
+      "notes": "驱动 4 叶恒速螺旋桨；Mk IX 的成功很大程度上来自 Merlin 60 系列双级增压器带来的高空性能。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（钢索与推拉杆）",
+    "features": ["副翼采用推拉杆驱动", "升降舵与方向舵采用钢索驱动", "配平片可调", "无动力助力"],
+    "notes": "座舱内设有手动配平机构；机械操纵在低速时响应直接，但高速时杆力较大。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式，主轮向内收入机翼，尾轮可收放",
+    "notes": "主轮距较窄，起降时需注意方向控制；机腹与翼下挂架可带炸弹。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 454,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "C 翼可挂 2×250 lb（翼下）和 1×500 lb（机腹），共 1,000 lb（454 kg）；实际挂载随任务和机翼批次而变化。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 3,
+    "gun": "2× 20 mm Hispano II 机炮（各 120 发）；加 4× 7.7 mm Browning 机枪（各 350 发）为 C 翼，E 翼则为 2× 12.7 mm M2 机枪",
+    "weapons": [
+      {
+        "weaponId": "british-500lb-mc",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "机腹挂架可带 1×500 lb MC 炸弹，翼下另可带 2×250 lb 炸弹。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "Mk IX 的火箭武器是英国 RP-3（60 lb 级战斗部），并非美国 HVAR：1945 年初第 74 中队曾在部分 Mk IX/XVI 每侧翼下挂 1 枚 RP-3，这是英国自用“喷火”少见的实战火箭用法。taxonomy 中没有 RP-3，故未以 HVAR 代替。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/spitfire-mk-ix/hero.jpg",
+      "width": 3051,
+      "height": 1716,
+      "alt": "喷涂英国皇家空军涂装的 Spitfire Mk IX 战斗机在空中飞行",
+      "caption": "Spitfire Mk IX 在 2024 年 Sanicole 航展上进行飞行表演",
+      "author": "Paul Hermans",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spitfire_Mk_IX_Sanicole_Airshow_2024.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "historic",
+      "type": "photo",
+      "src": "/media/aircraft/spitfire-mk-ix/historic.jpg",
+      "width": 1000,
+      "height": 714,
+      "alt": "1942 年停放中的 Spitfire Mk IXb 战斗机（BS451，FY-V）",
+      "caption": "Spitfire Mk IXb（BS451，FY-V），第 611 中队，1942 年 12 月",
+      "author": "Flight magazine（摄影师不详）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SpitfireIX611a.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "side-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/spitfire-mk-ix/side-view.jpg",
+      "width": 3892,
+      "height": 2687,
+      "alt": "Spitfire Mk IX 侧视图（第 610 中队 JE 涂装）",
+      "caption": "Spitfire Mk IX 侧视图（第 610 中队 JE 涂装，Johnnie Johnson 座机）",
+      "author": "Björn Huber (B. Huber)",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spitfire_MKIX.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Supermarine Spitfire variants: specifications, performance and armament",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire_variants:_specifications,_performance_and_armament",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Supermarine Spitfire V/IX",
+      "publisher": "Italian Air Force (Aeronautica Militare)",
+      "url": "https://www.aeronautica.difesa.it/en/2023/05/26/spitfire-v-ix/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Spitfire Day: Spitfire Mk IXb MH434",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/events/spitfire-day",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Supermarine Spitfire (late Merlin-powered variants)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire_(late_Merlin_powered_variants)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

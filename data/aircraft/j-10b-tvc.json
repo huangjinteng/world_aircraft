@@ -1,0 +1,206 @@
+{
+  "id": "j-10b-tvc",
+  "familyId": "j-10-family",
+  "name": {
+    "zh": "歼-10B 推力矢量验证机",
+    "en": "Chengdu J-10B TVC demonstrator",
+    "aliases": ["J-10B TVC", "歼-10B 矢量推力验证机", "J-10B 1034", "TVC demonstrator"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制，航空工业/成飞所属验证机" }
+  ],
+  "status": "prototype",
+  "firstFlight": "2017-12-25",
+  "summary": "基于歼-10B 的推力矢量技术验证机（编号 1034），2017 年 12 月 25 日换装带推力矢量喷管的 WS-10B 首飞，2018 年 11 月珠海航展首次公开。该机完成眼镜蛇、赫伯斯特等过失速机动，用于验证国产推力矢量喷管与飞控综合控制技术。",
+  "overview": [
+    {
+      "text": "歼-10B 推力矢量验证机（编号 1034）由航空工业成飞在歼-10B 基础上改装，2017 年 12 月 25 日换装带推力矢量喷管的国产 WS-10B 发动机首飞；2018 年 11 月 6 日在第 12 届珠海航展首次公开亮相，完成“眼镜蛇”、“赫伯斯特”、“落叶飘”、大迎角滚转等过失速机动动作。",
+      "sourceIds": ["s3", "s4", "s5", "s7"]
+    },
+    {
+      "text": "该机用于验证推力矢量喷管、飞控与发动机的综合控制技术，使飞机在低速大迎角状态下获得额外的俯仰/偏航控制能力，从而突破常规气动舵面的控制限制。其机头、进气道和翼身布局仍保持歼-10B 的基本特征，公开影像中未见外挂武器。",
+      "sourceIds": ["s1", "s3", "s4", "s6"]
+    },
+    {
+      "text": "该验证机属于原型/技术验证机，未进入批量生产或部队服役。据公开报道，其试飞与航展表演为国产推力矢量发动机和过失速机动控制技术积累了数据；截至 2026 年，官方未公布其后续改装或定型计划。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "tags": ["推力矢量", "技术验证机", "过失速机动", "歼-10B", "WS-10", "thrust vectoring", "TVC"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座技术验证机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.43, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 9.75, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 5.43, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 39, "unit": "m²", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "验证机沿用歼-10B 机体，公开资料未单独披露改装后的尺寸变化。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 19277,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-10 系列公开最大起飞重量；验证机改装后重量未公开。",
+      "sourceIds": ["s6"]
+    },
+    "notes": "验证机更换发动机与喷管后，空重和重心可能变化，官方未公布具体数据。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2327,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "验证机公开性能数据有限，此处采用歼-10 系列公开值，不代表验证机实测指标。",
+      "sourceIds": ["s6"]
+    },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "歼-10 系列公开值。", "sourceIds": ["s6"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由公开的最大速度、升限等参数生成参考示意，不代表验证机的真实飞行限制或过失速机动边界。",
+    "sourceIds": ["s6"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "涡扇-10B 推力矢量型（公开报道称 WS-10B-3）",
+      "type": "带加力、带推力矢量喷管的涡扇发动机",
+      "notes": "具体型号编号与推力数据未获官方确认；公开报道多称其基于国产 WS-10B 改进，配备可偏转喷管。",
+      "sourceIds": ["s1", "s3", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控与推力矢量综合控制",
+    "features": ["歼-10B 机体与 DSI 进气道", "带推力矢量喷管的 WS-10B 发动机", "过失速机动能力（眼镜蛇、赫伯斯特等）", "大迎角/低速状态下矢量喷管辅助控制"],
+    "notes": "公开表演表明飞控与发动机矢量喷管实现了综合控制；具体控制律与余度未公开。",
+    "sourceIds": ["s1", "s3", "s4", "s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-10B 基线公开外挂能力；验证机自身挂载能力未公开。",
+      "sourceIds": ["s1"]
+    },
+    "weapons": [
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "按歼-10B 基线可挂载弹种列出；验证机公开资料未显示实际挂载。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "按歼-10B 基线可挂载弹种列出；验证机公开资料未显示实际挂载。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "公开飞行表演中未挂载武器；本条目武器与挂点数据均为歼-10B 基线参考，不代表该验证机已集成或实际使用这些武器。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "media": [
+    {
+      "id": "j-10b-tvc-ref-j-10b-landing",
+      "type": "photo",
+      "src": "/media/aircraft/j-10b-tvc/ref-j-10b-landing.jpg",
+      "width": 1600,
+      "height": 983,
+      "alt": "歼-10 系列参考图：携带空空导弹的歼-10B 战斗机在珠海金湾机场降落",
+      "caption": "歼-10 系列参考图：2018 年珠海航展前降落的歼-10B 战斗机。推力矢量验证机（编号 1034）以歼-10B 为基础改装，本图为未改装推力矢量喷管的歼-10B 量产型。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10B_with_PL-10_and_PL-12.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10b-tvc-ref-j-10b-zhuhai",
+      "type": "photo",
+      "src": "/media/aircraft/j-10b-tvc/ref-j-10b-zhuhai.jpg",
+      "width": 4928,
+      "height": 3264,
+      "alt": "歼-10 系列参考图：2018 年珠海航展静态展示的歼-10B 战斗机",
+      "caption": "歼-10 系列参考图：2018 年珠海航展静态展示的歼-10B 战斗机，携带 PL-12 与 PL-8B 空空导弹。本图用于对照 TVC 验证机所基于的歼-10B 机体。",
+      "author": "乘号同学",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_J-10B_with_PL-12_and_PL-8B_at_ZhuHai_Air_Show_2018.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "s2",
+      "title": "歼-10",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "96227909"
+    },
+    {
+      "id": "s3",
+      "title": "Airshow China 2018: Highlights Of The Flight Display",
+      "publisher": "Aviation Week",
+      "url": "https://aviationweek.com/defense/airshow-china-2018-highlights-flight-display",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "【中国航展掠影】穹顶之下饕餮盛宴",
+      "publisher": "中国军网（解放军报）",
+      "url": "http://www.81.cn/2018zt/2018-11/14/content_9344708_2.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "J-10 (Jian 10) Vigorous Dragon Multirole Tactical Fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/j-10",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "殲-10搭載矢量噴口發動機試飛？ 專家：殲-20也需要",
+      "publisher": "人民网",
+      "url": "http://military.people.com.cn/BIG5/n1/2017/1229/c1011-29736165.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

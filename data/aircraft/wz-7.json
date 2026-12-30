@@ -1,0 +1,169 @@
+{
+  "id": "wz-7",
+  "familyId": "wz-7-family",
+  "name": {
+    "zh": "无侦-7“翔龙”",
+    "en": "Guizhou WZ-7 Soaring Dragon",
+    "aliases": ["无侦-7", "WZ-7", "翔龙", "Soaring Dragon", "Xianglong", "无侦-7H", "WZ-7H"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "guizhou-aircraft", "role": "prime", "note": "贵州飞机工业（GAIC）总装生产；成都飞机设计研究所（611 所）承担总体设计，隶属中国航空工业集团" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2012",
+  "introduced": "2018",
+  "summary": "中国航空工业集团研制的高空长航时战略/战术侦察无人机，采用独特的 Φ 型连接翼（前后翼相连的联翼）布局，可执行边境侦察、领海与专属经济区巡逻、重点区域监视和情报中继。2018 年进入解放军空军服役，2021 年珠海航展首次公开，2026 年官方确认其在黄岩岛附近执行任务，并已发展出海军型。",
+  "overview": [
+    {
+      "text": "无侦-7 由成都飞机设计研究所（611 所）设计、贵州飞机工业生产，2006 年以缩比模型亮相珠海航展，2011 年 6 月实机首次曝光；公开资料称其于 2012 年底首飞，2015—2016 年进入批量生产。2016 年后该机经过大改，2020 年出现 V 形尾翼和涡扇发动机的量产构型。2021 年 9 月 28 日，两架实机在第十三届中国航展首次公开展示。",
+      "sourceIds": ["s1", "s2", "s4", "s5"]
+    },
+    {
+      "text": "航空工业称无侦-7采用 Φ 型连接翼布局，是世界上该布局首次投入工程应用，机载系统以三代战斗机的高可靠多余度系统为基础，任务载荷覆盖可见光与红外，可用于战略和战术侦察，任务载荷约 600—650 kg。原型机装一台贵州 WP-13 涡喷发动机（43.1 kN），量产型换装涡扇发动机并改用 V 形尾翼。公开规格表给出机长 14.33 m、翼展 24.86 m、机高 5.41 m、巡航速度 750 km/h、航程 7,000 km、升限 18,000 m；2026 年报道引述航空工业数据为机长 14 m、翼展 22.8 m、机高 3.9 m，任务航程超过 4,500 km、续航超过 6.5 小时，两者存在口径差异。",
+      "sourceIds": ["s1", "s2", "s3", "s4", "s5"]
+    },
+    {
+      "text": "无侦-7 于 2018 年前后进入解放军空军服役，部署到西藏、海南和吉林等地；2019 年 7 月曾监视通过台湾海峡的美国巡洋舰，2023 年和 2024 年多次飞越宫古海峡并出现在南海。海军型无侦-7H 于 2023 年公开，机体采用浅灰色涂装。2026 年 9 月，央视报道无侦-7参加黄岩岛周边联合演训，这是官方首次确认其投入即时作战任务。",
+      "sourceIds": ["s1", "s4", "s5"]
+    }
+  ],
+  "tags": ["高空长航时无人机", "侦察无人机", "联翼布局", "无侦-7", "翔龙", "中国空军", "HALE", "ISR"],
+  "occupancy": {
+    "crew": { "min": 0, "max": 0, "note": "高空长航时侦察无人机，机上无乘员" },
+    "passengers": { "typical": 0, "max": 0, "note": "无载人能力" },
+    "notes": "由地面站遥控或按预编程航线自主飞行；机上系统以三代战斗机的高可靠多余度系统为基础。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 14.33, "unit": "m", "basis": "reported", "note": "原型机公开数据；2026 年报道引述航空工业规格约 14 m", "sourceIds": ["s1", "s4"] },
+    "wingspan": { "value": 24.86, "unit": "m", "basis": "reported", "note": "原型机公开数据；2026 年报道引述航空工业规格 22.8 m，量产型与原型机口径可能不同", "sourceIds": ["s1", "s4"] },
+    "height": { "value": 5.41, "unit": "m", "basis": "reported", "note": "原型机公开数据；2026 年报道引述航空工业规格 3.9 m", "sourceIds": ["s1", "s4"] }
+  },
+  "weights": {
+    "maxTakeoff": { "value": 7500, "unit": "kg", "basis": "reported", "note": "Naval News 引述的公开规格；中文公开资料另列正常起飞重量 6,800 kg", "sourceIds": ["s3", "s5"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 750, "unit": "km/h", "basis": "reported", "note": "公开资料列 750 km/h 为巡航速度（原型机、涡喷动力）；最大速度未公布，此处以该值作为公开速度上限参考", "sourceIds": ["s1", "s5"] },
+    "cruiseSpeed": { "value": 700, "unit": "km/h", "basis": "reported", "note": "中文公开资料称巡航速度大于 700 km/h；英文资料列 750 km/h", "sourceIds": ["s1", "s5"] },
+    "range": { "value": 7000, "unit": "km", "basis": "reported", "note": "原型机公开数据；量产型官方称任务航程超过 4,500 km，口径可能分别对应转场航程与任务航程", "sourceIds": ["s1", "s4"] },
+    "combatRadius": { "value": 2000, "unit": "km", "basis": "reported", "note": "原型机公开数据；中文资料另列 2,000—2,500 km", "sourceIds": ["s1", "s5"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "原型机公开数据；航空工业 2026 年称巡航高度超过 18,000 m，公开报道另称可在约 20,000 m 高度巡航", "sourceIds": ["s1", "s4"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料仅提供巡航速度、航程和升限等有限参数，且原型机与量产型口径不同；此处仅作参考示意，不代表真实飞行包线。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "贵州 WP-13 涡喷发动机（原型）；量产型换装涡扇发动机",
+      "type": "涡喷发动机（原型）/涡扇发动机（量产型）",
+      "thrustDry": { "value": 43.1, "unit": "kN", "basis": "reported", "note": "原型机公开推力 9,700 lbf；量产型发动机具体型号未由官方确认，公开资料称采用 WS-13 系列涡扇发动机", "sourceIds": ["s1", "s5"] },
+      "sourceIds": ["s1", "s3", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "遥控/自主飞行控制系统（具体体制未公开）",
+    "features": [
+      "Φ 型连接翼布局，前后机翼连接以增强结构刚度",
+      "机载系统以三代战斗机的高可靠多余度系统为基础",
+      "公开资料称可自由跨越民航航线飞行",
+      "量产型改用 V 形尾翼"
+    ],
+    "notes": "航空工业未公开详细飞控余度与数据链体制；上述信息来自公开报道和航展资料。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "公开影像显示为前三点式起落架；收放机构细节未公布。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/wz-7/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "2025 年空军航空开放活动上静态展示的无侦-7“翔龙”高空侦察无人机",
+      "caption": "2025 年 9 月 21 日，在长春举行的空军航空开放活动上静态展示的无侦-7“翔龙”无人机。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WZ-7_at_Changchun_Airshow_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/wz-7/flight.jpg",
+      "width": 2664,
+      "height": 1733,
+      "alt": "飞行中的解放军无侦-7无人机，由日本航空自卫队拍摄",
+      "caption": "2023 年 1 月，日本防卫省/航空自卫队公布并拍摄的飞行中的解放军无侦-7 无人机。",
+      "author": "Japan Ministry of Defense / Japan Air Self-Defense Force",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLA_WZ-7_2023-01-01.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "airshow-2022",
+      "type": "photo",
+      "src": "/media/aircraft/wz-7/airshow-2022.jpg",
+      "width": 2165,
+      "height": 967,
+      "alt": "2022 年中国航展（珠海）上静态展示的无侦-7无人机",
+      "caption": "2022 年 11 月 13 日，第十四届中国航展（珠海）上静态展示的无侦-7 无人机；该机采用 Φ 型连接翼布局。",
+      "author": "Infinty 0",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WZ-7_at_Airshow_China_Zhuhai_2022.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Guizhou WZ-7 Soaring Dragon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guizhou_WZ-7_Soaring_Dragon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "解密：中国临近空间飞行器现身珠海",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://www.avic.com/c/2021-09-28/530201.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "China Unveils Naval Variant of WZ-7 Recon Drone",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2023/03/china-unveils-naval-variant-of-wz-7-recon-drone/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "影》受够菲律宾！陆证实首在南海黄岩岛附近部署无侦-7无人机实战练兵",
+      "publisher": "中时新闻网",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20260929003256-260408?chdtv",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "無偵-7",
+      "publisher": "中文维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A0%E4%BE%A6-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

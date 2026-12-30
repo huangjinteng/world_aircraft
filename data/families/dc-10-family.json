@@ -1,0 +1,60 @@
+{
+  "id": "dc-10-family",
+  "name": { "zh": "麦道 DC-10 系列", "en": "McDonnell Douglas DC-10 family" },
+  "aliases": ["DC-10", "McDonnell Douglas DC-10", "DC-10 家族", "麦道DC-10系列"],
+  "summary": "麦道 1971 年投入运营的宽体三发客机家族，以尾部 S 导管中线发动机、中央主起落架和三人制驾驶舱为特征；从国内型 -10 发展到远程型 -30/-40、客货转换型 -30CF、增程型 -30ER 和货机 -30F，共生产 386 架商用机，另有 60 架 KC-10 加油机。客运在 2014 年结束，少数 -30 系列改装机仍用于灭火、加油和货运。",
+  "timeline": [
+    {
+      "id": "dc-10-10",
+      "designation": "DC-10-10",
+      "designationEn": "McDonnell Douglas DC-10-10",
+      "year": "1970",
+      "status": "retired",
+      "summary": "首个生产型/美国国内型，1970 年 8 月 29 日首飞、1971 年 8 月 5 日由美国航空投入运营；装 GE CF6-6D，最大起飞重量 430,000 lb，典型 270 座。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "dc-10-30",
+      "designation": "DC-10-30",
+      "designationEn": "McDonnell Douglas DC-10-30",
+      "year": "1972",
+      "status": "retired",
+      "aircraftId": "dc-10-30",
+      "summary": "远程型，1972 年 7 月 3 日首飞、12 月 15 日由瑞士航空投入运营；换装 GE CF6-50C、加大机翼和燃油并加装中央起落架，共生产 163 架。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "dc-10-30cf",
+      "designation": "DC-10-30CF",
+      "designationEn": "McDonnell Douglas DC-10-30CF",
+      "year": "1973",
+      "status": "retired",
+      "summary": "客货转换型，1973 年起交付 Overseas National Airways 与 Trans International Airlines，共生产 27 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "dc-10-30er",
+      "designation": "DC-10-30ER",
+      "designationEn": "McDonnell Douglas DC-10-30ER",
+      "year": "1981",
+      "status": "retired",
+      "summary": "增程型，最大起飞重量提高到 590,000 lb（约 267.6 t），换装 CF6-50C2B（54,000 lbf）并在后货舱增加油箱，航程增加约 700 mi（1,100 km）；1981 年首架交付芬兰航空，共新造 6 架、改装 5 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "dc-10-30f",
+      "designation": "DC-10-30F",
+      "designationEn": "McDonnell Douglas DC-10-30F",
+      "year": "1984",
+      "status": "retired",
+      "summary": "全货型（又称 -30AF），1984 年 5 月开始生产，共交付 10 架，首客户为联邦快递；部分后来按 MD-10 标准升级。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "McDonnell Douglas DC-10", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-10", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "First flight of McDonnell Douglas DC-10 Series 30", "publisher": "Boeing Images", "url": "https://secure.boeingimages.com/archive/First-flight-of-McDonnell-Douglas-DC-10-Series-30-2JRSXLJLJ82V.html", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f3", "title": "Airplane Characteristics for Airport Planning (DC-10)", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/airports/plan-manuals", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f4", "title": "DC-10 takes off for the last time", "publisher": "BBC News", "url": "https://www.bbc.com/news/av/uk-26328577", "accessedAt": "2026-12-30", "type": "news" }
+  ]
+}

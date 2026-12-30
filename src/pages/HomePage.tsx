@@ -37,6 +37,12 @@ const QUICK_SEARCHES = [
 ];
 
 const FEATURED_PRIORITY = [
+  "b737-800",
+  "j-10a",
+  "j-11b",
+  "c-5m",
+  "b-2a-block-30",
+  "b-17g",
   "j-20s",
   "j-20a",
   "y-20b",
@@ -46,6 +52,8 @@ const FEATURED_PRIORITY = [
   "f-35b",
   "f-22a",
 ];
+
+const HERO_PRIORITY = ["j-20s", "j-20a", "y-20b", "j-35a", "f-35b", "f-22a"];
 
 const ORGANIZATION_SPOTLIGHT = [
   "chengdu-aircraft",
@@ -66,13 +74,13 @@ export function HomePage() {
   const [query, setQuery] = useState("");
 
   const heroEntry =
-    FEATURED_PRIORITY.map((id) => aircraftIndexById.get(id)).find((entry) => entry?.hero) ??
+    HERO_PRIORITY.map((id) => aircraftIndexById.get(id)).find((entry) => entry?.hero) ??
     aircraftIndex.find((entry) => entry.hero) ??
     aircraftIndex[0];
   const heroCategory = heroEntry
     ? categories.find((category) => category.id === heroEntry.categoryId)
     : undefined;
-  const featured = getFeaturedAircraft(FEATURED_PRIORITY, 3);
+  const featured = getFeaturedAircraft(FEATURED_PRIORITY, 6);
   const chineseCount = aircraftIndex.filter((entry) => entry.countryIds.includes("cn")).length;
   const imageCount = aircraftIndex.reduce((total, entry) => total + entry.imageCount, 0);
 
@@ -118,7 +126,7 @@ export function HomePage() {
             </h1>
 
             <p className="mt-7 max-w-xl text-[15px] leading-8 text-paper/70 sm:text-base">
-              从歼-20S、运-20B 到 F-35B 与图-160M：以可追溯的公开资料，记录每一种飞机的设计、性能、结构与迭代。
+              从 1930 年代的 Bf 109、Ju 52 到 2020 年代的歼-20S、B-21A：以可追溯的公开资料，记录每一种飞机的设计、性能、结构与迭代。
             </p>
 
             <div className="mt-8 max-w-2xl">
@@ -344,7 +352,7 @@ export function HomePage() {
               index="02"
               kicker="Featured files"
               title="重点档案"
-              description={`优先展示新一代与近期有重要迭代的型号。已收录 ${chineseCount} 款中国机型，覆盖歼-20、运-20、歼-35、歼-16 等系列。`}
+            description={`本次扩充的代表档案：737 与 747 家族、歼-10/歼-11/歼-16 谱系、C-5 运输机、B-2A/B-21A 以及 1930 年代以来的历史机型。已收录 ${chineseCount} 款中国机型。`}
             />
             <Link
               to="/browse"

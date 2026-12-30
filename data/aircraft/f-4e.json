@@ -1,0 +1,174 @@
+{
+  "id": "f-4e",
+  "familyId": "f-4-family",
+  "name": {
+    "zh": "F-4E“鬼怪II”",
+    "en": "McDonnell Douglas F-4E Phantom II",
+    "aliases": ["F-4E", "Phantom II", "鬼怪II", "鬼怪", "Rhino"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "mcdonnell-douglas", "role": "prime", "note": "由麦克唐纳·道格拉斯公司在圣路易斯生产，并授权日本三菱重工许可生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1967-06-30",
+  "introduced": "1967",
+  "summary": "F-4E 是 F-4“鬼怪II”家族中产量最大的空军型多用途战斗机，在机头下加装 20 mm M61A1 机炮，改进了 J79 发动机、雷达与航电，并自 1972 年起加装前缘缝翼。美国空军已退役该型，但截至 2026 年希腊、土耳其等国仍有 F-4E 改进型在服役。",
+  "overview": [
+    {
+      "text": "F-4“鬼怪II”最初为美国海军舰队防空截击机研制，1958 年 5 月首飞，后经空军 F-4C 发展出 F-4E。F-4E 针对越战暴露的机炮缺失问题，在机头下方加装 1 门 M61A1“火神”机炮，并换装带烟雾抑制燃烧室的 J79-GE-17 系列发动机、改进雷达和火控系统。首架 F-4E 于 1967 年 6 月 30 日首飞，同年 12 月开始交付，含出口型在内共生产约 1,387 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F-4E 采用串列双座、双发、全金属半硬壳结构，低置后掠翼带外翼上反，平尾下反。机上装 AN/APG-30 等火控雷达，后座武器系统官负责雷达与武器操作。9 个外部挂点可载约 8,460 kg 武器，包括 AIM-7“麻雀”、AIM-9“响尾蛇”、AGM-65“小牛”、Mk 82 炸弹等。1972 年起加装前缘缝翼，显著改善大迎角机动性。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "美国空军的 F-4E 已于 1991 年全部退役；美国海军、海军陆战队的其他 F-4 改型也在此后陆续退出现役。截至 2026 年，希腊空军仍保有约 16 架 F-4E AUP，土耳其空军保有约 30 架 F-4E 2020“终结者”，伊朗的 F-4E 机队则在 2026 年伊朗战争后情况不明。日本、韩国、以色列等原使用国均已退役该型。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["第三代战斗机", "多用途", "串列双座", "重型战斗机", "越战", "F-4改型", "鬼怪II"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗机，无旅客座位" },
+    "notes": "飞行员与武器系统官各一名。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 49.2, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 13757, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 28030, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2370, "unit": "km/h", "basis": "reported", "note": "12,000 m 高空，Mach 2.23。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 940, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 680, "unit": "km", "basis": "reported", "note": "370 nmi。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2699, "unit": "km", "basis": "reported", "note": "1,457 nmi。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "60,000 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 210, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.86, "unit": "ratio", "basis": "reported", "note": "正常挂载重量状态；最大起飞重量时约 0.58。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 380, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric J79-GE-17A",
+      "type": "带加力涡喷发动机",
+      "thrustDry": { "value": 52.96, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 79.38, "unit": "kN", "basis": "reported", "note": "约 17,845 lbf；部分资料列 J79-GE-17 为 17,900 lbf。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式飞行操纵，配增稳系统",
+    "features": ["液压机械操纵", "增稳系统", "无电传飞控", "双座分工：飞行员驾驶、后座武器系统官管理雷达与武器"],
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；机身尾部保留拦阻钩，可用于跑道应急拦阻。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 8460, "unit": "kg", "basis": "reported", "note": "18,650 lb，分布在 9 个外部挂点。", "sourceIds": ["s1"] },
+    "hardpoints": 9,
+    "gun": "1× 20 mm M61A1“火神”六管机炮，640 发（机头下内置）",
+    "weapons": [
+      { "weaponId": "aim-7e-sparrow", "roles": ["air-to-air"], "integration": "integrated", "note": "机身半埋挂架可挂 4 枚 AIM-7“麻雀”雷达制导空空导弹。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼下挂架可挂 AIM-9“响尾蛇”；AIM-9L 为后期/升级批次兼容型号，早期型使用 AIM-9B/E/J 等。", "sourceIds": ["s1"] },
+      { "weaponId": "mk-82", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 lb 级常规炸弹，可多联挂载（最多 18 枚）。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-65-maverick", "roles": ["air-to-ground"], "integration": "integrated", "note": "可挂 6 枚 AGM-65“小牛”空对地导弹。", "sourceIds": ["s1"] }
+    ],
+    "notes": "9 个挂点可混挂空空导弹、空对地导弹、制导与非制导炸弹、火箭巢和副油箱；具体构型取决于批次与出口升级。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-4e/hero.jpg",
+      "width": 1600,
+      "height": 960,
+      "alt": "土耳其空军 F-4E 战斗机从科尼亚基地跑道起飞",
+      "caption": "土耳其空军 F-4E“鬼怪 II”在科尼亚第 3 空军基地参加“安纳托利亚之鹰”演习时起飞。",
+      "author": "SAC Helen Farrer / RAF Mobile News Team",
+      "license": {
+        "name": "OGL v1.0",
+        "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkish_Air_Force_F4E_Phantom_II_MOD_45157794.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-4e/photo-2.jpg",
+      "width": 1600,
+      "height": 1031,
+      "alt": "1971 年在皮尔斯（Pearce）ADEX 活动上的 F-4E“鬼怪 II”",
+      "caption": "1971 年 3 月，从澳大利亚皇家空军安伯利（Amberley）基地起飞的 F-4E“鬼怪 II”在皮尔斯（Pearce）ADEX 活动上亮相。",
+      "author": "Kurt Finger",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-4E_Phantom_out_of_RAAF_Amberly_at_Pearce_ADEX_March_1971.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-4e/three-view.jpg",
+      "width": 1600,
+      "height": 1916,
+      "alt": "F-4E/F-4G“鬼怪 II”三视图线图",
+      "caption": "F-4E/F-4G“鬼怪 II”三视图（取自美国空军 T.O. 1F-4C-2-1-1 维护手册，图中同时给出 F-4E 与 F-4G）。",
+      "author": "United States Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_F-4E_Phantom_II_3-view_line_drawing_(manual).png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "McDonnell Douglas F-4 Phantom II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "McDonnell Douglas F-4E Phantom II",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/designation/f-4e/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "McDonnell Douglas F-4E Phantom II",
+      "publisher": "U.S. Air Force, 163rd Attack Wing",
+      "url": "https://www.163atkw.ang.af.mil/About-Us/Fact-Sheets/Display/Article/452913/mcdonnell-douglas-f-4e-phantom-ii/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

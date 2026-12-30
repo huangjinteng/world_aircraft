@@ -1,0 +1,248 @@
+{
+  "id": "j-15",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-15",
+    "en": "Shenyang J-15",
+    "aliases": ["J-15", "歼15", "飞鲨", "Flying Shark", "Flanker-X2", "Flanker-K"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2009-08-31",
+  "introduced": "2013-12",
+  "summary": "沈飞研制的单座重型舰载战斗机，2009年8月31日首飞，2013年12月正式入列海军航空兵。采用滑跃起飞、拦阻着舰，机体和起落架加强，配尾钩和可折叠机翼，沿袭歼-11B的航电并增强对海/对地能力。早期装AL-31F，2022年起批产机换装WS-10B；12个挂点，可挂霹雳-8、霹雳-12、鹰击-83K等，是歼-15家族的基准型。",
+  "overview": [
+    {
+      "text": "歼-15是沈飞在歼-11B基础上、参考乌克兰提供的苏-33原型机研制的重型舰载战斗机，2006年正式立项，2009年8月31日首飞，2010年5月完成陆上模拟滑跃起飞，2012年10月在辽宁舰完成首次拦阻着舰，2012年11月由海军飞行员完成着舰和滑跃起飞，2013年12月正式入列海军航空兵。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用带鸭翼的三翼面布局、滑跃起飞和拦阻着舰，机体和起落架加强，配有着舰尾钩和可折叠机翼，复合材料比例高于苏-33；沿用歼-11B的玻璃座舱和1493型脉冲多普勒雷达，并增强对海/对地能力。早期生产型装AL-31F，2022年起批产机换装WS-10B；全机12个挂点，最大挂载约6,500 kg，固定武器为30毫米机炮，可使用霹雳-8、霹雳-12和鹰击-83K等。歼-15还可挂UPAZ-1伙伴加油吊舱进行同型机空中加油，2016年首次发射反舰导弹。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "截至2025年，早期歼-15仍是海军航母航空兵的现役装备：2025年5月南部战区海军航空兵组织歼-15跨昼夜飞行训练，7月山东舰访港时甲板上整齐排列12架歼-15。2025年9月，歼-15T、歼-15DH、歼-15DT等改进型与歼-35同场受阅，标志着歼-15家族进入多型并行阶段；早期歼-15继续与改进型共同服役。2026年12月，央视报道辽宁舰远海训练时搭载的是歼-15T，显示改进型正在接替早期歼-15的舰上位置；但官方未宣布早期歼-15全部退役，本档案仍列为在役。",
+      "sourceIds": ["s3", "s4", "s5", "s6"]
+    }
+  ],
+  "tags": ["舰载战斗机", "滑跃起飞", "拦阻着舰", "重型多用途", "飞鲨", "侧卫家族", "STOBAR", "carrier-based"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座舰载战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 22.28, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "note": "机翼折叠后约7.4 m", "sourceIds": ["s1"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 67.84, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 17500, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 33000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2300, "unit": "km/h", "basis": "reported", "note": "约Mach 2.17；公开估计值", "sourceIds": ["s1"] },
+    "range": { "value": 3500, "unit": "km", "basis": "reported", "note": "公开估计值", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1270, "unit": "km", "basis": "reported", "note": "公开估计值", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "note": "公开估计值", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 246, "unit": "m/s", "basis": "reported", "note": "公开估计值", "sourceIds": ["s1"] },
+    "thrustToWeight": {
+      "value": 0.93,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "装AL-31F时约0.93；换装WS-10B后公开估计约1.01–1.07，取决于载荷状态",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-15的完整数值化飞行包线；此处由公开最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31F",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 75.22, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 122.6, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "notes": "早期生产型使用的俄制发动机；原型机亦曾使用WS-10H进行试飞。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": { "value": 135, "unit": "kN", "basis": "reported", "note": "公开资料给出约122.6–135 kN区间，具体取决于发动机批次", "sourceIds": ["s1"] },
+      "notes": "2022年起批产机逐步换装国产WS-10系列，公开资料多称WS-10B。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度三轴数字电传飞控",
+    "features": ["放宽静稳定性布局", "三轴数字电传操纵", "四余度飞控系统", "鸭翼三翼面布局"],
+    "note": "三翼面布局和舰载起降对飞控、增升装置与甲板作业保障提出更高要求；飞控计算机型号未公开。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前起落架加强，配有着舰尾钩",
+    "notes": "机翼可折叠，机身和起落架按滑跃起飞、拦阻着舰加强；滑跃型不带弹射起飞杆，弹射改进型歼-15T另档。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料给出的歼-15最大挂载量；滑跃起飞时实际载荷受起飞重量和甲板条件限制",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-15使用的近距红外制导格斗导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-15使用的主动雷达制导中距空空导弹",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "歼-15T、歼-15D等改进型已使用；早期歼-15本型是否完成集成未获官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "unconfirmed",
+        "note": "歼-15T、歼-15D等改进型已使用；早期歼-15本型是否完成集成未获官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "2016年官方报道歼-15首次发射反舰导弹，未公布型号；公开资料普遍认为为鹰击-83K",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "unconfirmed",
+        "note": "公开资料将鹰击-91列为歼-15系列可用的反舰/反辐射武器，歼-15早期型的集成状态未获官方确认",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kd-88",
+        "roles": ["air-to-ground", "land-attack"],
+        "integration": "unconfirmed",
+        "note": "公开资料将空地-88列为歼-15系列可用的防区外对地武器，歼-15早期型的集成状态未获官方确认",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "歼-15延续重型舰载多用途定位，以霹雳-8、霹雳-12和鹰击-83K为公开确认的主要空战/反舰武器；霹雳-10、霹雳-15、鹰击-91和空地-88在改进型上更为常见，早期型的集成情况仍以公开资料为准。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-15/hero.png",
+      "width": 1280,
+      "height": 718,
+      "alt": "歼-15舰载战斗机释放加油软管，为另一架舰载机进行伙伴空中加油。",
+      "caption": "歼-15系列舰载战斗机进行伙伴空中加油（中国新闻社2026年发布的视频截图）。",
+      "author": "中国新闻社",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-15_Buddy_Refueling.png",
+      "sourceTitle": "File:J-15 Buddy Refueling.png"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-15/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "歼-15舰载战斗机在辽宁舰附近准备着舰，航母甲板上停有舰载机。",
+      "caption": "2022年5月6日，日本防卫省统合幕僚监部发布的歼-15舰载战斗机接近辽宁舰照片。",
+      "author": "日本防衛省・統合幕僚監部",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_PLAN_Shenyang_J-15_carrier-based_fighter_aircraft_is_preparing_to_land_on_Chinese_aircraft_carrier_PLANS_Liaoning_%28CV-16%29_20220506.jpg",
+      "sourceTitle": "File:A PLAN Shenyang J-15 carrier-based fighter aircraft is preparing to land on Chinese aircraft carrier PLANS Liaoning (CV-16) 20220506.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "74载向战奋飞！致敬，海军航空兵！",
+      "publisher": "中国军网（来源：解放军报微信）",
+      "url": "http://www.81.cn/kj_208559/16484182.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "东方之珠 祖国之舰——海军山东舰航母编队访问香港首日见闻",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/gangao/20250703/0f40d8ed68a54ef48ba9318c39488f15/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "直击歼-15跨昼夜飞行训练现场",
+      "publisher": "新华社",
+      "url": "https://www.news.cn/milpro/20250527/098ef9bf054b41e8bba708fa563f9f5e/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "配齐“航母五件套” 中国海军初步建成核心舰载机体系",
+      "publisher": "新华社",
+      "url": "http://www.news.cn/20250905/76bb45e5b2f148c8b5aeeae8d0b8a628/c.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "两个多月不靠港，辽宁舰编队有哪些实战能力新跃升？",
+      "publisher": "光明网（来源：央视新闻）",
+      "url": "https://m.gmw.cn/2026-12/23/content_1304597621.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

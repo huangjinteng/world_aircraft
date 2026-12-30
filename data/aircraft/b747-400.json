@@ -1,0 +1,227 @@
+{
+  "id": "b747-400",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747-400",
+    "en": "Boeing 747-400",
+    "aliases": ["747-400", "B747-400", "747-400 客机"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "研制、总装与客户支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1988-04-29",
+  "introduced": "1989-02-09",
+  "summary": "747-400 是 747 家族产量最大的系列，1988 年 4 月 29 日首飞，1989 年 2 月 9 日由西北航空投入运营。它采用加长翼尖和翼梢小翼、双人玻璃座舱、新一代涡扇与碳刹车，典型三舱 416 座、航程约 13,490 km；客运型已大幅退出，货机及客改货机仍广泛用于洲际货运。",
+  "overview": [
+    {
+      "text": "747-400 于 1985 年 10 月 22 日随西北航空 10 架订单正式启动，1988 年 4 月 29 日首飞，1989 年 1 月 9 日获 FAA 型号合格证，同年 2 月 9 日投入商业运营。1989—2009 年间共交付 694 架（含 -400F、-400M、-400D、-400ER/ERF 等），是产量最大的 747 改型。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机保留 -300 的加长上层甲板，翼尖延长约 1.8 m 并加装 1.8 m 高的翼梢小翼；换装 PW4056、CF6-80C2 或 RB211-524G/H 涡扇，采用双人玻璃座舱、EFIS 显示、飞行管理计算机和 FADEC，并以碳刹车替代钢刹车。这些改进使航程和燃油效率明显优于经典 747。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "随着双发宽体机（777、787、A350）的普及，747-400 客运型在 2010 年代加速退出，新冠疫情进一步加快了退役；印度航空、韩亚航空等已先后停飞，目前只有少数航空公司仍运营客运型。大量 -400F、-400ERF 及客改货机继续承担洲际货运，使该系列整体保持活跃。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["宽体客机", "四发客机", "洲际客机", "波音747", "747-400", "翼梢小翼"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组，取消随机工程师" },
+    "passengers": {
+      "typical": 416,
+      "max": 660,
+      "note": "典型三舱 416 座；两舱约 524 座（EUROCONTROL APD）。EASA TCDS 的应急撤离认证上限为 660 人（主舱 550、上层 110，需 5 对主舱门和 1 对上层门），实际布局远低于此。"
+    },
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 70.6, "unit": "m", "basis": "official", "sourceIds": ["s2"] },
+    "wingspan": { "value": 64.44, "unit": "m", "basis": "official", "sourceIds": ["s2"] },
+    "height": { "value": 19.4, "unit": "m", "basis": "official", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 178755,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "394,088 lb；波音 ACAP 的使用空重按典型三舱 400 座构型和标准设备列示，实际随客舱和发动机配置变化。",
+      "sourceIds": ["s4"]
+    },
+    "maxTakeoff": {
+      "value": 396893,
+      "unit": "kg",
+      "basis": "official",
+      "note": "875,000 lb，EASA TCDS 初始认证值；不同重量构型另有较低的最大起飞重量。",
+      "sourceIds": ["s2"]
+    }
+  },
+  "cargo": {
+    "volume": {
+      "value": 181,
+      "unit": "m³",
+      "basis": "calculated",
+      "note": "波音 ACAP 列下货舱集装箱 157 m³、散货 24 m³，合计 181 m³；另有资料按 172.3 m³ 统计，口径不同。",
+      "sourceIds": ["s4"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.92,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "EASA TCDS 的 VMO/MMO 为 375 KCAS / Mach 0.92。",
+      "sourceIds": ["s2"]
+    },
+    "cruiseSpeed": {
+      "value": 0.85,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "EUROCONTROL 性能数据库列巡航 Mach 0.85、TAS 约 510 kt；部分构型巡航 Mach 0.855。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "range": {
+      "value": 13490,
+      "unit": "km",
+      "basis": "reported",
+      "note": "7,285 nmi，典型三舱 416 座；EUROCONTROL APD 列 7,260 nmi（约 13,450 km）。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 13750,
+      "unit": "m",
+      "basis": "official",
+      "note": "45,100 ft 压力高度。",
+      "sourceIds": ["s2"]
+    },
+    "notes": "速度为最大使用马赫数与公开巡航值；航程随发动机、业载和气象条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney PW4056、GE CF6-80C2B4 或 Rolls-Royce RB211-524G/H（选装）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 252.4,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "按 PW4056 列单台约 252.4 kN；CF6-80C2B4 约 257.5 kN、RB211-524G/H 约 258 kN，具体随交付构型。",
+        "sourceIds": ["s3"]
+      },
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规钢索-液压助力主操纵，配双人玻璃座舱（非全电传飞控）",
+    "features": [
+      "副翼、升降舵、方向舵和扰流板由液压作动",
+      "EFIS 电子飞行仪表与飞行管理计算机",
+      "发动机全权限数字控制（FADEC）",
+      "加长翼尖与翼梢小翼",
+      "双人制驾驶舱，取消随机工程师席位"
+    ],
+    "notes": "747-400 用数字座舱和系统管理降低了机组负荷，但主飞行操纵仍为钢索-液压体系，并非全电传飞机。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，每侧四组四轮主起落架小车",
+    "notes": "可收放前三点式起落架；747-400 改用碳刹车，并配有轮胎压力显示。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-400/hero.jpg",
+      "width": 1600,
+      "height": 1071,
+      "alt": "中国国际航空 747-400（B-2468）飞行中",
+      "caption": "中国国际航空 747-400（B-2468）飞行中，摄于洛杉矶（2011 年）",
+      "author": "Aero Icarus",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_China_Boeing_747-400;_B-2468@LAX;11.10.2011_623lb_(6311925497).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/b747-400/cockpit.jpg",
+      "width": 1600,
+      "height": 1086,
+      "alt": "日本航空 747-446 驾驶舱",
+      "caption": "日本航空 747-446 驾驶舱（2011 年）",
+      "author": "norio nakayama；Altair78（衍生作品）",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAL_Boeing_747-446_flight_deck.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b747-400/three-view.png",
+      "width": 1600,
+      "height": 1452,
+      "alt": "波音 747-400 三视图",
+      "caption": "波音 747-400 三视图",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-400_3view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747-400",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-400",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Type Certificate Data Sheet No. IM.A.196 — Boeing 747",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/es/downloads/7250/en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Aircraft Performance Database — B744, Boeing 747-400",
+      "publisher": "EUROCONTROL",
+      "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=3&ICAO=B744",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "747-400/400ER Airplane Characteristics for Airport Planning (D6-58326-1, Rev F)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-400_Rev_F.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

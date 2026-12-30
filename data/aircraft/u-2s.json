@@ -1,0 +1,225 @@
+{
+  "id": "u-2s",
+  "familyId": "u-2-family",
+  "name": {
+    "zh": "U-2S“蛟龙夫人”",
+    "en": "Lockheed U-2S Dragon Lady",
+    "aliases": ["U-2S", "U-2S Dragon Lady", "Dragon Lady", "蛟龙夫人", "Senior Year"]
+  },
+  "categoryId": "special",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "lockheed",
+      "role": "prime",
+      "note": "U-2由洛克希德“臭鼬工厂”研制；1995年洛克希德与马丁·玛丽埃塔合并后，现由洛克希德·马丁继续提供支持。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1955-08-04",
+  "introduced": "1994-10",
+  "summary": "美国空军单座高空战略侦察机，是U-2系列换装通用电气F118涡扇发动机并更新航电与传感器的改型。U-2原型于1955年8月4日首飞，U-2S于1994年10月首飞并交付；该机凭借长航程和高空持续飞行能力执行图像、信号与测量情报任务。2026年美空军仍在使用，但围绕退役与延寿的争论持续。",
+  "overview": [
+    {
+      "text": "U-2由洛克希德“臭鼬工厂”在克拉伦斯·“凯利”·约翰逊主持下为美国中央情报局和美国空军研制，1955年8月4日首飞，1956年开始服役，随后衍生出U-2C、U-2R、TR-1A等型别。U-2S不是全新机体：它由U-2R/TR-1A换装通用电气F118-GE-101涡扇发动机、改进传感器并加装GPS接收机而来，1994年10月开始改型交付，美国空军原U-2R机队随后全部转为U-2S。本档案的首飞年份按任务说明沿用U-2原型，U-2S作为改型本身的首飞为1994年10月。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "U-2S采用大展弦比机翼、自行车式主起落架和翼下辅助轮，单台F118涡扇发动机使其无需空中受油即可执行长航时任务。飞行员在高空使用全压服；机头与机身设备舱可容纳光电/红外相机、合成孔径雷达和信号情报设备等模块化载荷，机身和机翼下的大型设备舱是其区别于早期U-2的显著特征。2020年代，机队推进航电技术更新（ATR），换装符合开放任务系统标准的任务计算机、新型主飞行显示器和新座舱；此前Block 10电气升级已用光纤线路替换传统布线，以降低电子噪声。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "U-2S目前由美国空军第9侦察联队驻加利福尼亚州比尔空军基地运作，并轮驻海外分队。美国国家航空航天局另以U-2机体运行ER-2科研机，两架ER-2不属于本档案的U-2S作战机队。2025年U-2被用于美墨边境监视；2026年五角大楼兵力结构报告认为该平台在高强度对抗中不再可行，但2026年6月的2027财年国防拨款草案仅允许退役2架、并要求修复4架，说明U-2S在围绕退役与延寿的争论中短期内仍将继续服役。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["高空侦察", "战略侦察", "ISR", "U-2S", "Dragon Lady", "蛟龙夫人", "图像情报", "信号情报"],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1,
+      "note": "单座；双座的TU-2S是教练型，不属于本档案。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，座舱仅容纳飞行员。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.2, "unit": "m", "basis": "reported", "note": "63 ft 0 in。", "sourceIds": ["s1"] },
+    "wingspan": { "value": 31.0, "unit": "m", "basis": "reported", "note": "103 ft；较早的美国空军资料列105 ft（约32.0 m）。", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 4.88, "unit": "m", "basis": "reported", "note": "16 ft 0 in。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 93.0, "unit": "m²", "basis": "reported", "note": "约1,000 ft²。", "sourceIds": ["s1"] },
+    "notes": "U-2S沿用放大的U-2R/TR-1机体；机身和翼下可挂载大型设备舱。"
+  },
+  "weights": {
+    "empty": { "value": 7257, "unit": "kg", "basis": "reported", "note": "16,000 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 18144, "unit": "kg", "basis": "reported", "note": "40,000 lb；含任务载荷的最大起飞重量。", "sourceIds": ["s1", "s2"] },
+    "notes": "任务载荷随传感器和燃油构型变化较大，不同公开资料的载荷数值口径不一。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 660,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "410 mph，美国空军公开数据；维基百科规格表列高空巡航760 km/h（Mach 0.715），两者口径不同。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "cruiseSpeed": {
+      "value": 760,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "72,000 ft高度、Mach 0.715；维基百科另列65,000 ft时765 km/h。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 11300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "美国空军称航程超过7,000英里（约11,265 km）；维基百科列11,280 km。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "serviceCeiling": {
+      "value": 21300,
+      "unit": "m",
+      "basis": "reported",
+      "note": "美国空军称升限高于70,000 ft（21,336 m）；维基百科规格表列80,000 ft（24,000 m），数据口径不一。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    "rateOfClimb": { "value": 46, "unit": "m/s", "basis": "reported", "note": "9,000 ft/min；12分30秒可爬升至60,000 ft。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.425, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 200, "unit": "kg/m²", "basis": "reported", "note": "约40 lb/ft²。", "sourceIds": ["s1"] },
+    "notes": "航程、升限和速度数值在不同公开资料间存在明显差异，主要源于是否按巡航状态、飞行剖面和任务载荷取值，引用时应结合备注。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "General Electric F118-GE-101",
+      "type": "无加力涡轮风扇发动机",
+      "thrustDry": {
+        "value": 76,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约17,000 lbf；换发是U-2S区别于U-2R/TR-1A的核心特征。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "F118替代了早期U-2的J57和U-2C/TR-1A的J75涡喷发动机；较低耗油率使U-2S成为长航时高空平台。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式飞行操纵（无动力助力），配自动驾驶仪",
+    "features": [
+      "高空操纵轻敏、低空杆力沉重，无动力助力",
+      "配自动驾驶仪和增稳/偏航阻尼功能",
+      "自行车式起落架，起降时依赖翼下辅助轮和地面追逐车引导",
+      "座舱视野有限，起降时由地面追逐车报告高度"
+    ],
+    "notes": "U-2S沿用U-2家族的高空飞行操纵布局，升级重点在航电、传感器和座舱，而非改为电传飞控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "notes": "自行车式主起落架（前后各一组），可收放；起飞时翼下装两个辅助轮（pogos），离地后脱落；翼尖设钛合金滑橇。后轮与方向舵联动，用于地面滑行转向。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/u-2s/hero.jpg",
+      "width": 1920,
+      "height": 1080,
+      "alt": "美国空军U-2S高空侦察机（80-1094）在2025年英国皇家国际航空纹身会起飞",
+      "caption": "2025年7月，美国空军第99远征侦察中队的U-2S（80-1094）在英国费尔福德皇家国际航空纹身会起飞。",
+      "author": "Julian Herzog",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Air_Force_Lockheed_U-2S_Dragon_Lady_80-1094_Royal_International_Air_Tattoo_2025_01.jpg",
+      "sourceTitle": "File:United States Air Force Lockheed U-2S Dragon Lady 80-1094 Royal International Air Tattoo 2025 01.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/u-2s/photo-2.jpg",
+      "width": 1920,
+      "height": 675,
+      "alt": "U-2S高空侦察机在阿联酋达夫拉空军基地降落后滑行",
+      "caption": "2017年10月，美国空军U-2S在阿联酋达夫拉空军基地降落后滑行。",
+      "author": "TSgt Anthony Nelson Jr. / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USAF_U-2S_taxiing_after_landing_at_Al_Dhafra_Air_Base.jpg",
+      "sourceTitle": "File:USAF U-2S taxiing after landing at Al Dhafra Air Base.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "cockpit",
+      "src": "/media/aircraft/u-2s/photo-3.jpg",
+      "width": 1600,
+      "height": 1064,
+      "alt": "U-2升级后的座舱内景，可见彩色多功能显示器、备用仪表与飞行员膝板",
+      "caption": "U-2升级后的座舱内景（美国空军2006年资料图），可见彩色多功能显示器与飞行员膝板。本图作为U-2家族的座舱参考，不特指某一架U-2S机体。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U-2_new_cockpit_2006-06-20_F-8409K-001.jpg",
+      "sourceTitle": "File:U-2 new cockpit 2006-06-20 F-8409K-001.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed U-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "U-2S/TU-2S",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104560/u-2stu-2s/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "U-2S Dragon Lady",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/u-2/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "美围绕U-2S退役与延寿争论不休",
+      "publisher": "解放军报",
+      "url": "http://military-app.people.cn/n1/2026/0812/c1011-40778195.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "2026 USAF Almanac: Weapons & Platforms",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/2026/06/Almanac2026_Weapons-Platforms-1.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,199 @@
+{
+  "id": "mi-24p",
+  "familyId": "mi-24-family",
+  "name": {
+    "zh": "Mi-24P“雌鹿-F”",
+    "en": "Mil Mi-24P Hind-F",
+    "aliases": ["Mi-24P", "Hind-F", "雌鹿-F", "米-24P", "Mi-35P"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mil", "role": "designer", "note": "米尔莫斯科直升机厂（现属俄罗斯直升机）设计" },
+    { "id": "russian-helicopters", "role": "manufacturer", "note": "由阿尔谢尼耶夫“进步”工厂和罗斯托夫直升机厂生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1975",
+  "introduced": "1981",
+  "summary": "Mi-24 系列的重型武装改型，以固定式双管 30 mm GSh-30K 机炮取代机头转塔机枪，保留 8 人运输舱和 6 个外挂点，1981 年起批量生产，至今仍在俄罗斯等国服役。",
+  "overview": [
+    {
+      "text": "Mi-24P（北约代号 Hind-F）1975 年开始测试，1981 年 4 月投入批量生产，生产持续到 1991 年。为增强反装甲火力，它在机头右侧安装固定式双管 30 mm GSh-30K 机炮，取代早期型的 12.7 mm 机枪转塔；机炮由飞行员瞄准，不能像转塔机枪那样大范围转动。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "该型保留 Mi-24 的串列双座、五叶主旋翼、可收放前三点起落架和 8 人运输舱，装 2 台 TV3-117 系列涡轴发动机。出口型 Mi-35P 的公开数据为最大起飞重量 11,500 kg、最大速度 335 km/h、航程 450 km、升限 4,500 m；6 个外挂点可挂约 2,400 kg 武器。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Mi-24P 在阿富汗战争和多次地区冲突中广泛使用。俄罗斯空天军和海军航空兵仍保有少量 Mi-24P，2022 年俄乌战争中双方均有使用；部分 Mi-24P 在 1980 年代末加挂 R-60 空空导弹用于自卫。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "Mi-24P", "雌鹿", "Hind-F", "米-24", "attack helicopter", "anti-armor"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 3, "note": "飞行员、武器系统操作员，通常另配 1 名随机技术员；出口型宣传资料列 2 人" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用武装运输构型，按兵员或担架计算" },
+    "troops": { "typical": 8, "max": 8, "note": "运输舱可载 8 名士兵或 4 副担架；Mi-35P 出口型资料列 7 名" },
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 19.79, "unit": "m", "basis": "reported", "note": "含旋翼；机身长 17.5 m", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 17.2, "unit": "m", "basis": "reported", "note": "俄文资料列 17.3 m", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 6.5, "unit": "m", "basis": "reported", "note": "维基百科通用规格；俄文资料按不同基准列 5.47 m（含旋翼）或 3.9 m（机身）", "sourceIds": ["s1", "s2"] },
+    "notes": "短翼展 6.5 m；主旋翼五叶、尾桨三叶。"
+  },
+  "weights": {
+    "empty": { "value": 8500, "unit": "kg", "basis": "reported", "note": "维基百科通用规格；俄文资料列 8,650 kg", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 11500, "unit": "kg", "basis": "reported", "note": "Mi-35P 出口型官方值；维基百科 Mi-24 通用规格列 12,000 kg", "sourceIds": ["s1", "s3"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 1500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "货舱内部载荷；外部吊挂/武器挂载另计",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 335, "unit": "km/h", "basis": "reported", "note": "Mi-35P 出口型官方数据；维基百科 Mi-24 通用规格列 320 km/h", "sourceIds": ["s1", "s3"] },
+    "cruiseSpeed": { "value": 270, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 450, "unit": "km", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "ferryRange": { "value": 1000, "unit": "km", "basis": "reported", "note": "带副油箱转场", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 4500, "unit": "m", "basis": "reported", "note": "Mi-35P 出口型官方值；维基百科列 5,750 m，俄文资料列 4,950 m", "sourceIds": ["s1", "s2", "s3"] },
+    "rateOfClimb": { "value": 15, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "Mi-24P 各批次和升级型（Mi-24PN、Mi-35M 等）的发动机与航电不同，性能数据差异较大。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV3-117V（后期升级型换装 TV3-117VMA/VK-2500）",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1600,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "维基百科列 TV3-117 单台 1,600 kW；标准 Mi-24P 的 TV3-117V 起飞功率约 2,200 shp（1,638 kW），升级型可换装更高功率的 TV3-117VMA/VK-2500",
+        "sourceIds": ["s1", "s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械主操纵，配四通道自动驾驶仪",
+    "features": ["串列双座，飞行员与武器操作员分舱", "四通道自动驾驶仪", "双套操纵", "可收放前三点起落架"],
+    "notes": "Mi-24P 的 GSh-30K 机炮固定安装在机身右侧，由飞行员通过机体瞄准，不具备早期型机枪转塔的灵活射界。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架单轮",
+    "notes": "可收放；尾部有尾橇。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "出口型 Mi-35P 公开的最大外挂载荷 2,400 kg；维基百科 Mi-24P 外挂武器栏亦列约 2,400 kg",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 6,
+    "gun": "1× 30 mm GSh-30K 双管机炮（固定安装，弹链供弹）",
+    "weapons": [
+      {
+        "weaponId": "s-8",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "使用 B-8V20 火箭巢，每巢 20 枚 S-8；为 Mi-24P 的典型非制导火箭武器。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "另有 S-5/S-13 火箭、9K114“旋风”反坦克导弹、R-60 空空导弹及航空炸弹等挂载，未列入本目录白名单。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-24p/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "2019年莫斯科航展上的 Mi-24P“雌鹿-F”攻击直升机",
+      "caption": "在2019年莫斯科航展（MAKS-2019）上展出的 Mi-24P“雌鹿-F”攻击直升机（2019年8月30日）。",
+      "author": "Krassotkin",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAKS_Airshow_2019_(2019-08-30)_173.jpg",
+      "sourceTitle": "File:MAKS Airshow 2019 (2019-08-30) 173.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-24p/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "俄罗斯空军一架 Mi-24P 攻击直升机停在格列比切沃-普里贝洛沃机场",
+      "caption": "俄罗斯空军的一架 Mi-24P“雌鹿-F”在格列比切沃-普里贝洛沃机场（2008年3月25日）。",
+      "author": "Igor Dvurekov",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Mil_Mi-24P_Dvurekov-1.jpg",
+      "sourceTitle": "File:Russian Air Force Mil Mi-24P Dvurekov-1.jpg"
+    },
+    {
+      "id": "side-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mi-24p/side-view.png",
+      "width": 502,
+      "height": 177,
+      "alt": "Mi-24P“雌鹿-F”攻击直升机侧视剪影",
+      "caption": "Mi-24P“雌鹿-F”侧视剪影（Greg Goebel 绘制）；仅为侧视轮廓，并非完整三视图。",
+      "author": "Greg Goebel",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-24P_Hind-F_side-view_silhouette.png",
+      "sourceTitle": "File:Mil Mi-24P Hind-F side-view silhouette.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-24",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ми-24",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-24",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Mi-35P",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/combat-and-combat-transport-helicopters/mi-35p/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "40 лет легендарному боевому вертолёту Ми-24 (часть 4). Модификации П и ВП",
+      "publisher": "Военное обозрение (Topwar.ru)",
+      "url": "https://topwar.ru/25832-40-let-legendarnomu-boevomu-vertoletu-mi-24-chast-3-modifikaciya.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,240 @@
+{
+  "id": "he-111h-6",
+  "familyId": "he-111-family",
+  "name": {
+    "zh": "亨克尔 He 111H-6",
+    "en": "Heinkel He 111H-6",
+    "aliases": ["He 111H-6", "He 111 H-6", "He-111H-6", "H-6"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["de"],
+  "organizations": [{ "id": "heinkel", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1941",
+  "introduced": "1941",
+  "summary": "He 111H-6 是 He 111H 系列的重要改进型，1941 年起投产，装 Jumo 211F 系列发动机。它既可内挂约 2,000 kg 炸弹执行水平轰炸，也可外挂 2 枚 LT F5b 鱼雷执行反舰作战，是德国空军二战中期的主力中型轰炸机之一。",
+  "overview": [
+    {
+      "text": "He 111H 系列在 P 系列基础上换装 Jumo 211 发动机；H-6 于 1941 年起投产，装起飞功率约 1,350 PS 的 Jumo 211F-1，部分飞机改装 F-2。换装 Jumo 211F-1 提高了 H-6 的速度，同时其防御火力升级为 20 mm MG FF 机炮与更多 MG 15 机枪。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "H-6 的内部弹舱沿用 H 系列的 8 个 250 kg 级挂架，最大内挂约 2,000 kg（如 8 × SC 250）；机腹 PVC 外挂架可带 2 枚 LT F5b 鱼雷，因此兼作鱼雷轰炸机。挂载鱼雷或重型外挂后，飞机重量、阻力增大，速度和升限明显下降。",
+      "sourceIds": ["s1", "s5"]
+    },
+    {
+      "text": "该机机长 16.4 m、翼展 22.6 m、机高约 4.0 m，装两台倒置 V12 液冷 Jumo 211F 发动机。公开资料给出的 H-6 数据为：空重约 8,680 kg、最大起飞重量 14,000 kg、最大速度约 435–440 km/h（6,000 m 高度，F-2 发动机）、最大航程约 2,300 km、实用升限约 6,500 m（重载）。不同来源对空重、升限和载弹量的口径差异较大。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "He 111H-6 在二战中期承担水平轰炸、鱼雷攻击和海上巡逻等任务，H 系列一直使用到战争结束，后续又发展了 H-11、H-16、H-20 等改型。截至 2026 年 He 111 各型均已退役；公开的完整存世原机包括西班牙航空博物馆的 E-1、挪威武装部队航空收藏的 P-2 和英国皇家空军博物馆的 H-20/R1 等，未见完整的 H-6。史密森学会国家航空航天博物馆档案保存了 H-6 飞行手册（D.(Luft) T.2111 H-6，1942 年 12 月版）的英译本。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["二战", "德国空军", "He 111", "中型轰炸机", "鱼雷轰炸机", "活塞轰炸机", "WWII", "Luftwaffe"],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 5,
+      "note": "飞行员、领航/投弹/机鼻射手、背部射手/无线电员、腹部射手、侧方射手"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.4, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2", "s6"] },
+    "wingspan": { "value": 22.6, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2", "s6"] },
+    "height": { "value": 4, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2", "s6"] },
+    "wingArea": { "value": 87.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2", "s6"] },
+    "notes": "取英语维基 He 111H-16 规格与 War History 的 H-6 数据；德语维基 H-6 栏列翼展 22.50 m、机高 3.40 m、翼面积 87.60 m²，另有资料列机长 16.38 m，量测与改型差异较大。"
+  },
+  "weights": {
+    "empty": {
+      "value": 8680,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "War History H-6 规格（与英语维基 H-16 装备空重一致）；其他来源对 H-6 空重列 6,775–8,963 kg，可能因设备、武器与燃油是否计入而不同。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    "maxTakeoff": {
+      "value": 14000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "H-6 最大起飞重量；正常负载重量约 12,030 kg。",
+      "sourceIds": ["s1", "s2", "s6"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 440,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "War History 的 H-6 规格；英语维基称装 Jumo 211F-2 的 H-6 在 6,000 m 为 435 km/h、低空 365 km/h，德语维基列 400 km/h（满载约 330 km/h），发动机批次与挂载影响明显。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    "range": {
+      "value": 2300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大燃油航程；德语维基列满载 1,200 km、最大 2,400 km，重挂载时航程降低。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    "serviceCeiling": {
+      "value": 6500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "War History 的 H-6 规格（重载）；英语维基列轻载 8,500 m、重载约 6,500 m，德语维基列 8,000 m。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    "wingLoading": { "value": 137, "unit": "kg/m²", "basis": "reported", "note": "War History H-6 规格。", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Junkers Jumo 211F-1（部分改装 F-2）",
+      "type": "倒置 V12 液冷活塞发动机",
+      "power": {
+        "value": 1007,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "Jumo 211F-1 起飞功率 1,007 kW（1,350 PS）；F-2 约 1,340 hp（约 1,000 kW），不同资料换算略有差异。",
+        "sourceIds": ["s1", "s3"]
+      },
+      "notes": "驱动三叶变距螺旋桨；西班牙海军从一架 He 111H-6 残骸中回收的发动机被鉴定为 Jumo 211F-1。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式主飞控",
+    "features": ["驾驶杆可横向摆至右侧，供飞行员失能时由另一名机组接替操纵", "机头全玻璃舱设有可滑动/拆卸面板，便于机组应急离机", "操纵面由机械传动驱动，无动力助力"],
+    "notes": "驾驶杆设在左侧飞行员前方，并带延伸臂；机组可通过机头玻璃舱的滑动或可拆面板快速离机。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主起落架可收放，尾轮为收放/半收放式",
+    "notes": "P 系列起改用半收放尾轮以减小阻力，H 系列沿用收放式主起落架；主轮距较宽，起降稳定性优于单发战斗机。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部弹舱最大载弹量（8 × SC 250）；德语维基列 H-6 为 2,500 kg，口径差异明显。外挂鱼雷或重型炸弹时性能会进一步下降。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    "hardpoints": 2,
+    "internalStations": 8,
+    "gun": "1 × 20 mm MG FF 机炮（机鼻/前腹舱，可选）；5 × 7.92 mm MG 15 机枪（机鼻、背部、腹部与两侧射击窗等；部分资料列 6 挺）；部分飞机加装 13 mm MG 131 或尾部 MG 17",
+    "weapons": [
+      {
+        "weaponId": "sc-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "H-6 内部弹舱的 8 个 250 kg 级挂架可各挂 1 枚 SC 250，共约 2,000 kg；也可用于携带其他 250 kg 级炸弹。鱼雷不在此 taxonomy 条目内。",
+        "sourceIds": ["s1", "s5"]
+      }
+    ],
+    "notes": "H-6 可外挂 2 枚 LT F5b 鱼雷；挂载鱼雷或重型外挂时速度、升限和航程都会下降。自卫火力数量在不同资料中为 5 或 6 挺 MG 15，20 mm MG FF 也有机鼻或前腹舱安装差异。",
+    "sourceIds": ["s1", "s2", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/he-111h-6/he-111h-6-a1-jh.jpg",
+      "width": 1770,
+      "height": 1200,
+      "alt": "He 111H-6（A1+JH，KG 53）飞行中的后上方视角",
+      "caption": "He 111H-6（A1+JH，第 53 轰炸机联队第 1 中队），约 1942–1943 年；照片由一架 Ju 86 尾部拍摄",
+      "author": "Unknown author（Hilgenberg 家族相册）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:He_111_H-6_%27A1%2BJH%27,_1._KG_53,_ca._1942.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "forced-landing",
+      "type": "photo",
+      "src": "/media/aircraft/he-111h-6/he-111h-6-a1-ab.jpg",
+      "width": 1446,
+      "height": 939,
+      "alt": "因发动机故障迫降的 He 111H-6（A1+AB），机头 20 mm MG FF 机炮可见",
+      "caption": "1943 年 1 月因发动机故障在卢甘斯克附近迫降的 He 111H-6（A1+AB，KG 53 第 1 大队司令部），机头 20 mm MG FF 机炮清晰可见",
+      "author": "Unknown author（E. Waldmann 家族相册）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heinkel_He_111_H_(A1%2BAB),_Notlandung_wg._Motorschaden_bei_Woroschilowgrad_(Luhansk),_Jan._1943.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "interior-reference",
+      "type": "detail",
+      "src": "/media/aircraft/he-111h-6/he-111-interior.jpg",
+      "width": 2816,
+      "height": 2112,
+      "alt": "He 111H 系列飞机机内后部，可见炮手位置与机身结构",
+      "caption": "英国皇家空军博物馆所藏 He 111H-20/R1（Wk Nr 701152）的机内后部；仅作 He 111H 系列内部布局参考，并非 H-6",
+      "author": "Dapi89",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heinkel_He_111_interior.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Heinkel He 111",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heinkel_He_111",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Heinkel He 111",
+      "publisher": "War History",
+      "url": "https://warhistory.org/@msw/article/heinkel-he-111",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Pecios en el Mediterráneo",
+      "publisher": "Revista General de Marina (Armada Española)",
+      "url": "https://armada.defensa.gob.es/archivo/rgm/2016/11/rgmnov2016cap05.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "CGD-21: He 111 H-6 Airplane Handbook (as of December 1942), Part 0: General Data",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://www.si.edu/object/archives/components/sova-nasm-xxxx-0408-ref526",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "German Torpedo Bombers",
+      "publisher": "War History",
+      "url": "https://warhistory.org/ru/@msw/article/german-torpedo-bombers",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Heinkel He 111",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Heinkel_He_111",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

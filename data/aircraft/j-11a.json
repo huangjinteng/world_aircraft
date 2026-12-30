@@ -1,0 +1,201 @@
+{
+  "id": "j-11a",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-11A",
+    "en": "Shenyang J-11A",
+    "aliases": ["J-11A", "歼11A", "歼-11改进型", "Flanker-B+"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1999-12-24",
+  "introduced": "2000",
+  "summary": "歼-11的后期改进生产批次，1999年12月24日首飞、2000年前后投产，换装改进型N001系列雷达和国产化座舱显示设备，公开资料多称其具备发射R-77E的能力但存在争议。歼-11与歼-11A合计生产约104–105架；2025年底首批退役飞机移交空军工程大学用于地勤培训，早期型逐步退出一线。",
+  "overview": [
+    {
+      "text": "歼-11A是歼-11的后期改进批次，通常被视为歼-11系列国产化的第一阶段：机体仍由俄方散件组装，但座舱显示、火控和部分航电有所调整，生产从2000年展开并延续到2006年前后。中国军网记载歼-11A于1999年12月24日首次试飞成功；歼-11与歼-11A合计生产104–105架，2006年前已至少生产105架。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "公开资料多称歼-11A换装改进型N001V（N001VE）雷达，并具备发射R-77E主动雷达制导空空导弹的能力；但苏-27系列资料指出，中国苏-27机队受火控系统限制长期不能使用R-77，集成时间与范围存在争议。本档案因此不把R-77列为已集成武器，标准空战武器仍按R-27和R-73记载。2010年代中期，部分歼-11A加装国产导弹逼近告警系统；座舱显示和火控进一步升级的说法未获公开影像证实。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "2025年12月，公开报道显示首批退役的歼-11A已移交空军工程大学，用于地勤与维修人员培训，相关飞机仍挂载R-27等导弹作为教具。报道指出退役的是早期批次，未公布全部歼-11A的退役时间；本档案因此仍将其列为在役，同时把退役进展写入正文。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["重型制空战斗机", "改进批次", "单座", "侧卫家族", "N001V雷达", "R-27", "Flanker", "air-superiority"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "机长、翼展、机高和翼面积取苏-27SK公开值；部分资料将歼-11系列的翼面积列为52.84 m²，与苏-27的62 m²公开值不一致。"
+  },
+  "weights": {
+    "empty": { "value": 16380, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 33000, "unit": "kg", "basis": "reported", "note": "苏-27SK 为满足对地任务而加强了起落架，最大起飞重量提高到33吨", "sourceIds": ["s2"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2500,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空，约 Mach 2.35；海平面约 1,400 km/h",
+      "sourceIds": ["s2"]
+    },
+    "range": { "value": 3530, "unit": "km", "basis": "reported", "note": "带2枚R-27R1和2枚R-73E、在航程中段发射的公开值", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 18500, "unit": "m", "basis": "reported", "note": "不带外挂物", "sourceIds": ["s2"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-11A的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31F",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 75.22, "unit": "kN", "basis": "reported", "sourceIds": ["s2"] },
+      "thrustAfterburner": { "value": 122.6, "unit": "kN", "basis": "reported", "sourceIds": ["s2"] },
+      "notes": "歼-11A沿用俄制AL-31F发动机。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（沿用苏-27SK体制）",
+    "features": ["放宽静稳定性布局", "三轴电传操纵"],
+    "note": "公开资料未披露歼-11A的飞控余度数量与计算机型号；后期主要升级集中在雷达、火控和告警设备。",
+    "sourceIds": ["s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；陆基型，无着舰尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4430,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "苏-27SK公开外挂能力；10个挂点（含翼尖2个），实际随挂载构型变化",
+      "sourceIds": ["s2"]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "r-27",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-27R/ER（半主动雷达）和R-27T/ET（红外）等型别",
+        "sourceIds": ["s2"]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-73E近距红外制导格斗导弹",
+        "sourceIds": ["s2"]
+      }
+    ],
+    "notes": "公开报道多称歼-11A可发射R-77E，但受火控限制和集成批次影响，实际状态存在争议；本目录的r-77-1为俄军自用改进型，不能等同于R-77E，故未列入武器清单。退役歼-11A仍挂载R-27作为教学教具。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-11a/hero.jpg",
+      "width": 1600,
+      "height": 997,
+      "alt": "歼-11A战斗机在跑道上滑跑起飞。",
+      "caption": "2018年8月，俄罗斯车里雅宾斯克，中国空军的歼-11A战斗机起飞。",
+      "author": "Mil.ru（俄罗斯国防部）",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-11BChel.jpg",
+      "sourceTitle": "File:J-11BChel.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-11a/photo-2.jpg",
+      "width": 800,
+      "height": 1202,
+      "alt": "迈克·马伦在歼-11A战斗机座舱内听取中方人员介绍。",
+      "caption": "2011年7月12日，美军参谋长联席会议主席迈克·马伦在山东参观解放军歼-11A战斗机。",
+      "author": "Chad J. McNeeley, U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_110712-N-TT977-203_-_Chairman_of_the_Joint_Chiefs_of_Staff_Adm._Mike_Mullen_tours_a_Chinese_People_s_Liberation_Army_Air_Force_PLAAF_Sukhoi_Su-27_Fighter_in_Shandong.jpg",
+      "sourceTitle": "File:Defense.gov News Photo 110712-N-TT977-203 - Chairman of the Joint Chiefs of Staff Adm. Mike Mullen tours a Chinese People s Liberation Army Air Force PLAAF Sukhoi Su-27 Fighter in Shandong.jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-11a/photo-3.jpg",
+      "width": 1280,
+      "height": 852,
+      "alt": "迈克·马伦在歼-11A战斗机旁与解放军空军人员交流。",
+      "caption": "2011年7月12日，马伦参观歼-11A战斗机后向解放军空军人员致谢。",
+      "author": "Chad J. McNeeley, U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_110712-N-TT977-054_-_Chairman_of_the_Joint_Chiefs_of_Staff_Adm._Mike_Mullen_thanks_a_Chinese_People_s_Liberation_Army_Air_Force_PLAAF_airman_after_a_tour_of_a_Sukhoi.jpg",
+      "sourceTitle": "File:Defense.gov News Photo 110712-N-TT977-054 - Chairman of the Joint Chiefs of Staff Adm. Mike Mullen thanks a Chinese People s Liberation Army Air Force PLAAF airman after a tour of a Sukhoi.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "40年，这17个瞬间见证中国空军的高光时刻！",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/2018zt/2018-12/17/content_9381334_2.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "China’s Air Force Retires Russian-Origin J-11A Air Superiority Fighters: Airframes Now Used to Train Ground Crews",
+      "publisher": "Military Watch Magazine",
+      "url": "https://militarywatchmagazine.com/article/china-air-force-j11-train-ground-crews",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

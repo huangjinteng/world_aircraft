@@ -1,0 +1,198 @@
+{
+  "id": "c-5a",
+  "familyId": "c-5-family",
+  "name": {
+    "zh": "C-5A“银河”",
+    "en": "Lockheed C-5A Galaxy",
+    "aliases": ["C-5A", "C-5 Galaxy", "Galaxy", "银河", "银河运输机"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed", "role": "prime", "note": "洛克希德-乔治亚公司研制生产；现由洛克希德·马丁提供机队支持" }
+  ],
+  "status": "retired",
+  "firstFlight": "1968-06-30",
+  "introduced": "1970-09",
+  "retired": "2017-09-07",
+  "summary": "C-5“银河”的首个生产型，1968年6月30日首飞、1970年9月达到初始作战能力；可运载主战坦克等超尺寸装备。因机翼裂纹一度限载，后通过换翼恢复能力，最后一架一线C-5A于2017年9月7日退役。",
+  "overview": [
+    {
+      "text": "C-5A源自美国空军1960年代的重型后勤运输机（CX-HLS）计划。洛克希德于1965年9月以最低总成本方案胜出，首架1968年3月出厂、6月30日首飞；1969年12月至1973年共交付81架，1970年9月达到初始作战能力。研制期间重量增长和成本超支引发争议；服役后又发现机翼裂纹，一度将最大商载由220,000磅降至190,000磅，1980—1987年通过H-Mod换翼计划恢复载荷能力。",
+      "sourceIds": ["s1", "s3", "s8"]
+    },
+    {
+      "text": "该机采用上单翼、T形尾翼和高置驾驶舱，装4台通用电气TF39涡扇；机头和尾部均有全宽货舱门，配合可下沉的“跪式”起落架，可从两端同时装卸。货舱可容纳36个463L托盘、M1主战坦克或AH-64直升机等超尺寸装备；上层舱后部可载75名士兵，主货舱可载270名士兵。28轮起落架分散接地压力，并可在未铺装跑道起降。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "C-5A在越南战争、1973年赎罪日战争、海湾战争以及阿富汗和伊拉克行动中承担战略空运与人道救援。随着C-5M升级推进，C-5A陆续退出一线；最后一架仍服役的C-5A于2017年9月7日退役。部分退役机体进入博物馆或作为地面教练机、备件，美国空军现役战略空运由C-5M和C-17承担。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "C-5A", "银河", "洛克希德", "TF39", "超尺寸货物", "strategic airlift"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 8, "note": "典型7人：正副驾驶、2名飞行工程师和3名装载员；最少4人，增补时8人" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座椅；上层舱后部可布置75个座椅用于人员运输" },
+    "troops": { "typical": 75, "max": 270, "note": "上层舱可载75名士兵；主货舱布置简易座椅可载270名士兵" },
+    "notes": "典型货装为36个463L托盘；可运载M1主战坦克、AH-64直升机等超尺寸装备；医疗后送时可布置担架。",
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 75.31, "unit": "m", "basis": "reported", "note": "247 ft 1 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 67.89, "unit": "m", "basis": "reported", "note": "222 ft 9 in", "sourceIds": ["s1"] },
+    "height": { "value": 19.84, "unit": "m", "basis": "reported", "note": "65 ft 1 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 580, "unit": "m²", "basis": "reported", "note": "6,200 sq ft", "sourceIds": ["s1"] },
+    "notes": "C-5A与C-5B的外形尺寸相同；C-5M沿用同一机体尺寸。"
+  },
+  "weights": {
+    "empty": { "value": 169643, "unit": "kg", "basis": "reported", "note": "374,000 lb，使用空重", "sourceIds": ["s5"] },
+    "maxTakeoff": { "value": 346545, "unit": "kg", "basis": "reported", "note": "设计起飞总重 764,000 lb（AFIT 表）；另有 764,500 lb（346,771 kg）口径", "sourceIds": ["s8"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 99790,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "220,000 lb 设计最大商载；1970年代机翼裂纹后一度限为190,000 lb（86,183 kg），换翼后恢复。",
+      "sourceIds": ["s1"]
+    },
+    "volume": { "value": 880, "unit": "m³", "basis": "reported", "note": "主货舱约31,000 ft³；货舱长约37 m、宽5.8 m、高4.1 m", "sourceIds": ["s1"] },
+    "notes": "货舱可容纳36个463L托盘；机头与尾部均有全宽装卸门，货舱地板可适配托盘滚动或车辆直接驶入。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 919, "unit": "km/h", "basis": "reported", "note": "571 mph，约25,000 ft", "sourceIds": ["s5"] },
+    "cruiseSpeed": { "value": 833, "unit": "km/h", "basis": "reported", "note": "约450 kn，经济巡航", "sourceIds": ["s5"] },
+    "range": { "value": 5526, "unit": "km", "basis": "reported", "note": "最大商载航程", "sourceIds": ["s5"] },
+    "ferryRange": { "value": 10411, "unit": "km", "basis": "reported", "note": "最大燃油航程", "sourceIds": ["s5"] },
+    "serviceCeiling": { "value": 10895, "unit": "m", "basis": "reported", "note": "约35,700 ft；不同资料随重量和构型给出约10,700–13,700 m范围", "sourceIds": ["s5"] },
+    "notes": "性能为C-5系列公开参数；C-5A在1970年代限载期间的实际航程和载荷受机翼裂纹限制，换翼后恢复。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric TF39-GE-1A",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 182, "unit": "kN", "basis": "reported", "note": "41,000 lbf；C-5A后期升级为TF39-GE-1C（43,000 lbf，约191 kN）", "sourceIds": ["s1", "s7"] },
+      "notes": "TF39是早期高涵道比涡扇之一；C-5A的-1A发动机后来按-1C标准升级。",
+      "sourceIds": ["s1", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "全液压动力机械操纵，配机械人力备份（MFCS）、增稳系统和自动飞行控制",
+    "features": ["副翼、方向舵和升降舵由液压作动器驱动，属全动力操纵", "设机械人力备份操纵（MFCS）", "四套独立液压系统和四套电源系统", "增稳系统（SAS）与自动飞行/自动驾驶", "主动载荷分布控制系统（ALDCS），用于阵风与机动载荷减缓", "升降舵人工感觉（Q-feel）"],
+    "notes": "C-5A为全动力液压飞控，驾驶员的机械输入经液压作动器驱动舵面；机械备份系统用于液压失效时保持可控性。",
+    "sourceIds": ["s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架4轮，4组主起落架每组6轮，共28轮",
+    "notes": "主起落架可旋转90度收入机身两侧整流罩；起落架可“跪式”降低货舱地板，便于车辆装卸；可在未铺装跑道起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-5a/hero.jpg",
+      "width": 1600,
+      "height": 1037,
+      "alt": "美国西弗吉尼亚州空军国民警卫队第167空运中队的一架C-5A“银河”战略运输机，机头朝向镜头",
+      "caption": "美国西弗吉尼亚州空军国民警卫队第167空运中队的C-5A“银河”运输机（约2006年）",
+      "author": "United States Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:167th_AS_C-5A_Galaxy.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/c-5a/cockpit.jpg",
+      "width": 1600,
+      "height": 1097,
+      "alt": "C-5A“银河”运输机驾驶舱内景，可见布满仪表的主仪表板和中央操纵台",
+      "caption": "C-5A“银河”运输机驾驶舱内景（美国空军资料照片）",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-5A_Cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed C-5 Galaxy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C-5 Galaxy",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/c-5.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "C-5 Galaxy",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/c-5/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Lockheed C-5A Galaxy",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/1232198/lockheed-c-5a-galaxy/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "C-5 Galaxy Transport Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/c5/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Validation of MIL-F-9490D. General Specification for Flight Control System for Piloted Military Aircraft. Volume III. C-5A Heavy Logistics Transport Validation",
+      "publisher": "Defense Technical Information Center",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA062620.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Lockheed C-5 Galaxy",
+      "publisher": "Forecast International",
+      "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1361",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s8",
+      "title": "C-5A Systems Engineering Case Study",
+      "publisher": "Air Force Institute of Technology",
+      "url": "https://scholar.afit.edu/cgi/viewcontent.cgi?params=/context/docs/article/1027/&path_info=C_5A_SE_Case_Study.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

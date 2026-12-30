@@ -1,0 +1,130 @@
+{
+  "id": "b737-200",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-200",
+    "en": "Boeing 737-200",
+    "aliases": ["737-200", "B737-200", "Boeing 737-200", "737-200 Advanced"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "1967-08-08",
+  "introduced": "1968-04-28",
+  "summary": "737-100 的加长型，也是家族初步打开市场的型号；1967 年首飞、1968 年由联合航空投入运营，1971 年推出 200 Advanced 增程型，共生产 1,114 架。2026 年仍有少量飞机在加拿大北部等地执行特殊航线。",
+  "overview": [
+    {
+      "text": "737-200 于 1965 年由联合航空订单启动，机身较 737-100 加长约 1.88 m，1967 年 8 月 8 日首飞，1968 年 4 月 28 日由联合航空投入运营。1971 年 5 月 20 日全日空率先使用 200 Advanced，后者改进气动、采用自动刹车、增加燃油并提高发动机推力，使载重和航程较早期型提高约 15%。整个 -200 系列（含 Advanced、C 与 QC 型）共生产 1,114 架，最后一架于 1988 年 8 月交付厦门航空。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机长 30.53 m、翼展 28.35 m，装两台 JT8D-15A 涡扇（每台 15,500 lbf，后期可选 -17 系列）；典型两舱 102 座、最大 130 座，下货舱 875 ft³。短起飞距离和非铺装跑道套件（前起落架偏转板与发动机进气涡流耗散器）使其长期服务于阿拉斯加及加拿大北部。2026 年仍有少量 -200 在加拿大等地执行特殊航线，但已从美国定期客运中退出。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 Original", "波音", "JT8D", "非铺装跑道", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 102, "max": 130, "note": "两舱 102 座或单舱 115 座；最大 130 座。"},
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {"value": 30.53, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 28.35, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "height": {"value": 11.23, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m；机翼面积约 102 m²（不同资料略有差异）。"
+  },
+  "weights": {
+    "empty": {"value": 29620, "unit": "kg", "basis": "reported", "note": "65,300 lb；使用空重，随构型与设备变化。", "sourceIds": ["s1"]},
+    "maxTakeoff": {"value": 58105, "unit": "kg", "basis": "reported", "note": "128,100 lb；200 Advanced 标准，早期 -200 起飞重量较低。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 24.8, "unit": "m³", "basis": "reported", "note": "875 ft³；下货舱容积。", "sourceIds": ["s1"]},
+    "notes": "737-200C 可在客运与货运之间转换，-200QC 可快速改变布局。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h，部分规格资料另列 Mach 0.84。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 796, "unit": "km/h", "basis": "reported", "note": "典型巡航 Mach 0.745，约 796 km/h；较早的规格表列巡航 420 kn（约 778 km/h）。", "sourceIds": ["s1", "s3"]},
+    "range": {"value": 4815, "unit": "km", "basis": "reported", "note": "2,600 nmi；120 座、Advanced 构型。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 11278, "unit": "m", "basis": "reported", "note": "37,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney JT8D-15A",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": {"value": 68.9, "unit": "kN", "basis": "reported", "note": "15,500 lbf；200 Advanced 可选 JT8D-17/-17A，单台约 16,400 lbf（73.0 kN）。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵（钢索、滑轮与液压助力）",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "襟翼与起落架液压收放", "速度配平与偏航阻尼等增稳功能"],
+    "note": "737 原始布局，未采用电传飞控；-200 Advanced 引入自动刹车等改进。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门；-200 可加装非铺装跑道（gravel kit）套件，包括前起落架偏转板和发动机进气涡流耗散器。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-200/hero.jpg",
+      "alt": "越南太平洋航空波音 737-200（5B-DBF）停放在胡志明市新山一国际机场",
+      "caption": "越南太平洋航空（Pacific Airlines）的波音 737-200（5B-DBF，737-2Y5）在胡志明市新山一国际机场，摄于 1997 年 3 月。",
+      "author": "Kambui",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Airlines_Boeing_737-2Y5_5B-DBF_(27429011900).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "thrust-reverser",
+      "type": "detail",
+      "src": "/media/aircraft/b737-200/thrust-reverser.jpg",
+      "alt": "波音 737-200 着陆后打开蚌壳式反推力装置",
+      "caption": "一架波音 737-200 着陆后打开反推力装置，JT8D 发动机尾喷口处的蚌壳式反推罩向外展开。",
+      "author": "Bryan (Flickr), Altair78 (derivative work)",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-200_thrust_reverser_active.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "orthographic",
+      "type": "orthographic",
+      "src": "/media/aircraft/b737-200/orthographic.png",
+      "alt": "波音 737-200 侧视、俯视、前视与机身剖面四视图",
+      "caption": "波音 737-200 四视图（侧视、俯视、前视及机身剖面），由 Julien.scavini 于 2011 年绘制。",
+      "author": "Julien.scavini",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-200_v1.0.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "History: Examining The Development Of The Boeing 737's Early Models", "publisher": "Simple Flying", "url": "https://simpleflying.com/boeing-737-early-model-development-history/", "accessedAt": "2026-12-30", "type": "news"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

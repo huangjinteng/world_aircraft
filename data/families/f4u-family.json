@@ -1,0 +1,71 @@
+{
+  "id": "f4u-family",
+  "name": { "zh": "沃特 F4U“海盗”系列", "en": "Vought F4U Corsair family" },
+  "aliases": ["F4U", "Corsair", "海盗", "FG-1", "F3A-1"],
+  "summary": "F4U 家族从 1940 年的 XF4U-1 原型起步，采用倒海鸥翼和 R-2800 星形发动机，F4U-1 于 1942 年交付，F4U-1D 强化战斗轰炸能力，F4U-4 则换装两级增压发动机并成为朝鲜战争的主力。",
+  "timeline": [
+    {
+      "id": "xf4u-1",
+      "designation": "XF4U-1",
+      "designationEn": "Vought XF4U-1 prototype",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "1940 年 5 月 29 日首飞，采用倒海鸥翼和 R-2800 双黄蜂发动机，是 F4U 系列的原型。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f4u-1",
+      "designation": "F4U-1“海盗”",
+      "designationEn": "Vought F4U-1 Corsair",
+      "year": "1942",
+      "status": "retired",
+      "summary": "1942 年开始交付，装 R-2800-8 发动机和 6 挺 .50 机枪；早期着舰性能不佳，主要由海军陆战队从陆基机场使用。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "f4u-1d",
+      "designation": "F4U-1D“海盗”",
+      "designationEn": "Vought F4U-1D Corsair",
+      "year": "1944",
+      "status": "retired",
+      "aircraftId": "f4u-1d",
+      "summary": "1944 年 4 月推出，换装 R-2800-8W 注水加力发动机，可挂 3,000 lb 炸弹和 8 枚 HVAR，是家族中产量较大的战斗轰炸型。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "f4u-4",
+      "designation": "F4U-4“海盗”",
+      "designationEn": "Vought F4U-4 Corsair",
+      "year": "1944",
+      "status": "retired",
+      "summary": "1944 年首飞、1945 年开始交付；装 R-2800-18W（注水加力约 2,450 hp）和四叶螺旋桨，最大速度约 448 mph，朝鲜战争中广泛使用。",
+      "sourceIds": ["f1", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Vought F4U Corsair",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Vought F4U-1D Corsair",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/vought-f4u-1d-corsair/nasm_A19610124000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "F4U (航空機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/F4U_(%E8%88%AA%E7%A9%BA%E6%A9%9F)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

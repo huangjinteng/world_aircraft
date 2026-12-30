@@ -1,0 +1,224 @@
+{
+  "id": "b-52d",
+  "familyId": "b-52-family",
+  "name": {
+    "zh": "B-52D“同温层堡垒”",
+    "en": "Boeing B-52D Stratofortress",
+    "aliases": ["B-52D", "B-52", "Stratofortress", "同温层堡垒"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "B-52系列研制生产者，B-52D共生产170架" }
+  ],
+  "status": "retired",
+  "firstFlight": "1956-05-14",
+  "introduced": "1956-12",
+  "retired": "1983",
+  "summary": "B-52D是B-52系列的长航程专用轰炸型，1956年首飞、同年12月服役，共生产170架。越南战争期间经“Big Belly”改装后内部可挂84枚500磅或42枚750磅炸弹，配合翼下挂架最多可携约60,000磅弹药，是“Arc Light”与“Linebacker II”行动的主力，1983年退役。",
+  "overview": [
+    {
+      "text": "B-52D是B-52家族的专用长航程轰炸型，不设侦察任务选项，1956年5月14日首飞、1956年12月服役，共生产170架。1965年末起，部分B-52D接受“Big Belly”改装，内部弹舱挂载能力从27枚500磅或750磅炸弹提高到84枚500磅或42枚750磅炸弹，配合翼下挂架可携约60,000磅弹药。D型还通过“Rivet Rambler”改装获得了较强的电子对抗系统，是越南战争中出动最多的B-52型号。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "B-52D采用8台普惠J57-P-19W涡喷发动机，单台带水喷射推力约12,100磅力；机长47.70米、翼展56.4米、机高14.73米、翼面积371.6平方米，最大起飞重量204,117千克（450,000磅）。乘员6人，包括机长、副驾驶、2名轰炸领航员、电子战官和尾部射手。公开规格给出的最大速度为1,027千米/小时，实用升限15,057米，不空中加油航程13,419千米。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "B-52D的进攻武器包括Mk 82 500磅和M117 750磅通用炸弹：Big Belly改装后内部可挂84枚500磅或42枚750磅炸弹，翼下挂架还可外挂24枚500磅或750磅炸弹。防御武器为尾部4挺12.7毫米M2机枪。1972年12月，B-52D尾部射手在越南上空经雷达瞄准击落2架米格-21（美方战果记录），是B-52家族少见的空战战果。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "B-52D自1956年起在战略空军司令部服役，1965年6月参加首次“Arc Light”常规轰炸，1972年12月参加“Linebacker II”对北越的大规模轰炸。随着B-52G/H承担更多任务，D型于1983年全部退役；其Big Belly改装经验也被后续B-52常规轰炸任务所继承。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-52D", "同温层堡垒", "Big Belly", "越南战争", "M117", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 6,
+      "max": 6,
+      "note": "机长、副驾驶、2名轰炸领航员（雷达领航员/领航员）、电子战官、尾部射手"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "早期B-52D采用6人制；尾炮手可在前机身遥控尾部炮塔。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 47.7, "unit": "m", "basis": "reported", "note": "156英尺6英寸；另有156英尺7英寸等近似说法", "sourceIds": ["s2"] },
+    "wingspan": { "value": 56.4, "unit": "m", "basis": "reported", "note": "185英尺", "sourceIds": ["s2"] },
+    "height": { "value": 14.73, "unit": "m", "basis": "reported", "note": "48英尺4英寸", "sourceIds": ["s2"] },
+    "wingArea": { "value": 371.6, "unit": "m²", "basis": "reported", "note": "约4,000平方英尺", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": { "value": 204117, "unit": "kg", "basis": "reported", "note": "约450,000磅", "sourceIds": ["s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1027, "unit": "km/h", "basis": "reported", "note": "约638英里/小时", "sourceIds": ["s2"] },
+    "range": {
+      "value": 13419,
+      "unit": "km",
+      "basis": "reported",
+      "note": "约8,338英里，不空中加油；国家博物馆数据未注明载弹与任务剖面",
+      "sourceIds": ["s2"]
+    },
+    "serviceCeiling": { "value": 15057, "unit": "m", "basis": "reported", "note": "约49,400英尺", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 8,
+      "designation": "Pratt & Whitney J57-P-19W",
+      "type": "涡喷发动机（带水喷射增推，无加力）",
+      "thrustDry": {
+        "value": 53.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台带水喷射推力约12,100磅力；早期资料给出干推力约10,500磅力，差异来自水喷射状态",
+        "sourceIds": ["s2"]
+      },
+      "notes": "8台发动机成对吊挂在翼下；水喷射用于短时提高起飞和爬升推力。",
+      "sourceIds": ["s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械飞控，配稳定增补与自动驾驶系统",
+    "features": [
+      "可调水平安定面",
+      "扰流片为主、小副翼辅助的滚转控制",
+      "方向舵与升降舵弦长较小，操纵权限有限"
+    ],
+    "notes": "B-52D保留小型副翼与扰流片；G型取消了独立副翼，滚转完全由扰流片负责。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "wheelConfig": "自行车式纵列主起落架＋翼尖辅助轮",
+    "notes": "主起落架可左右偏转以应对侧风，翼尖辅助轮在起降时支撑机翼并可收放。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 27216,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约60,000磅，Big Belly改装后内部与翼下挂架合计最大载弹量；未改装时内部仅能挂27枚炸弹。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 2,
+    "gun": "4×12.7毫米M2机枪（尾部，炮手遥控）",
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅级通用炸弹；Big Belly改装后内部可挂84枚500磅炸弹，翼下挂架还可外挂24枚。",
+        "sourceIds": ["s3"]
+      },
+      {
+        "weaponId": "m117",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "750磅级通用炸弹；Big Belly改装后内部可挂42枚750磅炸弹，外挂可再加24枚。",
+        "sourceIds": ["s3", "s5"]
+      }
+    ],
+    "notes": "B-52D有两个翼下挂架，Big Belly改装主要增加内部弹舱的挂弹数量；“84枚500磅或42枚750磅”为内部载弹量，外部可另挂24枚。B-52D的尾部4挺机枪在越战中有击落米格-21的记录。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-52d/hero.jpg",
+      "width": 1920,
+      "height": 1351,
+      "alt": "B-52D“同温层堡垒”投下成串炸弹",
+      "caption": "第93轰炸联队（加利福尼亚州卡斯尔空军基地）的 B-52D“同温层堡垒”投弹，约1960—1970年代。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-52D_dropping_bombs.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-52d/photo-2.jpg",
+      "width": 1500,
+      "height": 1019,
+      "alt": "B-52D-40-BW（56-0695）与 GAM-72“鹌鹑”诱惑导弹及其拖车",
+      "caption": "B-52D-40-BW（56-0695）与 GAM-72“鹌鹑”诱惑导弹及拖车。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-52D-40-BW_(SN_56-0695)_and_GAM-72_Quail_decoy_missile_and_trailer_061127-F-1234S-010.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/b-52d/photo-3.png",
+      "width": 1600,
+      "height": 2499,
+      "alt": "B-52D“同温层堡垒”三视图线图",
+      "caption": "B-52D“同温层堡垒”三视图线图（摘自 T.O. 1B-52D-2-11 技术手册）。",
+      "author": "U.S. Military",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-52D_Stratofortress_3-view_line_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing B-52 Stratofortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Boeing B-52D Stratofortress",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195815/AFmuseum/boeing-b-52d-stratofortress/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "The \"Big Belly\" Bomber",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195838/the-big-belly-bomber/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "B-52C and D Stratofortress Standard Aircraft Characteristics, 24 March 1958",
+      "publisher": "U.S. Air Force (Internet Archive)",
+      "url": "https://archive.org/details/B52CAndDStratofortressSAC24March1958",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "M117 bomb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/M117_bomb",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

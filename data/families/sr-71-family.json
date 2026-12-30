@@ -1,0 +1,71 @@
+{
+  "id": "sr-71-family",
+  "name": { "zh": "SR-71“黑鸟”高空高速侦察机系列", "en": "Lockheed SR-71 Blackbird family" },
+  "aliases": ["SR-71", "Blackbird", "黑鸟", "Habu", "A-12", "Oxcart"],
+  "summary": "由A-12“牛车”发展而来的Mach 3级高空高速战略侦察机家族，包括A-12、SR-71A、SR-71B和SR-71C；SR-71共生产32架，1990年从美国空军退役，NASA作为研究平台使用至1999年。",
+  "timeline": [
+    {
+      "id": "a-12",
+      "designation": "A-12“牛车”",
+      "designationEn": "Lockheed A-12 Oxcart",
+      "year": "1962",
+      "status": "retired",
+      "summary": "中央情报局单座高空高速侦察机，SR-71的前身，1962年4月25日首飞；装两台J58，共建造13架，1968年退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "sr-71a",
+      "designation": "SR-71A“黑鸟”",
+      "designationEn": "Lockheed SR-71A Blackbird",
+      "year": "1964",
+      "status": "retired",
+      "aircraftId": "sr-71a",
+      "summary": "主生产型，1964年12月22日首飞、1966年1月服役，共29架；1990年从美国空军退役，NASA使用至1999年；2026年有评估重新启用部分机体与地面设备的报道，但未恢复现役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "sr-71b",
+      "designation": "SR-71B",
+      "designationEn": "Lockheed SR-71B",
+      "year": "1965",
+      "status": "retired",
+      "summary": "双座教练型，共2架，1965年首飞；其中一架后移交NASA（NASA 831）作为高速高空研究平台，服役至1999年。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "sr-71c",
+      "designation": "SR-71C",
+      "designationEn": "Lockheed SR-71C",
+      "year": "1969",
+      "status": "retired",
+      "summary": "唯一一架混装教练型，由YF-12A原型机后机身与SR-71静力试验机前机身拼接而成，1969年首飞，绰号“The Bastard”；用于SR-71B损失后的训练支援，后退役。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed SR-71 Blackbird",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Lockheed SR-71A",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198054/lockheed-sr-71a/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Fact Sheet 3: Lockheed SR-71A (If These Planes Could Talk)",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/06/if-these-planes-could-talk-5-12.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

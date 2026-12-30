@@ -1,0 +1,177 @@
+{
+  "id": "mi-8t",
+  "familyId": "mi-8-family",
+  "name": {
+    "zh": "Mi-8T“河马-C”",
+    "en": "Mil Mi-8T Hip-C",
+    "aliases": ["Mi-8T", "Hip-C", "河马-C", "米-8T", "Mi-8"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "mil", "role": "designer", "note": "米尔莫斯科直升机厂（现属俄罗斯直升机）设计" },
+    { "id": "russian-helicopters", "role": "manufacturer", "note": "由喀山和乌兰乌德直升机厂生产，俄罗斯直升机公司持续提供大修与升级" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1965",
+  "introduced": "1967",
+  "summary": "Mi-8 的首个大规模量产运输型，装两台 TV2-117 涡轴发动机，可载 24 名士兵或约 3 吨货物，并可挂 S-5 火箭巢执行武装运输任务；苏联/俄罗斯及多国用户至今仍在使用。",
+  "overview": [
+    {
+      "text": "Mi-8T（北约代号 Hip-C）是 Mi-8 的运输/通用型，1965 年底在喀山开始批产，1967 年进入苏联空军服役。它采用 TV2-117 系列发动机、圆形座舱窗和右舷尾桨，机身保留大角度蚌壳式后舱门，便于车辆和大型货物进出。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该型乘员 3 人，可载 24 名士兵或约 3,000 kg 内部/外挂货物；最大起飞重量 12,000 kg（正常起飞 11,100 kg），最大速度约 250 km/h，升限 4,500–6,000 m。Mi-8T 常在机身两侧加装 PK 机枪，并在 4 个挂点上挂 UV-16-57 火箭巢（S-5 火箭）；部分用户还挂载炸弹或反坦克导弹。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Mi-8T 在苏联—阿富汗战争中承担运输、空降和火力支援任务。2020 年代仍有包括埃及、塞尔维亚、格鲁吉亚在内的大批 Mi-8T 处于现役；俄罗斯直升机公司 2016 年还向埃及空军交付了首批大修后的 Mi-8T。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["运输直升机", "中型直升机", "Mi-8T", "Hip-C", "米-8", "河马", "utility helicopter", "medium-lift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员、副驾驶、飞行工程师" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用运输构型，按兵员或担架计算" },
+    "troops": { "typical": 24, "max": 24, "note": "也可载 12 副担架及 1 名医护" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 18.4, "unit": "m", "basis": "reported", "note": "机身长；含旋翼总长 25.24 m", "sourceIds": ["s1", "s3"] },
+    "rotorDiameter": { "value": 21.29, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "height": { "value": 5.5, "unit": "m", "basis": "reported", "note": "另有 5.65 m 记载", "sourceIds": ["s1", "s2"] },
+    "notes": "主旋翼五叶、尾桨三叶；机舱长 5.3 m、宽 2.3 m、高 1.8 m。"
+  },
+  "weights": {
+    "empty": { "value": 6990, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 12000, "unit": "kg", "basis": "reported", "note": "正常起飞重量 11,100 kg", "sourceIds": ["s2", "s3"] },
+    "notes": "不同发动机批次和任务构型下，最大起飞重量有 11,100–12,000 kg 的说法。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 3000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部或外部吊挂；外部吊索能力约 3,000 kg",
+      "sourceIds": ["s2"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 250, "unit": "km/h", "basis": "reported", "note": "维基百科列 249 km/h；FAS 列 230–250 km/h", "sourceIds": ["s1", "s2", "s3"] },
+    "cruiseSpeed": { "value": 225, "unit": "km/h", "basis": "reported", "sourceIds": ["s2"] },
+    "range": { "value": 460, "unit": "km", "basis": "reported", "note": "正常载荷；Utair 列主油箱航程可达 600 km，FAS 列最大载荷 350 km、带辅助油箱 950 km", "sourceIds": ["s2", "s3"] },
+    "serviceCeiling": { "value": 4500, "unit": "m", "basis": "reported", "note": "FAS 数据；Utair 公布 6,000 m", "sourceIds": ["s2", "s3"] },
+    "rateOfClimb": { "value": 9, "unit": "m/s", "basis": "reported", "note": "垂直爬升率", "sourceIds": ["s2"] },
+    "notes": "不同发动机型别和用户构型下，最大速度、升限和航程差异明显。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV2-117A",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1119,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "起飞功率 1,500 hp（1,119 kW）；FAS 列 1,482 hp，维基百科列 1,677 shp（1,251 kW），差异反映不同发动机批次或工况",
+        "sourceIds": ["s2", "s3"]
+      },
+      "sourceIds": ["s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械主操纵，配自动驾驶仪",
+    "features": ["五叶主旋翼、三叶尾桨", "双发涡轴动力与发动机负载共享", "机身两侧外挂架与外部吊索", "驾驶舱双套操纵"],
+    "notes": "基本型沿用 Mi-8 的机械液压操纵；现代化改型才引入数字自动驾驶仪和综合航电。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架单轮",
+    "notes": "不可收放；主起落架位于机身两侧鼓包下方。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-8t/hero.jpg",
+      "width": 2547,
+      "height": 1785,
+      "alt": "塞尔维亚空军一架 Mi-8T 直升机停在巴塔伊尼察机场停机坪上",
+      "caption": "塞尔维亚空军第204航空基地第138混合运输航空中队的一架 Mi-8T（编号 12411）在巴塔伊尼察机场的圣伊利亚航空日活动中（2008年8月2日）。",
+      "author": "Srđan Popović (User:Kos93)",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi-8T_12411_V_i_PVO_VS,_august_04,_2008.JPG",
+      "sourceTitle": "File:Mi-8T 12411 V i PVO VS, august 04, 2008.JPG"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-8t/photo-2.jpg",
+      "width": 2894,
+      "height": 1628,
+      "alt": "一架 Mi-8T 直升机停放在乌克兰乌日霍罗德国际机场",
+      "caption": "停放在乌克兰乌日霍罗德国际机场的一架 Mi-8T 直升机（2005年5月21日）。",
+      "author": "Elke Wetzig (User:Elya)",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubschrauber_Mi-8T,_Flughafen_Uschhorod,_Ukraine-2.jpg",
+      "sourceTitle": "File:Hubschrauber Mi-8T, Flughafen Uschhorod, Ukraine-2.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/mi-8t/three-view.png",
+      "width": 1600,
+      "height": 1073,
+      "alt": "米尔 Mi-8“河马”直升机三视线图",
+      "caption": "美国陆军《Field Manual 44-80》中的 Mi-8“河马”三视线图，为 Mi-8 家族通用外形参考，不专指 Mi-8T。",
+      "author": "U.S. Army",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-8_HIP.png",
+      "sourceTitle": "File:Mil Mi-8 HIP.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mi-8 HIP (Mil)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/mi-8.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Мi-8Т",
+      "publisher": "UTair Helicopter Services",
+      "url": "https://heli.utair.ru/-8-en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "«Вертолеты России» передали Египту первую партию отремонтированных вертолетов",
+      "publisher": "Rostec",
+      "url": "https://rostec.ru/media/pressrelease/4519054/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

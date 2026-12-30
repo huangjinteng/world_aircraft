@@ -1,0 +1,133 @@
+{
+  "id": "b737-700",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-700",
+    "en": "Boeing 737-700",
+    "aliases": ["737-700", "B737-700", "Boeing 737-700", "737-700ER", "737-700C"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "1997-02-09",
+  "introduced": "1998-01",
+  "summary": "737 Next Generation 的首个投产型号，1997 年首飞、1998 年 1 月由西南航空投入运营；典型两舱 126 座、最大 149 座，并衍生出 737-700C、737-700ER 和 BBJ 公务机。",
+  "overview": [
+    {
+      "text": "737-700 于 1993 年 11 月由西南航空 63 架订单启动，是 NG 家族首个投产的型号。1997 年 2 月 9 日首飞，首架于 1997 年 12 月 17 日交付西南航空，1998 年 1 月投入商业运营。它采用 CFM56-7B 发动机、重新设计的机翼和六块式驾驶舱显示屏，用以取代 737-300，并与空客 A319 竞争。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "该机长 33.63 m、翼展 35.79 m（含翼梢小翼）、翼面积 124.6 m²，典型两舱 126 座、最大 149 座；下货舱 966 ft³。737-700C 可快速改装为货运型，737-700ER 采用 737-800 的机翼和起落架并加装辅助油箱，航程可达 5,775 nmi；波音公务机 BBJ1 亦以此为基础。2026 年 737-700 仍是多家航空公司和社会/公务用户的主力。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 NG", "波音", "CFM56-7B", "BBJ", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 126, "max": 149, "note": "典型两舱 126 座；单舱最多 149 座。"},
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {"value": 33.63, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 35.79, "unit": "m", "basis": "reported", "note": "含融合式翼梢小翼；基本翼展 34.32 m。", "sourceIds": ["s1"]},
+    "height": {"value": 12.56, "unit": "m", "basis": "reported", "note": "41 ft 2 in；NG 系列各亚型略有差异。", "sourceIds": ["s1"]},
+    "wingArea": {"value": 124.6, "unit": "m²", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m。"
+  },
+  "weights": {
+    "empty": {"value": 37648, "unit": "kg", "basis": "reported", "note": "83,000 lb；使用空重。", "sourceIds": ["s1"]},
+    "maxTakeoff": {"value": 70080, "unit": "kg", "basis": "reported", "note": "154,500 lb。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 27.4, "unit": "m³", "basis": "reported", "note": "966 ft³；下货舱容积。", "sourceIds": ["s1"]},
+    "notes": "737-700C 可在客运与货运布局之间转换，左舷设有大型货舱门。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 837, "unit": "km/h", "basis": "reported", "note": "典型巡航约 452 kn（837 km/h），与 737-800 的长航程巡航速度相近。", "sourceIds": ["s1"]},
+    "range": {"value": 5575, "unit": "km", "basis": "reported", "note": "3,010 nmi；126 座布局。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 12497, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International CFM56-7B20/22/24/26/27",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 115.7, "unit": "kN", "basis": "reported", "note": "26,000 lbf；波音对比表列 20,000–26,000 lbf 可选范围。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，扩展扰流板电传操纵",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "扩展扰流板采用电传操纵", "数字化 EFIS 与自动飞行系统"],
+    "note": "737 NG 沿用 737 的机械/液压主操纵体制以保持型别通用性，未采用全数字电传和侧杆。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门；可选融合式翼梢小翼。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-700/hero.jpg",
+      "alt": "美国西南航空波音 737-700（N707SA）在拉斯维加斯麦卡伦国际机场",
+      "caption": "美国西南航空的波音 737-700（N707SA，737-7H4）在拉斯维加斯麦卡伦国际机场，摄于 2010 年 12 月 23 日。",
+      "author": "Tomás Del Coro",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N707SA_Southwest_Airlines_1998_Boeing_737-7H4_(cn_27841-1)_(5289274531).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-700/photo-2.jpg",
+      "alt": "美国西南航空波音 737-700（N451WN）从印第安纳波利斯国际机场起飞",
+      "caption": "美国西南航空的波音 737-700（N451WN，737-7H4）从印第安纳波利斯国际机场起飞，摄于 2025 年 12 月 7 日。",
+      "author": "AVA Navigate",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737-7H4_N451WN_@IND.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/b737-700/photo-3.jpg",
+      "alt": "全日本空输波音 737-700ER（JA10AN）在东京成田国际机场",
+      "caption": "全日本空输（ANA）的波音 737-700ER（JA10AN）在东京成田国际机场，摄于 2015 年 1 月 24 日；737-700ER 是 737-700 的远程衍生型。",
+      "author": "Masakatsu Ukon",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_737-700ER_JA10AN_NRT_(16072066394).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 Next Generation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_Next_Generation", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "First Boeing 737-700 Goes to Southwest Airlines", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/1997-12-17-First-Boeing-737-700-Goes-to-Southwest-Airlines", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s4", "title": "737 Next Generation", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/737ng", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s5", "title": "CFM56-7-Powered 737-700 Enters Service in U.S. and Europe", "publisher": "GE Aerospace", "url": "https://www.geaerospace.com/news/press-releases/joint-ventures/cfm56-7-powered-737-700-enters-service-us-and-europe", "accessedAt": "2026-12-30", "type": "official"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

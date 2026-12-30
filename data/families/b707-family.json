@@ -1,0 +1,59 @@
+{
+  "id": "b707-family",
+  "name": { "zh": "波音 707 系列", "en": "Boeing 707 family" },
+  "aliases": ["707", "Boeing 707", "707 家族", "波音707系列"],
+  "summary": "波音从 367-80 原型发展出的第一代喷气客机家族，1958 年由泛美航空投入运营；从 707-120、-320/-420 洲际型到涡扇化的 -120B/-320B 和客货两用的 -320C，共交付 856 架（另 154 架 720），另有 E-3、E-6、E-8、VC-137 等军用/政府派生型。它确立了波音 7x7 系列并开启了喷气时代，民用型最迟于 2013 年退出定期客运。",
+  "timeline": [
+    {
+      "id": "707-120",
+      "designation": "707-120",
+      "designationEn": "Boeing 707-120",
+      "year": "1957",
+      "status": "retired",
+      "summary": "首个生产型，1957 年 12 月 20 日首飞、1958 年 9 月取证、10 月 26 日由泛美航空投入纽约—巴黎航线；装四台 JT3C 涡喷，共生产 56 架（另有 7 架缩短的 -138）。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "707-320",
+      "designation": "707-320 Intercontinental",
+      "designationEn": "Boeing 707-320 Intercontinental",
+      "year": "1958",
+      "status": "retired",
+      "summary": "洲际型，1958 年 1 月 11 日首飞、1959 年 8 月由泛美航空投入运营；加长机身与机翼、增加燃油，使用 JT4A 涡喷，共生产 69 架，是 -320B/-320C 的基础。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "707-420",
+      "designation": "707-420",
+      "designationEn": "Boeing 707-420",
+      "year": "1960",
+      "status": "retired",
+      "summary": "与 -320 相同但换装四台 Rolls-Royce Conway 涡扇（单台 18,000 lbf），1960 年 3 月由汉莎航空率先投入客运，共生产 37 架，交付英国海外航空、印度航空、以色列航空等。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "707-320b",
+      "designation": "707-320B",
+      "designationEn": "Boeing 707-320B",
+      "year": "1962",
+      "status": "retired",
+      "aircraftId": "b707-320b",
+      "summary": "换装 JT3D 涡扇的洲际型，1962 年 1 月 31 日首飞、6 月由泛美航空投入运营；采用低阻翼尖等改进，175 架全部新造，航程约 9,260 km，其机体亦用于 VC-137C 总统专机。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "707-320c",
+      "designation": "707-320C",
+      "designationEn": "Boeing 707-320C",
+      "year": "1963",
+      "status": "retired",
+      "summary": "客货可转换型，1963 年投入运营，增加主货舱门、加强地板和三段式前缘襟翼，并取消腹鳍；共生产 335 架，是 707 产量最大的改型。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "Boeing 707", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_707", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "Program on ground test of modified quiet, clean, JT3D and JT8D turbofan engines in their respective nacelles (NASA CR-134553)", "publisher": "NASA", "url": "https://ntrs.nasa.gov/citations/19740015236", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f3", "title": "Boeing VC-137C SAM 26000", "publisher": "National Museum of the United States Air Force", "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195807/boeing-vc-137c-sam-26000/", "accessedAt": "2026-12-30", "type": "reference" }
+  ]
+}

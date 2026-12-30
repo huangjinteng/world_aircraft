@@ -1,0 +1,95 @@
+{
+  "id": "p-3-family",
+  "name": { "zh": "P-3“猎户座”海上巡逻机系列", "en": "Lockheed P-3 Orion family" },
+  "aliases": ["P-3", "Orion", "猎户座", "P-3A", "P-3B", "P-3C", "EP-3E ARIES II"],
+  "summary": "洛克希德以L-188“伊莱克特拉”客机为基础研制的岸基反潜/海上巡逻机家族，1962年P-3A开始服役，先后发展出P-3A、P-3B、P-3C和EP-3E等型别。P-3C至今仍是多国主力反潜巡逻机；美国海军一线P-3C已于2020年退役、VQ-1于2025年退役最后P-3C/EP-3E，并由P-8A接替。",
+  "timeline": [
+    {
+      "id": "p-3a",
+      "designation": "P-3A",
+      "designationEn": "Lockheed P-3A Orion",
+      "year": "1961",
+      "status": "retired",
+      "summary": "首代生产型，1961年4月15日首飞，1962年8月首架交付VP-8；装T56-A-10W涡桨发动机，共生产157架，美国海军已退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "p-3b",
+      "designation": "P-3B",
+      "designationEn": "Lockheed P-3B Orion",
+      "year": "1965",
+      "status": "retired",
+      "summary": "换装T56-A-14涡桨、取消水-甲醇喷射并增加燃油的改进型，1965年开始交付，共144架；美国海军已退役，新西兰、挪威等最后一批用户于2023年退役。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "p-3c",
+      "designation": "P-3C“猎户座”",
+      "designationEn": "Lockheed P-3C Orion",
+      "year": "1969",
+      "status": "in-service",
+      "aircraftId": "p-3c",
+      "summary": "1968年9月18日首飞、1969年开始交付，装数字任务计算机、声学处理系统和MAD尾梁；美国海军一线P-3C于2020年退役，VQ-1于2025年2月退役最后P-3C，日本、韩国等出口用户仍在服役。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5"]
+    },
+    {
+      "id": "ep-3e-aries-ii",
+      "designation": "EP-3E ARIES II",
+      "designationEn": "Lockheed EP-3E ARIES II",
+      "year": "1997",
+      "status": "retired",
+      "summary": "1990年代由12架P-3C改装的岸基信号情报侦察型，最后一架于1997年交付；美国海军VQ-1于2025年2月退役最后的EP-3E ARIES II，不再装备该型。",
+      "sourceIds": ["f1", "f5", "f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed P-3 Orion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "P-3C Orion",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=724&Article=2166367",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "P-3 Orion: Maritime Patrol Aircraft",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/p-3.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "History of the Lockheed Martin P-3 Orion",
+      "publisher": "P-3 Orion Research Group",
+      "url": "https://www.p3orion.nl/history.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "The Last Goodbye to the P-3C Orion from NASWI",
+      "publisher": "U.S. Navy / DVIDS",
+      "url": "https://www.dvidshub.net/image/8881300/last-goodbye-p-3c-orion-naswi",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "US Navy EP-3E Aries II Spyplane Has Flown Its Last Operational Mission",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/us-navy-ep-3e-aries-ii-spyplane-has-flown-its-last-operational-mission/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

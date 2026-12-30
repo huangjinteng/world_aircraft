@@ -1,0 +1,71 @@
+{
+  "id": "i-16-family",
+  "name": { "zh": "波利卡尔波夫 I-16 系列", "en": "Polikarpov I-16 family" },
+  "aliases": ["I-16", "I-16 Ishak", "I-16 Mosca", "伊-16", "伊沙克"],
+  "summary": "I-16 家族从 1933 年的 TsKB-12 原型发展到 1939 年的 Type 24，是世界上首批量产的低单翼可收放起落架战斗机之一；它参加了西班牙内战、中国战场、苏芬战争和卫国战争初期，1940 年代初逐步被新式战斗机取代。",
+  "timeline": [
+    {
+      "id": "i-16-tskb-12",
+      "designation": "TsKB-12",
+      "designationEn": "Polikarpov TsKB-12",
+      "year": "1933",
+      "status": "prototype",
+      "summary": "1933 年 12 月 30 日首飞的原型，装 M-22 星形发动机和两挺翼载 ShKAS；采用低单翼、可收放起落架和封闭座舱，是 I-16 的起点。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "i-16-type-10",
+      "designation": "I-16 Type 10",
+      "designationEn": "Polikarpov I-16 Type 10",
+      "year": "1938",
+      "status": "retired",
+      "summary": "1938 年的四机枪改型，装 M-25B（750 hp）；两挺同步、两挺翼载 ShKAS，取消滑动座舱盖，可加装雪橇，是西班牙内战和中国战场的重要机型。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "i-16-type-18",
+      "designation": "I-16 Type 18",
+      "designationEn": "Polikarpov I-16 Type 18",
+      "year": "1939",
+      "status": "retired",
+      "summary": "在 Type 10 基础上换装 M-62 发动机（830 hp）、两速增压器和变距螺旋桨，可挂两个 100 L 副油箱，是从 Type 10 向 Type 24 过渡的改型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "i-16-type-24",
+      "designation": "I-16 Type 24",
+      "designationEn": "Polikarpov I-16 Type 24",
+      "year": "1939",
+      "status": "retired",
+      "aircraftId": "i-16-type-24",
+      "summary": "1939 年投产的后期改型，装 M-63 发动机（起飞 1,100 hp）和四挺 ShKAS；以独立着陆襟翼取代下垂副翼，增加尾轮和右侧第二座舱门。它是苏德战争初期苏联空军的主力战斗机之一；现存适航机仍有飞行记录，西班牙 FIO 的 EC-JRK 于 2024 年 2 月恢复飞行。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Polikarpov I-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polikarpov_I-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Polikarpov I-16",
+      "publisher": "Military Aviation Museum",
+      "url": "https://www.militaryaviationmuseum.org/aircraft/polikarpov-i-16/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Polikarpov returns to flight in Spain",
+      "publisher": "Key.Aero (Key Publishing)",
+      "url": "https://www.key.aero/article/polikarpov-returns-flight-spain",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

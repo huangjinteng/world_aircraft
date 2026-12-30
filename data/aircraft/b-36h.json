@@ -1,0 +1,249 @@
+{
+  "id": "b-36h",
+  "familyId": "b-36-family",
+  "name": {
+    "zh": "B-36H“和平缔造者”",
+    "en": "Convair B-36H Peacemaker",
+    "aliases": ["B-36H", "B-36", "Peacemaker", "和平缔造者", "和平卫士"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "convair", "role": "prime", "note": "B-36系列由联合飞机公司（后为康维尔）研制生产，B-36H共生产83架" }
+  ],
+  "status": "retired",
+  "firstFlight": "1952-04-05",
+  "introduced": "1952-12",
+  "summary": "B-36H是B-36“和平缔造者”的改进型，以6台R-4360活塞发动机加4台J47涡喷发动机的混合动力实现洲际航程，是冷战初期美国战略空军司令部的核威慑主力。H型共生产83架，改进了驾驶舱布局与设备，并保留了多座遥控20毫米炮塔；B-36系列于1959年全部退役。",
+  "overview": [
+    {
+      "text": "B-36源于1941年美国陆军航空军对洲际轰炸机的需求，XB-36原型于1946年8月8日首飞。B-36H是B-36F的改进型，重新安排了驾驶舱布局并更新设备，共生产83架；首架于1952年4月5日首飞，1952年12月起交付，1953年9月生产完毕。该机从未参加实战，主要作为冷战初期战略核威慑力量服役，B-36系列于1959年全部退役。",
+      "sourceIds": ["s1", "s2", "s3", "s5"]
+    },
+    {
+      "text": "B-36H采用6台普拉特·惠特尼R-4360-53“黄蜂少校”28缸星形活塞发动机驱动推进式螺旋桨，并在翼下吊舱内安装4台通用电气J47-GE-19涡喷发动机用于助推。机长49.42米、翼展70.10米、机高14.25米、翼面积443.3平方米；乘员约15人，乘员舱通过增压隧道与后机身相连。公开规格给出的最大速度为700千米/小时，巡航速度370千米/小时，作战半径6,413千米，转场航程16,093千米。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-36H的4个弹舱可携72,000磅常规或核炸弹，公开资料给出的受限最大载弹量为86,000磅；典型常规弹药包括AN-M64 500磅和AN-M43 1,000磅通用炸弹。防御武器为6座可收放遥控炮塔以及机头、尾部炮塔，共8座炮塔、16门20毫米机炮；1954年开始的“Featherweight”减重改装撤除了炮塔，B-36J最终只保留尾部炮塔。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "B-36H是B-36家族从早期活塞动力型走向喷气助推型的重要阶段，B-36D开始加装涡喷发动机，H型则进一步改进座舱和设备。B-36家族还包括用于核动力飞机试验的NB-36H、战略侦察型RB-36H，以及运输型XC-99等；随着B-47和B-52服役，B-36迅速退出第一线。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-36H", "和平缔造者", "Peacemaker", "混合动力", "冷战", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 15,
+      "max": 15,
+      "note": "驾驶舱与后机身炮塔/通信舱乘员合计约15人"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-36H保留完整防御炮塔时乘员约15人；B-36J减重构型乘员降至13人。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 49.42, "unit": "m", "basis": "reported", "note": "162英尺1英寸", "sourceIds": ["s1"] },
+    "wingspan": { "value": 70.1, "unit": "m", "basis": "reported", "note": "230英尺", "sourceIds": ["s1"] },
+    "height": { "value": 14.25, "unit": "m", "basis": "reported", "note": "46英尺9英寸", "sourceIds": ["s1"] },
+    "wingArea": { "value": 443.3, "unit": "m²", "basis": "reported", "note": "约4,772平方英尺", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 185973,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约410,000磅，沿用B-36系列后期（B-36J-III）公开规格；B-36H不同构型与改装状态的公开重量数据有差异，仅作参考上限。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "B-36H的早期手册与后期减重构型之间的空重、最大起飞重量差异较大；本档案未单列空重，最大起飞重量取B-36系列后期公开值。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 700,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "B-36J-III公开规格约435英里/小时；B-36H采用混合动力，实际速度随高度、重量与构型变化",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 370, "unit": "km/h", "basis": "reported", "note": "约230英里/小时", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 6413, "unit": "km", "basis": "reported", "note": "约3,985英里（B-36J-III公开规格）", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 16093, "unit": "km", "basis": "reported", "note": "约10,000英里（B-36J-III公开规格）", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 13289, "unit": "m", "basis": "reported", "note": "约43,600英尺（B-36J-III公开规格）", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 10.16, "unit": "m/s", "basis": "reported", "note": "约1,995英尺/分钟（B-36J-III公开规格）", "sourceIds": ["s1"] },
+    "notes": "B-36H的公开性能数据多沿用B-36系列后期规格，具体数值受构型、重量与发动机状态影响。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 6,
+      "designation": "Pratt & Whitney R-4360-53“Wasp Major”（黄蜂少校）",
+      "type": "28缸四排星形活塞发动机（推进式）",
+      "power": {
+        "value": 2834,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台起飞功率约3,800马力",
+        "sourceIds": ["s1"]
+      },
+      "notes": "驱动三叶恒速全顺桨推进式螺旋桨。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "count": 4,
+      "designation": "General Electric J47-GE-19",
+      "type": "涡喷发动机（翼下吊舱安装）",
+      "thrustDry": {
+        "value": 23.1,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约5,200磅力",
+        "sourceIds": ["s1"]
+      },
+      "notes": "吊舱成对布置在翼下，用于短时提高速度和高空性能。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规飞行操纵系统，配自动驾驶仪与轰炸导航系统",
+    "features": [
+      "副翼、升降舵和方向舵常规操纵",
+      "配自动驾驶仪",
+      "配轰炸/导航雷达与火控系统"
+    ],
+    "notes": "B-36采用常规布局操纵面与大展弦比机翼；操纵系统的具体余度与助力细节在公开资料中描述不一。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，主起落架为多轮纵列布局",
+    "notes": "前三点式可收放起落架；早期XB-36使用巨大单轮，量产型改为多轮布局以降低道面压强，B-36J换装加强起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 32659,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约72,000磅正常载弹量；B-36J-III公开规格另列86,000磅（39,009千克，重量受限）。B-36H实际载弹量随构型与燃油状态变化。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "gun": "8座遥控炮塔共16门20毫米机炮（6座可收放炮塔＋机头、尾部炮塔）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "B-36具备500磅级常规通用炸弹挂载能力；AN-M64是二战时期美军标准型号，针对B-36H的逐型号挂载记录公开资料有限，故按未证实处理。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "an-m43-1000lb",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "note": "B-36具备1,000磅级常规通用炸弹挂载能力；AN-M43是二战时期美军标准型号，针对B-36H的逐型号挂载记录公开资料有限，故按未证实处理。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "B-36H保留完整防御炮塔；1954年起的“Featherweight”改装撤除部分炮塔和乘员设备，B-36J仅保留尾炮塔、乘员降至13人。B-36的常规炸弹挂载公开资料未逐一列明型号，本档案的AN-M64/AN-M43按武器级别与同期标准弹药列目，并注明集成状态未证实。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-36h/hero.jpg",
+      "width": 1920,
+      "height": 1425,
+      "alt": "美国空军的 B-36H-1-CF“和平创造者”（50-1085）在佛罗里达州埃格林空军基地",
+      "caption": "美国空军 B-36H-1-CF“和平创造者”（50-1085）在埃格林空军基地，1950年代；该机曾支援1952年“常春藤”核试验。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convair_B-36H_Peacemaker_at_Eglin_Air_Force_Base%2C_Florida_(USA)%2C_in_the_1950s_(176246638).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "detail",
+      "src": "/media/aircraft/b-36h/photo-2.jpg",
+      "width": 1920,
+      "height": 2338,
+      "alt": "B-36J 前弹舱内部，可见弹舱结构与挂架",
+      "caption": "B-36 家族参考图：美国空军国家博物馆 B-36J 的前弹舱，并非 B-36H 本型。",
+      "author": "Taffy boeing b 17",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-36_bombbay.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "cockpit",
+      "src": "/media/aircraft/b-36h/photo-3.jpg",
+      "width": 1920,
+      "height": 1275,
+      "alt": "B-36J“沃思堡之城”的前部驾驶舱",
+      "caption": "B-36 家族参考图：皮马航空航天博物馆 B-36J“沃思堡之城”的前部驾驶舱，并非 B-36H 本型。",
+      "author": "MarkBennett13",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-36J_PASM_20060603_054o20b_Wiki.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Convair B-36 Peacemaker",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convair_B-36_Peacemaker",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Convair B-36J Peacemaker",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197636/convair-b-36j-peacemaker/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (Knaack, DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "General-purpose bomb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General-purpose_bomb",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s5",
+      "title": "Convair B-36H",
+      "publisher": "National Museum of the U.S. Air Force (archived fact sheet)",
+      "url": "https://web.archive.org/web/20090806062111/http://www.nationalmuseum.af.mil/factsheets/factsheet.asp?id=2543",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

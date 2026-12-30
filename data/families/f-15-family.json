@@ -10,6 +10,7 @@
       "designationEn": "F-15A Eagle",
       "year": "1972",
       "status": "retired",
+      "aircraftId": "f-15a",
       "summary": "单座全天候制空型，1972 年 7 月 27 日首飞，1974 年 11 月交付，1975 年达到初始作战能力；共生产 384 架，已从美国空军退役。",
       "sourceIds": ["f1"]
     },
@@ -28,6 +29,7 @@
       "designationEn": "F-15C Eagle",
       "year": "1979",
       "status": "in-service",
+      "aircraftId": "f-15c",
       "summary": "改进的单座制空型，1979 年 2 月 26 日首飞，1979 年达到初始作战能力；1979–1985 年生产 483 架，部分飞机换装 APG-63(V)3 有源相控阵雷达，仍在美军和盟国服役。",
       "sourceIds": ["f1"]
     },

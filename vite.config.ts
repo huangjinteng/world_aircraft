@@ -18,8 +18,9 @@ export default defineConfig({
   },
   build: {
     // The client-side search atlas ships the complete aircraft index,
-    // taxonomy, families and weapon catalogue. Gzip is roughly a quarter of
-    // the raw size; keep the warning threshold aligned with that design.
-    chunkSizeWarningLimit: 900,
+    // taxonomy, families and weapon catalogue (179 aircraft after v0.3).
+    // Gzip is roughly a third of the raw size; keep the warning threshold
+    // aligned with that design.
+    chunkSizeWarningLimit: 1200,
   },
 });

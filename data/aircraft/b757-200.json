@@ -1,0 +1,139 @@
+{
+  "id": "b757-200",
+  "familyId": "b757-family",
+  "name": {
+    "zh": "波音 757-200",
+    "en": "Boeing 757-200",
+    "aliases": ["757-200", "Boeing 757-200", "757-200ER（非官方）", "757-200W"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "波音民用飞机公司研制与生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1982-02-19",
+  "introduced": "1983-01-01",
+  "summary": "波音 757 的原始型，1982 年 2 月 19 日原型首飞、1983 年 1 月 1 日由东方航空投入运营。采用 707 机身截面、六列客舱、两人制玻璃驾驶舱和两台高涵道比涡扇，典型两舱 200 座，航程约 7,250 km。生产至 2004 年共交付 1,050 架（其中 -200 型 913 架），截至 2026 年仍有大量客机和货机在役。",
+  "overview": [
+    {
+      "text": "757 源于 1970 年代的 7N7 研究，是 727 的双发后继型；1978 年 8 月获得首批订单，1982 年 2 月 19 日首飞，1982 年 12 月 21 日获 FAA 型号合格证，1983 年 1 月 1 日由东方航空投入商业运营。757-200 共生产 913 架，是系列中最多的型号；整条 757 生产线于 2004 年 10 月关闭，共交付 1,050 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "757-200 采用 707 宽度的机身和六列布局、超临界翼型（翼面积约 185 m²）和两台翼下高涵道比涡扇（Rolls-Royce RB211-535 或 Pratt & Whitney PW2000，单台推力 163–193 kN）。两人制玻璃座舱与 767 通用型别等级，配 EFIS、EICAS 和 CAT IIIb 自动着陆；扰流板采用电信号（电传）操纵，主操纵面仍为液压助力常规操纵。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "典型两舱 200 座，单舱最多 228 座；基线出口构型最多可认证 239 座，采用翼上应急出口的替代构型为 224 座。机长 47.3 m、翼展 38.0 m、高 13.6 m，空重 59,160 kg、最大起飞重量 115,660 kg；最大使用速度 Mach 0.86，航程 7,250 km（3,915 nmi），升限 42,000 ft（12,800 m）。达美航空的现行布局列巡航 525 mph（844 km/h）、航程 5,424 km。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "757-200 在美国国内高频干线和跨大西洋次级航线上广泛使用，也作为货运和公务机平台。客改货型包括 757-200SF（2001 年由 DHL 投入服务）和 757-200PCF（2005 年取证），另有 1987 年投产的 757-200PF 全货型。截至 2026 年，达美航空仍是最大客运运营商，联邦快递、UPS 等仍在运营 757 货机；美国空军 C-32A 等政府专机也使用 757-200 机体。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["窄体客机", "双发客机", "中远程客机", "波音757", "ETOPS", "货运平台", "在役"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组" },
+    "passengers": { "typical": 200, "max": 239, "note": "典型两舱 200 座；全经济 228 座（规格表）；基线出口构型认证最多 239 座，替代出口构型最多 224 座" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 47.3, "unit": "m", "basis": "reported", "note": "155 ft 3 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 38, "unit": "m", "basis": "reported", "note": "124 ft 10 in，无翼尖小翼；安装融合式翼尖小翼后达美等运营构型约 41.1 m", "sourceIds": ["s1", "s3"] },
+    "height": { "value": 13.6, "unit": "m", "basis": "reported", "note": "44 ft 6 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 185.25, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 59160, "unit": "kg", "basis": "reported", "note": "130,440 lb，使用空重（OEW）", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 115660, "unit": "kg", "basis": "reported", "note": "255,000 lb；-300 型为 272,500 lb（约 123.6 t）", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 32755, "unit": "kg", "basis": "reported", "note": "72,210 lb，757-200F 货机最大业载；757-200PF 最大收入商载 87,700 lb（约 39,780 kg，含集装器重量）", "sourceIds": ["s1"] },
+    "volume": { "value": 47.3, "unit": "m³", "basis": "reported", "note": "1,670 ft³，客机腹舱货容；-200PF 另有约 6,600 ft³ 主舱货容", "sourceIds": ["s1"] },
+    "notes": "客机型的货舱数据与货机型的最大业载分别列出，使用时应按构型区分。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 917, "unit": "km/h", "basis": "calculated", "note": "最大使用 Mach 0.86；按 35,000 ft 标准声速换算约 917 km/h", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 850, "unit": "km/h", "basis": "calculated", "note": "波音性能摘要列巡航 Mach 0.80；按高空标准声速换算约 850 km/h；达美列 525 mph（844 km/h）", "sourceIds": ["s2", "s3"] },
+    "range": { "value": 7250, "unit": "km", "basis": "reported", "note": "3,915 nmi，PW2040 构型；达美现行布局列 5,424 km，差异来自客舱布局和业载", "sourceIds": ["s1", "s2", "s3"] },
+    "serviceCeiling": { "value": 12802, "unit": "m", "basis": "reported", "note": "42,000 ft", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney PW2040",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 178.4, "unit": "kN", "basis": "reported", "note": "40,100 lbf；757-200 亦可选 PW2000 系列或 Rolls-Royce RB211-535（36,600–43,500 lbf，约 163–193 kN）", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力主操纵面 + 数字电传扰流板/襟翼控制",
+    "features": ["副翼、升降舵、方向舵采用常规液压助力", "扰流板采用电信号（电传）操纵", "双人玻璃座舱（EFIS/EICAS）", "CAT IIIb 自动着陆"],
+    "note": "757 与 767 共用基本形式的电传扰流板系统，但主操纵面并非全电传；飞机有三套独立液压系统并配冲压空气涡轮（RAT）。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b757-200/hero.jpg",
+      "alt": "达美航空波音 757-200（N713TW）进近波士顿洛根国际机场，2024 年 12 月",
+      "caption": "达美航空波音 757-200（N713TW）进近波士顿洛根国际机场 27 号跑道，2024 年 12 月。",
+      "author": "4300streetcar",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_757-200_N713TW_on_final_approach_to_Boston_Dec_2024_2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "british-airways",
+      "type": "photo",
+      "src": "/media/aircraft/b757-200/british-airways.jpg",
+      "alt": "英国航空波音 757-200（G-BIKH）“里士满城堡”号飞行中",
+      "caption": "英国航空波音 757-236（G-BIKH）“里士满城堡”号，Eduard Marmet 摄。",
+      "author": "Eduard Marmet",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Boeing_757-200_Marmet.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b757-200/three-view.png",
+      "alt": "波音 757-200 与 757-300 家族侧视、俯视、前视及机身剖面示意图",
+      "caption": "波音 757-200 与 757-300 家族四视图（侧视、俯视、前视与剖面），Julien.scavini 绘，作为 757 系列参考。",
+      "author": "Julien.scavini",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_757_family_v1.0.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Boeing 757", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_757", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "757-200 Performance Summary", "publisher": "Boeing", "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/company/about_bca/startup/pdf/historical/757_passenger.pdf", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "Boeing 757-200 Seat Maps, Specs & Amenities", "publisher": "Delta Air Lines", "url": "https://www.delta.com/intl/en/aircraft/boeing/757-200", "accessedAt": "2026-12-30", "type": "reference" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

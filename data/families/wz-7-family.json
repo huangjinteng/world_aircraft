@@ -1,0 +1,78 @@
+{
+  "id": "wz-7-family",
+  "name": { "zh": "无侦-7“翔龙”系列", "en": "Guizhou WZ-7 Soaring Dragon family" },
+  "aliases": ["WZ-7", "无侦-7", "翔龙", "Soaring Dragon", "Xianglong", "WZ-7H", "无侦-7H"],
+  "summary": "成都飞机设计研究所设计、贵州飞机工业生产的高空长航时侦察无人机系列：翔龙原型机 2011 年实机曝光、2012 年底首飞，量产型无侦-7 于 2018 年服役、2021 年珠海航展首次公开，采用 Φ 型连接翼布局；海军型无侦-7H 于 2023 年公开。2026 年官方确认无侦-7在黄岩岛附近执行任务。",
+  "timeline": [
+    {
+      "id": "xianglong-prototype",
+      "designation": "“翔龙”原型机",
+      "designationEn": "Xianglong / Soaring Dragon prototype",
+      "year": "2012",
+      "status": "prototype",
+      "summary": "2006 年以缩比模型亮相珠海航展，2011 年 6 月实机首次曝光，公开资料称 2012 年底完成首飞；采用单垂尾和贵州 WP-13 涡喷发动机，公开规格为机长 14.33 m、翼展 24.86 m、机高 5.41 m、巡航速度 750 km/h、航程 7,000 km、升限 18,000 m。2015—2016 年转入批量生产。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "wz-7",
+      "designation": "无侦-7（WZ-7）",
+      "designationEn": "Guizhou WZ-7 Soaring Dragon",
+      "year": "2018",
+      "status": "in-service",
+      "aircraftId": "wz-7",
+      "summary": "2018 年前后进入解放军空军服役；2020 年出现换装涡扇发动机、改用 V 形尾翼的量产构型，2021 年 9 月 28 日首次公开亮相。航空工业称其采用 Φ 型连接翼布局，用于战略和战术侦察；2026 年官方确认其参加黄岩岛周边联合演训。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "wz-7h",
+      "designation": "无侦-7H（海军型）",
+      "designationEn": "WZ-7H Naval Variant",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "海军航空兵使用的海上巡逻改型，机体采用浅灰色涂装；2023 年 3 月南部战区发布其照片，公开报道称海军航空兵已接收该型。公开资料未给出其与空军型在传感器和航程上的完整差异。",
+      "sourceIds": ["f1", "f3", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Guizhou WZ-7 Soaring Dragon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guizhou_WZ-7_Soaring_Dragon",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "解密：中国临近空间飞行器现身珠海",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://www.avic.com/c/2021-09-28/530201.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "China Unveils Naval Variant of WZ-7 Recon Drone",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2023/03/china-unveils-naval-variant-of-wz-7-recon-drone/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "影》受够菲律宾！陆证实首在南海黄岩岛附近部署无侦-7无人机实战练兵",
+      "publisher": "中时新闻网",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20260929003256-260408?chdtv",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "無偵-7",
+      "publisher": "中文维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A0%E4%BE%A6-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

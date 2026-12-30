@@ -1,0 +1,71 @@
+{
+  "id": "me-262-family",
+  "name": { "zh": "梅塞施密特 Me 262 系列", "en": "Messerschmitt Me 262 family" },
+  "aliases": ["Me 262", "Schwalbe", "Sturmvogel", "燕子"],
+  "summary": "Me 262 家族从 1941 年的 V1 活塞动力原型和 1942 年的 V3 喷气动力原型发展而来，A-1a 截击型于 1944 年服役，A-2a 战斗轰炸型和 B-1a/U1 夜间战斗机则拓展了任务谱系。",
+  "timeline": [
+    {
+      "id": "me-262-v1",
+      "designation": "Me 262 V1/V3",
+      "designationEn": "Messerschmitt Me 262 V1 and V3 prototypes",
+      "year": "1941",
+      "status": "prototype",
+      "summary": "V1 于 1941 年 4 月 18 日以 Jumo 210 活塞发动机首飞；1942 年 7 月 18 日 V3 换装 Jumo 004 涡喷发动机完成首次喷气动力飞行。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "me-262a-1a",
+      "designation": "Me 262A-1a“燕子”",
+      "designationEn": "Messerschmitt Me 262A-1a Schwalbe",
+      "year": "1944",
+      "status": "retired",
+      "aircraftId": "me-262a",
+      "summary": "1944 年 4 月服役，装 2×Jumo 004B-1 和 4×30 mm MK 108；后期可带 24 枚 R4M 火箭，是首种投入实战的喷气战斗机。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "me-262a-2a",
+      "designation": "Me 262A-2a“Sturmvogel”",
+      "designationEn": "Messerschmitt Me 262A-2a Sturmvogel",
+      "year": "1944",
+      "status": "retired",
+      "summary": "A-2a“Sturmvogel”战斗轰炸型，保留 2 门 MK 108 机炮，可挂 2×250 kg 炸弹，用于对地攻击。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "me-262b-1a-u1",
+      "designation": "Me 262B-1a/U1 夜间战斗机",
+      "designationEn": "Messerschmitt Me 262B-1a/U1 night fighter",
+      "year": "1945",
+      "status": "retired",
+      "summary": "B-1a 双座教练机改装的夜间战斗机，装 FuG 218 Neptun 雷达，仅少量服役；B-2 等后续夜间战斗机方案未量产。",
+      "sourceIds": ["f1", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Messerschmitt Me 262",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Messerschmitt Me 262A Schwalbe",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Messerschmitt Me 262 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

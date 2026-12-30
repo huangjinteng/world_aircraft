@@ -1,0 +1,166 @@
+{
+  "id": "me-262a",
+  "familyId": "me-262-family",
+  "name": {
+    "zh": "梅塞施密特 Me 262A“燕子”",
+    "en": "Messerschmitt Me 262A Schwalbe",
+    "aliases": ["Me 262A", "Me 262A-1a", "Schwalbe", "Swallow", "燕子"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["de"],
+  "organizations": [{ "id": "messerschmitt", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1942-07-18",
+  "introduced": "1944-04",
+  "summary": "Me 262A 是世界上首种投入实战的喷气式战斗机，1944 年 4 月服役。它装两台 Jumo 004 涡喷发动机与四门 30 mm 机炮，后期可带 R4M 火箭，对盟军轰炸机构成新的威胁。",
+  "overview": [
+    {
+      "text": "Me 262 源自 1938 年提出的喷气战斗机方案，1942 年 7 月 18 日由 V3 原型完成首次喷气动力飞行；A-1a 于 1944 年 4 月进入德国空军服役，成为首种实用化喷气战斗机。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用后掠翼、两台 Jumo 004B-1 涡喷发动机与前三点起落架，装四门 30 mm MK 108 机炮。它在速度上对盟军四发轰炸机有明显优势，但发动机可靠性和燃油供应限制了实际战果。后期 A-1a 可在翼下木制挂架携带 24 枚 R4M 火箭，A-2a 则改为战斗轰炸型。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "德国空军", "Me 262", "喷气式战斗机", "Schwalbe", "截击机", "WWII", "Luftwaffe"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 10.6, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 12.6, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 3.5, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 21.7, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 3795, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 7130, "unit": "kg", "basis": "reported", "note": "正常起飞重量约 6,473 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 900,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开规格通常对应约 6,000 m 高度；不同来源和构型约 870–900 km/h。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 1050, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 11450, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 20, "unit": "m/s", "basis": "reported", "note": "最大起飞重量 7,130 kg 时。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 300, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.28, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Junkers Jumo 004B-1",
+      "type": "轴流式涡轮喷气发动机",
+      "thrustDry": { "value": 8.8, "unit": "kN", "basis": "reported", "note": "每台约 1,980 lbf。", "sourceIds": ["s1"] },
+      "notes": "Jumo 004 是世界上首批量产涡喷发动机之一，但寿命短、加速慢，对燃油品质和地面保障要求高。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（推拉杆与钢索）",
+    "features": ["机械式主飞控，无动力助力", "推拉杆与钢索传动", "电动可调水平尾翼", "无液压飞行控制助力"],
+    "notes": "单座布局和两台发动机短舱对视野和操纵有一定影响；高速时需注意俯仰配平和发动机推力差。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，前轮向后收入机身，主轮向内收入机翼",
+    "notes": "前轮可转向；相比同时期后三点战斗机，前三点布局改善了起降视野和地面滑跑稳定性。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "按炸弹挂载计：A-2a 战斗轰炸型可挂 2×250 kg 炸弹。A-1a 的 24×R4M 火箭另计，全重约 1,320 kg。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 2,
+    "gun": "4× 30 mm MK 108 机炮",
+    "weapons": [
+      {
+        "weaponId": "r4m",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "1945 年起 A-1a 可在两翼下木制挂架携带 24 枚 R4M（每侧 12 枚），用于对轰炸机编队齐射；R4M 为无制导火箭。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "A-1a 以截击任务为主，A-2a“Sturmvogel”保留 2 门 MK 108 并增设炸弹挂架；R4M 的木制发射架为临时性改装，并非所有 Me 262A 都使用。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/me-262a/hero.jpg",
+      "width": 4287,
+      "height": 1938,
+      "alt": "美国空军国家博物馆展出的 Me 262A“燕子”喷气式战斗机",
+      "caption": "Me 262A“燕子”在美国空军国家博物馆展出（2016 年摄）",
+      "author": "Clemens Vasters",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_262A_Schwalbe_(27789624790).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/me-262a/cockpit.jpg",
+      "width": 510,
+      "height": 650,
+      "alt": "Me 262 战斗机座舱内部",
+      "caption": "Me 262 座舱（战后美国试飞期间摄制）",
+      "author": "US Army Signal Corps（Georgfotoart 后期整理）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Me262cockpit_color_b.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "historic",
+      "type": "photo",
+      "src": "/media/aircraft/me-262a/historic.jpg",
+      "width": 800,
+      "height": 450,
+      "alt": "1945 年 4 月停放在瑞士迪本多夫机场的 Me 262A",
+      "caption": "1945 年 4 月，Me 262A（W.Nr. 500071“白 3”）在瑞士迪本多夫机场",
+      "author": "摄影师不详 / Bundesarchiv",
+      "license": { "name": "CC BY-SA 3.0 de", "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-2497,_Flugzeug_Me_262A_auf_Flugplatz.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Messerschmitt Me 262",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Messerschmitt Me 262A Schwalbe",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196266/messerschmitt-me-262a-schwalbe/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

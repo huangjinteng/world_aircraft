@@ -10,6 +10,7 @@
       "designationEn": "Boeing 747-100",
       "year": "1969",
       "status": "retired",
+      "aircraftId": "b747-100",
       "summary": "1969 年 2 月 9 日首飞，1970 年 1 月 22 日由泛美航空投入纽约—伦敦航线；是首款宽体民航客机，采用部分双层客舱，客运型已全部退役。",
       "sourceIds": ["f1"]
     },
@@ -19,6 +20,7 @@
       "designationEn": "Boeing 747-200",
       "year": "1969",
       "status": "in-service",
+      "aircraftId": "b747-200",
       "summary": "1969 年 10 月 11 日首飞，1971 年由荷兰皇家航空投入运营；增加燃油与最大起飞重量，并衍生 747-200B/F/Combi 等。商业客运已基本退出，但美国空军 VC-25A 与 E-4B 仍以 747-200 平台在役。",
       "sourceIds": ["f1"]
     },
@@ -28,6 +30,7 @@
       "designationEn": "Boeing 747SP",
       "year": "1975",
       "status": "retired",
+      "aircraftId": "b747-sp",
       "summary": "1975 年 7 月 4 日首飞，1976 年由泛美航空投入运营；缩短机身、增大航程的“特殊性能”型，共生产 45 架。客运已退役，现仅存少量试验/公务机。",
       "sourceIds": ["f3"]
     },
@@ -37,6 +40,7 @@
       "designationEn": "Boeing 747-300",
       "year": "1982",
       "status": "in-service",
+      "aircraftId": "b747-300",
       "summary": "1982 年 10 月 5 日首飞，1983 年由瑞士航空投入运营；首次加长上层客舱，共生产 81 架。客运已退出，仍有少量货机在役。",
       "sourceIds": ["f1"]
     },
@@ -46,6 +50,7 @@
       "designationEn": "Boeing 747-400",
       "year": "1988",
       "status": "in-service",
+      "aircraftId": "b747-400",
       "summary": "1988 年 4 月 29 日首飞，1989 年 2 月 9 日由西北航空投入运营；采用翼梢小翼、玻璃座舱和新一代涡扇发动机，是 747 产量最大的系列，客运与货运型仍有大量在役。",
       "sourceIds": ["f4"]
     },
@@ -55,6 +60,7 @@
       "designationEn": "Boeing 747-400F",
       "year": "1993",
       "status": "in-service",
+      "aircraftId": "b747-400f",
       "summary": "全货型，1993 年 5 月 4 日首飞，1993 年 11 月由卢森堡航空投入运营；主要生产至 2009 年，至今仍是洲际货运的主力之一。",
       "sourceIds": ["f4"]
     },
@@ -64,6 +70,7 @@
       "designationEn": "Boeing 747-8F",
       "year": "2010",
       "status": "in-service",
+      "aircraftId": "b747-8f",
       "summary": "2010 年 2 月 8 日首飞，2011 年 10 月交付国泰航空货运；是 747-8 的首个型号，最后一架 747（第 1574 架）即 747-8F，于 2022 年 12 月下线、2023 年 1 月 31 日交付阿特拉斯航空。",
       "sourceIds": ["f2", "f7"]
     },

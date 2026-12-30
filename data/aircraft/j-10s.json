@@ -1,0 +1,215 @@
+{
+  "id": "j-10s",
+  "familyId": "j-10-family",
+  "name": {
+    "zh": "歼-10S",
+    "en": "Chengdu J-10S",
+    "aliases": ["J-10S", "歼-10S 双座型", "J-10AS"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2003-12-26",
+  "introduced": "2005",
+  "summary": "歼-10A 的串列双座教练/多用途型，2003 年 12 月首飞，2005 年完成试飞并服役。该型保留完整作战能力，可承担飞行员改装训练、对地/对海攻击和编队指挥；其表演型歼-10SY 长期随八一飞行表演队使用。",
+  "overview": [
+    {
+      "text": "歼-10S 是为满足歼-10 飞行员改装训练和双座作战需求研制的双座型，前机身拉长以容纳后座，两名飞行员纵列布置于同一座舱罩内，机背加高以安置增加的航电。该型于 2003 年 12 月 26 日首飞，2005 年完成试飞并于年底进入部队服役。",
+      "sourceIds": ["s2", "s3"]
+    },
+    {
+      "text": "歼-10S 并非单纯教练机，除带飞训练外仍保留作战功能，后座可用于武器操作或编队指挥，能执行空战、对地和对海攻击任务。其气动布局、AL-31FN 发动机、脉冲多普勒雷达和武器体系与歼-10A 基本一致，保持 23 mm 机炮、11 个外挂点以及 PL-8/PL-11 等挂载能力。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "歼-10S 的表演改型歼-10SY 随八一飞行表演队使用多年。2023 年该队换装歼-10C 后，形成单座歼-10CY 与双座歼-10SY 搭配的表演机队；2026 年 2 月，三架歼-10SY 与三架歼-10CY 参加第十届新加坡航展并进行飞行表演。",
+      "sourceIds": ["s5", "s7"]
+    }
+  ],
+  "tags": ["双座教练机", "战斗教练机", "多用途战斗机", "歼-10S", "歼-10SY", "trainer", "J-10S"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "串列双座，前座学员/飞行员，后座教员/武器操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "双座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.43, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "wingspan": { "value": 9.75, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "height": { "value": 5.43, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "wingArea": { "value": 39, "unit": "m²", "basis": "reported", "note": "另有约 42 m² 的估计值。", "sourceIds": ["s2"] },
+    "notes": "双座型前机身较歼-10A 加长；不同公开资料的尺寸数据与测量基准存在差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 8840,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "双座型单独空重未见公开，参考歼-10A 的 8,840 kg。",
+      "sourceIds": ["s5"]
+    },
+    "maxTakeoff": { "value": 19277, "unit": "kg", "basis": "reported", "sourceIds": ["s6"] },
+    "notes": "双座型因增加后座和航电，实际空重可能高于歼-10A；具体数值未公开。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2327,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "双座型性能数据多沿用歼-10A 的公开值；另有约 2,450 km/h 的报道。",
+      "sourceIds": ["s4"]
+    },
+    "range": { "value": 3500, "unit": "km", "basis": "reported", "note": "歼-10 系列公开最大航程。", "sourceIds": ["s6"] },
+    "combatRadius": { "value": 1250, "unit": "km", "basis": "reported", "note": "歼-10 系列公开作战半径。", "sourceIds": ["s6"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "sourceIds": ["s4"] },
+    "notes": "双座型的独立性能数据披露有限，表列数值沿用歼-10A 的公开数据。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s4"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "土星 AL-31FN 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 79.43, "unit": "kN", "basis": "reported", "sourceIds": ["s4"] },
+      "thrustAfterburner": { "value": 123, "unit": "kN", "basis": "reported", "note": "另有加力推力约 125 kN 的报道值。", "sourceIds": ["s4", "s6"] },
+      "notes": "歼-10S 沿用歼-10A 的 AL-31FN 发动机。",
+      "sourceIds": ["s2", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（四余度，全权限）",
+    "features": ["串列双座座舱", "近距耦合鸭式三角翼布局", "放宽静安定度（静不稳定）设计", "全权限数字电传飞控"],
+    "notes": "双座型飞控在歼-10A 基础上适配后座操纵与任务系统，具体余度构型未公开。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "以歼-10 系列公开载弹量参考；双座型单独挂载数据未公开。",
+      "sourceIds": ["s4", "s6"]
+    },
+    "hardpoints": 11,
+    "gun": "1× 23 mm GSh-23 双管机炮",
+    "weapons": [
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导空空导弹。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "pl-11",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中距半主动雷达制导空空导弹。",
+        "sourceIds": ["s4"]
+      }
+    ],
+    "notes": "歼-10S 保留与歼-10A 相近的武器接口和作战能力；表演型歼-10SY 的具体武器与拉烟装置配置未在官方资料中逐项说明。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "media": [
+    {
+      "id": "j-10s-changchun-2025",
+      "type": "photo",
+      "src": "/media/aircraft/j-10s/changchun-2025.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2025 年空军航空开放活动（长春）上的歼-10S 双座战斗机",
+      "caption": "2025 年空军航空开放活动（长春）上的歼-10S 双座战斗机。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10S_at_Changchun_Air_Show_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10s-maks-2013",
+      "type": "photo",
+      "src": "/media/aircraft/j-10s/maks-2013.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "歼-10 系列参考图：2013 年莫斯科航展期间八一飞行表演队的歼-10SY 双座表演机",
+      "caption": "歼-10 系列参考图：2013 年 MAKS 航展期间在莫斯科茹科夫斯基机场拍摄的歼-10SY 双座表演机（歼-10S 的表演队改型，八一飞行表演队涂装）。",
+      "author": "Aktug Ates",
+      "license": { "name": "GFDL 1.2", "url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_J10S,_China_-_Air_Force_JP7665277.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "s2",
+      "title": "歼-10",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "96227909"
+    },
+    {
+      "id": "s3",
+      "title": "Enter a More Vigorous Dragon.",
+      "publisher": "Asian Military Review",
+      "url": "https://www.asianmilitaryreview.com/2018/05/enter-a-more-vigorous-dragon/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "J-10 (Jian 10) Vigorous Dragon Multirole Tactical Fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/j-10",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "歼-10",
+      "publisher": "中国经济网",
+      "url": "http://adimg.ce.cn/aero/aircraft/avic/J_10/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "J-10s carry out flight shows in Singapore",
+      "publisher": "China Daily（ECNS）",
+      "url": "http://www.ecns.cn/m/news/sci-tech/2026-02-06/detail-iheznyiy1142229.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

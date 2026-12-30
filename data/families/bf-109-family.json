@@ -1,0 +1,72 @@
+{
+  "id": "bf-109-family",
+  "name": { "zh": "梅塞施密特 Bf 109 系列", "en": "Messerschmitt Bf 109 family" },
+  "aliases": ["Bf 109", "Me 109", "Bf109", "Me109"],
+  "summary": "Bf 109 家族从 1935 年的 V1 原型发展而来，经 Bf 109E、F、G、K 等改型持续改进，是德国空军在二战中的主力战斗机，战后仍在多国服役。",
+  "timeline": [
+    {
+      "id": "bf-109-v1",
+      "designation": "Bf 109 V1",
+      "designationEn": "Bf 109 V1 prototype",
+      "year": "1935",
+      "status": "prototype",
+      "summary": "1935 年 5 月 29 日首飞，装 Jumo 210A 发动机；V1（民用注册 D-IABI）是 Bf 109 系列的开端。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "bf-109-e",
+      "designation": "Bf 109E“Emil”",
+      "designationEn": "Bf 109E Emil",
+      "year": "1938",
+      "status": "retired",
+      "aircraftId": "bf-109e-3",
+      "summary": "1938 年开始生产、1939 年服役；换装 DB 601A 直喷发动机，成为不列颠空战主力，E-1/B 可挂 250 kg 炸弹。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "bf-109g-6",
+      "designation": "Bf 109G-6“Gustav”",
+      "designationEn": "Bf 109G-6 Gustav",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "bf-109g-6",
+      "summary": "1942 年首飞、1943 年起大量服役；装 DB 605A-1、20 mm 轴炮和 2 挺 13 mm 机枪，产量约 12,000 架，是 G 系列主力。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "bf-109-k-4",
+      "designation": "Bf 109K-4“Kurfürst”",
+      "designationEn": "Bf 109K-4 Kurfürst",
+      "year": "1944",
+      "status": "retired",
+      "summary": "1944 年末服役的 K 系列量产型，装 DB 605D（最大约 2,000 PS）、1 门 30 mm MK 108 轴炮和 2 挺 13 mm 机枪，采用固定尾轮，是 Bf 109 最后的主要量产型。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Messerschmitt Bf 109",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Messerschmitt Bf 109 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Messerschmitt Bf 109 G-6/R3",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/messerschmitt-bf-109-g-6r3/nasm_A19600327000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

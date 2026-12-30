@@ -1,0 +1,79 @@
+{
+  "id": "ch-53-family",
+  "name": { "zh": "CH-53“海上种马/超级种马”系列", "en": "Sikorsky CH-53 family" },
+  "aliases": ["CH-53", "Sea Stallion", "Super Stallion", "Sea Dragon", "King Stallion", "海上种马", "超级种马", "海龙", "国王种马"],
+  "summary": "西科斯基为美国海军陆战队研制的重型运输直升机家族，从双发 CH-53A 发展到三发 CH-53E，再到采用电传飞控的 CH-53K，长期承担重型装备吊运、两栖补给和战斗搜救任务。",
+  "timeline": [
+    {
+      "id": "ch-53a",
+      "designation": "CH-53A",
+      "designationEn": "Sikorsky CH-53A Sea Stallion",
+      "year": "1964",
+      "status": "retired",
+      "summary": "家族首个量产型，YCH-53A 1964 年 10 月 14 日首飞，1966 年开始交付；采用两台 T64 发动机和六叶主旋翼，曾大量用于越南战争。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-53d",
+      "designation": "CH-53D",
+      "designationEn": "Sikorsky CH-53D Sea Stallion",
+      "year": "1969",
+      "status": "retired",
+      "summary": "CH-53A 的改进型，1969 年 3 月开始交付美国海军陆战队；换装更大功率发动机和复合材料桨叶，美国海军陆战队于 2012 年退出现役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ch-53e",
+      "designation": "CH-53E“超级种马”",
+      "designationEn": "Sikorsky CH-53E Super Stallion",
+      "year": "1981",
+      "status": "in-service",
+      "aircraftId": "ch-53e",
+      "summary": "三发重型运输型，1974 年 YCH-53E 首飞，1981 年 2 月进入美国海军陆战队服役；七叶主旋翼和后倾尾桨，外挂载荷约 16.3 吨，正由 CH-53K 逐步替换。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "ch-53k",
+      "designation": "CH-53K“国王种马”",
+      "designationEn": "Sikorsky CH-53K King Stallion",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "新一代重型运输型，2015 年 10 月首飞，2018 年开始交付，2022 年 4 月达到初始作战能力；采用三台 GE T408 发动机、复合材料桨叶和电传飞控，外挂能力约为 CH-53E 的三倍。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sikorsky CH-53E Super Stallion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_CH-53E_Super_Stallion",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "CH-53E Super Stallion",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/product/CH-53E-Super-Stallion",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Sikorsky Wins $717 Million Award to Sustain Super Stallion and Sea Dragon Aircraft for the U.S. Marine Corps and U.S. Navy",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2018-11-05-Sikorsky-Wins-717-Million-Award-to-Sustain-Super-Stallion-and-Sea-Dragon-Aircraft-for-the-U-S-Marine-Corps-and-U-S-Navy",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Sikorsky CH-53K King Stallion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_CH-53K_King_Stallion",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

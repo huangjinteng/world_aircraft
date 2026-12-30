@@ -1,0 +1,138 @@
+{
+  "id": "l-1011-1",
+  "familyId": "l-1011-family",
+  "name": {
+    "zh": "洛克希德 L-1011-1“三星”",
+    "en": "Lockheed L-1011-1 TriStar",
+    "aliases": ["L-1011-1", "L-1011 TriStar", "TriStar 1", "洛克希德三星"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed", "role": "prime", "note": "洛克希德公司研制与生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1970-11-16",
+  "introduced": "1972-04-26",
+  "retired": "2008",
+  "summary": "洛克希德 L-1011“三星”宽体三发的首个生产型，1970 年 11 月 16 日首飞、1972 年 4 月 26 日由东方航空投入运营。采用三台 RB211 涡扇、S 导管中线进气道和三人制驾驶舱，典型混合布局 256 座，是继波音 747 和 DC-10 之后第三款投入运营的宽体客机。共生产 160 架，L-1011-1 已退出定期客运；整个系列最后一架飞行的 Stargazer 平台于 2023 年 10 月停飞。",
+  "overview": [
+    {
+      "text": "洛克希德在 1960 年代末进入宽体客机市场，L-1011 采用三台 Rolls-Royce RB211 涡扇，其中中线发动机通过垂直尾翼根部的 S 导管进气。由于 RB211 研制延迟和财务困难，项目推迟约两年；1970 年 11 月 16 日原型首飞，1972 年 4 月 26 日由东方航空投入运营，是继 747 和 DC-10 之后第三款投入使用的宽体客机。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "-1 采用后掠翼、全动平尾、液压助力操纵和自动着陆系统，并配有自动下降控制系统；三人制驾驶舱包括机长、副驾驶和飞行工程师。机身长 54.2 m，典型混合布局 256 座，按 10 列布局的出口限制最多 400 座；三台 RB211-22 涡扇单台推力 42,000 lbf。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "L-1011-1 主要服务美国国内干线，东方航空、达美航空、环球航空等是主要客户；共生产 160 架，其中 119 架在 1972–1975 年间完成。该型后来发展出 -100、-200、-500 等型号；由于 RB211 供应问题和销量不足，洛克希德于 1984 年停产并退出民用客机业务，L-1011 系列总产量为 250 架。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "L-1011-1 的定期客运在 2000 年代陆续结束，L-1011 系列的定期航班持续到 2008 年前后。最后一架飞行的 L-1011 是由早期机体改装的 Stargazer 空中发射平台，最后一次记录飞行在 2023 年 10 月 21 日；此后没有 L-1011 保持飞行。德尔塔飞行博物馆保存着用于试飞的原型 L-1011。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["宽体客机", "三发客机", "远程客机", "洛克希德L-1011", "三星", "RB211", "自动着陆", "已退役"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "机长、副驾驶与飞行工程师" },
+    "passengers": { "typical": 256, "max": 400, "note": "典型混合布局 256 座；按 10 列布局的 FAA 出口限制为 400 座，实际运营中未采用该上限" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 54.17, "unit": "m", "basis": "reported", "note": "177 ft 8.5 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 47.35, "unit": "m", "basis": "reported", "note": "155 ft 4 in", "sourceIds": ["s1"] },
+    "height": { "value": 16.87, "unit": "m", "basis": "reported", "note": "55 ft 4 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 321.1, "unit": "m²", "basis": "reported", "note": "3,456 ft²", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 109634, "unit": "kg", "basis": "reported", "note": "241,700 lb，使用空重（OEW）", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 195045, "unit": "kg", "basis": "reported", "note": "430,000 lb；-100/-200/-500 分别提高到 466,000/510,000 lb", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 998, "unit": "km/h", "basis": "reported", "note": "539 kn（约 26,200 ft）；Mmo 为 Mach 0.9", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 963, "unit": "km/h", "basis": "reported", "note": "520 kn（约 30,000 ft）", "sourceIds": ["s1"] },
+    "range": { "value": 4963, "unit": "km", "basis": "reported", "note": "2,680 nmi，最大载客与行李条件", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 7871, "unit": "km", "basis": "reported", "note": "4,250 nmi，最大燃油条件", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12802, "unit": "m", "basis": "reported", "note": "42,000 ft", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "Rolls-Royce RB211-22B",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 186.8, "unit": "kN", "basis": "reported", "note": "单台 42,000 lbf；规格表记作 RB.211-22，-200 换装 RB211-524B", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞行操纵（非电传）+ 自动飞行控制系统",
+    "features": ["全动平尾", "自动着陆（autoland）", "自动下降控制系统", "常规驾驶盘操纵"],
+    "note": "L-1011 以自动着陆、全动平尾和三人制驾驶舱为特征；主操纵面采用液压助力，未采用全电传飞控。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧四轮小车",
+    "notes": "可收放前三点式起落架，主起落架为四轮小车。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/l-1011-1/hero.jpg",
+      "alt": "达美航空洛克希德 L-1011-1“三星”客机进近劳德代尔堡机场，1998 年",
+      "caption": "达美航空洛克希德 L-1011-1（N1732D）进近劳德代尔堡-好莱坞国际机场，1998 年 1 月 30 日。",
+      "author": "Aero Icarus",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:11df_-_Delta_Air_Lines_Lockheed_L-1011_TriStar_1;_N1732D@FLL;30.01.1998_(5016025629).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "lockheed-l-1011-1",
+      "type": "photo",
+      "src": "/media/aircraft/l-1011-1/lockheed-l-1011-1.jpg",
+      "alt": "洛克希德公司的 L-1011-1“三星”客机在静态展示现场，周围有参观人群",
+      "caption": "洛克希德公司（制造商）的 L-1011-1“三星”客机在静态展示活动中，机身带有 Lockheed TriStar 涂装，Jon Proctor 摄。",
+      "author": "Jon Proctor",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_L-1011-1_Tristar,_Lockheed_JP5893645.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/l-1011-1/cabin.jpg",
+      "alt": "环球航空 L-1011“三星”经济舱客舱，可见蓝色座椅与弧形行李架",
+      "caption": "环球航空（TWA）L-1011“三星”经济舱客舱，座椅于 1978 年底安装；作为 L-1011 系列客舱参考图。",
+      "author": "ConvairsForever, Altair78 (derivative work)",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TWA_Lockheed_L-1011_Tristar_coach_cabin.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Lockheed L-1011 TriStar", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lockheed_L-1011_TriStar", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Prototype Lockheed L-1011", "publisher": "Delta Flight Museum", "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/prototype-lockheed-l-1011", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "s3", "title": "53 Years Since Its First Flight: 5 Fun Facts About The Lockheed L-1011 'TriStar'", "publisher": "Simple Flying", "url": "https://simpleflying.com/lockheed-tristar-fun-facts-list/", "accessedAt": "2026-12-30", "type": "news" },
+    { "id": "s4", "title": "Type Certificate Data Sheet A23WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/5342E492984E8616862576AC0055FEB3.0001?modalOpened=true", "accessedAt": "2026-12-30", "type": "official" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

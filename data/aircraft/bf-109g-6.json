@@ -1,0 +1,172 @@
+{
+  "id": "bf-109g-6",
+  "familyId": "bf-109-family",
+  "name": {
+    "zh": "梅塞施密特 Bf 109G-6“古斯塔夫”",
+    "en": "Messerschmitt Bf 109G-6 Gustav",
+    "aliases": ["Bf 109G-6", "Me 109G-6", "Gustav", "古斯塔夫"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["de"],
+  "organizations": [{ "id": "messerschmitt", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1942",
+  "introduced": "1943",
+  "summary": "Bf 109G 系列中产量最大的改型，1943 年起大量装备德国空军。它换装 DB 605 发动机与 13 mm 机枪，是二战中后期梅塞施密特的主力战斗机，也被多个轴心国及盟国使用。",
+  "overview": [
+    {
+      "text": "Bf 109G-6 是 G 系列的核心亚型，1943 年起在雷根斯堡等地量产，总产量约 12,000 架，是 Bf 109 家族中产量最大的单一改型。它在 G-4 基础上换装 DB 605A-1 发动机并取消座舱加压，以简化生产、提高出勤率。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机装 1 门 20 mm MG 151/20 发动机轴炮和 2 挺 13 mm MG 131 机枪，机腹挂架可带 SC 250 炸弹或 300 L 副油箱。由于重量增加、翼载较高且主轮距窄，G-6 的起降操纵对飞行员要求较高；它先后在东线、地中海和帝国防空战中承担制空、护航与战斗轰炸任务。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "德国空军", "Bf 109", "Gustav", "活塞战斗机", "截击机", "WWII", "Luftwaffe"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.95, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.925, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 2.6, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 16.05, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 2247, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 3400, "unit": "kg", "basis": "reported", "note": "G-6 最大起飞重量；正常起飞重量约 3,148 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 642,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,300 m 高度；4,000 m 约 588 km/h，8,000 m 约 622 km/h，海平面约 530 km/h。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 590, "unit": "km/h", "basis": "reported", "note": "6,000 m 高度。", "sourceIds": ["s1"] },
+    "range": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开规格为 880–1,144 km，取中间代表值；实际随高度、构型和副油箱使用情况变化。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 1994, "unit": "km", "basis": "reported", "note": "带 300 L 副油箱；不带副油箱约 1,144 km。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 22.7, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 196, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Daimler-Benz DB 605A-1",
+      "type": "倒置 V12 液冷活塞发动机，配机械增压器",
+      "power": { "value": 1085, "unit": "kW", "basis": "reported", "note": "起飞功率 1,475 PS；驱动 3 叶 VDM 恒速螺旋桨。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（推拉杆与钢索）",
+    "features": ["副翼与升降舵采用推拉杆操纵", "方向舵采用钢索操纵", "自动前缘缝翼", "可调水平尾翼", "无动力助力"],
+    "notes": "机械操纵系统简单可靠，但高速时杆力较大；自动缝翼和可调水平尾翼用于改善低速与俯仰配平。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式，主轮向内收入机翼，尾轮可收放",
+    "notes": "主轮距窄，起降滑跑方向稳定性要求高；机腹可挂 SC 250 炸弹或副油箱。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 250,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "机腹挂架挂 1×250 kg SC 250 或 4×50 kg 小型炸弹；也可换挂 300 L 副油箱。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 1,
+    "gun": "1× 20 mm MG 151/20 发动机轴炮（200 发）；2× 13 mm MG 131 同步机枪（各 300 发）",
+    "weapons": [
+      {
+        "weaponId": "sc-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "G-6 以机腹挂架携带 1 枚 SC 250；部分任务构型改用 4×50 kg 炸弹。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "G-6/U4 改型将轴炮换成 30 mm MK 108；Rüstsatz VI 翼下吊舱可加装 2×20 mm MG 151/20，但会降低性能。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/bf-109g-6/hero.jpg",
+      "width": 3888,
+      "height": 2592,
+      "alt": "Bf 109G-6 战斗机停放展示",
+      "caption": "Bf 109G-6 战斗机，机鼻可见 G 型特有的增压器进气口与机枪整流罩",
+      "author": "Grzegorz Jereczek",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Bf_109G-6_(7964755632).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "radio-detail",
+      "type": "detail",
+      "src": "/media/aircraft/bf-109g-6/radio-detail.jpg",
+      "width": 5184,
+      "height": 3456,
+      "alt": "Bf 109G-6 使用的 FuG 16 Z 机载电台",
+      "caption": "Bf 109G-6 使用的 FuG 16 Z 机载电台，芬兰空军通信博物馆展品",
+      "author": "MKFI",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FuG_16_Z_radio_Messerschmitt_Bf_109_G-6_1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "side-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/bf-109g-6/side-view.jpg",
+      "width": 6293,
+      "height": 2603,
+      "alt": "Bf 109G-6 侧视图",
+      "caption": "Bf 109G-6 侧视图（Björn Huber 绘）",
+      "author": "Björn Huber (B. Huber)",
+      "license": { "name": "CC BY-SA 2.0 de", "url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Bf_109_G-6.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Messerschmitt Bf 109",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Messerschmitt Bf 109 G-6/R3",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/messerschmitt-bf-109-g-6r3/nasm_A19600327000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

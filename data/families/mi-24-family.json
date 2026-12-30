@@ -1,0 +1,79 @@
+{
+  "id": "mi-24-family",
+  "name": { "zh": "Mi-24“雌鹿”系列", "en": "Mil Mi-24 Hind family" },
+  "aliases": ["Mi-24", "Mi-25", "Mi-35", "Hind", "雌鹿", "米-24", "米-35"],
+  "summary": "苏联米里设计局研制的武装运输直升机家族，Mi-24 自 1972 年进入苏军服役后衍生出 Mi-24V、Mi-24P 及出口型 Mi-25/Mi-35 等改型，兼具反装甲火力、人员运输和强大的战场生存力。",
+  "timeline": [
+    {
+      "id": "mi-24",
+      "designation": "Mi-24（Mi-24A）",
+      "designationEn": "Mil Mi-24 Hind-A",
+      "year": "1969",
+      "status": "retired",
+      "summary": "家族首个量产型，原型于 1969 年 9 月首飞，1971 年投产、1972 年进入苏军服役；采用机头 12.7 mm 机枪转塔和“蝈蝈”反坦克导弹，后期被 Mi-24D/V 取代。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mi-24v",
+      "designation": "Mi-24V",
+      "designationEn": "Mil Mi-24V Hind-E",
+      "year": "1976",
+      "status": "in-service",
+      "summary": "Mi-24D 的动力与武器升级型，1976 年起成为最广泛的量产型；换装 TV3-117V 发动机和 9K114“旋风”反坦克导弹，保留 8 人运输舱，仍有多国使用。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "mi-24p",
+      "designation": "Mi-24P",
+      "designationEn": "Mil Mi-24P Hind-F",
+      "year": "1981",
+      "status": "in-service",
+      "aircraftId": "mi-24p",
+      "summary": "1975 年开始测试、1981 年 4 月投产的炮兵型，用固定式双管 30 mm GSh-30K 机炮取代机头转塔机枪，增强反装甲和近距支援火力；俄罗斯等国仍在使用。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "mi-35m",
+      "designation": "Mi-35M",
+      "designationEn": "Mil Mi-35M Hind-E",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "Mi-24V 的深度现代化出口型，原型 1999 年 3 月首飞，换装 VK-2500 发动机、短翼和固定式起落架，采用 X 型尾桨并加装光电转塔与现代化航电；多国已采购。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-24",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ми-24",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-24",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Mi-35P",
+      "publisher": "Rosoboronexport",
+      "url": "http://roe.ru/en/production/aerospace-forces/helicopters/combat-and-combat-transport-helicopters/mi-35p/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Реинкарнация стального «Крокодила»",
+      "publisher": "Независимое военное обозрение",
+      "url": "https://nvo.ng.ru/nvo/2021-09-16/6_1158_mi35.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

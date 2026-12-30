@@ -1,0 +1,59 @@
+{
+  "id": "l-1011-family",
+  "name": { "zh": "洛克希德 L-1011“三星”系列", "en": "Lockheed L-1011 TriStar family" },
+  "aliases": ["L-1011", "TriStar", "三星", "L-1011 家族", "Lockheed TriStar"],
+  "summary": "洛克希德 1970 年代进入宽体客机市场的三发系列，以 RB211 涡扇、S 导管尾发、全动平尾和自动着陆为标志；从国内/中程的 L-1011-1 发展到增程的 -100、换发的 -200、缩短机身的远程 -500 及增重改装 -150，共生产 250 架。因 RB211 延误和销量不足，洛克希德在 1984 年停产后退出民用客机业务。",
+  "timeline": [
+    {
+      "id": "l-1011-1",
+      "designation": "L-1011-1",
+      "designationEn": "Lockheed L-1011-1 TriStar",
+      "year": "1970",
+      "status": "retired",
+      "aircraftId": "l-1011-1",
+      "summary": "首个生产型，1970 年 11 月 16 日首飞、1972 年 4 月 26 日由东方航空投入运营；典型混合布局 256 座，共生产 160 架。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "l-1011-100",
+      "designation": "L-1011-100",
+      "designationEn": "Lockheed L-1011-100 TriStar",
+      "year": "1975",
+      "status": "retired",
+      "summary": "第二个生产型，1975 年首飞、6 月开始交付；增加中央油箱并提高最大起飞重量，航程增加约 930 mi（1,500 km），沙特航空和国泰航空为首批客户。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "l-1011-200",
+      "designation": "L-1011-200",
+      "designationEn": "Lockheed L-1011-200 TriStar",
+      "year": "1976",
+      "status": "retired",
+      "summary": "1976 年推出的换发型，装 RB211-524B 以改善高温高原性能；机体与 -100 相同，1977 年 5 月 28 日交付沙特航空，共生产 24 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "l-1011-500",
+      "designation": "L-1011-500",
+      "designationEn": "Lockheed L-1011-500 TriStar",
+      "year": "1978",
+      "status": "retired",
+      "summary": "最后一款新造型，1978 年 10 月 16 日首飞、1979 年 5 月 7 日由英国航空投入运营；机身缩短 14 ft、翼展增大，换装 RB211-524B，典型混合布局 246 座，最大起飞重量 510,000 lb，航程约 5,200 nmi。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "l-1011-150",
+      "designation": "L-1011-150",
+      "designationEn": "Lockheed L-1011-150 TriStar",
+      "year": "1989",
+      "status": "retired",
+      "summary": "L-1011-1 的增重改装型，最大起飞重量提高到 470,000 lb（约 213 t）；首架由 MBB 在德国 Lemwerder 改装，1989 年 5 月 11 日交付加拿大 Air Transat，仅作为改装方案提供，未新造。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "Lockheed L-1011 TriStar", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lockheed_L-1011_TriStar", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "Prototype Lockheed L-1011", "publisher": "Delta Flight Museum", "url": "https://deltamuseum.org/experiences/exhibits/aircraft-on-view-inside/inside-exhibits/prototype-lockheed-l-1011", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "f3", "title": "53 Years Since Its First Flight: 5 Fun Facts About The Lockheed L-1011 'TriStar'", "publisher": "Simple Flying", "url": "https://simpleflying.com/lockheed-tristar-fun-facts-list/", "accessedAt": "2026-12-30", "type": "news" }
+  ]
+}

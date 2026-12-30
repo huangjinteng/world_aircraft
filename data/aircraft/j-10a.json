@@ -1,0 +1,261 @@
+{
+  "id": "j-10a",
+  "familyId": "j-10-family",
+  "name": {
+    "zh": "歼-10A",
+    "en": "Chengdu J-10A",
+    "aliases": ["J-10A", "歼-10A 猛龙", "F-10A", "FC-20"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2002-06-28",
+  "introduced": "2004",
+  "summary": "歼-10 的首个量产单座型，2002 年 6 月生产标准型首飞，2004 年设计定型并进入空军服役；换装 KLJ-3 脉冲多普勒雷达、增加空中受油能力，可挂 PL-8、PL-11，并在后期兼容 PL-12，2014 年停产。",
+  "overview": [
+    {
+      "text": "歼-10A 是歼-10 的单座量产型。其第 0 批预生产型于 2002 年 6 月 28 日安装 AL-31FN 首飞；2003 年 2 月首架量产标准飞机交付空军第 13 试飞团，同年 12 月完成试验并具备作战能力，2004 年设计定型并正式服役。该型是歼-10 系列第一种大批量装备的型号，2014 年停产，出口编号为 F-10A/FC-20。",
+      "sourceIds": ["s2", "s3", "s5", "s7"]
+    },
+    {
+      "text": "歼-10A 换装 KLJ-3（1473H 型）脉冲多普勒火控雷达，增加空中受油探管和塔康导航天线，改进座舱显示与航电；保留 23 mm 机炮和 11 个外挂点，可挂 PL-8 近距弹、PL-11 半主动雷达中距弹，后期具备发射 PL-12 主动雷达制导导弹的能力，并可执行对地、对海精确打击任务。",
+      "sourceIds": ["s2", "s3", "s5", "s8"]
+    },
+    {
+      "text": "歼-10A 是歼-10S 双座型和歼-10B/C 改进型的直接基础，长期使用俄制 AL-31FN 发动机。随着歼-10B/C 批量服役，歼-10A 逐步退出一线，但按 2023 年的公开估计仍有 200 余架在役；具体数量随部队换装而变化，官方未公布。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["多用途战斗机", "单发", "脉冲多普勒雷达", "第三代战斗机", "歼-10A", "multirole", "J-10A"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 16.43, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "wingspan": { "value": 9.75, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "height": { "value": 5.43, "unit": "m", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "wingArea": { "value": 39, "unit": "m²", "basis": "reported", "note": "另有约 42 m² 的估计值。", "sourceIds": ["s2"] },
+    "notes": "不同公开资料的尺寸数据与测量基准存在差异，空速管是否计入会影响机长数值。"
+  },
+  "weights": {
+    "empty": {
+      "value": 8840,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "新华网公开的歼-10A 空重；另有约 9,750 kg 的歼-10 系列报道值。",
+      "sourceIds": ["s4", "s5"]
+    },
+    "maxTakeoff": { "value": 19277, "unit": "kg", "basis": "reported", "sourceIds": ["s5", "s6"] },
+    "notes": "最大起飞重量另有 19.277 t 的公开表述，与表列数值一致。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2327,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大速度；另有约 2,450 km/h 等不同公开值。",
+      "sourceIds": ["s4"]
+    },
+    "range": {
+      "value": 3500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开资料所列最大航程；另有约 1,850 km 的报道值，可能对应不同任务或副油箱条件。",
+      "sourceIds": ["s4", "s6"]
+    },
+    "combatRadius": {
+      "value": 1250,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开资料所列作战半径；另有约 550 km 的报道值。",
+      "sourceIds": ["s4", "s6"]
+    },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "sourceIds": ["s4"] },
+    "notes": "公开资料对歼-10A 的航程、作战半径和升限记载不尽一致，表列数值为常见报道值。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s4"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "土星 AL-31FN 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 79.43, "unit": "kN", "basis": "reported", "sourceIds": ["s4"] },
+      "thrustAfterburner": {
+        "value": 123,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "另有加力推力约 125 kN 的报道值。",
+        "sourceIds": ["s4", "s6", "s8"]
+      },
+      "notes": "歼-10A 量产型使用俄制 AL-31FN；后续改型逐步换装国产 WS-10 系列。",
+      "sourceIds": ["s3", "s4", "s8"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（四余度，全权限）",
+    "features": ["近距耦合鸭式三角翼布局", "放宽静安定度（静不稳定）设计", "全权限数字电传飞控", "腹部进气道"],
+    "notes": "公开资料称歼-10 系列使用四余度数字电传飞控；歼-10A 的具体控制律与余度参数未公开。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "新华网与中国经济网所列载弹量；另有约 4,500 kg 的外挂载荷报道。",
+      "sourceIds": ["s4", "s5", "s6"]
+    },
+    "hardpoints": 11,
+    "gun": "1× 23 mm GSh-23 双管机炮",
+    "weapons": [
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "近距红外制导空空导弹。",
+        "sourceIds": ["s4", "s5"]
+      },
+      {
+        "weaponId": "pl-11",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中距半主动雷达制导空空导弹。",
+        "sourceIds": ["s4", "s5"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "后期整合的主动雷达制导中距空空导弹。",
+        "sourceIds": ["s5"]
+      }
+    ],
+    "notes": "新华网将 PL-8、PL-11、PL-12 并列为歼-10A 的典型空空武器；PL-12 为后期整合能力，各批次具体挂载构型可能不同。",
+    "sourceIds": ["s4", "s5"]
+  },
+  "media": [
+    {
+      "id": "j-10a-zhuhai-2008",
+      "type": "photo",
+      "src": "/media/aircraft/j-10a/zhuhai-2008.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2008 年珠海航展上的歼-10A 战斗机（机号 50655）",
+      "caption": "2008 年珠海航展上的歼-10A 战斗机（机号 50655）。",
+      "author": "Li Pang",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_-_Air_Force_Chengdu_J-10A.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10a-museum-2017",
+      "type": "photo",
+      "src": "/media/aircraft/j-10a/museum-2017.jpg",
+      "width": 2000,
+      "height": 1000,
+      "alt": "2017 年中国人民革命军事博物馆展出的歼-10A 战斗机",
+      "caption": "2017 年中国人民革命军事博物馆建军 90 周年主题展览上展出的歼-10A 战斗机。",
+      "author": "Tyg728",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10_Fighter_aircraft_20170902.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10a-pl-8",
+      "type": "photo",
+      "src": "/media/aircraft/j-10a/pl-8.jpg",
+      "width": 6048,
+      "height": 4032,
+      "alt": "翼下携带 PL-8 空空导弹的歼-10A 战斗机",
+      "caption": "歼-10A 战斗机资料图（同型机），翼下可见 PL-8 近距空空导弹。",
+      "author": "中华民国国防部",
+      "license": { "name": "GWOIA（政府网站资料开放宣告）", "url": "https://www.mnd.gov.tw/Publish.aspx?p=74608&title=%E7%B6%B2%E7%AB%99%E8%81%B2%E6%98%8E&Types=%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAAF_J-10A_-_1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "s2",
+      "title": "歼-10",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "96227909"
+    },
+    {
+      "id": "s3",
+      "title": "Enter a More Vigorous Dragon.",
+      "publisher": "Asian Military Review",
+      "url": "https://www.asianmilitaryreview.com/2018/05/enter-a-more-vigorous-dragon/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "J-10 (Jian 10) Vigorous Dragon Multirole Tactical Fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/j-10",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华网（转引新京报）",
+      "url": "http://www.xinhuanet.com//mil/2015-09/06/c_128198674_8.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "歼-10",
+      "publisher": "中国经济网",
+      "url": "http://adimg.ce.cn/aero/aircraft/avic/J_10/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "美媒称我歼10升级版战力强大 美军视其为F15C强大威胁",
+      "publisher": "参考消息（新浪军事转载）",
+      "url": "http://mil.news.sina.com.cn/2018-06-14/doc-ihcyszrz1845414.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

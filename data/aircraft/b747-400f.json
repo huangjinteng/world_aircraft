@@ -1,0 +1,235 @@
+{
+  "id": "b747-400f",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747-400F",
+    "en": "Boeing 747-400F",
+    "aliases": ["747-400F", "B747-400F", "747-400 Freighter"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "研制、总装与客户支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1993-05-04",
+  "introduced": "1993-11-17",
+  "summary": "747-400F 是 747-400 的全货型，1993 年 5 月 4 日首飞、1993 年 11 月 17 日由卢森堡国际货运航空投入运营。它沿用 -400 的机翼、发动机和航电，但保留经典 747 的短上层舱，配可上翻的机头货门，最大结构业载约 122.9 t；截至 2026 年仍是洲际全货运的重要机型。",
+  "overview": [
+    {
+      "text": "747-400F 保留 747-400 的机翼、燃油系统和驾驶舱，但为减轻空重采用经典 747 的短上层舱，机身主舱无客窗。首架于 1993 年 5 月 4 日首飞，1993 年 11 月 17 日由卢森堡国际货运航空投入运营；波音共交付 126 架，最后一架于 2008 年 8 月交付日本货物航空。最后生产的 747-400 系列货机为 2009 年 12 月交付的 -400ERF。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机以机头货门为主要特色：货门向上翻开后，可用电动滚轮直接装入最长约 12 m（40 ft）的集装箱或货板；主舱可选装侧货门以装载更高的货物，下货舱侧门可容纳高度不超过约 163 cm 的集装货物。按波音机场规划文件的集装箱口径，主货舱 530 m³、下货舱 157 m³、散货舱 15 m³。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "747-400F 的最大起飞重量为 875,000 lb（396,893 kg），使用空重约 165,086 kg，最大结构业载 122,944 kg；在较低重量构型下最大结构业载为 111,604 kg，运营方按密度和航段给出的最大商业业载约 112,900 kg。货机航程随业载变化，典型最大设计航程约 8,250 km，至今仍在洲际货运中广泛使用。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["全货机", "宽体货机", "四发货机", "波音747", "747-400F", "洲际货运"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组" },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "全货型，无旅客座位。EASA TCDS 允许上层舱最多 6 名随机人员，但不计入旅客座位。"
+    },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 70.66, "unit": "m", "basis": "official", "sourceIds": ["s3"] },
+    "wingspan": { "value": 64.44, "unit": "m", "basis": "official", "sourceIds": ["s3"] },
+    "height": { "value": 19.33, "unit": "m", "basis": "official", "sourceIds": ["s3"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 165086,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "363,954 lb；波音 ACAP 的使用空重按标准设备列示，实际随设备和构型变化。",
+      "sourceIds": ["s2"]
+    },
+    "maxTakeoff": {
+      "value": 396893,
+      "unit": "kg",
+      "basis": "official",
+      "note": "875,000 lb；EASA TCDS 取 396,894 kg。早期/较低重量构型另列 800,000–870,000 lb。",
+      "sourceIds": ["s2", "s3"]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 122944,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "870,000/875,000 lb 起飞重量构型的最大结构业载 271,046 lb；较低构型为 111,604 kg（246,046 lb）。Polar Air Cargo 公布的 747-400F 最大商业业载为 112,900 kg（249,100 lb），差异来自使用空重和业载密度口径。",
+      "sourceIds": ["s2", "s4"]
+    },
+    "volume": {
+      "value": 702,
+      "unit": "m³",
+      "basis": "calculated",
+      "note": "按波音 ACAP 的集装箱口径合计：主货舱 530 m³ + 下货舱 157 m³ + 散货舱 15 m³ = 702 m³；主货舱按 29 个 10 ft 集装箱计，实际容积随货板/集装箱配置变化。",
+      "sourceIds": ["s2"]
+    },
+    "notes": "主舱机头货门和可选侧货门；下货舱设侧货门，可装高度约 64 in（163 cm）以内的集装货物。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.92,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "EASA TCDS 的 VMO/MMO 为 375 KCAS / Mach 0.92。",
+      "sourceIds": ["s3"]
+    },
+    "cruiseSpeed": {
+      "value": 0.85,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "波音 ACAP 的业载—航程图按 Mach 0.85 巡航给出；Polar Air Cargo 列巡航速度约 902 km/h。",
+      "sourceIds": ["s2", "s4"]
+    },
+    "range": {
+      "value": 8250,
+      "unit": "km",
+      "basis": "reported",
+      "note": "Polar Air Cargo 列最大设计航程 4,455 nmi（8,250 km）；航程随商业业载、发动机和构型变化。",
+      "sourceIds": ["s4"]
+    },
+    "serviceCeiling": {
+      "value": 13750,
+      "unit": "m",
+      "basis": "official",
+      "note": "45,100 ft 压力高度。",
+      "sourceIds": ["s3"]
+    },
+    "notes": "全货型性能受业载和航段影响很大；航程数据按公开的最大设计航程口径。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney PW4056、GE CF6-80C2B1F 或 Rolls-Royce RB211-524G/H（选装）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 252.4,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "按 PW4056 列单台约 252.4 kN；不同发动机选项的推力和涵道比不同。",
+        "sourceIds": ["s2", "s3"]
+      },
+      "sourceIds": ["s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规钢索-液压助力主操纵，配双人玻璃座舱（非全电传飞控）",
+    "features": [
+      "EFIS 电子飞行仪表与飞行管理计算机",
+      "发动机全权限数字控制（FADEC）",
+      "副翼、升降舵、方向舵和扰流板由液压作动",
+      "加长翼尖与翼梢小翼",
+      "双人制驾驶舱"
+    ],
+    "notes": "747-400F 与客机共享 -400 的飞控和航电架构，主飞行操纵仍为钢索-液压体系。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，每侧四组四轮主起落架小车",
+    "notes": "可收放前三点式起落架，采用碳刹车。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-400f/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "卢森堡货运航空 747-4R7F(SCD) 货机飞行中",
+      "caption": "卢森堡货运航空（Cargolux）747-4R7F(SCD) 货机飞行中，摄于洛杉矶（2010 年）",
+      "author": "Dale Coleman",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-4R7F(SCD),_Cargolux_Airlines_International_JP7244942.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "loading",
+      "type": "photo",
+      "src": "/media/aircraft/b747-400f/loading.jpg",
+      "width": 1600,
+      "height": 1192,
+      "alt": "阿特拉斯航空 747-400F 在墨尔本机场装载货物",
+      "caption": "阿特拉斯航空 747-400F 在墨尔本机场装载货物（2008 年）",
+      "author": "Bidgee",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Air_Boeing_747-400F_being_loaded_at_Melbourne_Airport.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "in-flight",
+      "type": "photo",
+      "src": "/media/aircraft/b747-400f/in-flight.jpg",
+      "width": 1600,
+      "height": 1068,
+      "alt": "卢森堡货运航空 747-400F 飞行中",
+      "caption": "卢森堡货运航空 747-400F 飞行中（2014 年）",
+      "author": "Flo Weiss",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cargolux_Boeing_747-400F_in_flight.jpeg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747-400",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747-400",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "747-400/400ER Airplane Characteristics for Airport Planning (D6-58326-1, Rev F)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-400_Rev_F.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Type Certificate Data Sheet No. IM.A.196 — Boeing 747",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/es/downloads/7250/en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Polar Air Cargo 747-400F Specifications",
+      "publisher": "Polar Air Cargo",
+      "url": "https://polaraircargo.com/wp-content/uploads/2019/12/Polar_747-400F_A4One-Sheet_120319.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,229 @@
+{
+  "id": "tu-95ms",
+  "familyId": "tu-95-family",
+  "name": {
+    "zh": "图-95MS“熊”H型",
+    "en": "Tupolev Tu-95MS Bear-H",
+    "aliases": ["Tu-95MS", "Tu-95MS6", "Tu-95MS16", "Bear-H", "图-95MS", "熊H"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "tupolev", "role": "prime", "note": "图波列夫设计局研制Tu-95系列；Tu-95MS及后续MSM升级由图波列夫公司负责" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1979-09-14",
+  "introduced": "1981",
+  "summary": "苏联/俄罗斯四发涡桨远程战略轰炸机，Tu-95MS是图-95的巡航导弹载机改型，1979年首飞、1981年开始生产，北约代号Bear-H。目前仍在俄空天军服役，可携Kh-555、Kh-101/Kh-102等巡航导弹，并持续接受Tu-95MSM现代化升级。",
+  "overview": [
+    {
+      "text": "Tu-95MS于1979年9月14日首飞，1981年开始批产，生产持续到1992年；该型以Tu-142的机体为基础，但改回执行战略轰炸和巡航导弹载机任务。主要批次包括MS6（内部旋转发射器携6枚Kh-55）和MS16（增加翼下挂架，最多携16枚Kh-55或14枚Kh-55SM）。",
+      "sourceIds": ["s1", "s4", "s5"]
+    },
+    {
+      "text": "Tu-95MS沿用图-95系列的后掠翼、四台共轴反转螺旋桨涡桨发动机和十字形尾翼；机长46.2米、翼展50.1米、机高12.12米，最大起飞重量188,000千克，乘员6—7人。四台NK-12系列发动机单台功率约11,000千瓦，最大速度925千米/小时、巡航速度710千米/小时、航程约15,000千米、实用升限13,716米；尾部装有2门23毫米GSh-23机炮。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "Tu-95MS在2003年完成与Kh-555常规巡航导弹的兼容改装；2010年代又进行现代化升级，可外挂8枚Kh-101（常规战斗部）或Kh-102（核战斗部），同时保留内部6枚Kh-55/Kh-555，最多14枚。Kh-101于2016年11月由Tu-95MS在叙利亚行动中首次实战发射；2022年以来，Tu-95MS持续使用Kh-101对乌克兰目标实施远程打击。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "深度现代化型Tu-95MSM于2020年8月22日首飞，换装NK-12MPM发动机、Novella-NV1.021雷达和Meteor-NM2机载防御系统，可携Kh-101/102；2021年俄方追加升级合同，升级工作持续。据2026年12月公开的卫星影像评估，战前55架Tu-95MS/MSM中约24架仍处于活跃状态；《原子科学家公报》2026年估计俄军现役远程轰炸机（含Tu-160）约60架。2022年2月以来公开评估显示至少10架Tu-95MS因无人机袭击和事故损失，统计口径与可用性判断差异较大。",
+      "sourceIds": ["s1", "s3", "s4", "s6"]
+    }
+  ],
+  "tags": ["战略轰炸机", "图-95MS", "熊H", "涡桨", "巡航导弹", "Kh-101", "bomber"],
+  "occupancy": {
+    "crew": { "min": 6, "max": 7, "note": "飞行员、副驾驶、飞行工程师、通信系统操作员、领航员、尾炮手，按任务可增加一名领航员" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "图-95MS为6—7人制机组，远程任务中可在机上轮换休息。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 46.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 50.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 12.12, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 310, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 90000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 188000, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 925, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 710, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 15000, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 13716, "unit": "m", "basis": "reported", "note": "约45,000英尺", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 10, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 606, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Kuznetsov NK-12（Tu-95MS为NK-12MP系列，MSM换装NK-12MPM）",
+      "type": "涡桨发动机",
+      "power": { "value": 11000, "unit": "kW", "basis": "reported", "note": "单台约15,000轴马力；驱动八叶共轴反转螺旋桨", "sourceIds": ["s1"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械飞控，配自动稳定与自动驾驶仪",
+    "features": [
+      "液压机械操纵面，配自动稳定/自动驾驶仪",
+      "后掠翼与四发共轴反转涡桨布局",
+      "机械传动与液压助力协同控制大型舵面"
+    ],
+    "notes": "公开资料对Tu-95飞控余度描述有限；上述按图-95系列公开设计描述归纳。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架；主起落架向后收入内侧发动机短舱。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 15000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "维基百科列出最多15,000千克（含Kh-20、Kh-22、Kh-55/101/102等历史或现役导弹）；Tu-95MS的典型挂载为内部6枚Kh-55系列，或改装后外加8枚Kh-101/102（最多14枚）。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "internalStations": 6,
+    "gun": "2× 23毫米 GSh-23机炮（尾炮塔）",
+    "weapons": [
+      {
+        "weaponId": "kh-555",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "Kh-55的常规战斗部改进型；Tu-95MS于2003年完成兼容改装，2010年代起用于叙利亚的远程打击。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "kh-101",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "常规战斗部隐身巡航导弹；Tu-95MSM改装后可外挂8枚，2016年11月Tu-95MS首次在叙利亚行动中实战发射Kh-101。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "kh-102",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "Kh-101的核战斗部型，与Kh-101同属俄罗斯新一代空射巡航导弹；由图-95MS/MSM携带执行核威慑任务。",
+        "sourceIds": ["s1", "s3"]
+      }
+    ],
+    "notes": "Tu-95MS内部旋转发射器可携6枚Kh-55/Kh-55SM/Kh-555；MS6没有翼下挂架，MS16及后续MSM改装型增加4个翼下挂架，可外挂8枚Kh-101/Kh-102（部分资料称MSM最多14枚）。Kh-101/102弹体较大，不能装入原有内部发射器，故采用外挂。本目录未登记Kh-55/Kh-55SM（不在武器白名单）；Kh-20、Kh-22为早期Tu-95导弹载机改型的武器，未列入。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-95ms/hero.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "图-95MS“熊”H 战略轰炸机（“卡卢加”号）进近中",
+      "caption": "进近中的图-95MS“熊”H 战略轰炸机（“卡卢加”号），2020年。",
+      "author": "Andrei Shmatko",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu95MS_bn15_2020.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/tu-95ms/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "乌克兰空军的图-95MS“熊”H 轰炸机",
+      "caption": "乌克兰空军的图-95MS“熊”H 轰炸机（2010年6月）。",
+      "author": "Alex Beltyukov - RuSpotters Team",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-95MS%2C_Ukraine_-_Air_Force_AN1744941.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "cockpit",
+      "src": "/media/aircraft/tu-95ms/photo-3.jpg",
+      "width": 1920,
+      "height": 1220,
+      "alt": "图-95MS 驾驶舱内的通信系统操作员面板",
+      "caption": "图-95MS 驾驶舱内的通信系统操作员面板（2010年）。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_of_Tupolev_Tu-95MS_(5).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-95",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Tu-95MS",
+      "publisher": "United Aircraft Corporation (UAC)",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/special/tu-95ms/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Russian nuclear weapons, 2026",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Satellite imagery shows Russia’s active Tu-95 bomber fleet has more than halved",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/russia-tu95-bomber-fleet-halved",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Ту-95МС",
+      "publisher": "Большая российская энциклопедия (Great Russian Encyclopedia)",
+      "url": "https://bigenc.ru/wiki/%D0%A2%D1%83-95%D0%9C%D0%A1",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Army 2020: Latest Russian Tu-95 variant prototype flies for the first time",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/army-2020-latest-russian-tu-95-variant-prototype-flies-for-the-first-time",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "ea-6-family",
+  "name": { "zh": "EA-6“徘徊者”舰载电子战飞机系列", "en": "Grumman EA-6 family" },
+  "aliases": ["EA-6", "EA-6A", "EA-6B", "Prowler", "徘徊者", "Electric Intruder"],
+  "summary": "由A-6“入侵者”攻击机发展的双发舰载电子战家族，包括EA-6A“电子入侵者”和四座的EA-6B“徘徊者”。EA-6B自1971年服役后历经EXCAP、ICAP、ICAP II和ICAP III升级，成为美军长期唯一的专用战术电子战飞机，2015—2019年由EA-18G接替。",
+  "timeline": [
+    {
+      "id": "ea-6a",
+      "designation": "EA-6A“电子入侵者”",
+      "designationEn": "Grumman EA-6A Electric Intruder",
+      "year": "1965",
+      "status": "retired",
+      "summary": "A-6A的双座电子战改装型，1965年12月进入美国海军陆战队服役；共27架（含15架新造和改装），越战中使用，最后一批于1990年代退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ea-6b",
+      "designation": "EA-6B“徘徊者”",
+      "designationEn": "Grumman EA-6B Prowler",
+      "year": "1968",
+      "status": "retired",
+      "aircraftId": "ea-6b",
+      "summary": "1968年5月25日首飞，1971年7月VAQ-132开始服役，共生产170架；四座、双发J52，装备ALQ-99干扰吊舱并可使用AGM-88 HARM；美国海军2015年、海军陆战队2019年全部退役，由EA-18G接替。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5", "f6"]
+    },
+    {
+      "id": "ea-6b-icap-ii",
+      "designation": "EA-6B ICAP II",
+      "designationEn": "EA-6B Improved Capability II",
+      "year": "1980",
+      "status": "retired",
+      "summary": "1980年开始的“改进能力II”升级，增加AGM-88 HARM和AGM-45“百舌鸟”反辐射导弹发射能力，改进任务计算机和显示设备；1991年海湾战争期间大量使用。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ea-6b-icap-iii",
+      "designation": "EA-6B ICAP III",
+      "designationEn": "EA-6B Improved Capability III",
+      "year": "2005",
+      "status": "retired",
+      "summary": "换装AN/ALQ-218接收机、MIDS/Link 16和新型干扰软件，具备选择性反应式干扰和精确威胁定位能力，2005年达到初始作战能力；是EA-6B最后服役构型，随海军2015年、陆战队2019年退役而退出。",
+      "sourceIds": ["f1", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Grumman EA-6B Prowler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_EA-6B_Prowler",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "EA-6B Prowler",
+      "publisher": "National Naval Aviation Museum",
+      "url": "https://navalaviationmuseum.org/ea-6b-prowler/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "EA-6B Prowler Aircraft Profile",
+      "publisher": "U.S. Navy, VT-86 Sabrehawks",
+      "url": "https://www.cnatra.navy.mil/tw6/vt86/aircraft-EA6B.asp",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Today in Naval History: May 25",
+      "publisher": "Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/content/history/nhhc/today-in-history/may-25.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Point Mugu welcomes last Navy EA-6B Prowler",
+      "publisher": "U.S. Naval Air Systems Command",
+      "url": "https://www.navair.navy.mil/node/22621",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "VMAQ-2 prepares for final flight",
+      "publisher": "U.S. Marine Corps, 2nd Marine Aircraft Wing",
+      "url": "https://www.2ndmaw.marines.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=7&ModuleId=1098&Article=1770336",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "Northrop Grumman Receives Third Order for Airborne Electronic Attack Systems From U.S. Navy",
+      "publisher": "Northrop Grumman",
+      "url": "https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-receives-third-order-airborne-electronic-attack",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

@@ -10,6 +10,7 @@
       "designationEn": "Chengdu J-10",
       "year": "1998",
       "status": "prototype",
+      "aircraftId": "j-10",
       "summary": "1998 年 3 月 23 日首飞，2004 年设计定型，2006 年成建制装备部队，2007 年由官方媒体正式公开；实现了中国军用飞机从第二代向第三代的跨越。",
       "sourceIds": ["f1", "f2", "f6"]
     },
@@ -19,6 +20,7 @@
       "designationEn": "J-10A",
       "year": "2003",
       "status": "in-service",
+      "aircraftId": "j-10a",
       "summary": "首个量产单座型；2003 年起交付部队试用，2004 年设计定型，2006 年形成作战能力；出口编号为 F-10A/FC-20。",
       "sourceIds": ["f1"]
     },
@@ -28,6 +30,7 @@
       "designationEn": "J-10S",
       "year": "2003",
       "status": "in-service",
+      "aircraftId": "j-10s",
       "summary": "歼-10A 的同型双座教练/多用途型，2003 年 12 月首飞，2005 年初完成飞行测试；用于飞行员改装训练和作战编队指挥。",
       "sourceIds": ["f1", "f3"]
     },
@@ -37,6 +40,7 @@
       "designationEn": "J-10B",
       "year": "2008",
       "status": "in-service",
+      "aircraftId": "j-10b",
       "summary": "深度改进型，2008 年 12 月首飞；改用 DSI 进气道并换装相控阵雷达（公开报道对其为无源或有源体制说法不一），同步升级航电与电子战能力。",
       "sourceIds": ["f1", "f2", "f4"]
     },
@@ -56,6 +60,7 @@
       "designationEn": "J-10B TVC demonstrator",
       "year": "2018",
       "status": "prototype",
+      "aircraftId": "j-10b-tvc",
       "summary": "基于歼-10B 的推力矢量技术验证机，2018 年 11 月珠海航展首次公开，装 WS-10B 推力矢量发动机，完成“眼镜蛇”、赫伯斯特等过失速机动动作。",
       "sourceIds": ["f1", "f2", "f5"]
     },
@@ -65,6 +70,7 @@
       "designationEn": "J-10CE",
       "year": "2022",
       "status": "in-service",
+      "aircraftId": "j-10ce",
       "summary": "歼-10C 出口型；2022 年 3 月首批 6 架交付巴基斯坦空军，配装有源相控阵雷达、WS-10B 以及 PL-10E、PL-15E 等外贸武器。",
       "sourceIds": ["f6", "f7"]
     },
@@ -74,6 +80,7 @@
       "designationEn": "J-10CY (aerobatic variant)",
       "year": "2023",
       "status": "in-service",
+      "aircraftId": "j-10cy",
       "summary": "歼-10C 的表演机改型；2023 年八一飞行表演队换装歼-10C 后在国内首次公开亮相，2026 年 2 月亮相新加坡航展。",
       "sourceIds": ["f2", "f6"]
     },

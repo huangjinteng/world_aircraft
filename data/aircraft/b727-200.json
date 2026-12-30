@@ -1,0 +1,139 @@
+{
+  "id": "b727-200",
+  "familyId": "b727-family",
+  "name": {
+    "zh": "波音 727-200",
+    "en": "Boeing 727-200",
+    "aliases": ["727-200", "Boeing 727-200", "727-200 Advanced", "727-200 加长型"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "波音民用飞机公司研制与生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1967-07-27",
+  "introduced": "1967-12",
+  "retired": "2019-01",
+  "summary": "波音 727 的加长型，1967 年 7 月首飞、12 月交付东北航空，机身比 727-100 加长 6.1 m，典型两舱 145 座、最多 189 座。三台 JT8D 涡扇采用尾部两发加 S 导管中线发的 T 型尾翼布局；后期 -200 Advanced 把最大起飞重量提高到约 95 t，是 727 系列产量最大的型号。该型于 2019 年 1 月退出定期客运，仍有少量货机、公务机和特种任务飞机在使用。",
+  "overview": [
+    {
+      "text": "1965 年启动的 -200 是 727-100 的加长型，机身加长 20 ft（6.1 m）：机翼前、后各插入 10 ft 的机身段，翼展和高度基本不变。首架 1967 年 7 月 27 日首飞，11 月 30 日获 FAA 型号合格证，12 月 14 日交付东北航空并于当月投入运营。基本型最大起飞重量与 -100 相同（172,000 lb/78,018 kg），共交付 310 架。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "1970 年推出的 -200 Advanced 换装更大推力 JT8D、增加燃油并提高结构重量，最大起飞重量最终达到 209,500 lb（95,028 kg），两舱航程由约 1,900 nmi 提高到约 2,550 nmi；1972 年起交付，共生产 935 架。另有唯一一架 -200C 客货转换型和 1981 年推出的 -200F Advanced 全货型（15 架，交付联邦快递），后者是 727 的最后一个生产型。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "727 采用后掠翼、T 型尾翼和尾部三发布局，中线发动机由 S 导管从垂直尾翼根部进气；配有前缘增升装置、三缝襟翼和液压助力操纵面。三人制驾驶舱（机长、副驾驶与飞行工程师）和六列客舱沿用了 707 的机身截面。EUROCONTROL 性能数据库列 -200 典型两舱 145 座、高密度最多 189 座；公开规格表列巡航 467–515 kn（约 865–954 km/h），最大速度 Mach 0.90（约 1,017 km/h），升限 42,000 ft（12,800 m）。",
+      "sourceIds": ["s1", "s3", "s5"]
+    },
+    {
+      "text": "727 的最后定期客运航班在 2019 年 1 月执行；维基百科在 2026 年仍将该系列状态列为有限货运、军用和公务服务。其市场位置由 757 和加长的 737 接替。整个 727 系列（含 -100）共生产 1,832 架，最后一架于 1984 年 9 月交付。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["窄体客机", "三发客机", "中程客机", "波音727", "T型尾翼", "JT8D", "已退役"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "机长、副驾驶与飞行工程师" },
+    "passengers": { "typical": 145, "max": 189, "note": "EUROCONTROL 列典型两舱 145 座、高密度最多 189 座；波音资料另列两舱 134 座、单舱 155 座" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 46.68, "unit": "m", "basis": "reported", "note": "153 ft 2 in；较 -100 加长 20 ft", "sourceIds": ["s1"] },
+    "wingspan": { "value": 32.92, "unit": "m", "basis": "reported", "note": "108 ft 0 in，与 -100 相同", "sourceIds": ["s1"] },
+    "height": { "value": 10.64, "unit": "m", "basis": "reported", "note": "34 ft 11 in（-200/-200 Advanced）；-100 为 34 ft 3 in", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 153.3, "unit": "m²", "basis": "reported", "note": "1,650 ft²，-100/-200 共用机翼", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 45677, "unit": "kg", "basis": "reported", "note": "100,700 lb，-200 Advanced 使用空重；基本型为 97,650 lb（44,294 kg）", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 95028, "unit": "kg", "basis": "reported", "note": "209,500 lb，-200 Advanced；基本型为 172,000 lb（78,018 kg）", "sourceIds": ["s1", "s3"] },
+    "notes": "本档重量取 -200 Advanced 的常见公开数值，并在备注中列出基本型差异；EUROCONTROL 列 MTOW 95,300 kg。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 1017, "unit": "km/h", "basis": "reported", "note": "Mach 0.90（约 549 kn）；波音 727 规格表所列值", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 900, "unit": "km/h", "basis": "reported", "note": "公开规格表列 467–515 kn（约 865–954 km/h）；EUROCONTROL 性能模型列 Mach 0.80、TAS 450 kn（约 833 km/h）", "sourceIds": ["s1", "s3"] },
+    "range": { "value": 4630, "unit": "km", "basis": "reported", "note": "2,500 nmi（EUROCONTROL；-200 Advanced 资料约 2,550 nmi/4,723 km）；基本型约 1,900 nmi（3,519 km）", "sourceIds": ["s1", "s3"] },
+    "serviceCeiling": { "value": 12800, "unit": "m", "basis": "reported", "note": "42,000 ft；EUROCONTROL 将巡航上限列为 FL400（约 12,200 m）", "sourceIds": ["s3", "s5"] },
+    "notes": "速度与航程随发动机、重量和巡航条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "Pratt & Whitney JT8D-9（-200 Advanced 可选 JT8D-9/15/17/17R）",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": { "value": 64.4, "unit": "kN", "basis": "reported", "note": "JT8D-9 约 64.4 kN（14,500 lbf）；-200 Advanced 可选 67.2–77.4 kN 的 JT8D-11/17/17R；早期 -200 装 JT8D-7/9/11", "sourceIds": ["s1", "s3"] },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞行操纵（非电传）",
+    "features": ["液压助力副翼、升降舵与方向舵", "方向舵偏航阻尼器", "T 型尾翼", "三台尾部涡扇与 S 导管中线进气道"],
+    "note": "采用常规三轴操纵和液压助力，未采用电传飞控；尾部三发布局和 T 型尾翼是其最显著的外形特征。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b727-200/hero.jpg",
+      "alt": "汉莎航空波音 727-200 客机在法兰克福机场，1980 年代",
+      "caption": "汉莎航空波音 727-200 在法兰克福机场，摄于 1980 年代。",
+      "author": "Roland Arhelger",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_727-200_Lufthansa_(FRA).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "champion-air",
+      "type": "photo",
+      "src": "/media/aircraft/b727-200/champion-air.jpg",
+      "alt": "冠军航空波音 727-2S7（N682CA）进近拉斯维加斯机场，背景为乌云",
+      "caption": "冠军航空（Champion Air）波音 727-2S7（N682CA）进近拉斯维加斯机场；727-2S7 为 727-200 的客户型号。",
+      "author": "Cubbie_n_Vegas",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Champion_Air_727-2S7_LAS_N682CA.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b727-200/three-view.png",
+      "alt": "波音 727-100 与 727-200 家族侧视、俯视、前视及机身剖面示意图",
+      "caption": "波音 727-100 与 727-200 家族四视图（侧视、俯视、前视与剖面），Julien.scavini 绘，作为 727-200 及同系列参考。",
+      "author": "Julien.scavini",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_727_family_v1.0.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Boeing 727", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_727", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Airplane Characteristics for Airport Planning (727)", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/airports/plan-manuals", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "Aircraft Performance Database — B722 (727-200)", "publisher": "EUROCONTROL", "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=4&ICAO=B722", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s4", "title": "Boeing 727-100", "publisher": "The Museum of Flight", "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-727-100", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "s5", "title": "BOEING 727-200 Specifications, Performance, and Range", "publisher": "GlobalAir.com", "url": "https://www.globalair.com/aircraft-specifications/boeing-aerospace/boeing-727-200-specifications/788", "accessedAt": "2026-12-30", "type": "reference" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

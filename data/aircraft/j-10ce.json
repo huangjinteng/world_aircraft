@@ -1,0 +1,222 @@
+{
+  "id": "j-10ce",
+  "familyId": "j-10-family",
+  "name": {
+    "zh": "歼-10CE",
+    "en": "Chengdu J-10CE",
+    "aliases": ["J-10CE", "歼-10CE 猛龙", "FC-20", "J-10CP"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制，中国航空工业集团/中航技负责出口" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2022",
+  "introduced": "2022-03-11",
+  "summary": "歼-10C 的外贸型单发单座多用途战斗机，配装有源相控阵雷达、WS-10B 发动机以及 PL-10E、PL-15E 等外贸武器。2022 年 3 月 11 日首批 6 架交付巴基斯坦空军；2025 年 5 月，官方公开报道确认该型取得首次实战战果。",
+  "overview": [
+    {
+      "text": "歼-10CE 是在歼-10C 基础上发展的出口型，2019 年迪拜航展首次公开亮相，2021 年 6 月中国航空工业集团正式发布，并在 2021 年、2024 年珠海航展展出（2024 年以真机亮相）。首批出口机于 2022 年初完成试飞，2022 年 3 月 11 日首批 6 架在巴基斯坦卡姆拉基地交付巴基斯坦空军，巴基斯坦成为首个用户。",
+      "sourceIds": ["s2", "s4", "s5"]
+    },
+    {
+      "text": "该型继承歼-10C 的鸭式三角翼、DSI 进气道、有源相控阵雷达和综合电子战系统，使用 WS-10B 发动机，突出超视距多目标攻击与多模式对地精确打击能力。出口构型可挂 PL-10E 近距弹和 PL-15E 中远距弹，并通过双联、三联挂架提高单挂点载弹量；巴基斯坦用户的飞机已确认使用 PL-10/PL-15 系列。",
+      "sourceIds": ["s2", "s3", "s4", "s5"]
+    },
+    {
+      "text": "2025 年 5 月，歼-10CE 在境外空战中击落多架战机且自身无损失，国家国防科技工业局将其列为 2025 年度国防科技工业十大新闻之一，这是该型首次取得实战战果。此后该型继续在 2025 年兰卡威航展等国际场合推广。",
+      "sourceIds": ["s3", "s4", "s7"]
+    },
+    {
+      "text": "据公开报道，乌兹别克斯坦自 2025 年 7 月起接收该型，孟加拉国于 2026 年 12 月宣布签署采购协议，印度尼西亚的采购计划也在推进；相关合同数量、批次与交付进度仍以各国官方公布为准。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["多用途战斗机", "出口型", "有源相控阵雷达", "PL-15E", "巴基斯坦空军", "歼-10CE", "export"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 9.8, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 37, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "与歼-10C 公开数据相同；不同来源的尺寸数值略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 9750,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-10C 平台公开空重；歼-10CE 出口构型重量未单独公开。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": { "value": 19277, "unit": "kg", "basis": "reported", "note": "歼-10C 平台公开最大起飞重量。", "sourceIds": ["s6"] },
+    "notes": "歼-10CE 的重量数据多沿用歼-10C 平台公开值，出口批次差异未公开。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1900,
+      "unit": "km/h",
+      "basis": "calculated",
+      "note": "公开规格为 Mach 1.8；1,900 km/h 为按高空声速换算的约值，非官方原始数值。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 1850, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2950, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1240, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17000, "unit": "m", "basis": "reported", "note": "另有不同的公开报道值。", "sourceIds": ["s6"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.04, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 381, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "性能数据多沿用歼-10C 平台公开指标；实际航程、作战半径随任务构型、外挂和副油箱条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "沈阳 WS-10B 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 89.17, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 135, "unit": "kN", "basis": "reported", "note": "公开值约 135–144 kN。", "sourceIds": ["s1"] },
+      "notes": "巴基斯坦交付机公开照片显示使用国产 WS-10 系列发动机；后续出口批次的发动机配置可能有差异。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（全权限）",
+    "features": ["近距耦合鸭式三角翼布局", "DSI 无附面层隔道超音速进气道", "放宽静安定度设计", "有源相控阵雷达与综合电子战系统"],
+    "notes": "具体飞控余度构型未公开。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料所列外挂能力；出口构型通过复合挂架提高挂点利用率，具体最大载荷未获官方确认。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "hardpoints": 11,
+    "gun": "1× 23 mm GSh-23 双管机炮",
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "外贸型称 PL-10E；2022 年交付巴基斯坦的飞机已确认使用。",
+        "sourceIds": ["s3", "s5"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "外贸型称 PL-15E；2025 年 5 月空战中可能使用，官方未公布具体型号与射程。",
+        "sourceIds": ["s3", "s4", "s5"]
+      }
+    ],
+    "notes": "巴基斯坦空军歼-10CE 的公开挂载包括 PL-10E 近距弹和 PL-15E 中远距弹；官方称出口型通过复合挂架增强了载弹能力。",
+    "sourceIds": ["s4", "s5"]
+  },
+  "media": [
+    {
+      "id": "j-10ce-zhuhai-2024",
+      "type": "photo",
+      "src": "/media/aircraft/j-10ce/zhuhai-2024.jpg",
+      "width": 7197,
+      "height": 4777,
+      "alt": "2024 年珠海航展上地面展示的歼-10CE 战斗机（巴基斯坦空军涂装）",
+      "caption": "2024 年珠海航展上地面展示的歼-10CE 战斗机（巴基斯坦空军涂装）。",
+      "author": "Z3144228",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10CE_for_Pakistan_air_force_in_Zhuhai_airshow_2024.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10ce-kasau-2024",
+      "type": "photo",
+      "src": "/media/aircraft/j-10ce/kasau-2024.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "印尼空军参谋长一行在 2024 年珠海航展的歼-10CE 战斗机前合影",
+      "caption": "2024 年 11 月，印度尼西亚空军参谋长一行在珠海航展的歼-10CE 战斗机前合影。",
+      "author": "Indonesian Air Force Information Service",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KASAU_Marshal_Tony_Harjono_J-10CE_Zhuhai_Airshow_2024_(1).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "s2",
+      "title": "J-10CE",
+      "publisher": "中国航空工业集团（AVIC）",
+      "url": "https://enm.avic.com/mobile/c/2021-06-24/525808.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "China officially announces its combat achievement of export-oriented J-10CE fighter jet",
+      "publisher": "中国军网（China Military Online）",
+      "url": "http://www.81.cn/ChinaMilitary/rdxw_208665/16437688.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "歼-10CE亮相，20多个军政代表团密集到访展台",
+      "publisher": "环球时报（新浪军事转载）",
+      "url": "https://mil.news.sina.com.cn/2025-05-21/doc-inexiptx5903519.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "China delivers first J-10CE fighter jets to Pakistan in a milestone move",
+      "publisher": "Global Times",
+      "url": "https://www.globaltimes.cn/page/202203/1254623.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "“争气机”是这样“炼”成的",
+      "publisher": "科普时报（科技日报社）",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2026-02/27/content_601469.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

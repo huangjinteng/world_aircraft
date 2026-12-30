@@ -1,0 +1,206 @@
+{
+  "id": "c-141b",
+  "familyId": "c-141-family",
+  "name": {
+    "zh": "C-141B“运输星”",
+    "en": "Lockheed C-141B Starlifter",
+    "aliases": ["C-141B", "C-141", "Starlifter", "运输星", "YC-141B"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed", "role": "prime", "note": "由洛克希德-乔治亚公司研制生产；加长改装在玛丽埃塔工厂实施" }
+  ],
+  "status": "retired",
+  "firstFlight": "1977-03-24",
+  "introduced": "1979-12",
+  "retired": "2006-05-06",
+  "summary": "C-141“运输星”的加长航程改型，1977年3月24日由C-141A改装原型首飞，1979年12月开始交付；机身加长7.11米并增加空中受油能力，最大商载42,869千克，可载205名士兵或168名伞兵。美军最后一架C-141于2006年5月退役。",
+  "overview": [
+    {
+      "text": "C-141是美国空军第一种专为喷气式战略空运设计的运输机，1963年12月17日首飞，1965年开始服役，C-141A共生产284架。由于货舱常先装满体积而非达到重量上限，美国空军在1977年启动加长计划：270架C-141A被改装为C-141B，首架YC-141B于1977年3月24日首飞，1979年12月开始交付，1982年完成改装。机身加长7.11米，并增加空中受油探管，载货容积和航程提高。",
+      "sourceIds": ["s1", "s4", "s5", "s7"]
+    },
+    {
+      "text": "C-141B采用上单翼、T形尾翼和4台普惠TF33-P-7涡扇，尾部大货门与货桥便于车辆和托盘装卸。主飞控由液压作动器驱动副翼、方向舵和升降舵，配人工感觉和四套独立液压系统；自动飞行控制系统可执行自动着陆。加长后可载205名士兵、168名伞兵、103副担架或13个463L托盘，最大商载42,869千克。",
+      "sourceIds": ["s1", "s3", "s4", "s6"]
+    },
+    {
+      "text": "C-141B在1973年赎罪日战争、1991年海湾战争和后续医疗后送中承担战略空运；1994年13架C-141B改装为SOLL II特种作战低空型。美军最后一架C-141（C-141C“Hanoi Taxi”）于2006年5月6日退役并进入美国空军国家博物馆，C-141系列自1965年服役至2006年结束。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "C-141B", "运输星", "洛克希德", "TF33", "加长机身", "strategic airlift"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 7, "note": "通常2名飞行员、2名飞行工程师、1名领航员和1名装载员，必要时增配第二名装载员；后期领航员仅在空投任务中携带" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座椅；货舱可布置人员座椅" },
+    "troops": { "typical": 168, "max": 205, "note": "可运载205名全副武装士兵，或空降168名伞兵" },
+    "notes": "货舱可载13个463L托盘或103副担架；医疗后送时另配5名医护人员（2名护士、3名技师）。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 51.3, "unit": "m", "basis": "reported", "note": "168 ft 4 in；C-141B比C-141A加长7.11 m", "sourceIds": ["s1"] },
+    "wingspan": { "value": 48.8, "unit": "m", "basis": "reported", "note": "160 ft 0 in", "sourceIds": ["s1"] },
+    "height": { "value": 12, "unit": "m", "basis": "reported", "note": "39 ft 3 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 300, "unit": "m²", "basis": "reported", "note": "3,228 sq ft", "sourceIds": ["s1"] },
+    "notes": "尺寸为C-141B状态；C-141A机长为44.2 m（145 ft）。"
+  },
+  "weights": {
+    "empty": { "value": 65542, "unit": "kg", "basis": "reported", "note": "144,492 lb；使用空重", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 147000, "unit": "kg", "basis": "reported", "note": "约324,100 lb；Forecast International给323,100 lb（146,557 kg，2.5g）", "sourceIds": ["s1", "s4"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 42869,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "94,508 lb（2.25g）；2.5g条件下为33,672 kg（74,233 lb）。",
+      "sourceIds": ["s4"]
+    },
+    "notes": "货舱可载13个463L托盘；C-141A/B均可运载“民兵”洲际导弹等特殊货物。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 912, "unit": "km/h", "basis": "reported", "note": "567 mph；博物馆资料对C-141C展品给约805 km/h（500 mph）", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 4723, "unit": "km", "basis": "reported", "note": "2,550 nmi，标准载荷任务", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 9880, "unit": "km", "basis": "reported", "note": "5,330 nmi，转场航程", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12500, "unit": "m", "basis": "reported", "note": "41,000 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 13.2, "unit": "m/s", "basis": "reported", "note": "约2,600 ft/min", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 490, "unit": "kg/m²", "basis": "reported", "note": "约100.1 lb/sq ft", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.25, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "性能为C-141B公开规格；实际航程和载重随任务构型、燃油和高度变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney TF33-P-7",
+      "type": "涡扇发动机",
+      "thrustDry": { "value": 90.1, "unit": "kN", "basis": "reported", "note": "20,250 lbf；在美国空军博物馆C-141C展板上同列", "sourceIds": ["s1", "s2"] },
+      "notes": "TF33为JT3D的军用衍生型涡扇发动机，四台翼下吊舱布局；C-141B未更换发动机。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "全液压动力机械操纵，配人工感觉和自动飞行控制",
+    "features": ["副翼、方向舵和升降舵均由液压作动器驱动，飞行员感觉为人工模拟", "四套独立液压系统", "飞行/地面扰流板、俯仰配平和后缘襟翼为辅助飞控", "自动飞行控制系统，具备自动着陆能力"],
+    "notes": "C-141A/B/C均未采用电传飞控，主飞控为液压作动、机械输入；C-141C换装全气象飞行控制系统和数字自动驾驶仪。",
+    "sourceIds": ["s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，左右主起落架各4轮（前后双轴），共10轮",
+    "notes": "主起落架向前收入机身两侧整流罩；可在未铺装跑道起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-141b/hero.jpg",
+      "width": 1600,
+      "height": 1070,
+      "alt": "美国空军第63军事空运联队的C-141B“运输星”战略运输机（63-8085）在诺顿空军基地上空飞行",
+      "caption": "美国空军第63军事空运联队C-141B“运输星”（63-8085）飞越加利福尼亚州诺顿空军基地（1988年12月）",
+      "author": "Tech. Sgt. Robert Simons, USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-141B_63MAW_Norton_AFB_1988.jpeg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "comparison",
+      "type": "photo",
+      "src": "/media/aircraft/c-141b/comparison.jpg",
+      "width": 1600,
+      "height": 1180,
+      "alt": "一架C-141B“运输星”（前景）与一架较短的C-141A（背景）并排停放",
+      "caption": "1980年6月，加长后的C-141B（前景）与原型C-141A（背景）并排停放，可见机身加长7.1米带来的差异",
+      "author": "William G. Holder, USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-141A_C-141B_comparison.JPEG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/c-141b/cockpit.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "C-141“运输星”运输机驾驶舱内景，可见传统仪表板与中央操纵台",
+      "caption": "C-141“运输星”驾驶舱（家族参考图：Commons仅标注为C-141系列，未注明具体改型）",
+      "author": "Miroslav Bundy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-141_Starlifter_Cockpit.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed C-141 Starlifter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-141_Starlifter",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Lockheed C-141C Starlifter \"Hanoi Taxi\"",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196748/lockheed-c-141c-starlifter-hanoi-taxi/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Aircraft Performance Database: C141 — C-141 Starlifter",
+      "publisher": "Eurocontrol",
+      "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=C141&NameFilter=S",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Lockheed C-141 Starlifter (archived report)",
+      "publisher": "Forecast International",
+      "url": "https://www.forecastinternational.com/archive/disp_old_pdf.cfm?ARC_ID=1536",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Requiem for a Prototype",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/requiemforaprototype/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Evaluation of Selected Class III Requirements",
+      "publisher": "IIT Research Institute (IIT Digital Library)",
+      "url": "https://digital2.library.iit.edu/files//original/253c069aca0f1971c8e1b708576252f2c75363ef.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "Air University Review",
+      "publisher": "U.S. Air Force / HathiTrust",
+      "url": "https://babel.hathitrust.org/cgi/ssd?id=uc1.b3506812;page=ssd;view=plaintext;seq=456;num=38",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,173 @@
+{
+  "id": "a6m5",
+  "familyId": "a6m-family",
+  "name": {
+    "zh": "三菱 A6M5 零式舰上战斗机 52 型",
+    "en": "Mitsubishi A6M5 Reisen (Zero Fighter) Model 52",
+    "aliases": ["A6M5", "零战52型", "零式52型", "Zero", "Reisen", "Zeke"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["jp"],
+  "organizations": [{ "id": "mitsubishi", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1943-08",
+  "introduced": "1943",
+  "summary": "A6M5 零式 52 型是零式后期的主要量产型，1943 年 8 月首飞。它缩短翼展并取消折叠翼尖、改进排气系统，速度有所提高，但防护与火力仍受早期设计限制。",
+  "overview": [
+    {
+      "text": "A6M5 是零式后期最主要的生产型，1943 年 8 月由改装的 A6M3 原型首飞，当年秋开始服役。它放弃折叠翼尖并缩短翼展，改用新的多管排气系统和更厚的机翼蒙皮，使最大速度提高到约 565 km/h。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "A6M5 仍装荣 21 发动机、两门 20 mm 机炮和两挺 7.7 mm 机枪，后期 A6M5b/c 加强了机枪、防护和挂弹能力；机腹可挂 250 kg 炸弹替代副油箱，用于特别攻击。受早期轻量化设计限制，A6M5 缺乏装甲和自封油箱，面对新式美军战斗机时生存性不足。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "日本海军", "零式战斗机", "A6M5", "Zero", "舰载战斗机", "WWII", "IJN"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座舰载战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 9.12, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 11.0, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 3.51, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 21.3, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s3"] },
+    "notes": "Smithsonian 记录机长 9.10 m、机高 3.51 m、翼展 11.00 m；日文及中文资料多记为机长 9.12 m、机高 3.51 m。"
+  },
+  "weights": {
+    "empty": { "value": 1895, "unit": "kg", "basis": "reported", "note": "Smithsonian 记录 4,177.7 lb；部分资料为 1,876 kg。", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 2743, "unit": "kg", "basis": "reported", "note": "Planes of Fame 记录 6,047 lb；常见资料为 2,733 kg。", "sourceIds": ["s3"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 565, "unit": "km/h", "basis": "reported", "note": "6,000 m 高度。", "sourceIds": ["s1", "s3"] },
+    "range": {
+      "value": 1569,
+      "unit": "km",
+      "basis": "reported",
+      "note": "Planes of Fame 记录 975 mi；另有 1,143 km（内油）与约 1,920 km（带副油箱）等不同记载。",
+      "sourceIds": ["s3"]
+    },
+    "serviceCeiling": { "value": 11741, "unit": "m", "basis": "reported", "note": "Planes of Fame 记录 38,520 ft；常见资料为 11,740 m。", "sourceIds": ["s3"] },
+    "rateOfClimb": { "value": 16, "unit": "m/s", "basis": "reported", "note": "约 960 m/min，海平面。", "sourceIds": ["s3"] },
+    "wingLoading": { "value": 129, "unit": "kg/m²", "basis": "calculated", "note": "按公开最大起飞重量 2,743 kg 与翼面积 21.30 m² 计算。", "sourceIds": ["s1", "s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Nakajima NK1F Sakae 21",
+      "type": "14 缸星形气冷活塞发动机，单级双速机械增压",
+      "power": { "value": 843, "unit": "kW", "basis": "reported", "note": "起飞功率 1,130 hp；驱动 3 叶恒速螺旋桨。", "sourceIds": ["s1", "s3"] },
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式钢索操纵",
+    "features": ["钢索机械操纵，无动力助力", "手动配平片", "大弦长襟翼", "无增稳系统"],
+    "notes": "轻量化设计使操纵响应直接，但高速时杆力偏大、滚转性能下降；A6M5c 等后期型进一步加强了机翼蒙皮。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式，主轮向内收入机翼，尾轮可收放",
+    "notes": "舰载型配有着舰钩；A6M5 的机翼不能折叠，以简化结构和减轻重量。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 250,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "机腹挂架可挂 1×250 kg 炸弹以替代 300 L 副油箱；A6M5c 等后期型翼下可挂小型火箭或炸弹。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 1,
+    "gun": "2× 20 mm Type 99-2 机炮（各 100 发）；2× 7.7 mm Type 97 机枪（各 500 发）",
+    "weapons": [
+      {
+        "weaponId": "japanese-250kg",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "部分 A6M5 以机腹挂架携带 1×250 kg 炸弹，用于对地攻击或特别攻击；典型情况下替代副油箱。",
+        "sourceIds": ["s1", "s3"]
+      }
+    ],
+    "notes": "A6M5b 将右侧 7.7 mm 机枪换成 13.2 mm 机枪，A6M5c 又在两翼各加装 1 挺 13.2 mm 机枪并加强防护；各亚型的枪炮配置不完全相同。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/a6m5/hero.jpg",
+      "width": 5568,
+      "height": 3712,
+      "alt": "游就馆展出的零战五二型（A6M5）",
+      "caption": "日本东京游就馆展出的零战五二型（A6M5）",
+      "author": "Saigen Jiro",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_A6M5_in_Yushukan.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/a6m5/museum.jpg",
+      "width": 5546,
+      "height": 3697,
+      "alt": "印度尼西亚空军中央博物馆展出的零战五二型（A6M5）",
+      "caption": "印度尼西亚日惹 Dirgantara Mandala 博物馆展出的 A6M5（2019 年摄）",
+      "author": "Museum Pusat TNI AU Dirgantara Mandala",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi-A6-M5-Zero-Zen.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "kyushu-1945",
+      "type": "photo",
+      "src": "/media/aircraft/a6m5/kyushu-1945.jpg",
+      "width": 1600,
+      "height": 720,
+      "alt": "1945 年初被调回九州岛的零战五二型丙（A6M5c）",
+      "caption": "1945 年初从朝鲜半岛调回日本九州、准备执行神风任务的零战五二型丙（A6M5c）",
+      "author": "未列名摄影师（Historic Wings）",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A6M5_52c_Kyushu.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mitsubishi A6M Zero",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Mitsubishi A6M5 Reisen (Zero Fighter) Model 52 ZEKE",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/mitsubishi-a6m5-reisen-zero-fighter-model-52-zeke/nasm_A19600335000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Mitsubishi A6M5 'Zeke'",
+      "publisher": "Planes of Fame Air Museum",
+      "url": "https://planesoffame.org/aircraft/plane-A6M5",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

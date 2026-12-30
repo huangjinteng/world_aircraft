@@ -1,0 +1,182 @@
+{
+  "id": "c-47a",
+  "familyId": "dc-3-family",
+  "name": {
+    "zh": "C-47A“空中火车”",
+    "en": "Douglas C-47A Skytrain",
+    "aliases": ["C-47A", "C-47", "Skytrain", "Dakota", "达科他", "空中火车", "Gooney Bird"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "douglas-aircraft", "role": "prime", "note": "由道格拉斯飞机公司研制生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1942",
+  "introduced": "1942",
+  "summary": "C-47“空中火车”的24伏电气系统改型，1942年起生产，共生产5,254架（含海军R4D-5）。它保留大货门、加强地板和滑翔机拖曳能力，可载28名士兵或6,000磅货物，是二战盟军最重要的运输机之一。",
+  "overview": [
+    {
+      "text": "C-47由DC-3发展而来，增加大货门、吊装装置、加强地板、便于拖曳滑翔机的缩短尾锥和舱顶天文观测窗。C-47A改用24伏电气系统，1942年起生产，共5,254架（含海军R4D-5）；英国和英联邦称其为Dakota，昵称“Gooney Bird”。",
+      "sourceIds": ["s1", "s6"]
+    },
+    {
+      "text": "C-47A为全金属下单翼双发活塞运输机，装两台普惠R-1830-92“双黄蜂”星形发动机（各1,200 hp），通常乘员4人；可载28名士兵、约6,000磅货物或18副担架。主起落架液压收放并收入发动机短舱，尾轮固定；主操纵仍为钢索/滑轮机械传动。",
+      "sourceIds": ["s1", "s3", "s4", "s5"]
+    },
+    {
+      "text": "C-47A在二战中执行兵力运输、空投、滑翔机拖曳和“驼峰”航线补给；二战后大量剩余机体转入民航，部分改装为货运、喷洒、电子战和炮艇机。美国空军最后一架C-47于1975年6月退役；截至2026年，C-47/DC-3系列仍有少量适航机体在军用、包机、货运和博物馆飞行中使用。本档案按历史军用运输机记为退役。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "tags": ["军用运输机", "二战运输机", "C-47A", "空中火车", "达科他", "道格拉斯", "DC-3衍生型", "troop transport"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "通常4人：正副驾驶、领航员和无线电员；部分后期或民用构型减为3人" },
+    "passengers": { "typical": 28, "max": 28, "note": "沿机身两侧布置座椅，正常可载28人" },
+    "troops": { "typical": 28, "max": 28, "note": "可载28名全副武装士兵；伞降构型通常载18–28名伞兵" },
+    "notes": "可载约6,000 lb（2,700 kg）货物，或18副担架加3名医务人员；可拖曳滑翔机和空投伞兵。",
+    "sourceIds": ["s1", "s2", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 19.43, "unit": "m", "basis": "reported", "note": "63 ft 9 in", "sourceIds": ["s1", "s3"] },
+    "wingspan": { "value": 29.11, "unit": "m", "basis": "reported", "note": "95 ft 6 in", "sourceIds": ["s1"] },
+    "height": { "value": 5.18, "unit": "m", "basis": "reported", "note": "17 ft 0 in", "sourceIds": ["s1", "s3"] },
+    "wingArea": { "value": 91.7, "unit": "m²", "basis": "reported", "note": "987 sq ft", "sourceIds": ["s1"] },
+    "notes": "C-47A与C-47机体尺寸基本相同；C-47货舱长可达约12.5 m（41 ft），宽约3.12 m（10 ft 3 in）。"
+  },
+  "weights": {
+    "empty": { "value": 8226, "unit": "kg", "basis": "reported", "note": "18,135 lb", "sourceIds": ["s1", "s5"] },
+    "maxTakeoff": { "value": 14061, "unit": "kg", "basis": "reported", "note": "31,000 lb；正常全重26,000 lb（11,793 kg），31,000 lb为最大起飞重量", "sourceIds": ["s1", "s5"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 2700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "6,000 lb；受燃油和航程限制，短程或特定构型另有更高载货口径。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "后部大货门、吊装装置和加强地板为C-47军用运输型的典型特征；C-47A保留这些设计。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 370, "unit": "km/h", "basis": "reported", "note": "Musée de l'Air对C-47A给370 km/h；Wikipedia对C-47B给360 km/h at 10,000 ft", "sourceIds": ["s3", "s1"] },
+    "cruiseSpeed": { "value": 260, "unit": "km/h", "basis": "reported", "note": "160 mph，约140 kn", "sourceIds": ["s1"] },
+    "range": { "value": 2575, "unit": "km", "basis": "reported", "note": "Musée de l'Air对C-47A给2,575 km；Wikipedia对C-47B给2,600 km正常航程", "sourceIds": ["s3", "s1"] },
+    "ferryRange": { "value": 5800, "unit": "km", "basis": "reported", "note": "3,600 mi，C-47B转场航程口径", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 8000, "unit": "m", "basis": "reported", "note": "26,400 ft", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 128, "unit": "kg/m²", "basis": "reported", "note": "约26.3 lb/sq ft", "sourceIds": ["s1"] },
+    "notes": "C-47A与C-47B因发动机增压器和电气系统不同，速度、升限和航程略有差异；上列部分数据来自C-47B同系列规格。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney R-1830-92 Twin Wasp",
+      "type": "14缸气冷星形活塞发动机，配三叶恒速螺旋桨",
+      "power": { "value": 895, "unit": "kW", "basis": "reported", "note": "1,200 hp；C-47B改用带两级增压器的R-1830-90C", "sourceIds": ["s3", "s5", "s1"] },
+      "notes": "部分C-47/C-47A在维护中换装不同子型的R-1830；出口和许可生产型亦使用其他星形发动机。",
+      "sourceIds": ["s3", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规人力机械操纵（钢索、滑轮与配平片）",
+    "features": ["副翼、升降舵和方向舵由钢索、滑轮和连杆机械传动", "升降舵和方向舵配平片由驾驶舱手轮经钢索操纵", "主起落架和襟翼由液压系统驱动", "尾轮固定不可收放，主轮收入发动机短舱"],
+    "notes": "C-47/C-47A无液压助力主飞控；升降舵、方向舵和副翼的操纵力由配平片和机械传动平衡。",
+    "sourceIds": ["s4"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；左右主起落架各1轮，液压收放收入发动机短舱；尾轮固定、可全向转向",
+    "notes": "主起落架为液压作动可收放式；尾轮不可收放。",
+    "sourceIds": ["s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-47a/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "委内瑞拉空军的一架C-47A“空中列车”军用运输机，在马拉凯的航空博物馆内展出",
+      "caption": "委内瑞拉空军的一架C-47A“空中列车”在马拉凯路易斯·埃尔南·帕雷德斯航空博物馆展出（2013年12月）",
+      "author": "Carlos E. Perez S.L",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DOUGLAS_C-47A_-_SKYTRAIN.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "d-day",
+      "type": "photo",
+      "src": "/media/aircraft/c-47a/d-day.jpg",
+      "width": 1600,
+      "height": 909,
+      "alt": "1944年6月6日，美国陆军航空队第61运兵中队的一架C-47A“空中列车”（机头编号Q9）的历史照片",
+      "caption": "诺曼底登陆日（1944年6月6日）美国陆军航空队第61运兵中队的C-47A“空中列车”（机头编号Q9，机名“Turf & Sport Special”）",
+      "author": "Air Force Historical Research Agency",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:61st_Troop_Carrier_Squadron_C-47A_Q9_%22Turf_%26_Sport_Special%22_D-Day.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Douglas C-47 Skytrain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_C-47_Skytrain",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Douglas C-47D Skytrain",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196271/douglas-c-47d-skytrain/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Douglas C-47A Skytrain Dakota",
+      "publisher": "Musée de l'Air et de l'Espace",
+      "url": "https://www.museeairespace.fr/en/collections/douglas-c-47a-skytrain-dakota",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "C-47, C-47A, C-47B Maintenance Manual (revised 5 May 1952)",
+      "publisher": "Douglas Aircraft Company / Internet Archive",
+      "url": "https://archive.org/download/c-47b-MaintenanceManual-1945-wmocr-small/c-47b-MaintenanceManual-1945-wmocr-small_text.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "C-47 \"Gooney Bird\"",
+      "publisher": "153rd Airlift Wing, Wyoming Air National Guard",
+      "url": "https://www.153aw.ang.af.mil/Media/Fact-Sheets/Display/Article/453299/c-47-gooney-bird/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Douglas DC-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_DC-3",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

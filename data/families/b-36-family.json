@@ -1,0 +1,79 @@
+{
+  "id": "b-36-family",
+  "name": { "zh": "B-36“和平缔造者”系列", "en": "Convair B-36 Peacemaker family" },
+  "aliases": ["B-36", "Peacemaker", "和平缔造者", "和平卫士"],
+  "summary": "B-36系列是美国第一种具备洲际航程的重型轰炸机家族，以六台推进式活塞发动机加四台喷气发动机的混合动力为特征，1950年代承担战略核威慑任务，1959年全部退役。",
+  "timeline": [
+    {
+      "id": "xb-36",
+      "designation": "XB-36",
+      "designationEn": "Convair XB-36",
+      "year": "1946",
+      "status": "prototype",
+      "summary": "1946年8月8日首飞；采用六台R-4360推进式活塞发动机和巨大单轮主起落架，未装防御武器，是验证洲际轰炸机方案的原型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-36d",
+      "designation": "B-36D",
+      "designationEn": "Convair B-36D",
+      "year": "1949",
+      "status": "retired",
+      "summary": "1949年3月26日YB-36D首飞、7月11日量产型首飞；在B-36B基础上加装4台J47-GE-19涡喷发动机，显著提高高空性能和载弹能力，共新造22架并由64架B-36B改装。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "b-36h",
+      "designation": "B-36H",
+      "designationEn": "Convair B-36H Peacemaker",
+      "year": "1952",
+      "status": "retired",
+      "aircraftId": "b-36h",
+      "summary": "B-36F的改进型，重新设计驾驶舱布局并更新设备，共生产83架；1952年首飞、当年12月起交付，保留完整防御炮塔，是B-36系列后期主力轰炸型。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "b-36j",
+      "designation": "B-36J",
+      "designationEn": "Convair B-36J Peacemaker",
+      "year": "1953",
+      "status": "retired",
+      "summary": "1953年9月3日首飞，共生产33架；加强起落架、增加燃油，减重构型撤除大部分炮塔、仅保留尾炮并减少乘员，用于高空任务。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Convair B-36 Peacemaker",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convair_B-36_Peacemaker",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Convair B-36J Peacemaker",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197636/convair-b-36j-peacemaker/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (Knaack, DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Convair B-36 Peacemaker variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convair_B-36_Peacemaker_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ]
+}

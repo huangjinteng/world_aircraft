@@ -1,0 +1,139 @@
+{
+  "id": "dc-8-61",
+  "familyId": "dc-8-family",
+  "name": {
+    "zh": "道格拉斯 DC-8-61",
+    "en": "Douglas DC-8-61",
+    "aliases": ["DC-8-61", "Super DC-8-61", "DC-8 Series 61", "DC-8-61 超级六十"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "douglas-aircraft", "role": "prime", "note": "道格拉斯飞机公司研制；1967 年公司合并后为麦克唐纳-道格拉斯" }
+  ],
+  "status": "retired",
+  "firstFlight": "1966-03-14",
+  "introduced": "1967-02",
+  "summary": "DC-8“超级六十”系列中的大容量中程型，1966 年 3 月首飞、9 月取证，1967 年 2 月由联合航空投入运营。在 DC-8-55 的机翼和发动机基础上把机身加长 11.2 m 至 57.1 m，典型混合布局 180–220 座、高密度最多 259 座；共生产 78 架 -61 和 10 架 -61CF 客货转换型，客运型已全部退役。",
+  "overview": [
+    {
+      "text": "1965 年 4 月，道格拉斯宣布“超级六十”系列。-61 作为高容量中程型，在 -55 的机翼、发动机和吊挂基础上，于机翼前插入 240 in（6.1 m）、机翼后插入 200 in（5.1 m）机身段，总长增至 187 ft 4 in（57.1 m）。加长后结构得到加强，但原有起落架离地间隙足以容纳加大的客舱，无需加长起落架。首机 1966 年 3 月 14 日首飞，1966 年 9 月 2 日取证（最大重量 325,000 lb），1967 年 1 月开始交付。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "联合航空于 1967 年 2 月率先投入运营。该型适合高密度中程干线，典型混合布局 180–220 座，高密度可达 259 座；-61CF 增加主货舱门和加强地板，可客货转换。全系列共生产 78 架 -61 和 10 架 -61CF。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "DC-8-61 的机体成为 1982 年 CFM56 换发的 DC-8-71 的基础；DC-8-71/-72/-73“超级七十”共改装 110 架 DC-8-60 系列，至 1988 年计划结束，显著降低了噪声和油耗。DC-8 客运型在 1980–1990 年代大量退役，货机型使用更久；NASA 的 DC-8 空中科研机（DC-8-72）于 2024 年 5 月结束任务并移交爱达荷州立大学。维基百科在 2026 年仍称有两架换发的 DC-8 货机在使用。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "DC-8-61 装四台 Pratt & Whitney JT3D-3B 涡扇（单台 18,000 lbf），三人制驾驶舱。机长 57.1 m、翼展 43.4 m、高 13.2 m；使用空重约 69.0 t，最大起飞重量约 147.4 t。最大速度约 935 km/h，巡航速度按 Mach 0.82 换算约 875 km/h，升限约 10,973 m（36,000 ft），最大载客航程约 5,926 km（3,200 nmi）。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["喷气客机", "四发客机", "远程客机", "道格拉斯DC-8", "超级六十", "高密度客机", "窄体客机", "已退役"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "机长、副驾驶与飞行工程师" },
+    "passengers": { "typical": 200, "max": 259, "note": "典型混合布局 180–220 座；高密度最多 259 座" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 57.1, "unit": "m", "basis": "reported", "note": "187 ft 4 in；波音机场规划参考资料列 57.12 m", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 43.4, "unit": "m", "basis": "reported", "note": "142.4 ft；与 -50 系列相同", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 13.17, "unit": "m", "basis": "reported", "note": "43.23 ft，波音机场规划参考资料所列最大值", "sourceIds": ["s2"] },
+    "notes": "DC-8-61 与 -63 共用 187.4 ft 长机身；-62 机身较短（157.5 ft）。"
+  },
+  "weights": {
+    "empty": { "value": 68992, "unit": "kg", "basis": "reported", "note": "152,101 lb，使用空重（OEW）；不同客舱/货机构型有差异", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 147417, "unit": "kg", "basis": "reported", "note": "325,000 lb（-61 客机）；-61F 为 328,000 lb（约 148,781 kg），公开机场规划参考资料亦列 328,000 lb", "sourceIds": ["s1", "s2"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 40140, "unit": "kg", "basis": "reported", "note": "88,494 lb，DC-8-61F/71 货机最大商载；客型不具备主货舱门", "sourceIds": ["s1"] },
+    "volume": { "value": 344.6, "unit": "m³", "basis": "reported", "note": "12,171 ft³，货机型主货舱与腹舱合计容积", "sourceIds": ["s1"] },
+    "notes": "上述货舱数据为 -61 货机型；本档机型为客机，货舱数据仅供比较。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 935, "unit": "km/h", "basis": "reported", "note": "约 581 mph；部分资料列 985 km/h，可能采用不同定义或构型", "sourceIds": ["s4"] },
+    "cruiseSpeed": { "value": 875, "unit": "km/h", "basis": "calculated", "note": "Mach 0.82；按标准大气计算约为 875–895 km/h（随高度变化）", "sourceIds": ["s1"] },
+    "range": { "value": 5926, "unit": "km", "basis": "reported", "note": "3,200 nmi，最大载客条件；货机型最大业载航程约 2,300 nmi", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 10973, "unit": "m", "basis": "reported", "note": "36,000 ft；DC-8-61 资料值，换发 DC-8-70 系列的升限更高", "sourceIds": ["s4"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney JT3D-3B",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": { "value": 80.1, "unit": "kN", "basis": "reported", "note": "单台 18,000 lbf；-63 型换装 JT3D-7（19,000 lbf，约 84.5 kN）", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力飞行操纵（非电传）",
+    "features": ["液压助力主操纵面", "常规机械/液压操纵体制", "配偏航阻尼器", "四发翼下吊挂布局"],
+    "note": "DC-8 采用常规三轴操纵，未采用电传飞控；四台发动机吊挂于后掠翼下方。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架；DC-8 机翼离地间隙较大，-61 加长机身无需加长起落架。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/dc-8-61/hero.jpg",
+      "alt": "冰岛航空道格拉斯 DC-8-61 四发喷气客机停放在机场停机坪",
+      "caption": "冰岛航空道格拉斯 DC-8-61（DC-8 Super 60 系列）客机停在机场停机坪，Pedro Aragão 摄。",
+      "author": "Pedro Aragão",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_DC-8-61,_Icelandair_JP81812.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "nasa-steep-approach",
+      "type": "photo",
+      "src": "/media/aircraft/dc-8-61/nasa-steep-approach.jpg",
+      "alt": "联合航空 DC-8-61（N8099U）在 NASA 试飞中打开反推力装置进行陡降进近",
+      "caption": "NASA 与联合航空使用 DC-8-61（N8099U）开展机上反推力与两段/陡降进近试飞，1974 年；NASA 的 Joe March 摄。",
+      "author": "NASA/Joe March",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_DC-8_N8099U_descents_using_its_thrust_reversers.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/dc-8-61/cabin.jpg",
+      "alt": "1973 年日本航空道格拉斯 DC-8 经济舱客舱",
+      "caption": "日本航空 DC-8 经济舱内景（1973 年），作为 DC-8 系列客舱参考图。",
+      "author": "clipperarctic",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAL_DC-8_Interior_(8336372497).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Douglas DC-8", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Douglas_DC-8", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "Airplane Characteristics for Airport Planning (DC-8)", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/airports/plan-manuals", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "DC-8 Airborne Science Laboratory (FS-2022-11-050-AFRC)", "publisher": "NASA", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/fs-2022-11-050-afrc.pdf", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s4", "title": "Douglas DC-8-61 — Aircraft Data (Air Transport International N47UA)", "publisher": "AirTeamImages", "url": "https://www.airteamimages.com/douglas-dc-8_n47ua_ati-air-transport-international_11166", "accessedAt": "2026-12-30", "type": "reference" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -19,6 +19,7 @@
       "designationEn": "F-16A Fighting Falcon",
       "year": "1976",
       "status": "in-service",
+      "aircraftId": "f-16a",
       "summary": "单座初始生产型，1976 年首飞，1979 年开始交付美国空军；Block 15 是最多产的亚型，后期接受 MLU 升级。",
       "sourceIds": ["f2"]
     },

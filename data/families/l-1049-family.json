@@ -1,0 +1,60 @@
+{
+  "id": "l-1049-family",
+  "name": { "zh": "洛克希德 L-1049“超级星座”系列", "en": "Lockheed L-1049 Super Constellation family" },
+  "aliases": ["L-1049", "Super Constellation", "Super Connie", "超级星座", "Super Constellation family"],
+  "summary": "洛克希德 1951 年投入运营的四发远程活塞客机家族，以加长的“星座”机身和 Wright R-3350 星形发动机为特征；从初始 L-1049 发展到涡轮复合的 C 型、货运 D 型、远程 G 型和客货两用 H 型，含军用型共生产约 579 架，是活塞时代最后的远程干线客机之一。",
+  "timeline": [
+    {
+      "id": "l-1049",
+      "designation": "L-1049",
+      "designationEn": "Lockheed L-1049 Super Constellation",
+      "year": "1950",
+      "status": "retired",
+      "aircraftId": "l-1049",
+      "summary": "初始生产型，改装原型于 1950 年 10 月 13 日首飞，生产型于 1951 年 7 月首飞、12 月由东方航空投入运营；装四台 2,700 hp R-3350，共生产 24 架。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "l-1049c",
+      "designation": "L-1049C",
+      "designationEn": "Lockheed L-1049C Super Constellation",
+      "year": "1953",
+      "status": "retired",
+      "summary": "首个采用 Wright R-3350 涡轮复合发动机的民航型，1953 年 2 月 17 日首飞，单台 3,250 hp，共生产 48 架，是后续 G/H 型的基础。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "l-1049d",
+      "designation": "L-1049D",
+      "designationEn": "Lockheed L-1049D Super Constellation",
+      "year": "1954",
+      "status": "retired",
+      "summary": "全货型，1954 年 8 月首飞，采用加强地板和左侧货舱门，最大商载约 16,745 kg、货舱容积约 158 m³，共生产 4 架供 Seaboard & Western 使用。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "l-1049g",
+      "designation": "L-1049G",
+      "designationEn": "Lockheed L-1049G Super Constellation",
+      "year": "1954",
+      "status": "retired",
+      "summary": "俗称“Super G”，1954 年 12 月 17 日首飞、1955 年由 TWA 与西北航空投入运营；增加总容量 3,930 L 的翼尖油箱和气象雷达选项，航程增加约 1,790 km，可载 71–95 人，是系列中最成功的远程型。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "l-1049h",
+      "designation": "L-1049H",
+      "designationEn": "Lockheed L-1049H Super Constellation",
+      "year": "1956",
+      "status": "retired",
+      "summary": "“Super H”，基于 C-121C 机身与 L-1049G 部件的客货可转换型，可装 120 座或拆座运货，1956 年由澳洲航空投入运营，共生产 53 架。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "Lockheed L-1049 Super Constellation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lockheed_L-1049_Super_Constellation", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "Lockheed 1049F-55-96, “Constellation”", "publisher": "Smithsonian National Air and Space Museum", "url": "https://airandspace.si.edu/collection-objects/lockheed-1049f-55-96-quotconstellationquot/nasm_A19880371000", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "f3", "title": "Lockheed L-1049 Super Constellation", "publisher": "Flug Revue", "url": "https://www.flugrevue.de/klassiker/model-1049-lockheed-super-constellation/", "accessedAt": "2026-12-30", "type": "reference" },
+    { "id": "f4", "title": "Lockheed 1049G Super Constellation", "publisher": "The Museum of Flight", "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/lockheed1049g-super-constellation", "accessedAt": "2026-12-30", "type": "reference" }
+  ]
+}

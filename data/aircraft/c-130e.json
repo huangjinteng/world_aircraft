@@ -1,0 +1,220 @@
+{
+  "id": "c-130e",
+  "familyId": "c-130-family",
+  "name": {
+    "zh": "C-130E“大力神”",
+    "en": "Lockheed C-130E Hercules",
+    "aliases": ["C-130E", "Hercules", "大力神", "Herky Bird"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed", "role": "prime", "note": "由洛克希德-乔治亚公司研制生产；现由洛克希德·马丁提供机队支持" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1961-08-25",
+  "introduced": "1962-08",
+  "summary": "C-130“大力神”的增程型，1961年8月25日首飞、1962年8月投入使用；换装T56-A-7A涡桨、加装翼下副油箱并提高最大起飞重量。最大商载42,000磅，可载92名士兵或64名伞兵；美军已全部退役，截至2026年仍有部分国际用户使用。",
+  "overview": [
+    {
+      "text": "C-130E是C-130B的增程改型，1961年8月25日首飞，1962年8月起交付美国空军，共订购389架。它在翼下加装两只副油箱、换装T56-A-7A涡桨并提高最大起飞重量，同时改进结构和航电，主要承担跨战区空运和战术空运。",
+      "sourceIds": ["s1", "s3", "s9"]
+    },
+    {
+      "text": "该机沿用高单翼、四发涡桨和后部货桥布局，五人制机组为正副驾驶、领航员、飞行工程师和装载员。货舱可载92名士兵、64名伞兵、74副担架或6个463L托盘，最大商载42,000磅；每侧两轮前后串联的主起落架可在未铺装跑道起降。",
+      "sourceIds": ["s2", "s3", "s6"]
+    },
+    {
+      "text": "美国空军已不再装备C-130E；截至2026年，C-130技术协调组仍将B、E、H、J和L-100列为伙伴国使用的改型，表明E型仍在部分国家服役，但数量和升级状态因用户而异。越南战争期间编号62-1787的C-130E“Spare 617”在安禄空投中的经历被保存在博物馆展陈中。",
+      "sourceIds": ["s1", "s2", "s7", "s8"]
+    }
+  ],
+  "tags": ["战术运输机", "中型运输机", "C-130E", "大力神", "洛克希德", "涡桨", "增程型", "tactical airlift"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "正副驾驶、领航员、飞行工程师和装载员各1名；医疗后送时另加医护组" },
+    "passengers": { "typical": 0, "max": 92, "note": "无固定旅客座椅；货舱可布置座椅，最多载92人" },
+    "troops": { "typical": 64, "max": 92, "note": "可伞降64名武装士兵；货舱运载作战士兵时最多92人" },
+    "notes": "可载74副担架（另配2名医护人员）、6个463L托盘或16个CDS集装包；最大商载42,000 lb（19,051 kg）。",
+    "sourceIds": ["s2", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 29.79, "unit": "m", "basis": "reported", "note": "97 ft 9 in", "sourceIds": ["s3"] },
+    "wingspan": { "value": 40.41, "unit": "m", "basis": "reported", "note": "132 ft 7 in", "sourceIds": ["s3"] },
+    "height": { "value": 11.66, "unit": "m", "basis": "reported", "note": "38 ft 3 in", "sourceIds": ["s3"] },
+    "wingArea": { "value": 162.1, "unit": "m²", "basis": "reported", "note": "1,745 sq ft", "sourceIds": ["s1"] },
+    "notes": "C-130E与C-130H尺寸相同；McChord博物馆给出的英尺值与上列数据一致。"
+  },
+  "weights": {
+    "empty": { "value": 33064, "unit": "kg", "basis": "reported", "note": "72,892 lb", "sourceIds": ["s3"] },
+    "maxTakeoff": { "value": 70307, "unit": "kg", "basis": "reported", "note": "155,000 lb；较C-130B提高20,000 lb", "sourceIds": ["s3"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 19051,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "42,000 lb；可载6个463L托盘或16个CDS集装包。",
+      "sourceIds": ["s2", "s3"]
+    },
+    "notes": "后部货桥和可打开的尾门用于车辆、托盘装卸及空投；货舱尺寸为长12.19 m、宽3.02 m、高2.74 m。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 618, "unit": "km/h", "basis": "reported", "note": "384 mph；USAF AFRC 2018年资料列345 mph（555 km/h，300 ktas）at 20,000 ft", "sourceIds": ["s3", "s4"] },
+    "cruiseSpeed": { "value": 555, "unit": "km/h", "basis": "reported", "note": "345 mph（McChord博物馆）", "sourceIds": ["s3"] },
+    "range": { "value": 1850, "unit": "km", "basis": "reported", "note": "最大正常商载42,000 lb时1,000 nmi（1,150 mi）；McChord博物馆列2,420 mi（3,895 km）", "sourceIds": ["s4", "s3"] },
+    "ferryRange": { "value": 3895, "unit": "km", "basis": "reported", "note": "2,420 mi", "sourceIds": ["s3"] },
+    "serviceCeiling": { "value": 5846, "unit": "m", "basis": "reported", "note": "19,000 ft（42,000 lb商载时）；McChord博物馆列23,000 ft（约7,010 m）", "sourceIds": ["s4", "s3"] },
+    "notes": "速度、升限和航程随载荷与任务构型变化，公开资料口径并不统一。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Allison T56-A-7A",
+      "type": "涡桨发动机，配四叶恒速螺旋桨（可顺桨和反桨）",
+      "power": { "value": 3207, "unit": "kW", "basis": "reported", "note": "4,300 shp（McChord博物馆）；USAF国家博物馆引T56-A-7A 4,200 hp", "sourceIds": ["s2", "s3"] },
+      "notes": "C-130E在C-130B基础上换装T56-A-7A；翼下副油箱的燃油通过机身燃油系统向发动机供油。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力机械操纵（副翼、升降舵、方向舵）",
+    "features": ["主飞控为常规副翼、升降舵和方向舵，各轴配液压助力器", "液压失效时可进行无助力的人力应急操纵", "三套独立3,000 psi液压系统：增压、通用和备用", "驾驶杆通过机械连杆先驱动助力器控制阀，再带动舵面"],
+    "notes": "C-130E沿用C-130B的液压助力机械飞控，未采用电传飞控；水平尾翼和襟翼由液压作动。",
+    "sourceIds": ["s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，左右主起落架各2轮（前后串联），共6轮",
+    "notes": "主起落架收入机身两侧整流罩；可在未铺装跑道起降。",
+    "sourceIds": ["s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-130e/hero.jpg",
+      "width": 1600,
+      "height": 1050,
+      "alt": "美国密歇根州空军国民警卫队的一架C-130E“大力神”运输机在休伦湖上空飞行并投放红外干扰弹",
+      "caption": "2006年3月16日，美国密歇根州空军国民警卫队第171空运中队的C-130E“大力神”在休伦湖上空低空训练中投放干扰弹",
+      "author": "Master Sgt. Munnaf Joarder / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-130E_Hercules_dropping_flares.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "firefighting",
+      "type": "photo",
+      "src": "/media/aircraft/c-130e/firefighting.jpg",
+      "width": 1600,
+      "height": 1103,
+      "alt": "一架加装MAFFS空中灭火系统的C-130E“大力神”运输机在山火上空投放红色阻燃剂",
+      "caption": "2003年10月28日，美国加利福尼亚州空军国民警卫队第146空运联队加装MAFFS灭火系统的C-130E“大力神”在锡米山火中投放阻燃剂",
+      "author": "SSgt Alex Koenig, USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-130E_MAFFS_dropping_fire_retardant_Simi_Fire_Southern_California_DF-SD-05-14857.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "powidz",
+      "type": "photo",
+      "src": "/media/aircraft/c-130e/powidz.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "波兰空军的一架C-130E“大力神”运输机在普鲁比博尔津附近上空飞行",
+      "caption": "波兰空军第33运输航空基地的一架C-130E“大力神”在普鲁比博尔津上空飞行（2011年8月）",
+      "author": "Littek",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-130E_Hercules_Powidz.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed C-130 Hercules",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Lockheed C-130E Hercules",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195985/AFmuseum/lockheed-c-130e-hercules/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Lockheed C-130E Hercules (s/n 62-1789)",
+      "publisher": "McChord Air Museum",
+      "url": "http://www.mcchordairmuseum.org/REV%20B%20MAM%20COLLECTION%20C-130%20BORDER.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "C-130 Hercules Fact Sheet",
+      "publisher": "U.S. Air Force Reserve Command / Air National Guard",
+      "url": "https://www.afrc.af.mil/Portals/87/documents/Wing%20Documents/FACT%20SHEET%20-%20C-130%20Hercules.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "C-130 Broad Area Review",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/library/report/1998/c-130-bar.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Military Aircraft Characteristics (TSC 13-2)",
+      "publisher": "U.S. Army Corps of Engineers, Transportation Systems Center",
+      "url": "https://transportation.erdc.dren.mil/tsmcx/downloads/Military%20Aircraft%20Characteristics%20TSC%2013-2%20Dec%2013%20Rev%202.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "About Us",
+      "publisher": "C-130 Technical Coordination Group",
+      "url": "https://c130tcg.com/about.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s8",
+      "title": "C-130 Hercules",
+      "publisher": "Air Mobility Command",
+      "url": "https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/2848932/c-130-hercules/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s9",
+      "title": "Meet the Hercules (Service News, Vol. 5 No. 2)",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/sustainment/csc/service-news/sn-mag-v1-v10/V5N2.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

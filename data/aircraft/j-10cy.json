@@ -1,0 +1,217 @@
+{
+  "id": "j-10cy",
+  "familyId": "j-10-family",
+  "name": {
+    "zh": "歼-10CY",
+    "en": "Chengdu J-10CY",
+    "aliases": ["J-10CY", "歼-10CY 表演机", "J-10C aerobatic variant"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "chengdu-aircraft", "role": "prime", "note": "成都飞机工业集团研制，八一飞行表演队使用" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2023",
+  "introduced": "2023",
+  "summary": "歼-10C 的单座表演机改型，2023 年起随空军八一飞行表演队换装。为适应密集编队和特技表演，该型增大背鳍、拆除武器挂架与火控系统并加装拉烟装置，但保留武器系统接口；2026 年 2 月参加第十届新加坡航展。",
+  "overview": [
+    {
+      "text": "歼-10CY 是由歼-10C 改装的单座表演机，首飞日期未见公开报道。2023 年 5 月，中国空军宣布八一飞行表演队换装歼-10C，该队随后以单座歼-10CY 和双座歼-10SY 组成新表演机队，并于 2023 年换装后在国内首次公开亮相。",
+      "sourceIds": ["s3", "s6"]
+    },
+    {
+      "text": "与作战型歼-10C 相比，歼-10CY 增大了机背背鳍，可容纳更多油料和拉烟剂并提高航向稳定性；为减轻重量、适应密集编队和特技动作，表演机拆除了武器挂架、火控系统等作战设备，但仍保留武器系统接口，必要时可改回战斗机状态。",
+      "sourceIds": ["s4"]
+    },
+    {
+      "text": "2026 年 1 月 27 日，八一飞行表演队的三架歼-10CY 和三架歼-10SY 在运油-20A 伴随保障下转场抵达新加坡，参加第十届新加坡航展，并进行多次飞行表演和彩烟展示。这是该队换装歼-10C 表演机后首次亮相新加坡航展。",
+      "sourceIds": ["s5", "s3"]
+    }
+  ],
+  "tags": ["飞行表演机", "八一飞行表演队", "歼-10C", "单座", "aerobatic", "表演机", "J-10CY"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座表演机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 16.9, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 9.8, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 5.7, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 37, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "表演机加高背鳍，公开资料未给出改装后尺寸的具体变化。"
+  },
+  "weights": {
+    "empty": {
+      "value": 9750,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-10C 基线空重；表演机拆除部分设备后的实际空重未公开。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": { "value": 19277, "unit": "kg", "basis": "reported", "note": "歼-10C 平台公开最大起飞重量。", "sourceIds": ["s7"] },
+    "notes": "歼-10CY 的改装后重量未公开，表列数值为歼-10C 平台公开数据。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1900,
+      "unit": "km/h",
+      "basis": "calculated",
+      "note": "公开规格为 Mach 1.8；1,900 km/h 为按高空声速换算的约值，非官方原始数值。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 1850, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2950, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1240, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 17000, "unit": "m", "basis": "reported", "sourceIds": ["s7"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.04, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 381, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "表演机未公布独立性能数据，以上沿用歼-10C 平台公开值；拆除设备后其实际性能可能有所不同。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表表演机的真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "沈阳 WS-10B 涡扇发动机",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 89.17, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 135, "unit": "kN", "basis": "reported", "note": "公开值约 135–144 kN。", "sourceIds": ["s1"] },
+      "notes": "歼-10C 基线动力；表演机具体发动机批次未公开。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（全权限）",
+    "features": ["近距耦合鸭式三角翼布局", "DSI 无附面层隔道超音速进气道", "歼-10C 机体与航电基线", "加高背鳍"],
+    "notes": "表演机拆除武器挂架与火控系统，但保留接口；公开资料未给出其飞控改动细节。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-10C 基线最大外挂；歼-10CY 表演构型拆除武器挂架与火控系统，通常不挂载。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-10C 基线武器集成；歼-10CY 表演构型通常不挂载，且已拆除武器挂架与火控系统。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-10C 基线武器集成；歼-10CY 表演构型通常不挂载，且已拆除武器挂架与火控系统。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "表演构型通常不挂载武器；该机已拆除武器挂架和火控系统，仅保留武器系统接口。此处所列 PL-10、PL-15 为歼-10C 基线可用空战武器，集成状态按基线记录。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "j-10cy-aug01-01-2025",
+      "type": "photo",
+      "src": "/media/aircraft/j-10cy/aug01-01.jpg",
+      "width": 5251,
+      "height": 3501,
+      "alt": "八一飞行表演队歼-10CY（编号 01）在 2025 年长春航空展滑行",
+      "caption": "2025 年 9 月 23 日，八一飞行表演队歼-10CY（编号 01）在长春航空展滑行。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10CY_AUG01_01_taxiing_at_CCAS2025_(20250923115511).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "j-10cy-aug01-07-2025",
+      "type": "photo",
+      "src": "/media/aircraft/j-10cy/aug01-07.jpg",
+      "width": 5739,
+      "height": 3826,
+      "alt": "八一飞行表演队歼-10CY（编号 07）在 2025 年长春航空展滑行",
+      "caption": "2025 年 9 月 23 日，八一飞行表演队歼-10CY（编号 07）在长春航空展滑行。",
+      "author": "N509FZ",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-10CY_AUG01_07_taxiing_at_CCAS2025_(20250923115628).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393542454"
+    },
+    {
+      "id": "s2",
+      "title": "歼-10",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-10",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "96227909"
+    },
+    {
+      "id": "s3",
+      "title": "新华全媒＋丨空军八一飞行表演队换装歼-10C 将参加第十六届兰卡威国际海事和航空展",
+      "publisher": "新华网",
+      "url": "http://www.news.cn/world/2023-05/16/c_1129619026.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "从歼-5到歼-10C 看八一飞行表演队6次换装的硬核升级",
+      "publisher": "央视新闻客户端（环球网转载）",
+      "url": "https://www.163.com/dy/article/KL3KPAMB0514R9OJ.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "J-10s carry out flight shows in Singapore",
+      "publisher": "China Daily（ECNS）",
+      "url": "http://www.ecns.cn/m/news/sci-tech/2026-02-06/detail-iheznyiy1142229.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "年方28！歼10成长记",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/wenhua/2026/03-23/Zkm6GvN1.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "“争气机”是这样“炼”成的",
+      "publisher": "科普时报（科技日报社）",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/html/2026-02/27/content_601469.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

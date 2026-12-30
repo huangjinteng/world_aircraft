@@ -1,0 +1,188 @@
+{
+  "id": "yak-130",
+  "familyId": "yak-130-family",
+  "name": {
+    "zh": "雅克-130",
+    "en": "Yakovlev Yak-130",
+    "aliases": ["Yak-130", "Як-130", "Mitten", "雅克130"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["ru"],
+  "organizations": [
+    { "id": "yakovlev", "role": "designer", "note": "原雅科夫列夫设计局，今雅科夫列夫公司，负责总体设计" },
+    { "id": "irkut", "role": "manufacturer", "note": "伊尔库茨克航空工厂为主要批量生产与总装单位" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1996-04-25",
+  "introduced": "2010",
+  "summary": "雅科夫列夫设计局研制的串列双座双发高级教练/轻型攻击机，2009年完成国家试验、2010年开始交付俄空军。该机采用四余度数字电传飞控和可编程操纵特性，能模拟苏-27/苏-30、苏-57等战斗机的飞行特性，并具备3,000 kg外挂能力的轻型作战潜力。",
+  "overview": [
+    {
+      "text": "Yak-130 源于 1991 年启动的 Yak-UTS 项目，目标是替代 L-29/L-39 教练机。1993 年雅科夫列夫与意大利阿埃尔马基合作，型号改为 Yak/AEM-130D；首架原型机于 1996 年 4 月 25 日在茹科夫斯基首飞。2000 年双方合作终止，阿埃尔马基独立发展出 M-346，雅科夫列夫继续发展 Yak-130。2002 年 Yak-130 在俄空军教练机招标中胜出，2009 年 12 月完成国家试验，2010 年 2 月首架量产机交付利佩茨克训练中心，随后由伊尔库茨克航空工厂批量生产。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "该机为串列双座、双发、边条翼布局，装两台伊夫琴科-进步 AI-222-25 无加力涡扇发动机（单台约 24.5 kN），采用四余度数字电传飞控、玻璃座舱和基于 MIL-STD-1553 总线的开放式航电；后座教员可切换飞行操纵特性，以模拟不同战斗机的操纵品质。最大起飞重量 10,290 kg，最大速度约 1,060 km/h，实用升限 12,500 m，最多可挂载 3,000 kg 武器和副油箱，兼作轻型攻击和侦察。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "Yak-130 是俄罗斯空天军的主要高级教练机之一，并出口阿尔及利亚、孟加拉国、白俄罗斯、老挝、缅甸、越南、伊朗、埃塞俄比亚等国。2024 年 8 月，雅科夫列夫在“军队-2024”论坛首次公开展示升级型 Yak-130M；首架原型机于 2026 年 6 月 25 日在伊尔库茨克首飞，计划 2028 年开始交付。Yak-130M 配 BRLS-130R 有源相控阵雷达、SOLT-130K 瞄准吊舱和 President-S130 自卫系统，武器谱系扩展至 R-74M、R-77-1 和 Kh-38 等。",
+      "sourceIds": ["s1", "s3", "s4", "s6"]
+    }
+  ],
+  "tags": ["教练机", "高级教练机", "轻型攻击机", "Yak-130", "雅克-130", "Mitten", "trainer", "jet trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 11.49, "unit": "m", "basis": "reported", "note": "37 ft 8 in。", "sourceIds": ["s1", "s5"] },
+    "wingspan": { "value": 9.72, "unit": "m", "basis": "reported", "note": "俄联邦军事技术合作局及俄国防部资料为 9.72 m；联合航空制造集团资料与英文维基百科另列 9.84 m。", "sourceIds": ["s1", "s2", "s5"] },
+    "height": { "value": 4.76, "unit": "m", "basis": "reported", "note": "15 ft 7 in。", "sourceIds": ["s1", "s5"] },
+    "wingArea": { "value": 23.52, "unit": "m²", "basis": "reported", "note": "253.2 sq ft。", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 4600, "unit": "kg", "basis": "reported", "note": "10,141 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 10290, "unit": "kg", "basis": "reported", "note": "22,686 lb；正常起飞重量 7,250 kg。", "sourceIds": ["s1", "s5"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1060, "unit": "km/h", "basis": "official", "note": "最大平飞速度；俄联邦军事技术合作局与维基百科一致。", "sourceIds": ["s1", "s5"] },
+    "cruiseSpeed": { "value": 887, "unit": "km/h", "basis": "reported", "note": "551 mph，约 479 kn。", "sourceIds": ["s1"] },
+    "range": { "value": 2100, "unit": "km", "basis": "official", "note": "带副油箱；不带副油箱为 1,600 km（俄联邦军事技术合作局）。", "sourceIds": ["s1", "s5"] },
+    "serviceCeiling": { "value": 12500, "unit": "m", "basis": "official", "note": "41,000 ft。", "sourceIds": ["s1", "s5"] },
+    "rateOfClimb": { "value": 65, "unit": "m/s", "basis": "reported", "note": "12,800 ft/min。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 276.4, "unit": "kg/m²", "basis": "reported", "note": "56.6 lb/sq ft。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.7, "unit": "ratio", "basis": "reported", "note": "正常起飞重量 7,250 kg 时；换装推力提高的 -28 发动机可达 0.77。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ivchenko-Progress AI-222-25",
+      "type": "涡扇发动机（无加力，FADEC）",
+      "thrustDry": { "value": 24.52, "unit": "kN", "basis": "reported", "note": "单台 5,510 lbf（约 2,500 kgf）；Yak-130M 计划换装推力提高约 20% 的 SM-100。", "sourceIds": ["s1", "s4"] },
+      "sourceIds": ["s1", "s2", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "四通道数字电传飞控（FBW）",
+    "features": ["四通道数字电传", "教员可编程/切换操纵特性", "可模拟苏-27/苏-30、苏-57等机型", "开放式航电与嵌入式训练系统", "玻璃座舱与平显"],
+    "note": "飞控可模拟多种第四代与第五代战斗机的操纵特性，并具备嵌入式模拟训练能力。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "进气口设防异物吸入挡板，可在未铺装跑道和草地起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 3000, "unit": "kg", "basis": "reported", "note": "战斗载荷；可挂制导/非制导武器、副油箱和电子战吊舱。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 9,
+    "gun": "可选 SNPU-130 机炮吊舱（机腹中线）",
+    "weapons": [
+      { "weaponId": "r-73", "roles": ["air-to-air"], "integration": "integrated", "notes": "短距红外空空导弹，为 Yak-130 公开标准武器配置之一。", "sourceIds": ["s1"] },
+      { "weaponId": "s-8", "roles": ["air-to-ground"], "integration": "integrated", "notes": "80 mm 无控火箭弹，配火箭发射巢使用。", "sourceIds": ["s1"] }
+    ],
+    "notes": "公开资料对挂点数有不同口径：多数资料称 9 个（2 个翼尖、6 个翼下、1 个机腹），翼尖挂点通常仅用于干扰弹/照明弹；英文维基百科数据栏按 8 个计。Yak-130M 进一步集成 R-74M、R-77-1、Kh-38 等武器，本节仅列基础型公开标准配置。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-130/hero.jpg",
+      "width": 1600,
+      "height": 962,
+      "alt": "俄罗斯空军雅克-130高级教练机飞行中",
+      "caption": "2012年8月2日，俄罗斯国防部公布的雅克-130高级教练机飞行照片。",
+      "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-_130_(modify).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/yak-130/photo-2.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "雅克-130在测试飞行中释放热焰弹",
+      "caption": "2009年8月16日，雅克-130在MAKS-2009航展前进行测试飞行，图中正在释放热焰弹。",
+      "author": "Oleg V. Belyakov",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-130_in_2009.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/yak-130/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "雅克-130在2012年英国皇家国际航空纹身展上进行飞行展示",
+      "caption": "2012年7月7日，雅克-130在英国皇家国际航空纹身展（RIAT 2012）上进行飞行展示。",
+      "author": "Ronnie Macdonald",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-130_2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-130",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-130",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Як-130 (Yak-130)",
+      "publisher": "Объединённая авиастроительная корпорация (UAC)",
+      "url": "https://uacrussia.ru/ru/aircraft/lineup/military/yak-130/aircraft-specific",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Yakovlev presented Yak-130M project for the first time",
+      "publisher": "Yakovlev",
+      "url": "https://eng.yakovlev.ru/press-centre/releases/yakovlev-presented-yak-130m-project-for-the-first-time/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Первый полет Як-130М прошел на скорости до 600 километров в час",
+      "publisher": "Телеканал «Звезда»",
+      "url": "https://tvzvezda.ru/news/2026625102-zuJHp.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Yak-130",
+      "publisher": "Federal Service for Military-Technical Cooperation (FSVTS)",
+      "url": "https://en.fsvts.gov.ru/catalog/692.en.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Russia's Yak-130M combat trainer aircraft has equipment more than 50% upgraded — document",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/2164941",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

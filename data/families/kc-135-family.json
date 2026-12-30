@@ -1,0 +1,87 @@
+{
+  "id": "kc-135-family",
+  "name": { "zh": "KC-135“同温层加油机”系列", "en": "Boeing KC-135 Stratotanker family" },
+  "aliases": ["KC-135", "Stratotanker", "同温层加油机", "KC-135A", "KC-135E", "KC-135R", "KC-135T"],
+  "summary": "由波音367-80/707技术基础发展而来的美国空军喷气式空中加油机家族。KC-135A于1956年首飞、1957年服役，此后经KC-135E、KC-135R和KC-135T等换发与航电升级，至2026年仍是美国空军加油机队的主体，正由KC-46A逐步替换。",
+  "timeline": [
+    {
+      "id": "kc-135a",
+      "designation": "KC-135A",
+      "designationEn": "Boeing KC-135A Stratotanker",
+      "year": "1956",
+      "status": "retired",
+      "summary": "原始生产型，1956年8月首飞，1957年6月交付卡斯尔空军基地；装4台J57涡喷发动机，共生产732架，是美空军第一种喷气式加油机。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "kc-135e",
+      "designation": "KC-135E",
+      "designationEn": "Boeing KC-135E Stratotanker",
+      "year": "1982",
+      "status": "retired",
+      "summary": "空军国民警卫队和预备役KC-135A换装TF33-PW-102涡扇的改装型，1981年开始改装、1982年1月首架交付，共约160架；2009年9月全部退役。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "kc-135r",
+      "designation": "KC-135R“同温层加油机”",
+      "designationEn": "Boeing KC-135R Stratotanker",
+      "year": "1982",
+      "status": "in-service",
+      "aircraftId": "kc-135r",
+      "summary": "换装CFM56（F108-CF-100）涡扇的主力改型，1982年8月4日首飞、1984年7月起交付，超过417架完成改装；2026年美国空军仍保有约375架KC-135系列，KC-46A继续替换，2026年伊朗战争中有多架KC-135受损或被毁。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "kc-135t",
+      "designation": "KC-135T",
+      "designationEn": "Boeing KC-135T Stratotanker",
+      "year": "1993",
+      "status": "in-service",
+      "summary": "由KC-135Q换装CFM56后的改型，1993年起改装54架；保留机身油箱与机翼油箱分开管理JP-7等特种燃油的能力，曾用于保障SR-71，后转为常规加油机。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing KC-135 Stratotanker",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "KC-135 Fact Sheet",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1338706/kc-135-fact-sheet/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "KC-135 Stratotanker",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/kc-135/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "New tankers in old memories",
+      "publisher": "U.S. Air Force Air Mobility Command",
+      "url": "https://www.amc.af.mil/News/Features/Display/Article/787595/new-tankers-in-old-memories/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Seventy Years of Strategic Air Refueling, 1918-1988: A Chronology",
+      "publisher": "Strategic Air Command / generalstaff.org",
+      "url": "https://generalstaff.org/WW3/Docs/AIR/SAC_70yrsAR/SAC_70_Yrs_Aerial_Refuel.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

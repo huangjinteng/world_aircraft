@@ -1,0 +1,192 @@
+{
+  "id": "cj-6",
+  "familyId": "cj-6-family",
+  "name": {
+    "zh": "初教-6",
+    "en": "Nanchang CJ-6",
+    "aliases": ["CJ-6", "初教六", "Chu Jiao 6", "PT-6", "红专502", "CJ-6A"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "nanchang-aircraft", "role": "prime", "note": "原南昌飞机厂，今航空工业洪都，负责研制与生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1958-08-27",
+  "introduced": "1962",
+  "summary": "中国南昌飞机厂（今航空工业洪都）研制的单发活塞式初级教练机，1958年首飞，1962年定型服役。CJ-6A 换装285马力活塞-6A发动机，是产量最大、使用最广的型号，长期作为解放军飞行学员的启蒙机型，并出口多国、广泛用于民用航空；本档案量化数据以 CJ-6A 为主要基准。",
+  "overview": [
+    {
+      "text": "初教-6 是为替代仿制 Yak-18 的初教-5而研制的全金属、前三点式初级教练机，早期代号“红专502”。1958年8月27日原型机首飞（中国军网记为7月27日），1962年定型服役，1964年统一命名时改称初教-6。该机采用前三点式起落架和金属半硬壳机身；至2019年，中国军网称累计产量已超过2,600架，洪都官方则称累计生产了数千架。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "初教-6 装一台国产活塞-6（HS-6）系列气冷星型活塞发动机，早期型260马力，1965年起换装285马力的 HS-6A，型号改称 CJ-6A。该机采用气动系统收放起落架、襟翼和刹车；副翼为硬式操纵、方向舵为软式、升降舵为混合式传动；串列双座，前后座设有联动的飞机和发动机双重操纵机构。",
+      "sourceIds": ["s1", "s6"]
+    },
+    {
+      "text": "初教-6/初教-6A 长期装备解放军空军和海军航空兵，并出口阿尔巴尼亚、孟加拉国、柬埔寨、朝鲜、斯里兰卡、坦桑尼亚、赞比亚等国；退役飞机在美、澳、新西兰、英国等国民航和航展界广泛使用。2019年2月28日，初教-6取得中国民用航空局型号合格证；2025年10月南昌飞行大会上，空军航空大学“天之翼”飞行表演队和民用初教-6同场表演；2026年9月，空军航空大学新期班学员仍驾驶初教-6完成首次驾机升空，表明该机至2026年仍在一线初级训练中使用。",
+      "sourceIds": ["s1", "s3", "s7"]
+    }
+  ],
+  "tags": ["教练机", "初级教练机", "活塞教练机", "初教-6", "CJ-6", "PT-6", "trainer", "primary trainer"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "学员与教员串列就座" },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 8.46, "unit": "m", "basis": "reported", "note": "27 ft 9 in。", "sourceIds": ["s1", "s5"] },
+    "wingspan": { "value": 10.22, "unit": "m", "basis": "reported", "note": "33 ft 6 in；中国资料常列 10.18 m。", "sourceIds": ["s1", "s5"] },
+    "height": { "value": 3.3, "unit": "m", "basis": "reported", "note": "10 ft 10 in；中国资料另列 3.25 m（水平状态）。", "sourceIds": ["s1", "s5"] },
+    "wingArea": { "value": 17, "unit": "m²", "basis": "reported", "note": "中国资料为 17.0 m²。", "sourceIds": ["s5"] }
+  },
+  "weights": {
+    "empty": { "value": 1095, "unit": "kg", "basis": "reported", "note": "2,414 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 1400, "unit": "kg", "basis": "reported", "note": "3,086 lb。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 300,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "CJ-6A 公开数据；早期型/红专502 的最大平飞速度为 287 km/h（中国军网）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": {
+      "value": 700,
+      "unit": "km",
+      "basis": "reported",
+      "note": "CJ-6A 公开数据；早期型/红专502 的航程为 640 km（中国军网）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": { "value": 6250, "unit": "m", "basis": "reported", "note": "20,510 ft 以上。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Zhuzhou Huosai HS-6A（活塞-6A）",
+      "type": "气冷星型活塞发动机，驱动两叶变距螺旋桨",
+      "power": { "value": 213, "unit": "kW", "basis": "reported", "note": "285/286 hp；早期 CJ-6 用 260 hp 的 HS-6，CJ-6B 用 300 hp 的 HS-6D。", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（混合式传动）",
+    "features": ["副翼为硬式操纵", "方向舵为软式操纵", "升降舵为混合式操纵", "升降舵调整片由钢索操纵"],
+    "note": "前后座设联动的飞机和发动机双重操纵机构；未采用电传飞控。",
+    "sourceIds": ["s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "起落架收放、襟翼、刹车和发动机起动均大量采用气动系统。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/cj-6/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "初教-6初级教练机在2025年长春航空展上",
+      "caption": "2025年9月21日，初教-6初级教练机在2025空军航空开放活动（长春航空展）上。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CJ-6_at_Changchun_Air_Show_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/cj-6/photo-2.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "初教-6A（N4183E）飞越加利福尼亚海岸",
+      "caption": "2011年2月19日，一架民用初教-6A（CJ-6A，注册号N4183E）飞越加利福尼亚州帕洛斯弗迪斯半岛；该机为初教-6的出口/民用改进型。",
+      "author": "Cialowicz",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanchang_CJ-6A_Airplane_over_California_Coastline_N4183E_20110219.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/cj-6/photo-3.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "停放于地面的南昌初教-6教练机",
+      "caption": "一架由“Thin Air Adventures”运营的南昌初教-6（CJ-6）停放在加拿大阿伯茨福德。",
+      "author": "Duff man ltd",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanchang_CJ-6.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Nanchang CJ-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanchang_CJ-6",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "“宝刀不老”的初教-6教练机：72天研制，60年传奇",
+      "publisher": "中国军网-中国国防报",
+      "url": "http://photo.81.cn/bqtk/2019-03/28/content_9461502.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "蓝天共舞！初教-6传承经典续写传奇",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.avic.com/c/2025-11-02/630598.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "初教六飞机",
+      "publisher": "航空工业江西洪都航空工业集团",
+      "url": "https://www.hongdu.avic.com/c/2015-08-08/529058.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "初教6",
+      "publisher": "中国经济网",
+      "url": "http://adimg.ce.cn/aero/aircraft/avic/cj6/201204/09/t20120409_549326.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "心中的经典像真机（九）——南昌初教-6",
+      "publisher": "人民号 / 航模情报局",
+      "url": "https://www.peopleapp.com/rmharticle/30009619377",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "教练机的“多重身份”",
+      "publisher": "看航空（《中国航空报》新媒体）/ 腾讯新闻",
+      "url": "https://view.inews.qq.com/k/20260910A06S8L00?no-redirect=1&scene=wap",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

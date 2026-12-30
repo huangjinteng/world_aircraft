@@ -1,0 +1,71 @@
+{
+  "id": "ju-52-family",
+  "name": { "zh": "容克斯 Ju 52 系列", "en": "Junkers Ju 52 family" },
+  "aliases": ["Ju 52", "Ju52", "Tante Ju", "Auntie Ju", "容姨"],
+  "summary": "Ju 52 家族从单发 Ju 52/1m 发展到 1932 年的三发 Ju 52/3m，由民航客机转为二战中德国空军的主力运输机，并在法国和西班牙以 AAC.1、CASA 352 等名称继续生产到 1950 年代。",
+  "timeline": [
+    {
+      "id": "ju-52-3m",
+      "designation": "Ju 52/3m",
+      "designationEn": "Junkers Ju 52/3m",
+      "year": "1932",
+      "status": "retired",
+      "aircraftId": "ju-52-3m",
+      "summary": "三发型 1932 年 3 月 7 日首飞，最初装 3 台 Pratt & Whitney R-1340 Wasp；1932 年 5 月汉莎航空接收首架。本档案链接的 ju-52-3m 即此三发客机/运输机。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "ju-52-3m-ce",
+      "designation": "Ju 52/3m ce",
+      "designationEn": "Junkers Ju 52/3m ce",
+      "year": "1932",
+      "status": "retired",
+      "summary": "三发民用运输型，装 Pratt & Whitney Hornet 或 BMW 132；通常载 17 名旅客或约 3 吨货物，是 1930 年代汉莎和欧洲多家航司的主力客机。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "ju-52-3m-g3e",
+      "designation": "Ju 52/3m g3e",
+      "designationEn": "Junkers Ju 52/3m g3e",
+      "year": "1934",
+      "status": "retired",
+      "summary": "首种改进的军用型，装 3 台 BMW 132A-3（690 PS），配改进的无线电与投弹装置；机背和机腹可装 MG 15，最多挂 500 kg 炸弹，是战前德国空军的中型轰炸机之一。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "ju-52-3m-g7e",
+      "designation": "Ju 52/3m g7e",
+      "designationEn": "Junkers Ju 52/3m g7e",
+      "year": "1941",
+      "status": "retired",
+      "summary": "二战期间的主要生产型运输机，设自动驾驶仪和加宽货舱门，可载 18 名全副武装士兵或 12 副担架。1941 年 5 月克里特岛空降战中，493 架 Ju 52/3m 参与运送部队。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Junkers Ju 52",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Ju_52",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Junkers Ju52",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/junkers-ju52/nasm_A19880044000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Die letzte Reise der „Tante Ju“",
+      "publisher": "Deutsches Museum",
+      "url": "https://www.deutsches-museum.de/museum/aktuell/die-letzte-reise-der-tante-ju",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

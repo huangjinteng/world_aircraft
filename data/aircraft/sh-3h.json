@@ -1,0 +1,168 @@
+{
+  "id": "sh-3h",
+  "familyId": "sh-3-family",
+  "name": {
+    "zh": "SH-3H“海王”",
+    "en": "Sikorsky SH-3H Sea King",
+    "aliases": ["SH-3H", "Sea King", "海王", "S-61", "H-3"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "sikorsky",
+      "role": "prime",
+      "note": "西科斯基飞机公司研制，公司代号 S-61；SH-3H 由 SH-3G 等现有机体升级而来"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1972",
+  "summary": "SH-3“海王”系列的反潜升级型，共由 SH-3A/D/G 等机体改装 163 架；增加拖曳式磁探仪、电子支援措施和反舰导弹探测能力，可挂 2 枚 Mk 46/44 鱼雷，美国海军已于 2006 年退役该系列。",
+  "overview": [
+    {
+      "text": "SH-3H 是 SH-3 系列的反潜升级型，1972 年完成首架改装首飞，共由 SH-3A/D/G 等机体改装 163 架。它在 SH-3G 基础上增加拖曳式磁探仪（MAD）、电子支援措施（ESM）、反舰导弹探测与干扰投放能力，并保留吊放声呐和声呐浮标。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "该型采用两台 T58-GE-10 涡轴发动机、五叶主旋翼和船形两栖机身，最大起飞重量 9,752 kg，最大速度 267 km/h，航程约 1,005 km，升限 4,480 m；反潜任务通常由 4 名乘员组成，可挂 2 枚 Mk 46/44 鱼雷或 4 枚深水炸弹。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "美国海军在 1990 年代起以 SH-60“海鹰”替换 SH-3，2006 年 1 月 27 日在诺福克举行 SH-3 系列退役仪式；SH-3H 的舰载反潜与搜救任务随后由 SH-60 系列承担。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["反潜直升机", "舰载直升机", "SH-3H", "海王", "Sea King", "S-61", "anti-submarine"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "反潜任务：2 名飞行员 + 2 名声呐操作员" },
+    "passengers": { "typical": 0, "max": 0, "note": "反潜型无旅客座位；搜救时可载 22 名幸存者，运输构型最多 28 名士兵" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 16.69, "unit": "m", "basis": "reported", "note": "54 ft 9 in", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 18.9, "unit": "m", "basis": "reported", "note": "62 ft；主旋翼五叶", "sourceIds": ["s1"] },
+    "height": { "value": 5.13, "unit": "m", "basis": "reported", "note": "尾桨位于高位", "sourceIds": ["s1"] },
+    "notes": "旋翼与尾部可自动折叠；机身可水上起降，两侧浮筒内装轮式起落架。"
+  },
+  "weights": {
+    "empty": { "value": 5382, "unit": "kg", "basis": "reported", "note": "11,865 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 9752, "unit": "kg", "basis": "reported", "note": "21,500 lb；反潜任务总重约 8,449 kg", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 267, "unit": "km/h", "basis": "reported", "note": "144 kn", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 219, "unit": "km/h", "basis": "reported", "note": "118 kn，最大航程巡航状态", "sourceIds": ["s1"] },
+    "range": { "value": 1005, "unit": "km", "basis": "reported", "note": "最大燃油、10% 余油；542 nmi", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 4480, "unit": "m", "basis": "reported", "note": "14,700 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 11.2, "unit": "m/s", "basis": "reported", "note": "海平面，2,200 ft/min", "sourceIds": ["s1"] },
+    "notes": "性能数据为 SH-3D 规格、9,300 kg 重量条件；SH-3H 沿用同系列发动机和机体，因任务设备不同而略有差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric T58-GE-10",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1044,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "每台 1,400 shp；主减速器限制总功率约 2,500 hp（1,864 kW）",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械主操纵，配自动稳定与增稳系统",
+    "features": ["五叶主旋翼与五叶尾桨", "旋翼和尾部自动折叠", "船形两栖机身与浮筒", "反潜传感器与武器综合管理"],
+    "notes": "SH-3H 的升级重点在反潜任务系统，飞行操纵仍为 SH-3 系列的液压机械体制。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架单轮",
+    "notes": "轮式起落架收入机身两侧浮筒；船形机身可在水面起降，浮筒上的充气袋增加浮力和稳定性。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/sh-3h/hero.jpg",
+      "width": 1920,
+      "height": 1536,
+      "alt": "一架 SH-3H“海王”反潜直升机在海面上方放下吊放声呐",
+      "caption": "美国海军 HS-8 中队的一架 SH-3H“海王”（BuNo 148965）随“星座”号航母部署期间，在训练中放下 AQS-13 吊放声呐（1989年2月27日）。",
+      "author": "Votroubek, USN",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SH-3H_sonar_HS-8_CV-64_1989.jpg",
+      "sourceTitle": "File:SH-3H sonar HS-8 CV-64 1989.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/sh-3h/photo-2.jpg",
+      "width": 1920,
+      "height": 1271,
+      "alt": "五架美国海军 SH-3H“海王”反潜直升机在空中编队飞行",
+      "caption": "美国海军 HS-12 中队的五架 SH-3H“海王”反潜直升机编队飞行（据 Commons 文件说明为1985年）。",
+      "author": "USN",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SH3H_HS15_CVW15_1995.JPEG",
+      "sourceTitle": "File:SH3H HS15 CVW15 1995.JPEG"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/sh-3h/three-view.png",
+      "width": 1920,
+      "height": 1288,
+      "alt": "西科斯基 SH-3“海王”直升机三视线图",
+      "caption": "西科斯基 SH-3“海王”系列三视线图（Jetijones 绘制）；为家族通用外形参考，不专指 SH-3H 改型。",
+      "author": "Jetijones",
+      "license": { "name": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sikorksy_SH-3_Sea_King_drawing.svg",
+      "sourceTitle": "File:Sikorksy SH-3 Sea King drawing.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sikorsky SH-3 Sea King",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-3_Sea_King",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Sea King helicopter celebrates 50th anniversary of first flight",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/9661",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Its reign in the fleet over, naval Sea King helicopter now rests at Pax Museum",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/22401",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "US Navy ASW SH-3 Sea King Variations",
+      "publisher": "Tailhook Topics",
+      "url": "https://tailhooktopics.blogspot.com/2013/02/us-navy-asw-sh-3-sea-king-variations.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

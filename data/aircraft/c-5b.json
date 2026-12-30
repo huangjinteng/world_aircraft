@@ -1,0 +1,191 @@
+{
+  "id": "c-5b",
+  "familyId": "c-5-family",
+  "name": {
+    "zh": "C-5B“银河”",
+    "en": "Lockheed C-5B Galaxy",
+    "aliases": ["C-5B", "C-5B Galaxy", "银河", "C-5 银河"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "lockheed", "role": "prime", "note": "洛克希德-乔治亚公司研制生产；现由洛克希德·马丁提供机队支持" }
+  ],
+  "status": "retired",
+  "firstFlight": "1985-09",
+  "introduced": "1986-01",
+  "retired": "2018-08",
+  "summary": "C-5A的改进生产型，1985年9月首飞、1986年1月起交付，共生产50架；整合C-5A全部改进，换装TF39-GE-1C发动机并更新航电和自卫系统。2018年8月前全部改装为C-5M，C-5B作为独立型号退出。",
+  "overview": [
+    {
+      "text": "1982年7月美国国会批准C-5B计划，以在C-17服役前扩充战略空运能力。C-5B于1985年9月首飞，1986年1月至1989年4月交付50架；机体和总体布局与C-5A相同，但采用加强机翼、TF39-GE-1C发动机、彩色气象雷达、三重惯导和部分自卫系统，并包含100多项可靠性与维修性改进。",
+      "sourceIds": ["s1", "s3", "s5", "s7"]
+    },
+    {
+      "text": "C-5B沿用上单翼、T形尾翼和前后全宽货舱门，最大商载270,000磅，可载36个463L托盘；上层舱可载75名士兵，主货舱可载270名士兵。28轮起落架、跪式装卸和未铺装跑道起降能力与C-5A相同。",
+      "sourceIds": ["s1", "s3", "s4", "s5"]
+    },
+    {
+      "text": "C-5B在1990—2000年代承担战略空运和伊拉克、阿富汗行动补给。随着C-5M航电现代化与可靠性增强/换发计划（AMP/RERP）推进，49架C-5B与2架C-5C、1架C-5A被改为C-5M；最后一批C-5B改装于2018年8月完成，此后C-5B不再作为独立型号使用，其机体继续以C-5M身份服役。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "C-5B", "银河", "洛克希德", "TF39", "战略空运", "strategic airlift"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 8, "note": "典型7人：正副驾驶、2名飞行工程师和3名装载员；最少4人，增补时8人" },
+    "passengers": { "typical": 0, "max": 0, "note": "无固定旅客座椅；上层舱后部可布置75个座椅用于人员运输" },
+    "troops": { "typical": 75, "max": 270, "note": "上层舱可载75名士兵；主货舱布置简易座椅可载270名士兵" },
+    "notes": "典型货装为36个463L托盘；可运载M1主战坦克、AH-64直升机等超尺寸装备；医疗后送时可布置担架。",
+    "sourceIds": ["s1", "s3", "s5"]
+  },
+  "dimensions": {
+    "length": { "value": 75.31, "unit": "m", "basis": "reported", "note": "247 ft 1 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 67.89, "unit": "m", "basis": "reported", "note": "222 ft 9 in", "sourceIds": ["s1"] },
+    "height": { "value": 19.84, "unit": "m", "basis": "reported", "note": "65 ft 1 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 580, "unit": "m²", "basis": "reported", "note": "6,200 sq ft", "sourceIds": ["s1"] },
+    "notes": "C-5B外形尺寸与C-5A相同；C-5B改为C-5M时不改变机体尺寸。"
+  },
+  "weights": {
+    "empty": { "value": 169643, "unit": "kg", "basis": "reported", "note": "374,000 lb，使用空重", "sourceIds": ["s4"] },
+    "maxTakeoff": { "value": 379657, "unit": "kg", "basis": "reported", "note": "837,000 lb（结构/最大能力口径）；USAF 2003年资料列和平时期769,000 lb（348,818 kg）、战时840,000 lb（381,024 kg）", "sourceIds": ["s4", "s5"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 122472,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "270,000 lb；USAF 2003年C-5系列资料值。C-5M升级后按281,000 lb（127,459 kg）口径使用。",
+      "sourceIds": ["s5"]
+    },
+    "volume": { "value": 880, "unit": "m³", "basis": "reported", "note": "主货舱约31,000 ft³；货舱长约37 m、宽5.8 m、高4.1 m", "sourceIds": ["s1"] },
+    "notes": "货舱可容纳36个463L托盘；机头与尾部均有全宽装卸门，配合跪式起落架可从两端同时装卸。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 919, "unit": "km/h", "basis": "reported", "note": "571 mph，约25,000 ft", "sourceIds": ["s4"] },
+    "cruiseSpeed": { "value": 833, "unit": "km/h", "basis": "reported", "note": "约450 kn，经济巡航", "sourceIds": ["s4"] },
+    "range": { "value": 5526, "unit": "km", "basis": "reported", "note": "最大商载航程", "sourceIds": ["s4"] },
+    "ferryRange": { "value": 10411, "unit": "km", "basis": "reported", "note": "最大燃油航程", "sourceIds": ["s4"] },
+    "serviceCeiling": { "value": 10895, "unit": "m", "basis": "reported", "note": "约35,700 ft；不同资料随重量和构型给出约10,700–13,700 m范围", "sourceIds": ["s4"] },
+    "notes": "性能为C-5B/C-5系列公开参数；实际航程随商载、燃油和任务剖面变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "General Electric TF39-GE-1C",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 191, "unit": "kN", "basis": "reported", "note": "43,000 lbf；C-5A的TF39-GE-1A后来也按-1C标准升级", "sourceIds": ["s1", "s5", "s7"] },
+      "notes": "C-5B换装推力更大的TF39-GE-1C，并保留四发翼下吊舱布局。",
+      "sourceIds": ["s1", "s5", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "全液压动力机械操纵，配机械人力备份（MFCS）、增稳系统和自动飞行控制",
+    "features": ["副翼、方向舵和升降舵由液压作动器驱动，属全动力操纵", "设机械人力备份操纵（MFCS）", "四套独立液压系统和四套电源系统", "增稳系统（SAS）与自动飞行/自动驾驶", "主动载荷分布控制系统（ALDCS），用于阵风与机动载荷减缓", "升降舵人工感觉（Q-feel）"],
+    "notes": "C-5B沿用C-5A的全动力液压飞控架构，未改为电传飞控。",
+    "sourceIds": ["s6"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架4轮，4组主起落架每组6轮，共28轮",
+    "notes": "主起落架可旋转90度收入机身两侧整流罩；起落架可“跪式”降低货舱地板，便于车辆装卸；可在未铺装跑道起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/c-5b/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "一架美国空军C-5B“银河”战略运输机正在加拿大魁北克城让·勒萨热国际机场降落",
+      "caption": "2010年6月10日，一架美国空军C-5B“银河”运输机在加拿大魁北克城让·勒萨热国际机场降落",
+      "author": "Phylyp",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-5B_Arrival_At_CYQB.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "front",
+      "type": "photo",
+      "src": "/media/aircraft/c-5b/front.jpg",
+      "width": 1600,
+      "height": 1072,
+      "alt": "美国空军第22军事空运中队的C-5B“银河”运输机在飞行中迎面飞来，机翼下挂有四台发动机",
+      "caption": "美国空军第22军事空运中队C-5B“银河”运输机的空对空正面照片（约1988年）",
+      "author": "Kenneth Hackman / U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_air-to-air_front_view_of_a_C-5B_Galaxy_aircraft_from_the_22nd_Military_Airlift_Squadron-_DF-ST-88-07447.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed C-5 Galaxy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-5_Galaxy",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C-5 Galaxy",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/c-5.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "C-5 Galaxy",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/c-5/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "C-5 Galaxy Transport Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/c5/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "C-5 Galaxy Fact Sheet",
+      "publisher": "U.S. Air Force",
+      "url": "https://permanent.access.gpo.gov/websites/dodandmilitaryejournals/www.af.mil/factsheets/factsheet_print.asp-fsID=84&page=1.htm",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Validation of MIL-F-9490D. General Specification for Flight Control System for Piloted Military Aircraft. Volume III. C-5A Heavy Logistics Transport Validation",
+      "publisher": "Defense Technical Information Center",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA062620.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Lockheed C-5 Galaxy",
+      "publisher": "Forecast International",
+      "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1361",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,220 @@
+{
+  "id": "b747-100",
+  "familyId": "747-family",
+  "name": {
+    "zh": "波音 747-100",
+    "en": "Boeing 747-100",
+    "aliases": ["747-100", "B747-100", "747 原始型"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "研制、总装与客户支持" }
+  ],
+  "status": "retired",
+  "firstFlight": "1969-02-09",
+  "introduced": "1970-01-22",
+  "summary": "波音 747 的首个型号，1969 年 2 月 9 日首飞，1970 年 1 月 22 日由泛美航空投入纽约—伦敦航线，是世界首款宽体客机。747-100 共生产 168 架，客运型已于 2014 年随伊朗航空退役，但其部分双层客舱布局和四发远程设计奠定了整个 747 家族的基础。",
+  "overview": [
+    {
+      "text": "1966 年 4 月，泛美航空订购 25 架 747-100，项目由乔·萨特（Joe Sutter）主持；首架飞机 1968 年 9 月 30 日出厂，1969 年 2 月 9 日首飞，1969 年 12 月获 FAA 型号合格证，1970 年 1 月 22 日投入纽约—伦敦航线。包括原型机在内共生产 168 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用部分双层客舱、上翘驾驶舱和 37.5° 后掠翼，配四台普惠 JT9D 高涵道比涡扇；早期上层舱主要作为休息室，后改为客座。机身可布置 366 个三舱座位，复杂的高升力装置使这一大型客机仍能使用当时的常规跑道。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "747-100 的客运运营逐步转向货运和特殊任务。伊朗航空最后一架 747-100B 于 2014 年退役，此后仅剩少量特种平台和博物馆藏品；该型号的角色由后续 747-200、747-400 和 747-8 延续。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["宽体客机", "四发客机", "首款宽体客机", "波音747", "经典747", "Jumbo Jet"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3, "note": "飞行员 2 人、随机工程师 1 人" },
+    "passengers": {
+      "typical": 366,
+      "max": 550,
+      "note": "典型三舱 366 座；EASA TCDS 的应急撤离上限为 550 人（5 对 A 型主舱门构型），实际客舱布局通常更低。"
+    },
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "dimensions": {
+    "length": { "value": 70.6, "unit": "m", "basis": "official", "sourceIds": ["s3", "s4"] },
+    "wingspan": { "value": 59.6, "unit": "m", "basis": "official", "sourceIds": ["s3", "s4"] },
+    "height": { "value": 19.3, "unit": "m", "basis": "official", "sourceIds": ["s3", "s4"] },
+    "notes": "波音机场规划文件与 EASA TCDS 均按约 70.6 × 59.6 × 19.3 m 给出；不同资料的英尺换算与取整略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 162400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "358,000 lb；使用空重随客舱构型与设备变化。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 333400,
+      "unit": "kg",
+      "basis": "official",
+      "note": "EASA TCDS 初始认证值 735,000 lb；后期 -100B 等增重构型不在此数值内。",
+      "sourceIds": ["s3"]
+    }
+  },
+  "cargo": {
+    "notes": "客机型；下货舱可装载货板与集装箱，货舱容积随客舱构型和装载方式变化，本档案不单列单一数值。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.92,
+      "unit": "Mach",
+      "basis": "official",
+      "note": "EASA TCDS 的 VMO/MMO 为 375 KCAS / Mach 0.92。",
+      "sourceIds": ["s3"]
+    },
+    "cruiseSpeed": {
+      "value": 0.82,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "EUROCONTROL 性能数据库列巡航 Mach 0.82、TAS 约 500 kt。",
+      "sourceIds": ["s4"]
+    },
+    "range": {
+      "value": 8560,
+      "unit": "km",
+      "basis": "reported",
+      "note": "初始型 4,620 nmi；-100B 增至 5,000 nmi（约 9,300 km）。EUROCONTROL APD 另列 5,290 nmi（约 9,800 km），随构型与载荷而变。",
+      "sourceIds": ["s2", "s4"]
+    },
+    "serviceCeiling": {
+      "value": 13750,
+      "unit": "m",
+      "basis": "official",
+      "note": "45,100 ft 压力高度；部分资料取 45,000 ft。",
+      "sourceIds": ["s3"]
+    },
+    "notes": "速度为最大使用马赫数与公开巡航值；实际航程和速度随机型重量、发动机批型与气象条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s3", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney JT9D（-3A、-7A、-7F、-7J 等）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 209.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "JT9D-7A 单台约 209.9 kN；早期 JT9D-3A 约 197 kN，另有 JT9D-7F（约 213.5 kN）等，具体随交付构型。",
+        "sourceIds": ["s4"]
+      },
+      "sourceIds": ["s3", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规钢索-液压助力主操纵（非电传飞控）",
+    "features": [
+      "副翼、升降舵、方向舵和扰流板由液压作动",
+      "多重液压与操纵面冗余",
+      "三缝后缘襟翼与前缘克鲁格襟板",
+      "三人制驾驶舱，机电式模拟仪表"
+    ],
+    "notes": "747 Classic 未采用全电传主操纵，飞控系统以钢索传递指令、液压作动。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，每侧四组四轮主起落架小车",
+    "notes": "可收放前三点式起落架，经典型采用钢制刹车。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b747-100/hero.jpg",
+      "width": 1600,
+      "height": 1191,
+      "alt": "1968 年首次公开亮相的波音 747-100 原型机",
+      "caption": "1968 年 9 月 30 日，波音 747-100 原型机在出厂仪式上首次公开亮相",
+      "author": "SAS Scandinavian Airlines",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747_rollout_(3).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "demo-tour",
+      "type": "photo",
+      "src": "/media/aircraft/b747-100/demo-tour.jpg",
+      "width": 1600,
+      "height": 898,
+      "alt": "1970 年波音公司演示巡展中的 747-100",
+      "caption": "1970 年波音公司演示巡展中的 747-100（图片取自 1970 年波音年度报告）",
+      "author": "Click Americana",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_airplane_747_Superjet_(1970).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/b747-100/three-view.png",
+      "width": 1600,
+      "height": 2102,
+      "alt": "波音 747-100 三视图",
+      "caption": "波音 747-100 三视图",
+      "author": "Julien.scavini；MLWatts（衍生作品）",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-100_3-view.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing 747",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_747",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "List of Boeing 747 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Boeing_747_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Type Certificate Data Sheet No. IM.A.196 — Boeing 747",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/es/downloads/7250/en",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Aircraft Performance Database — B741, Boeing 747-100",
+      "publisher": "EUROCONTROL",
+      "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=3&ICAO=B741",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

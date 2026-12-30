@@ -1,0 +1,241 @@
+{
+  "id": "j-11bg",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-11BG",
+    "en": "Shenyang J-11BG",
+    "aliases": ["J-11BG", "歼11BG", "白头歼-11", "歼-11B升级型", "J-11B G"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2019",
+  "summary": "歼-11B的升级型，2019年首次公开亮相，最显著特征是浅灰色雷达罩。公开报道和影像显示其换装有源相控阵雷达并升级航电，可使用霹雳-10、霹雳-15，同时保留霹雳-8、霹雳-12的兼容能力；2026年仍在西部战区等部队参加空战训练。雷达型号、首飞日期和具体升级范围未获官方公布。",
+  "overview": [
+    {
+      "text": "歼-11BG是歼-11B/BH的中期升级型，2019年11月前后在央视和解放军媒体画面中首次以浅灰色雷达罩出现，被外界称为歼-11BG（G即“改”）。简氏当时指出，这可能表明换装了国产有源相控阵雷达，并据此推测其具备使用更远程空空导弹的能力；同年报道称该型或处于试验或已服役状态。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "公开资料显示，升级重点在雷达、火控、航电和数据链，机体与发动机基本沿用歼-11B，可能换装增推型WS-10。2026年2月中国军网《国防军事早报》播出西部战区空军某部战备画面，公开报道据此识别出歼-11BG并称其已挂载霹雳-10、霹雳-15；此前2024年南部战区公开的歼-11BHG实弹训练画面已展示霹雳-10发射。官方没有公布雷达型号、升级批次和具体服役数量。",
+      "sourceIds": ["s1", "s5", "s6"]
+    },
+    {
+      "text": "2026年6月8日，中国军网英文版发布西部战区空军某部歼-11BG参加空战对抗训练的照片；2026年4月中国军号《一分钟看懂武器装备》把A/B/BG/BS并列为歼-11家族的主要型号。歼-11BG与海军歼-11BHG构成歼-11B机队的升级主体。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "公开资料没有给出歼-11BG的明确首飞日期；本档案以2019年首次公开亮相的年份近似填写 firstFlight，用于标识升级型的公开节点，并非精确首飞日期。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["四代半战斗机", "重型制空", "单座", "侧卫家族", "有源相控阵雷达", "歼-11B升级型", "霹雳-15", "Flanker"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "sourceIds": ["s7"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "sourceIds": ["s7"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "reported", "sourceIds": ["s7"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "sourceIds": ["s7"] },
+    "notes": "升级型机体沿用歼-11B，尺寸取苏-27/歼-11平台公开值；部分资料将歼-11系列的翼面积列为52.84 m²。"
+  },
+  "weights": {
+    "empty": {
+      "value": 16380,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-11B/苏-27SK平台空重估计；AESA雷达和新增航电可能带来增重，实际空重未公布",
+      "sourceIds": ["s7"]
+    },
+    "maxTakeoff": { "value": 33000, "unit": "kg", "basis": "estimated", "note": "按歼-11B/歼-11系列公开最大起飞重量；升级型未单独公布", "sourceIds": ["s8"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2500, "unit": "km/h", "basis": "estimated", "note": "按歼-11B/歼-11系列公开值；歼-11BG未单独公布", "sourceIds": ["s8"] },
+    "range": { "value": 4000, "unit": "km", "basis": "estimated", "note": "按歼-11B/歼-11系列公开最大航程约值；升级型实际值未公布", "sourceIds": ["s8"] },
+    "combatRadius": { "value": 1500, "unit": "km", "basis": "estimated", "note": "按歼-11B/歼-11系列公开作战半径；升级型实际值未公布", "sourceIds": ["s8"] },
+    "serviceCeiling": { "value": 18500, "unit": "m", "basis": "estimated", "note": "按苏-27/歼-11公开升限估计", "sourceIds": ["s7"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "estimated", "note": "按苏-27公开值估计", "sourceIds": ["s7"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-11BG的数值化飞行包线；此处按歼-11B/苏-27公开性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s8"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10A（部分说法为 WS-10B）",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 132,
+        "unit": "kN",
+        "basis": "estimated",
+        "note": "按歼-11B的WS-10A公开推力估算；有报道称升级型换装增推型WS-10B，但未获官方确认",
+        "sourceIds": ["s1", "s8"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字式电传飞控（升级航电）",
+    "features": ["放宽静稳定性布局", "四余度数字式电传操纵", "三轴控制"],
+    "note": "飞控体制基本沿用歼-11B；升级重点为有源相控阵雷达、火控和任务航电，具体飞控改动未公开。",
+    "sourceIds": ["s1", "s8"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；陆基型，无着舰尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-11B/歼-11系列公开最大载弹量8吨估计；歼-11BG未单独公布",
+      "sourceIds": ["s8"]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "2024年南部战区公开的歼-11BHG实弹训练画面展示霹雳-10发射；2026年公开报道称歼-11BG可挂载霹雳-10",
+        "sourceIds": ["s5", "s6"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "2026年公开报道和画面称歼-11BG已挂载霹雳-15；官方未公布火控整合细节",
+        "sourceIds": ["s1", "s5"]
+      },
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-11B系列原有的近距格斗导弹，升级后预计保留兼容能力",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "歼-11B系列原有的中距空空导弹，升级后预计保留兼容能力",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "升级后以霹雳-10和霹雳-15为制空组合，同时保留霹雳-8、霹雳-12的兼容能力；有源相控阵雷达和武器整合的具体状态以公开影像与报道为准，官方没有发布完整的武器清单。",
+    "sourceIds": ["s1", "s2", "s5", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-11bg/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "作为歼-11BG家族参考的歼-11B战斗机静态展示，机头为黑色雷达罩。",
+      "caption": "2025年长春空军航空开放活动上的歼-11B战斗机。此图为歼-11BG的家族参考图，并非歼-11BG实机。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-11B_at_China%27s_Air_Force_Aviation_Open_Day_20250921.jpg",
+      "sourceTitle": "File:J-11B at China's Air Force Aviation Open Day 20250921.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-11bg/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "作为歼-11BG家族参考的歼-11B战斗机放下起落架低空飞行，机身采用迷彩涂装。",
+      "caption": "2014年5月摄于沈阳的歼-11B战斗机，起落架已放下。此图为歼-11BG的家族参考图，并非歼-11BG实机。",
+      "author": "Gary Todd",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-11_Fighter_(14152071251).jpg",
+      "sourceTitle": "File:Shenyang J-11 Fighter (14152071251).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "J-11B images fuel speculation about AESA radar upgrade",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/j-11b-images-fuel-speculation-about-aesa-radar-upgrade",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "J-11BG fighter jets in air combat training",
+      "publisher": "China Military Online",
+      "url": "http://eng.chinamil.com.cn/2025xb/B/16466199_3.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "《一分钟看懂武器装备》——“歼-11”家族",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/bq_208581/16456218.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "《国防军事早报》20260222",
+      "publisher": "中国军网",
+      "url": "http://tv.81.cn/zgjs/gfjszb/16444044.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "南部战区海军航空兵实弹训练！大方展示歼-11BHG发射PL-10画面",
+      "publisher": "新浪财经（转载东方网·军情观察）",
+      "url": "https://finance.sina.com.cn/jjxw/2024-01-04/doc-inaakaww3240068.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s8",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华网（转载新京报）",
+      "url": "http://www.news.cn/mil/2015-09/06/c_128198674_7.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

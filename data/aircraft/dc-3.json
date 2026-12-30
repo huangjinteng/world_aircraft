@@ -1,0 +1,174 @@
+{
+  "id": "dc-3",
+  "familyId": "dc-3-family",
+  "name": {
+    "zh": "道格拉斯DC-3",
+    "en": "Douglas DC-3",
+    "aliases": ["DC-3", "DST", "Douglas Sleeper Transport", "达科他", "Dakota", "Gooney Bird"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "douglas-aircraft", "role": "prime", "note": "由道格拉斯飞机公司研制生产；军用型C-47/R4D等由该公司及许可厂商制造" }
+  ],
+  "status": "retired",
+  "firstFlight": "1935-12-17",
+  "introduced": "1936-06-26",
+  "summary": "道格拉斯为美国航空研制的双发活塞客机，1935年12月17日以DST原型首飞、1936年6月投入客运；以21–32座、可靠性和短距起降能力开创现代航线运输，民用型生产607架，军用及许可生产使总产量超过16,000架。作为定期航线主力已退役，但截至2026年仍有少量飞机在包机、货运、游览和极地运输中飞行。",
+  "overview": [
+    {
+      "text": "DC-3源于美国航空（American Airlines）对DC-2卧铺客机的需求，原型Douglas Sleeper Transport（DST）于1935年12月17日首飞，1936年6月26日由美国航空投入客运。民用DC-3生产607架；军用C-47/C-53等约10,048架，苏联许可生产Li-2 4,937架，日本许可生产L2D 487架，总产量16,079架。1939年，全球约90%的航线航班由DC-3或其改型执飞。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "DC-3为全金属下单翼双发客机，装两台星形活塞发动机（Wright R-1820或Pratt & Whitney R-1830，单台1,000–1,200 hp），主起落架液压收放并收入发动机短舱，尾轮固定。客舱可布置21–32个日间座位或14–16个卧铺，最大商载约2,700千克，可在短跑道和未铺装跑道起降。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "二战后数以千计的剩余C-47/DC-3转入民航，虽被DC-4、Convair 240等更大型飞机取代，但继续在支线和货运市场使用；到2023年估计仍有约150架适航。截至2026年，哥伦比亚Aerolíneas del Llano仍以DC-3执行定期客运，另有包机、货运、跳伞、观光和极地运输（含Basler BT-67改装型）使用。本档案按历史客机记为退役，指其已退出主流航线客运。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "tags": ["客机", "活塞客机", "DC-3", "达科他", "道格拉斯", "双发", "螺旋桨客机", "历史客机"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "正副驾驶各1名；卧铺型和早期远程航线可另配客舱服务员" },
+    "passengers": { "typical": 21, "max": 32, "note": "DC-3日间型典型21座、最大32座；DST卧铺型设14–16个铺位" },
+    "notes": "可载约6,000 lb（2,700 kg）货物；可改装为货运、喷洒、跳伞和观光构型；早期有人机远程航线使用卧铺布局。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.7, "unit": "m", "basis": "reported", "note": "64 ft 5 in；C-47为63 ft 9 in（19.43 m）", "sourceIds": ["s1"] },
+    "wingspan": { "value": 29.0, "unit": "m", "basis": "reported", "note": "95 ft 0 in；C-47为95 ft 6 in（29.11 m）", "sourceIds": ["s1"] },
+    "height": { "value": 5.16, "unit": "m", "basis": "reported", "note": "16 ft 9 in，水平姿态", "sourceIds": ["s1"] },
+    "wingArea": { "value": 91.7, "unit": "m²", "basis": "reported", "note": "987 sq ft", "sourceIds": ["s1"] },
+    "notes": "尺寸为DC-3A-S1C3G数据；C-47机体略短、翼展略大，系因军用构型差异。"
+  },
+  "weights": {
+    "empty": { "value": 7650, "unit": "kg", "basis": "reported", "note": "16,865 lb", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 11431, "unit": "kg", "basis": "reported", "note": "25,200 lb（DC-3A全重）；军用C-47的最大起飞重量为31,000 lb（14,061 kg）", "sourceIds": ["s1", "s5"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 2700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "6,000 lb；客运构型另有约3,500 lb（1,588 kg）载荷/燃油组合口径。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "货舱和登机门按型号不同；军用C-47增加大货门和加强地板，民用DC-3客货转换更灵活。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 413, "unit": "km/h", "basis": "reported", "note": "257 mph，8,500 ft高度", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 339, "unit": "km/h", "basis": "reported", "note": "211 mph，约183 kn", "sourceIds": ["s1"] },
+    "range": { "value": 2540, "unit": "km", "basis": "reported", "note": "最大燃油、3,500 lb商载时约1,370 nmi", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 7100, "unit": "m", "basis": "reported", "note": "23,200 ft；单发升限约9,000 ft（2,740 m）", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 5.8, "unit": "m/s", "basis": "reported", "note": "约1,140 ft/min，海平面、双发", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 125, "unit": "kg/m²", "basis": "reported", "note": "约25.5 lb/sq ft", "sourceIds": ["s1"] },
+    "notes": "性能为DC-3A-S1C3G（R-1830发动机）规格；装R-1820或不同功率发动机的构型性能略有差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney R-1830-S1C3G Twin Wasp",
+      "type": "14缸双排星形气冷活塞发动机，配三叶恒速螺旋桨",
+      "power": { "value": 890, "unit": "kW", "basis": "reported", "note": "1,200 hp；早期民用DC-3部分装Wright R-1820 Cyclone，多数军用型使用R-1830", "sourceIds": ["s1"] },
+      "notes": "R-1830系列为DC-3/C-47的标准动力之一；后续Super DC-3换装R-2000或更大功率的R-1820。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规人力机械操纵（钢索、滑轮与配平片）",
+    "features": ["副翼、升降舵和方向舵由钢索、滑轮与连杆机械传动", "升降舵和方向舵设配平片", "主起落架、襟翼和刹车由液压系统驱动，并设人工应急泵", "无液压助力主飞控，飞行操纵直接由驾驶杆/脚蹬经钢索传递"],
+    "notes": "DC-3及其军用型C-47均未采用动力助力飞控；该布局被后续C-47改型和现代化BT-67保留。",
+    "sourceIds": ["s3", "s4"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；左右主起落架各1轮，液压收放收入发动机短舱；尾轮固定",
+    "notes": "主轮收起后仍部分外露；尾轮可全向转向或锁定；可在草地、土质等未铺装跑道起降。",
+    "sourceIds": ["s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/dc-3/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "一架采用麦当劳涂装的民用道格拉斯DC-3双发螺旋桨客机停放在新西兰陶波机场",
+      "caption": "2022年6月停放在新西兰陶波机场的一架民用DC-3（麦当劳涂装；民用客机，与军用C-47A不同）",
+      "author": "Maksym Kozlenko (Maxim75)",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-06-09_Douglas_DC-3_of_McDonald%27s_at_Taupo.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/dc-3/cockpit.jpg",
+      "width": 1600,
+      "height": 1195,
+      "alt": "美国联邦航空管理局曾使用的DC-3（注册号N34）驾驶舱，可见传统仪表和中央操纵台",
+      "caption": "曾由美国联邦航空管理局用于导航校验的DC-3（注册号N34）驾驶舱，2005年摄于里诺-斯特德机场（民用/官方用途DC-3）",
+      "author": "P. Alejandro Díaz (Intersofia)",
+      "license": {
+        "name": "CC BY-SA 2.5",
+        "url": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N34---Douglas-DC3-Cockpit.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Douglas DC-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_DC-3",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Douglas DC-3",
+      "publisher": "National Air and Space Museum, Smithsonian Institution",
+      "url": "https://airandspace.si.edu/collection-objects/douglas-dc-3/nasm_A19530075000",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "C-47, C-47A, C-47B Maintenance Manual (revised 5 May 1952)",
+      "publisher": "Douglas Aircraft Company / Internet Archive",
+      "url": "https://archive.org/download/c-47b-MaintenanceManual-1945-wmocr-small/c-47b-MaintenanceManual-1945-wmocr-small_text.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Determination of the Flying Qualities of the Douglas DC-3 Airplane",
+      "publisher": "National Advisory Committee for Aeronautics / UNT Digital Library",
+      "url": "https://digital.library.unt.edu/ark:/67531/metadc56979/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Douglas C-47 Skytrain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_C-47_Skytrain",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

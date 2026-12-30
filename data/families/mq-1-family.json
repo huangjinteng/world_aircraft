@@ -1,0 +1,112 @@
+{
+  "id": "mq-1-family",
+  "name": { "zh": "MQ-1“捕食者”系列", "en": "General Atomics MQ-1 Predator family" },
+  "aliases": ["MQ-1", "RQ-1", "Predator", "捕食者", "MQ-1L", "RQ-1L", "Predator XP"],
+  "summary": "通用原子公司研制的中空长航时无人机家族：1994 年首飞的 RQ-1 于 1995 年服役，2001 年加装“地狱火”导弹后改称 MQ-1；MQ-1L 是生产型飞行器编号，MQ-1B Block 10/15 加长机翼并改善除冰与航电。美国空军于 2018 年退役 MQ-1，Predator XP 等出口型继续使用；MQ-1C“灰鹰”则发展为陆军专用衍生系列。",
+  "timeline": [
+    {
+      "id": "rq-1-predator",
+      "designation": "RQ-1“捕食者”",
+      "designationEn": "RQ-1 Predator",
+      "year": "1994",
+      "status": "retired",
+      "summary": "通用原子公司在 GNAT 基础上研制的先进概念技术验证机，1994 年 7 月 3 日首飞，1995 年 7 月 1 日服役；预生产型机体编号为 RQ-1K，生产型机体为 RQ-1L。该系列在巴尔干、阿富汗和伊拉克投入使用，2002 年随武装化改称 MQ-1。",
+      "sourceIds": ["f1", "f7"]
+    },
+    {
+      "id": "mq-1l",
+      "designation": "MQ-1L“捕食者”",
+      "designationEn": "General Atomics MQ-1L Predator",
+      "year": "1995",
+      "status": "retired",
+      "aircraftId": "mq-1l",
+      "summary": "1995 年随 RQ-1 系统服役的生产型飞行器编号（早期侦察型称 RQ-1L）。2001 年 2 月完成首次“地狱火”试射，同年 10 月起投入实战；2002 年系统由 RQ-1 改称 MQ-1。美国空军于 2018 年 3 月 9 日退役该型；美国海军 2019 年接手的 20 架 MQ-1 已改装为 NMQ-1B 测试机，2026 年仍在有限使用。",
+      "sourceIds": ["f1", "f3", "f6", "f8"]
+    },
+    {
+      "id": "mq-1b-block-10-15",
+      "designation": "MQ-1B Block 10 / 15",
+      "designationEn": "MQ-1B Predator Block 10/15",
+      "year": "2005",
+      "status": "retired",
+      "summary": "后续生产与升级构型，翼展由 14.8 m 增至 16.8 m，加装机翼除冰系统、涡轮增压 Rotax 914 发动机、改进数据链和 AN/AAS-52 多光谱瞄准系统，尾翼与进气道也作了修形。美国空军 2005 年前后开始交付 Block 10 构型，Block 15 继续改进航电、数据链与自卫设备。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "predator-xp",
+      "designation": "Predator XP",
+      "designationEn": "General Atomics Predator XP",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "面向出口的未武装侦察型，2014 年 6 月 27 日首飞；沿用 RQ-1“捕食者”A 的尺寸、速度与高度，换装三重冗余航电、自动起降系统、Lynx 多模雷达、高清光电和自动识别系统，续航可达 35 小时；阿联酋等国已采购。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "General Atomics MQ-1 Predator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392517233"
+    },
+    {
+      "id": "f2",
+      "title": "MQ-1B Predator",
+      "publisher": "United States Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104469/mq-1b-predator/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Hellfire Missile Pylons, General Atomics MQ-1L Predator A",
+      "publisher": "National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/hellfire-missile-pylons-general-atomics-mq-1l-predator/nasm_A20040180005",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "GA-ASI Successfully Executes First Flight of Predator XP",
+      "publisher": "General Atomics Aeronautical Systems",
+      "url": "https://www.ga-asi.com/ga-asi-successfully-executes-first-flight-of-predator-xp",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "Air Force speeds up Predator unmanned aircraft production",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/uncrewed/article/16713091/air-force-speeds-up-predator-unmanned-aircraft-production",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Air Force to Retire MQ-1 Predator Drone, Transition to MQ-9 Reaper",
+      "publisher": "Defense Systems Information Analysis Center (DSIAC)",
+      "url": "https://dsiac.dtic.mil/articles/air-force-to-retire-mq-1-predator-drone-transition-to-mq-9-reaper/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "General Atomics RQ-1K Predator",
+      "publisher": "San Diego Air & Space Museum",
+      "url": "https://sandiegoairandspace.org/collection/item/general-atomics-rq-1k-predator",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f8",
+      "title": "Retired in 2018, Lost in 2026: Story of How MQ-1 Predators Quietly Returned to U.S. Military Service",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/analysis/retired_in_2018_lost_in_2026_story_of_how_mq_1_predators_quietly_returned_to_us_military_service-18944.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

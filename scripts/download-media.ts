@@ -14,10 +14,29 @@ import type { Media } from "../src/lib/schema";
  *
  *   pnpm media:download          # download missing files only
  *   pnpm media:download --force  # re-download every file
+ *   pnpm media:download --only=b737-100,b737-200
  */
 
 const root = process.cwd();
 const force = process.argv.includes("--force");
+const onlyIndex = process.argv.findIndex((arg) => arg === "--only" || arg.startsWith("--only="));
+let only: Set<string> | null = null;
+if (onlyIndex >= 0) {
+  const onlyArg = process.argv[onlyIndex] ?? "";
+  const ids: string[] = [];
+  if (onlyArg.startsWith("--only=")) ids.push(onlyArg.slice("--only=".length));
+  else {
+    const next = process.argv[onlyIndex + 1];
+    if (next && !next.startsWith("--")) ids.push(next);
+  }
+  // pnpm can split a comma-separated option into multiple positional tokens.
+  // Treat those trailing tokens as more aircraft IDs.
+  for (let index = onlyIndex + (onlyArg.startsWith("--only=") ? 1 : 2); index < process.argv.length; index += 1) {
+    const token = process.argv[index];
+    if (token && !token.startsWith("--")) ids.push(token);
+  }
+  only = new Set(ids.flatMap((value) => value.split(",")).map((id) => id.trim()).filter(Boolean));
+}
 const dataset = loadDataset();
 
 function pickOutputExtension(src: string): "jpg" | "png" | "webp" {
@@ -126,6 +145,7 @@ async function downloadOne(aircraftId: string, media: Media): Promise<"downloade
 const counts = { downloaded: 0, skipped: 0, failed: 0 };
 
 for (const aircraft of dataset.aircraft) {
+  if (only && !only.has(aircraft.id)) continue;
   if (aircraft.media.length === 0) continue;
   console.log(`${aircraft.id} (${aircraft.media.length})`);
   for (const media of aircraft.media) {

@@ -1,0 +1,132 @@
+{
+  "id": "b737-500",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-500",
+    "en": "Boeing 737-500",
+    "aliases": ["737-500", "B737-500", "Boeing 737-500", "737 Classic"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "1989-06-30",
+  "introduced": "1990-02-28",
+  "summary": "737 Classic 中最短的型号，用于直接取代 737-200；1989 年首飞、1990 年由西南航空投入运营，共生产 389 架。2026 年仍有少量客机和公务/政府用户在使用。",
+  "overview": [
+    {
+      "text": "737-500 于 1987 年由西南航空 20 架订单启动，机身比 737-300 缩短、但比 737-200 长 1 ft 7 in。1989 年 6 月 30 日首飞，1990 年 2 月 28 日由西南航空投入运营。它保留 Classic 的 CFM56-3 发动机和驾驶舱改进，燃油效率较 737-200 提高约 25%，适合较长航程但客流较少的航线。最后一架于 1999 年 7 月 21 日交付全日空，共生产 389 架。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机长 31.01 m、翼展 28.88 m，典型两舱 108 座、最大 140 座，下货舱 882 ft³。由于座位数少、经济性不及后期 NG 与 MAX，客机从 2010 年代起加速退役；2026 年仍有 Air North、Canadian North 等少量运营商在加拿大北部等地使用，部分军用/政府用户也继续运营。",
+      "sourceIds": ["s1", "s3", "s4"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 Classic", "波音", "CFM56-3", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 108, "max": 140, "note": "典型两舱 108 座；单舱最多 140 座（另有 132 座口径）。"},
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {"value": 31.01, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 28.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "height": {"value": 11.1, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingArea": {"value": 91.04, "unit": "m²", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m；翼展 94 ft 9 in，约 28.88 m。"
+  },
+  "weights": {
+    "empty": {"value": 31950, "unit": "kg", "basis": "reported", "note": "70,440 lb；使用空重。", "sourceIds": ["s1"]},
+    "maxTakeoff": {"value": 60550, "unit": "kg", "basis": "reported", "note": "133,500 lb。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 23.3, "unit": "m³", "basis": "reported", "note": "原文表列 882 ft³，折算约 25.0 m³；可用容积按 23.3 m³ 列。", "sourceIds": ["s1"]},
+    "notes": "客运型下货舱；由于需求有限，未出现成规模的专用 -500 货机改装。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 796, "unit": "km/h", "basis": "reported", "note": "典型巡航 Mach 0.745，约 796 km/h。", "sourceIds": ["s1"]},
+    "range": {"value": 4399, "unit": "km", "basis": "reported", "note": "2,375 nmi；110 座布局。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 11278, "unit": "m", "basis": "reported", "note": "37,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International CFM56-3B1",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 89.0, "unit": "kN", "basis": "reported", "note": "20,000 lbf；737-500 的基本额定推力。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，可选数字式自动飞行与 EFIS 仪表",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "可选 EFIS 电子飞行仪表系统", "速度配平系统（Speed Trim System）"],
+    "note": "737 Classic 延续机械/液压主操纵，未采用全数字电传飞控；客户可选玻璃或机械仪表驾驶舱。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-500/hero.jpg",
+      "alt": "美国西南航空波音 737-500（N505SW）在拉斯维加斯麦卡伦国际机场",
+      "caption": "美国西南航空的波音 737-500（N505SW）在拉斯维加斯麦卡伦国际机场，摄于 2008 年 4 月 4 日。",
+      "author": "Eddie Maloney",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-500_(Southwest_Airlines)_(2389306174).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-500/photo-2.jpg",
+      "alt": "美国西南航空波音 737-500（N501SW）在拉斯维加斯麦卡伦国际机场",
+      "caption": "美国西南航空的波音 737-500（N501SW，737-5H4）在拉斯维加斯麦卡伦国际机场，摄于 2011 年 12 月 16 日。",
+      "author": "Tomás Del Coro",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N501SW_Southwest_Airlines_Boeing_737-5H4_(cn_24178-1718)_(6544857225).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "orthographic",
+      "type": "orthographic",
+      "src": "/media/aircraft/b737-500/orthographic.png",
+      "alt": "波音 737-500 侧视、俯视、前视与机身剖面四视图",
+      "caption": "波音 737-500 四视图（侧视、俯视、前视及机身剖面），由 Julien.scavini 于 2011 年绘制。",
+      "author": "Julien.scavini",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-500_v1.0.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 Classic", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_Classic", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "What Happened To British Airways' Boeing 737-500s?", "publisher": "Simple Flying", "url": "https://simpleflying.com/british-airways-boeing-737-500-fleet-history/", "accessedAt": "2026-12-30", "type": "news"},
+    {"id": "s4", "title": "Air Peace to retire Boeing 737 Classics: Who is left flying them?", "publisher": "Aerospace Global News", "url": "https://aerospaceglobalnews.com/news/air-peace-boeing-737-classic-fleet/", "accessedAt": "2026-12-30", "type": "news"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

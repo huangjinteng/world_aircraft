@@ -55,6 +55,7 @@
       "designationEn": "CH-47D Chinook",
       "year": "1982",
       "status": "in-service",
+      "aircraftId": "ch-47d",
       "summary": "1982 年服役的重大升级型，换装更大功率 T55 发动机、复合材料旋翼、玻璃座舱与数字航电；美国陆军共改装/生产约 472 架。",
       "sourceIds": ["f1"]
     },

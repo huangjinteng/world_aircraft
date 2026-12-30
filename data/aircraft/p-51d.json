@@ -1,0 +1,173 @@
+{
+  "id": "p-51d",
+  "familyId": "p-51-family",
+  "name": {
+    "zh": "北美 P-51D“野马”",
+    "en": "North American P-51D Mustang",
+    "aliases": ["P-51D", "Mustang", "野马", "F-51D", "Mustang IV"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [{ "id": "north-american-aviation", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1944",
+  "introduced": "1944",
+  "summary": "P-51 系列产量最大的改型，1944 年投入欧洲战场。气泡座舱、六挺 .50 机枪与 Merlin 发动机使其成为远程护航和对地攻击的多用途战斗机。",
+  "overview": [
+    {
+      "text": "P-51D 是 Mustang 家族产量最大的改型，在 P-51B/C 的 Merlin 动力基础上改用气泡座舱、六挺 .50 机枪和 K-14 瞄准具，改善了视界与火力。1944 年起交付美国陆军航空队，并大量装备英国皇家空军（Mustang IV）及其他盟国。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机以两个翼下挂点携带副油箱执行远程护航，也可挂 500 lb 级炸弹或 HVAR 火箭执行对地攻击；高空性能、航程和机动性较为均衡，是二战后期盟军战略轰炸护航的关键装备。朝鲜战争时期 F-51D 仍执行近距空中支援，部分国家一直使用到 20 世纪后半叶。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["二战", "美国陆军航空队", "P-51", "Mustang", "野马", "活塞战斗机", "远程护航", "WWII"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 9.83, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.28, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.08, "unit": "m", "basis": "reported", "note": "尾轮着地、螺旋桨垂直时的机高（13 ft 4.5 in）。", "sourceIds": ["s1"] },
+    "wingArea": { "value": 21.83, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 3463, "unit": "kg", "basis": "reported", "note": "7,635 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 5490, "unit": "kg", "basis": "reported", "note": "12,100 lb。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 708,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "437–440 mph 量级；不同高度、功率和重量条件下的公开数值有所差异。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 583, "unit": "km/h", "basis": "reported", "note": "362 mph。", "sourceIds": ["s1"] },
+    "range": { "value": 2656, "unit": "km", "basis": "reported", "note": "1,650 mi，带副油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12771, "unit": "m", "basis": "reported", "note": "41,900 ft。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 16.3, "unit": "m/s", "basis": "reported", "note": "3,200 ft/min。", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 190, "unit": "kg/m²", "basis": "reported", "note": "39 lb/ft²。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Packard V-1650-7 Merlin",
+      "type": "液冷 V12 活塞发动机，配双速双级机械增压器",
+      "power": { "value": 1111, "unit": "kW", "basis": "reported", "note": "3,000 rpm 下 1,490 hp；应急功率（WEP）1,720 hp（约 1,283 kW）。", "sourceIds": ["s1"] },
+      "notes": "驱动 4 叶 Hamilton Standard 恒速变距螺旋桨，直径约 3.40 m。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（推拉杆与钢索），配液压/电气辅助",
+    "features": ["副翼与升降舵采用推拉杆操纵", "方向舵采用钢索操纵", "可调水平尾翼与配平片", "无动力飞行控制助力"],
+    "notes": "P-51D 的操纵杆力相对较轻，高速俯冲时需注意配平和速度限制。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式，主轮向内收入机翼，尾轮可收放",
+    "notes": "主轮距较宽，起降视界受长机头影响；翼下挂架可带副油箱或炸弹。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 454,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "按 P-51D 飞行手册，每侧翼下挂架额定 500 lb，合计 1,000 lb；1,000 lb 级炸弹不推荐使用。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 2,
+    "gun": "6× 12.7 mm AN/M2 Browning 机枪，共 1,840 发（内侧各 380 发，外侧各 270 发）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "每侧翼下挂架可挂 1×500 lb 级通用炸弹（AN-M64 为代表），也可换挂副油箱。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "hvar",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "P-51D-25 及后续批次、P-51K-10 起可在每侧翼下挂 3 或 5 枚 5 in HVAR；保留炸弹挂架时通常挂 6 枚，不保留挂架时可挂 10 枚。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "机翼挂点可同时用于炸弹或副油箱，但不能在挂载炸弹的同时使用全部火箭发射轨；实际构型视批次和任务而定。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/p-51d/hero.jpg",
+      "width": 2700,
+      "height": 1800,
+      "alt": "中国人民革命军事博物馆展出的 P-51D“野马”战斗机",
+      "caption": "中国人民革命军事博物馆馆藏的 P-51D“野马”，该机曾参加 1949 年开国大典阅兵",
+      "author": "Tyg728",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-51D_in_Chinese_Military_Museum_20170919.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flying",
+      "type": "photo",
+      "src": "/media/aircraft/p-51d/flying.jpg",
+      "width": 1989,
+      "height": 1479,
+      "alt": "P-51D-20“Miss Helen”在 Kemble 航展上进行特技飞行",
+      "caption": "P-51D-20（472216 / G-BIXL“Miss Helen”）2007 年在英国 Kemble 机场进行特技飞行",
+      "author": "Adrian Pingstone",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P51-d_mustang_472216_arp.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/p-51d/three-view.png",
+      "width": 2489,
+      "height": 1905,
+      "alt": "P-51D“野马”三视图线图",
+      "caption": "P-51D“野马”三视图线图（据北美航空原厂图纸整理）",
+      "author": "U.S. Military",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_P-51D_Mustang_3-view_line_drawing_(no_specs).png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "North American P-51 Mustang",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_P-51_Mustang",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "North American P-51D Mustang",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196263/north-american-p-51d-mustang/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

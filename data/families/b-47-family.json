@@ -1,0 +1,79 @@
+{
+  "id": "b-47-family",
+  "name": { "zh": "B-47“同温层喷气”系列", "en": "Boeing B-47 Stratojet family" },
+  "aliases": ["B-47", "Stratojet", "同温层喷气", "同温层喷气机"],
+  "summary": "B-47系列是第一代后掠翼喷气战略轰炸机家族，采用六台翼下吊舱涡喷发动机和自行车式起落架，以高亚音速高空突防执行核威慑任务，并成为B-52和KC-135的技术基础。",
+  "timeline": [
+    {
+      "id": "xb-47",
+      "designation": "XB-47",
+      "designationEn": "Boeing XB-47 Stratojet",
+      "year": "1947",
+      "status": "prototype",
+      "summary": "1947年12月17日首飞；采用35°后掠翼、六台翼下吊舱涡喷发动机和自行车式起落架，是B-47系列的原型。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "b-47a",
+      "designation": "B-47A",
+      "designationEn": "Boeing B-47A Stratojet",
+      "year": "1950",
+      "status": "retired",
+      "summary": "1950年春首飞、12月起交付，共10架评估机；基于XB-47，采用J47-GE-11发动机并配K-2轰炸导航系统，部分装尾炮塔。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "b-47b",
+      "designation": "B-47B",
+      "designationEn": "Boeing B-47B Stratojet",
+      "year": "1951",
+      "status": "retired",
+      "summary": "1951年4月26日首飞，是首个作战型，共生产399架；增加尾部双20毫米炮塔、空中受油能力和外挂副油箱，后期换装J47-GE-23发动机。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-47e",
+      "designation": "B-47E",
+      "designationEn": "Boeing B-47E Stratojet",
+      "year": "1953",
+      "status": "retired",
+      "aircraftId": "b-47e",
+      "summary": "1953年1月30日首飞，是最终量产型，共生产1,341架；换装J47-GE-25、恢复弹射座椅、尾部改为双20毫米炮，E-IV型加固机体并将最大载弹量提高到25,000磅；轰炸型于1966年前退出SAC。",
+      "sourceIds": ["f1", "f2", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing B-47 Stratojet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Boeing B-47E Stratojet",
+      "publisher": "National Museum of the U.S. Air Force (archived fact sheet)",
+      "url": "https://web.archive.org/web/20090806043852/http://www.nationalmuseum.af.mil/factsheets/factsheet.asp?id=2605",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "B-47 Stratojet",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/history/products/b-47-stratojet.page",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (Knaack, DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

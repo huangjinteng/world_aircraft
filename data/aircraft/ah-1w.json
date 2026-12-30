@@ -1,0 +1,212 @@
+{
+  "id": "ah-1w",
+  "familyId": "ah-1-family",
+  "name": {
+    "zh": "AH-1W“超级眼镜蛇”",
+    "en": "Bell AH-1W SuperCobra",
+    "aliases": ["AH-1W", "SuperCobra", "Super Cobra", "超级眼镜蛇", "Whiskey Cobra", "AH-1T+"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "bell",
+      "role": "prime",
+      "note": "贝尔直升机公司（现贝尔/德事隆）研制；AH-1W 由 AH-1T 改进而来"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1983-11-16",
+  "introduced": "1986-03",
+  "summary": "AH-1“眼镜蛇”系列的双发海上改进型，换装 T700 发动机、改进火控并增加 AIM-9、AGM-114 等武器能力；美国海军陆战队 1986 年开始接收、2020 年退役，台湾和土耳其仍有使用。",
+  "overview": [
+    {
+      "text": "AH-1W 最初称 AH-1T+，1983 年 11 月 16 日首飞，1986 年 3 月 27 日向美国海军陆战队交付首架。按公开统计，共新建 179 架，并将 43 架 AH-1T 升级为 AH-1W 标准；最后一架于 1998 年 7 月交付。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "该型沿用 AH-1 的串列双座、两叶主旋翼和滑橇起落架，换装两台 T700-GE-401 涡轴发动机，最大起飞重量 6,690 kg，最大速度 350 km/h，实用升限 3,700 m。机头装 20 mm M197 三管机炮，四个短翼挂点可挂 70 mm 火箭巢、TOW、AGM-114“地狱火”和 AIM-9“响尾蛇”导弹。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "美国海军陆战队于 2020 年 10 月退役最后一架 AH-1W，由 AH-1Z 接替；台湾陆军的 AH-1W 仍在服役，其技术支持与备件合同延续至 2027 年 9 月。土耳其的 AH-1W 于 2022 年 4 月转隶海军。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["武装直升机", "攻击直升机", "AH-1W", "超级眼镜蛇", "SuperCobra", "SeaCobra", "attack helicopter", "anti-armor"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "串列双座：飞行员与副驾驶/炮手" },
+    "passengers": { "typical": 0, "max": 0, "note": "专用武装直升机，无旅客或兵员座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 17.68, "unit": "m", "basis": "reported", "note": "两副旋翼转动状态；机身长 14.0 m", "sourceIds": ["s1"] },
+    "rotorDiameter": { "value": 13.89, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.19, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "短翼展 3.28 m；主旋翼两叶、尾桨两叶。"
+  },
+  "weights": {
+    "empty": { "value": 4627, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 6690, "unit": "kg", "basis": "reported", "note": "14,750 lb", "sourceIds": ["s1", "s5"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 350, "unit": "km/h", "basis": "reported", "note": "190 kn；与不可超越速度相同", "sourceIds": ["s1"] },
+    "range": { "value": 587, "unit": "km", "basis": "reported", "note": "317 nmi", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 107, "unit": "km", "basis": "reported", "note": "58 nmi，含 30 分钟任务停留与 20 分钟余油", "sourceIds": ["s5"] },
+    "serviceCeiling": { "value": 3700, "unit": "m", "basis": "reported", "note": "12,200 ft", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 8.2, "unit": "m/s", "basis": "reported", "note": "1,620 ft/min", "sourceIds": ["s1"] },
+    "notes": "速度、航程和升限取自 AH-1W 的公开规格；实际性能随外挂、燃油和温度高度条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric T700-GE-401",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1260,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "每台 1,690 shp；为匹配传动系统降额使用，单台额定起飞功率 1,800 shp（1,342 kW）",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械主操纵，配自动稳定/增稳系统",
+    "features": ["串列双座双套操纵", "自动稳定与增稳", "两叶主旋翼与两叶尾桨", "滑橇式起落架与短翼挂架"],
+    "notes": "AH-1W 未采用电传飞控；其改进重点是双发动力、火控和武器兼容性。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "skid",
+    "retractable": false,
+    "notes": "不可收放滑橇；海军陆战队型按舰载甲板作业要求进行防腐蚀处理。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1808,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "美国海军陆战队 2017 年航空计划列垂直起降有效载荷 3,986 lb（1,808 kg）；实际武器载荷需扣除燃油等，通常低于该值",
+      "sourceIds": ["s5"]
+    },
+    "hardpoints": 4,
+    "gun": "1× 20 mm M197 三管机炮（750 发）",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "左右外挂架各 1 枚，共 2 枚；AIM-9L 为公开展示的挂载型别之一。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "agm-114-hellfire",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "最多 8 枚，使用 M272 四联装发射器，两侧外挂架各一。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "hydra-70",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "LAU-68C/A（7 管）或 LAU-61D/A（19 管）火箭巢；也可使用 APKWS II 制导型。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "另有 BGM-71 TOW（最多 8 枚）、AGM-65“小牛”（最多 2 枚）、Zuni 127 mm 火箭等挂载，未列入本目录白名单。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ah-1w/hero.jpg",
+      "width": 2944,
+      "height": 1860,
+      "alt": "一架美国海军陆战队 AH-1W“超级眼镜蛇”攻击直升机从两栖攻击舰上起飞",
+      "caption": "美国海军陆战队第167轻型攻击直升机中队（HMLA-167）的一架 AH-1W“超级眼镜蛇”从“巴丹”号两栖攻击舰起飞（2013年4月10日）。",
+      "author": "Communication Specialist Seaman Mark Hays / U.S. Navy",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AH-1W_Super_Cobra_assigned_to_HMLA_167.jpg",
+      "sourceTitle": "File:AH-1W Super Cobra assigned to HMLA 167.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ah-1w/photo-2.jpg",
+      "width": 1600,
+      "height": 912,
+      "alt": "台湾陆军一架 AH-1W“超级眼镜蛇”攻击直升机在新竹空军基地地面展示",
+      "caption": "台湾陆军的一架 AH-1W“超级眼镜蛇”（机号 505）在新竹空军基地开放日公开展示（2012年6月2日）。",
+      "author": "Toshiro Aoki",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ROCA_Bell_AH-1W_Super_Cobra_(209)_Aoki-1.jpg",
+      "sourceTitle": "File:ROCA Bell AH-1W Super Cobra (209) Aoki-1.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/ah-1w/three-view.png",
+      "width": 1280,
+      "height": 803,
+      "alt": "贝尔 AH-1W“超级眼镜蛇”攻击直升机三视线图",
+      "caption": "贝尔 AH-1W“超级眼镜蛇”三视线图，展示其窄机身、串列座舱与滑橇式起落架。",
+      "author": "FOX 52",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_AH-1W_SuperCobra_orthographical_image.svg",
+      "sourceTitle": "File:Bell AH-1W SuperCobra orthographical image.svg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bell AH-1 SuperCobra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1_SuperCobra",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AH-1W Super Cobra",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/product/AH-1W-Super-Cobra",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Marines' AH-1W Super Cobra turns 20",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/4866",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "AH-1W “Whiskey” Sundown",
+      "publisher": "U.S. Marine Corps",
+      "url": "https://www.marines.mil/News/Marines-TV/videoid/769755/dvpTag/Reserves/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "2017 Marine Aviation Plan",
+      "publisher": "Headquarters Marine Corps Aviation",
+      "url": "https://www.aviation.marines.mil/Portals/11/Documents/2017%20Marine%20Aviation%20Plan.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

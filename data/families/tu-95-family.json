@@ -1,0 +1,95 @@
+{
+  "id": "tu-95-family",
+  "name": { "zh": "图-95“熊”系列", "en": "Tupolev Tu-95 Bear family" },
+  "aliases": ["Tu-95", "Bear", "熊", "Tu-95MS", "Tu-95MSM", "Tu-142"],
+  "summary": "苏联/俄罗斯四发涡桨远程轰炸机家族。Tu-95于1952年首飞、1956年服役，随后发展出Tu-95K/K-22导弹载机、Tu-95MS巡航导弹载机、Tu-142海上巡逻型和Tu-95MSM现代化型，至今仍是俄远程航空兵的重要平台。",
+  "timeline": [
+    {
+      "id": "tu-95",
+      "designation": "Tu-95",
+      "designationEn": "Tupolev Tu-95 Bear A",
+      "year": "1952",
+      "status": "retired",
+      "summary": "1952年11月首飞、1956年服役；采用四台NK-12涡桨和后掠翼，是唯一批量服役的涡桨战略轰炸机。基础轰炸型及Tu-95K/K-22等早期导弹载机改型已退役，但Tu-95MS/MSM与Tu-142仍以改型形式服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "tu-142",
+      "designation": "Tu-142",
+      "designationEn": "Tupolev Tu-142 Bear F/J",
+      "year": "1968",
+      "status": "in-service",
+      "summary": "图-95的海上巡逻/反潜改型，1968年6月18日首飞，1972年12月达到初始作战能力；加大机身并强化起落架与反潜设备，目前仍在俄海军航空兵服役。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "tu-95ms",
+      "designation": "Tu-95MS",
+      "designationEn": "Tupolev Tu-95MS Bear-H",
+      "year": "1979",
+      "status": "in-service",
+      "aircraftId": "tu-95ms",
+      "summary": "1979年9月14日首飞、1981年开始批产，基于Tu-142机体；MS6/MS16分别携6枚/最多16枚Kh-55系列，后续改装可外挂8枚Kh-101/102。2026年仍在服役，但据2026年12月公开评估，战前55架中约24架仍活跃。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f6"]
+    },
+    {
+      "id": "tu-95msm",
+      "designation": "Tu-95MSM",
+      "designationEn": "Tupolev Tu-95MSM",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "2020年8月22日首飞的深度现代化型，换装NK-12MPM发动机、Novella-NV1.021雷达和Meteor-NM2机载防御系统，可携Kh-101/102；2021年追加升级合同，升级工作在2020年代持续进行。",
+      "sourceIds": ["f1", "f2", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-95",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Tu-95MS",
+      "publisher": "United Aircraft Corporation (UAC)",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/special/tu-95ms/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Russian nuclear weapons, 2026",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Army 2020: Latest Russian Tu-95 variant prototype flies for the first time",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/army-2020-latest-russian-tu-95-variant-prototype-flies-for-the-first-time",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Tupolev Tu-142",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-142",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f6",
+      "title": "Satellite imagery shows Russia’s active Tu-95 bomber fleet has more than halved",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/russia-tu95-bomber-fleet-halved",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

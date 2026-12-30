@@ -1,0 +1,202 @@
+{
+  "id": "f-86f",
+  "familyId": "f-86-family",
+  "name": {
+    "zh": "北美 F-86F“佩刀”",
+    "en": "North American F-86F Sabre",
+    "aliases": ["F-86F", "Sabre", "佩刀", "军刀", "Sabre F"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [{ "id": "north-american-aviation", "role": "prime" }],
+  "status": "retired",
+  "firstFlight": "1952-03",
+  "introduced": "1952",
+  "summary": "F-86 系列的主要量产改型，1952 年 3 月首飞。它换装 J47-GE-27 发动机并采用 6-3 后掠翼，改善了中低空机动性，是朝鲜战争后期美国空军的主力。",
+  "overview": [
+    {
+      "text": "F-86F 是 Sabre 家族产量最大的改型，1952 年 3 月首飞。它换装 J47-GE-27 发动机，并采用取消前缘缝翼的“6-3”机翼，提高了中低空速度和滚转性能；后期 F-40 又改回改进型缝翼并加长翼尖。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "F-86F 装六挺 .50 M3 机枪，可挂两枚 1,000 lb 炸弹或副油箱，并可使用 5 in HVAR 火箭。它在朝鲜上空与 MiG-15 正面对抗，也出口至日本、菲律宾、巴基斯坦、葡萄牙等国，部分一直服役到 1990 年代。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["冷战", "美国空军", "F-86", "Sabre", "佩刀", "喷气式战斗机", "朝鲜战争", "Cold War"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 11.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": {
+      "value": 11.91,
+      "unit": "m",
+      "basis": "reported",
+      "note": "F-86F-40 后期型的翼尖延长翼；早期 F-86F 翼展约 11.30 m。",
+      "sourceIds": ["s1"]
+    },
+    "height": { "value": 4.29, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 29.12, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "上述规格取自 F-86F-40-NA（后期缝翼、翼尖延长型）；早期 F-86F 的翼展和翼面积略小。"
+  },
+  "weights": {
+    "empty": { "value": 5046, "unit": "kg", "basis": "reported", "note": "11,125 lb。", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 8233, "unit": "kg", "basis": "reported", "note": "18,152 lb；正常起飞重量约 6,894 kg。", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1106,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面、14,212 lb 战斗重量下 687 mph；35,000 ft 时约 964 km/h（599 mph）。",
+      "sourceIds": ["s1"]
+    },
+    "range": { "value": 2454, "unit": "km", "basis": "reported", "note": "1,525 mi。", "sourceIds": ["s1"] },
+    "combatRadius": {
+      "value": 666,
+      "unit": "km",
+      "basis": "reported",
+      "note": "414 mi，带 2×1,000 lb 炸弹和 2×200 gal 副油箱。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 15118, "unit": "m", "basis": "reported", "note": "49,600 ft，战斗重量下。", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 45.7, "unit": "m/s", "basis": "reported", "note": "海平面 9,000 ft/min。", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.39, "unit": "ratio", "basis": "reported", "note": "战斗重量；最大起飞重量时约 0.29。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "General Electric J47-GE-27",
+      "type": "涡轮喷气发动机",
+      "thrustDry": { "value": 26.3, "unit": "kN", "basis": "reported", "note": "约 5,910 lbf。", "sourceIds": ["s1"] },
+      "notes": "单发、机头进气的轴流式涡喷发动机；F-86F 的 J47-GE-27 比早期 F-86A 的 J47 推力更大。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力操纵，配全动水平尾翼",
+    "features": ["全动水平尾翼（all-flying tail）", "液压动力操纵", "人工感觉装置", "后掠翼（35°）布局"],
+    "notes": "F-86E 引入的全动平尾和不可逆液压助力改善了高速俯冲改出与操纵品质，F-86F 沿用该设计。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，主轮收入机身/机翼，前轮可转向",
+    "notes": "机身两侧配减速板；前起落架较长，以容纳机头进气道和发动机。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "F-86F-40 规格的四个外挂点合计约 5,300 lb；典型构型为 2×1,000 lb 炸弹加 2×200 gal 副油箱，最大实际挂载随任务而定。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 4,
+    "gun": "6× 12.7 mm M3 Browning 机枪，共 1,800 发",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "翼下外侧挂架可挂 500 lb 级通用炸弹（AN-M64 为代表）；典型重载为 2×1,000 lb 炸弹，内侧挂架通常留给副油箱。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "hvar",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "F-86F 可在翼下挂载 5 in HVAR 火箭，最多约 16 枚；带副油箱时通常减少到约 8 枚。",
+        "sourceIds": ["s4"]
+      }
+    ],
+    "notes": "部分后期 F-86F 具备投放战术核炸弹的 LABS 能力；本档案只列出 taxonomy 中已有的常规武器。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-86f/hero.jpg",
+      "width": 5472,
+      "height": 3648,
+      "alt": "F-86F“佩刀”战斗机（53-1308）",
+      "caption": "F-86F“佩刀”（53-1308）馆藏展品",
+      "author": "Clemens Vasters",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_F-86F_Sabre_53-1308_(34327519773).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "rokaf",
+      "type": "photo",
+      "src": "/media/aircraft/f-86f/rokaf.jpg",
+      "width": 3264,
+      "height": 2448,
+      "alt": "韩国空军 F-86F“佩刀”战斗机",
+      "caption": "韩国空军 F-86F“佩刀”（24865）展品（2005 年摄）",
+      "author": "Jerry Gunner",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:24865_an_F-86F_RoKAF_(3224603605).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/f-86f/three-view.jpg",
+      "width": 1829,
+      "height": 1163,
+      "alt": "F-86F“佩刀”三视图线图",
+      "caption": "F-86F“佩刀”三视图线图（NASA/美国空军图形资料）",
+      "author": "NASA / U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_F-86F_Sabre_afg-041110-019.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "North American F-86 Sabre",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "North American F-86F 'Sabre'",
+      "publisher": "Planes of Fame Air Museum",
+      "url": "https://planesoffame.org/aircraft/plane-F-86F",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Featured Artifact: North American F-86F Sabre",
+      "publisher": "San Diego Air & Space Museum",
+      "url": "https://sandiegoairandspace.org/newsletters/article/featured-artifact-f-86f-sabre",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "F-86F Sabre",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/f-86f.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

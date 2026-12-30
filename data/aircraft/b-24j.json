@@ -1,0 +1,218 @@
+{
+  "id": "b-24j",
+  "familyId": "b-24-family",
+  "name": {
+    "zh": "B-24J“解放者”",
+    "en": "Consolidated B-24J Liberator",
+    "aliases": ["B-24J", "B-24", "Liberator", "解放者"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "consolidated", "role": "prime", "note": "B-24系列研制者，B-24J由联合飞机公司圣迭戈与沃思堡工厂生产，福特、北美航空与道格拉斯也参与生产" }
+  ],
+  "status": "retired",
+  "firstFlight": "1943-09",
+  "introduced": "1943",
+  "summary": "B-24J是B-24“解放者”产量最大的型号（6,678架），综合了B-24H的机头炮塔改进，换装C-1自动驾驶仪和M-1系列瞄准具，以远航程和大载弹量承担二战盟军的战略轰炸、海上巡逻与反潜任务。",
+  "overview": [
+    {
+      "text": "B-24源自联合飞机公司1939年启动的XB-24原型，原型机于1939年12月29日首飞。B-24J于1943年投产，1943至1945年共生产6,678架，是B-24系列中产量最大的型号；它基本沿用B-24H的机体，但因Emerson A-15机头炮塔供应不足，多数由联合飞机圣迭戈和沃思堡工厂生产的J型改用联合飞机A-6机头炮塔。J型是B-24唯一由全部五家参与生产的工厂制造的型号。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "B-24J采用高展弦比戴维斯翼型、双垂尾和可收放前三点式起落架，动力为4台普拉特·惠特尼R-1830-35/41/65“双黄蜂”涡轮增压星形活塞发动机，单台1,200马力。乘员通常为11人，机长20.47米、翼展33.53米、机高5.37米；空重16,556千克，最大起飞重量29,484千克。公开规格给出的最大速度为478千米/小时（7,620米高度），巡航速度346千米/小时，实用升限8,534米。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-24J装有10挺12.7毫米M2勃朗宁机枪，分布在机头、机腹、机背和尾部4座炮塔及2处腰部射击位；内部弹舱最大载弹量8,000磅（短程任务），作战半径800英里时约5,000磅，1,200英里时约2,700磅。典型弹药为AN-M64 500磅和AN-M43 1,000磅通用炸弹。该机还换装了改进型C-1自动驾驶仪和M-1系列轰炸瞄准具。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "B-24J在二战各战区广泛使用：欧洲战场与B-17共同承担对德战略轰炸，太平洋和印度洋战场执行远程轰炸与反潜巡逻。B-24系列是美国产能最大的轰炸机之一，部分改型还被用于运输、侦察和电子战任务，例如C-87运输机；战后B-24J迅速退出第一线。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-24J", "解放者", "Liberator", "二战", "远程轰炸", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 11,
+      "max": 11,
+      "note": "机长、副驾驶、领航员、投弹手、无线电员、机头炮塔射手、顶部炮塔射手、2名腰部射手、球形炮塔射手、尾部射手"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-24J公开规格通常列11人；早期型或不同任务配置也有10人制说法。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 20.47, "unit": "m", "basis": "reported", "note": "67英尺2英寸", "sourceIds": ["s1"] },
+    "wingspan": { "value": 33.53, "unit": "m", "basis": "reported", "note": "110英尺", "sourceIds": ["s1"] },
+    "height": { "value": 5.37, "unit": "m", "basis": "reported", "note": "17英尺7.5英寸", "sourceIds": ["s1"] },
+    "wingArea": { "value": 97.36, "unit": "m²", "basis": "reported", "note": "约1,048平方英尺", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 16556, "unit": "kg", "basis": "reported", "note": "约36,500磅", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 29484, "unit": "kg", "basis": "reported", "note": "约65,000磅；公开规格另列总重55,000磅", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 478,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约297英里/小时，7,620米高度",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 346, "unit": "km/h", "basis": "reported", "note": "约215英里/小时", "sourceIds": ["s1"] },
+    "range": {
+      "value": 2478,
+      "unit": "km",
+      "basis": "reported",
+      "note": "约1,540英里；正常燃油、最大内部载弹、237英里/小时与7,620米高度",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": { "value": 5955, "unit": "km", "basis": "reported", "note": "约3,700英里", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 8534, "unit": "m", "basis": "reported", "note": "约28,000英尺", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 5.21, "unit": "m/s", "basis": "reported", "note": "约1,025英尺/分钟", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 256.3, "unit": "kg/m²", "basis": "reported", "note": "约52.5磅/平方英尺", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Pratt & Whitney R-1830-35/41/65“Twin Wasp”（双黄蜂）",
+      "type": "带涡轮增压的14缸双排星形活塞发动机",
+      "power": {
+        "value": 895,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约1,200马力",
+        "sourceIds": ["s1"]
+      },
+      "notes": "配三叶恒速全顺桨螺旋桨。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规飞控，配C-1自动驾驶仪",
+    "features": [
+      "副翼、升降舵和方向舵常规操纵",
+      "B-24J换装C-1自动驾驶仪",
+      "配M-1系列轰炸瞄准具"
+    ],
+    "notes": "B-24J的自动驾驶仪与瞄准具较早期型有所改进；具体操纵机构在不同子型和批次间存在差异。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "机头前起落架与主起落架均可收放；前三点式布局便于在轰炸机较大的起飞重量下起降。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3629,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约8,000磅（短程任务）；800英里半径约5,000磅，1,200英里约2,700磅。",
+      "sourceIds": ["s1"]
+    },
+    "gun": "10×12.7毫米M2勃朗宁机枪（4座炮塔＋2处腰部射击位）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅通用炸弹，二战美军标准弹药，B-24J弹舱的典型挂载之一。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "an-m43-1000lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "1,000磅通用炸弹，B-24J内部弹舱的典型挂载之一。",
+        "sourceIds": ["s1", "s3"]
+      }
+    ],
+    "notes": "B-24J多数采用联合飞机A-6机头炮塔，部分早期批次或子型使用Emerson A-15炮塔；腰部为敞开式射击位。载弹量随任务半径和弹舱配置大幅变化。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-24j/hero.jpg",
+      "width": 1920,
+      "height": 1517,
+      "alt": "康维尔-伏尔蒂工厂内正在总装的 B-24J“解放者”轰炸机机身",
+      "caption": "1944年夏，圣迭戈康维尔-伏尔蒂工厂内正在总装的 B-24J“解放者”。",
+      "author": "Unknown author / San Diego Air & Space Museum Archives",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Consolidated_B-24J_Liberators_under_construction_at_the_Consolidated-Vultee_plant_in_San_Diego%2C_CA%2C_1944.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "detail",
+      "src": "/media/aircraft/b-24j/photo-2.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "B-24J“Witchcraft”的弹舱内部",
+      "caption": "B-24J“Witchcraft”的弹舱（2016年，亚利桑那州鹿谷机场）。",
+      "author": "Marine 69-71",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix-Deer_Valley_Airport-Wings_of_Freedom-B-24_J_Liberator-7.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/b-24j/photo-3.png",
+      "width": 1920,
+      "height": 2307,
+      "alt": "B-24J“解放者”三视图线图",
+      "caption": "B-24J“解放者”三视图线图（摘自美国军用技术手册 AN 01-5E-3）。",
+      "author": "U.S. Military",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Consolidated_B-24J_Liberator_3-view_line_drawing.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Consolidated B-24 Liberator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Consolidated_B-24_Liberator",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Consolidated B-24D Liberator",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196286/consolidated-b-24d-liberator/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "General-purpose bomb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General-purpose_bomb",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

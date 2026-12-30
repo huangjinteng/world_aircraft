@@ -1,0 +1,71 @@
+{
+  "id": "f-104-family",
+  "name": { "zh": "洛克希德 F-104“星战士”系列", "en": "Lockheed F-104 Starfighter family" },
+  "aliases": ["F-104", "Starfighter", "星战士", "星式战斗机"],
+  "summary": "F-104 家族从 1954 年的 XF-104 原型起步，F-104A 是早期截击型，F-104C 增加战斗轰炸与空中受油能力，F-104G 则是面向北约的多用途型并实现欧洲联合生产。",
+  "timeline": [
+    {
+      "id": "xf-104",
+      "designation": "XF-104",
+      "designationEn": "Lockheed XF-104 prototype",
+      "year": "1954",
+      "status": "prototype",
+      "summary": "1954 年 3 月 4 日首飞，装 Wright J65 发动机，采用极薄梯形翼和 T 型尾翼，是 F-104 家族的原型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-104a",
+      "designation": "F-104A“星战士”",
+      "designationEn": "Lockheed F-104A Starfighter",
+      "year": "1956",
+      "status": "retired",
+      "summary": "1956 年 2 月 17 日首飞，装 J79-GE-3 发动机，1958 年开始服役；装 M61 机炮和翼尖 AIM-9，是早期的超音速截击型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-104c",
+      "designation": "F-104C“星战士”",
+      "designationEn": "Lockheed F-104C Starfighter",
+      "year": "1958",
+      "status": "retired",
+      "summary": "F-104C 为战术空军战斗轰炸型，1958 年首飞并交付，增加空中受油能力与对地挂载，曾在越南战争中执行任务。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-104g",
+      "designation": "F-104G“星战士”",
+      "designationEn": "Lockheed F-104G Starfighter",
+      "year": "1960",
+      "status": "retired",
+      "aircraftId": "f-104g",
+      "summary": "1960 年 10 月 5 日首飞，强化结构、全天候航电和战斗轰炸能力；由洛克希德及欧洲多国联合生产，广泛装备北约及盟国空军。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed F-104 Starfighter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Lockheed F-104G",
+      "publisher": "Italian Air Force (Aeronautica Militare)",
+      "url": "https://www.aeronautica.difesa.it/en/2023/05/24/lockheed-f-104-2/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Lockheed F-104 G Starfighter",
+      "publisher": "Deutsches Museum",
+      "url": "https://www.deutsches-museum.de/flugwerft-schleissheim/ausstellung/militaerluftfahrt/f-104-g",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

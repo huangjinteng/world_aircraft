@@ -1,0 +1,60 @@
+{
+  "id": "b727-family",
+  "name": { "zh": "波音 727 系列", "en": "Boeing 727 family" },
+  "aliases": ["727", "Boeing 727", "727 家族", "波音727系列"],
+  "summary": "波音唯一的喷气三发布局民航客机家族，1963 年首飞、1964 年投入运营；以 T 型尾翼、尾部三台 JT8D 涡扇、S 导管中线进气道和六列客舱为特征。从 727-100 发展到加长的 727-200 及 Advanced、货机型，共生产 1,832 架，曾是全球最畅销的窄体客机之一；最后一班定期客运在 2019 年 1 月，此后仅有少量货机、公务机和特种任务飞机使用。",
+  "timeline": [
+    {
+      "id": "727-100",
+      "designation": "727-100",
+      "designationEn": "Boeing 727-100",
+      "year": "1963",
+      "status": "retired",
+      "summary": "初始型，1963 年 2 月 9 日首飞、1964 年 2 月 1 日由东方航空投入运营；两舱 106 座、单舱 129 座，共生产 571 架（含 -100C 和 -100QC）。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "727-200",
+      "designation": "727-200",
+      "designationEn": "Boeing 727-200",
+      "year": "1967",
+      "status": "retired",
+      "aircraftId": "b727-200",
+      "summary": "加长 20 ft 的改进型，1967 年 7 月 27 日首飞、12 月由东北航空投入运营；典型两舱 134–145 座、最多 189 座，是 727 系列产量最大的型号。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "727-200-advanced",
+      "designation": "727-200 Advanced",
+      "designationEn": "Boeing 727-200 Advanced",
+      "year": "1972",
+      "status": "retired",
+      "summary": "1970 年推出、1972 年起交付，换装更大推力 JT8D 并提高燃油和最大起飞重量至 209,500 lb（95,028 kg），航程提高到约 2,550 nmi；共生产 935 架。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "727-200f-advanced",
+      "designation": "727-200F Advanced",
+      "designationEn": "Boeing 727-200F Advanced",
+      "year": "1981",
+      "status": "retired",
+      "summary": "全货型，1981 年推出，采用加强机身、前部主舱货门和无窗客舱，15 架全部交付联邦快递，是 727 最后的生产型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "727-300",
+      "designation": "727-300",
+      "designationEn": "Boeing 727-300",
+      "year": "1972",
+      "status": "cancelled",
+      "summary": "1972 年与联合航空研究的 169 座加长型，计划加长机身 18 ft、加强起落架并换装更先进的 JT8D-217 发动机；联合航空未下单，项目于 1976 年取消，其后续研究最终走向 757。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    { "id": "f1", "title": "Boeing 727", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_727", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "f2", "title": "Airplane Characteristics for Airport Planning (727)", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/airports/plan-manuals", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f3", "title": "Aircraft Performance Database — B722 (727-200)", "publisher": "EUROCONTROL", "url": "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?GroupFilter=4&ICAO=B722", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "f4", "title": "Boeing 727-100", "publisher": "The Museum of Flight", "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-727-100", "accessedAt": "2026-12-30", "type": "reference" }
+  ]
+}

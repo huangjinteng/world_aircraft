@@ -1,0 +1,78 @@
+{
+  "id": "sh-3-family",
+  "name": { "zh": "SH-3“海王”系列", "en": "Sikorsky SH-3 Sea King family" },
+  "aliases": ["SH-3", "Sea King", "S-61", "H-3", "海王"],
+  "summary": "西科斯基研制的双发两栖舰载直升机家族，自 1959 年 HSS-2/SH-3A 首飞后发展出 SH-3D、SH-3G/H 等反潜、搜索救援和要员运输型，是第一种把搜索与攻击潜艇能力结合在同一机体的美国海军直升机。",
+  "timeline": [
+    {
+      "id": "sh-3a",
+      "designation": "SH-3A（HSS-2）",
+      "designationEn": "Sikorsky SH-3A Sea King",
+      "year": "1959",
+      "status": "retired",
+      "summary": "家族首个量产型，原型 1959 年 3 月 11 日首飞，1961 年 9 月起交付美国海军；装两台 T58 涡轴发动机、五叶主旋翼，是首种同时具备搜索与攻击潜艇能力的美国海军量产直升机。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "sh-3d",
+      "designation": "SH-3D",
+      "designationEn": "Sikorsky SH-3D Sea King",
+      "year": "1967",
+      "status": "retired",
+      "summary": "SH-3A 的改进型，1967 年起进入美国海军服役；换装 T58-GE-10 发动机并增加燃油，共建造 73 架，曾执行阿波罗飞船回收任务。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "sh-3h",
+      "designation": "SH-3H",
+      "designationEn": "Sikorsky SH-3H Sea King",
+      "year": "1972",
+      "status": "retired",
+      "aircraftId": "sh-3h",
+      "summary": "反潜升级型，1972 年完成首架改装首飞，共由 SH-3A/D/G 升级 163 架；增加拖曳式磁探仪、电子支援措施和反舰导弹探测能力，美国海军 2006 年退役该系列。",
+      "sourceIds": ["f1", "f4", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sikorsky SH-3 Sea King",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-3_Sea_King",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Sea King helicopter celebrates 50th anniversary of first flight",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/9661",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Helicopter 66",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Helicopter_66",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "US Navy ASW SH-3 Sea King Variations",
+      "publisher": "Tailhook Topics",
+      "url": "https://tailhooktopics.blogspot.com/2013/02/us-navy-asw-sh-3-sea-king-variations.html",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Its reign in the fleet over, naval Sea King helicopter now rests at Pax Museum",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/22401",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

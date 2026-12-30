@@ -1,0 +1,95 @@
+{
+  "id": "an-124-family",
+  "name": { "zh": "安-124“鲁斯兰”系列", "en": "Antonov An-124 Ruslan family" },
+  "aliases": ["An-124", "Ruslan", "鲁斯兰", "安-124", "Condor"],
+  "summary": "安东诺夫研制的四发重型战略运输机家族。An-124于1982年首飞、1986年服役，基本型载重150吨；民用An-124-100和An-124-100M-150承担全球超重、超尺寸货物运输。生产线于2014年停止，俄乌冲突后机队规模下降，但截至2026年仍有30余架在用。",
+  "timeline": [
+    {
+      "id": "an-124",
+      "designation": "An-124",
+      "designationEn": "An-124 Ruslan",
+      "year": "1982",
+      "status": "in-service",
+      "aircraftId": "an-124",
+      "summary": "1982年12月24日首飞，1986年完成国家试验并开始服役；基本型最大商载150吨、最大起飞重量405吨。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "an-124-100",
+      "designation": "An-124-100",
+      "designationEn": "An-124-100 Ruslan",
+      "year": "1992",
+      "status": "in-service",
+      "summary": "民用货运型，1992年12月30日获型号合格证；取证商载120吨、最大起飞重量392吨，成为Antonov Airlines、Volga-Dnepr等公司超重货物运输的主力。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "an-124-100m-150",
+      "designation": "An-124-100M-150",
+      "designationEn": "An-124-100M-150 Ruslan",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "商载提高到150吨、最大起飞重量402吨，换装D-18T系列4发动机并改进机载系统；2007年6月通过国家间航空委员会认证，改装数量有限。",
+      "sourceIds": ["f1", "f5"]
+    },
+    {
+      "id": "an-124-102-slon",
+      "designation": "An-124-102 Slon",
+      "designationEn": "An-124-102 Slon (proposed)",
+      "year": "2017",
+      "status": "planned",
+      "summary": "俄罗斯2017年公布的An-124后继/改进方案，拟采用PD-35发动机并增大货舱和最大起飞重量；2019年完成首轮风洞试验，截至2026年未进入原型机建造。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-124 Ruslan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-124_Ruslan",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "AN-124 RUSLAN",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-124-ruslan",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "AN-124-100 / AN-124-100M-150 Ruslan",
+      "publisher": "Antonov Airlines",
+      "url": "https://www.antonov.com/en/file/V5hQc2hGrJGRs?inline=1",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "In-Depth: Only 4 AN-124s Serve the West: Inside the Deepening Heavy Lift Crisis That Has No Fix for a Decade",
+      "publisher": "Breakbulk News",
+      "url": "https://breakbulk.news/in-deph-only-4-an-124s-serve-the-west-inside-the-deepening-heavy-lift-crisis-that-has-no-fix-for-a-decade/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Восстановление производства Ан-124",
+      "publisher": "Volga-Dnepr Group",
+      "url": "https://www.volga-dnepr.com/investor_relations/projects/resuming_production_of_an-124_production/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "Antonov An-124 Condor",
+      "publisher": "Combataircraft.com",
+      "url": "https://www.combataircraft.com/aircraft/Antonov-An-124-Condor/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

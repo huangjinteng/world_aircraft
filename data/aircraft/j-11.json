@@ -1,0 +1,186 @@
+{
+  "id": "j-11",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-11",
+    "en": "Shenyang J-11",
+    "aliases": ["J-11", "歼11", "应龙", "Yinglong", "Flanker-B+", "Flanker-L"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1998-12-16",
+  "introduced": "2000",
+  "summary": "沈飞按1996年中俄协议、以俄方提供的苏-27SK散件和主要系统组装生产的重型制空战斗机，1998年12月16日首飞，2000年前后开始交付部队。该机保留苏-27SK的N001系列雷达、AL-31F发动机和R-27/R-73武器体系，是中国建立重型三代机生产线的起点；歼-11与歼-11A合计生产约104–105架。",
+  "overview": [
+    {
+      "text": "1990年代中国先后引进苏-27SK和苏-27UBK，成为苏-27的首个出口客户。1996年协议允许沈飞以俄方散件组装生产，生产于1997年展开；首两架于1998年12月完成，因装配质量问题一度需要俄方协助返工。到2000年交付首批5架，2003年前又完成约20架，机体国产部件比例逐步提高，但发动机、雷达和主要航电仍由俄方提供。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "歼-11基本沿用苏-27SK的气动布局、AL-31F加力涡扇发动机、N001系列脉冲多普勒雷达和OLS-27光电系统，全机10个外挂点，主要武器为R-27中远程空空导弹和R-73近距格斗导弹，另装1门30毫米GSh-30-1机炮。国产化主要从机体部件和总装环节起步，机载核心系统仍依赖俄罗斯供应。",
+      "sourceIds": ["s2", "s3"]
+    },
+    {
+      "text": "按公开资料，歼-11与歼-11A累计生产104–105架，2006年前已至少生产105架。进入2020年代后，早期俄制侧卫逐步退出一线：2025年12月公开报道显示，首批退役的歼-11A已移交空军工程大学，用于地勤与维修人员培训。与歼-11A同源的早期歼-11也面临相同的寿命问题，但整机退役进度未见官方完整公布；国产化的歼-11B/BG家族继续承担一线任务。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["重型制空战斗机", "单座", "侧卫家族", "俄制航电", "许可证生产", "Flanker", "air-superiority"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "机长、翼展、机高和翼面积取苏-27SK公开值；部分资料将歼-11的翼面积列为52.84 m²，与苏-27的62 m²公开值不一致。"
+  },
+  "weights": {
+    "empty": { "value": 16380, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 33000, "unit": "kg", "basis": "reported", "note": "苏-27SK 为满足对地任务而加强了起落架，最大起飞重量提高到33吨", "sourceIds": ["s2"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2500,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空，约 Mach 2.35；海平面约 1,400 km/h",
+      "sourceIds": ["s2"]
+    },
+    "range": { "value": 3530, "unit": "km", "basis": "reported", "note": "带2枚R-27R1和2枚R-73E、在航程中段发射的公开值", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 18500, "unit": "m", "basis": "reported", "note": "不带外挂物", "sourceIds": ["s2"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "reported", "sourceIds": ["s2"] },
+    "thrustToWeight": { "value": 1.07, "unit": "ratio", "basis": "reported", "note": "56%内部燃油状态；满载内油约0.91", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-11的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31F",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 75.22, "unit": "kN", "basis": "reported", "sourceIds": ["s2"] },
+      "thrustAfterburner": { "value": 122.6, "unit": "kN", "basis": "reported", "sourceIds": ["s2"] },
+      "notes": "歼-11初期批次的发动机由俄罗斯提供。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（沿用苏-27SK体制）",
+    "features": ["放宽静稳定性布局", "三轴电传操纵"],
+    "note": "苏-27系列采用电传操纵；公开资料未披露歼-11的余度数量与飞控计算机型号。",
+    "sourceIds": ["s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；陆基型，无着舰尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4430,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "苏-27SK公开外挂能力；10个挂点（含翼尖2个），实际随挂载构型变化",
+      "sourceIds": ["s2"]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "r-27",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-27R/ER（半主动雷达）和R-27T/ET（红外）等型别，苏-27SK标准中远程武器",
+        "sourceIds": ["s2"]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "R-73E近距红外制导格斗导弹，与头盔瞄准具配合使用",
+        "sourceIds": ["s2"]
+      }
+    ],
+    "notes": "歼-11早期型仍以俄制R-27、R-73为主要空战武器。R-77E的集成情况公开资料说法不一，且本目录的r-77-1为俄军自用改进型，不能直接等同，故未列入本档武器清单。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-11/hero.jpg",
+      "width": 960,
+      "height": 595,
+      "alt": "彼得·佩斯参观歼-11战斗机座舱，中方人员陪同。",
+      "caption": "2007年3月24日，美军参谋长联席会议主席彼得·佩斯在辽宁鞍山参观解放军歼-11（苏-27）战斗机时，中方人员请其坐进座舱。",
+      "author": "U.S. Air Force Staff Sgt. D. Myles Cullen",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_070324-F-0193C-004.jpg",
+      "sourceTitle": "File:Defense.gov photo essay 070324-F-0193C-004.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-11/photo-2.jpg",
+      "width": 800,
+      "height": 557,
+      "alt": "彼得·佩斯坐在歼-11战斗机座舱内，中方军官在座舱旁交流。",
+      "caption": "同次参观中，彼得·佩斯坐在歼-11战斗机座舱内，中方空军军官在座舱旁与其交流（2007年3月24日）。",
+      "author": "U.S. Air Force Staff Sgt. D. Myles Cullen",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_070324-F-0193C-005.jpg",
+      "sourceTitle": "File:Defense.gov photo essay 070324-F-0193C-005.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "光明军事百科：歼-11",
+      "publisher": "科普中国",
+      "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=131594&business_type=100&classify=0",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "China’s Air Force Retires Russian-Origin J-11A Air Superiority Fighters: Airframes Now Used to Train Ground Crews",
+      "publisher": "Military Watch Magazine",
+      "url": "https://militarywatchmagazine.com/article/china-air-force-j11-train-ground-crews",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,241 @@
+{
+  "id": "b-17g",
+  "familyId": "b-17-family",
+  "name": {
+    "zh": "B-17G“飞行堡垒”",
+    "en": "Boeing B-17G Flying Fortress",
+    "aliases": ["B-17G", "B-17", "Flying Fortress", "飞行堡垒", "空中堡垒"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "B-17系列研制者与主承包商，B-17G在西雅图工厂生产" },
+    { "id": "douglas-aircraft", "role": "licensee", "note": "道格拉斯长滩工厂按许可生产B-17G" },
+    { "id": "lockheed", "role": "licensee", "note": "洛克希德-维加工厂按许可生产B-17G" }
+  ],
+  "status": "retired",
+  "firstFlight": "1943-08",
+  "introduced": "1943-09",
+  "summary": "B-17G是B-17“飞行堡垒”的最终量产型，以机头下颌炮塔和13挺12.7毫米机枪构成密集自卫火力，是二战欧洲白昼战略轰炸的主力重型轰炸机。1943年起交付，共生产8,680架；战后逐步退出轰炸任务，部分改为救援、侦察和靶机，最后一批靶机使用到1959年。",
+  "overview": [
+    {
+      "text": "B-17G于1943年8月首飞并投入使用，是B-17家族最后一个、也是产量最大的量产型，共生产8,680架，由波音、道格拉斯和洛克希德-维加三家公司共同生产。它在B-17F的基础上增加了Bendix机头下颌炮塔，使防御机枪增至13挺，显著改善了对正面进攻的防御。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-17G采用4台带涡轮增压的Wright R-1820-97“旋风”星形活塞发动机，单台1,200马力；机长22.66米、翼展31.62米、机高5.82米，最大起飞重量29,700千克。公开规格给出的最大速度为472千米/小时（7,620米高度），巡航速度293千米/小时，实用升限10,850米，载6,000磅炸弹时航程3,219千米。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "B-17G的内部弹舱在短程任务中可载约8,000磅炸弹，远程任务通常降至4,500磅左右；公开资料另列内部与外部合计最大17,600磅，但作战中以内挂为主。典型弹药为AN-M64 500磅与AN-M43 1,000磅通用炸弹：8,000磅载弹量约相当于16枚500磅或8枚1,000磅炸弹。13挺12.7毫米M2机枪分布在9个射击位置，包括机头下颌炮塔、鼻颊、腰部、上下炮塔、尾部与无线电舱上方。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "B-17G是二战期间美国陆军航空队欧洲白昼战略轰炸的主力，1943至1945年与B-24共同承担对德轰炸；其密集自卫火力使其成为B-17系列中防御能力最强的型号。战后B-17G快速退出一线，部分改为SB-17G/B-17H海空救援机、侦察/运输机和无人靶机，最后一批靶机用到1959年。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-17G", "飞行堡垒", "Flying Fortress", "二战", "欧洲战场", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 10,
+      "max": 10,
+      "note": "机长、副驾驶、领航员、投弹手/机头射手、飞行工程师/顶部炮塔射手、无线电员、2名腰部射手、球形炮塔射手、尾部射手"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-17G通常为10人制；不同任务与改型配置可能有增减。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.66,
+      "unit": "m",
+      "basis": "reported",
+      "note": "另有22.78米（74英尺9英寸）之说",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": { "value": 31.62, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.82, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 131.92, "unit": "m²", "basis": "reported", "note": "约1,420平方英尺", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 16391, "unit": "kg", "basis": "reported", "note": "约36,135磅", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 29700, "unit": "kg", "basis": "reported", "note": "约65,500磅；公开规格另列总重24,500千克", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 472,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "7,620米（25,000英尺）高度",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": { "value": 293, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": {
+      "value": 3219,
+      "unit": "km",
+      "basis": "reported",
+      "note": "携带6,000磅炸弹时",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 1760,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大载弹、平均燃油",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 10850, "unit": "m", "basis": "reported", "note": "约35,600英尺", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 4.6, "unit": "m/s", "basis": "reported", "note": "约900英尺/分钟", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 185.7, "unit": "kg/m²", "basis": "reported", "note": "约38.0磅/平方英尺", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Wright R-1820-97“Cyclone”（旋风）",
+      "type": "带涡轮增压的星形活塞发动机",
+      "power": {
+        "value": 895,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约1,200马力",
+        "sourceIds": ["s1"]
+      },
+      "notes": "配三叶恒速螺旋桨。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式主飞控，无动力助力",
+    "features": [
+      "副翼、升降舵和方向舵由钢索/连杆机械联动",
+      "靠人力操纵，配可调配平片",
+      "未采用液压助力飞行操纵系统"
+    ],
+    "notes": "B-17G采用人工直接操纵的常规机械飞控，操纵力随速度与构型变化。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式，主起落架与尾轮均可收放",
+    "notes": "主起落架收入机翼，尾轮可收放；该布局是B-17区别于B-24等前三点式轰炸机的外观特征之一。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3629,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约8,000磅，短程任务内部弹舱；远程任务约4,500磅。另有内部加外部合计17,600磅（约7,983千克）的最大挂载说法，实际使用有限。",
+      "sourceIds": ["s1"]
+    },
+    "gun": "13×12.7毫米M2勃朗宁机枪（9个射击位置，含Bendix机头下颌炮塔）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅通用炸弹，二战美军标准弹药，B-17G弹舱的典型挂载之一。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "an-m43-1000lb",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "1,000磅通用炸弹，B-17G内部最大载弹量可挂8枚。",
+        "sourceIds": ["s1", "s4"]
+      }
+    ],
+    "notes": "B-17G的机头下颌炮塔、鼻颊机枪与上下炮塔构成13挺机枪的火力。公开资料对最大载弹量有8,000磅内部与17,600磅内外部合计两种口径，本档案以内部短程载弹量作为主值；载弹量和航程随任务剖面、副油箱与挂载方案变化。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-17g/hero.jpg",
+      "width": 1600,
+      "height": 1008,
+      "alt": "多架 B-17G“空中堡垒”轰炸机编队飞行并投弹，近处飞机垂尾标有 SO-H",
+      "caption": "B-17G“空中堡垒”编队投弹；最近一架为第384轰炸大队第547轰炸中队的 B-17G-70-VE（序列号 44-6898），约1944年。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-17G_formation_on_bomb_run.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "detail",
+      "src": "/media/aircraft/b-17g/photo-2.jpg",
+      "width": 1920,
+      "height": 1651,
+      "alt": "B-17G“Shoo Shoo Shoo Baby”的透明机鼻与机头特写",
+      "caption": "B-17G“Shoo Shoo Shoo Baby”的机头特写，美国空军国家博物馆藏。",
+      "author": "Wilson44691",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-17G_nose.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/b-17g/photo-3.jpg",
+      "width": 1600,
+      "height": 1088,
+      "alt": "B-17G“Sentimental Journey”在奇诺航展上",
+      "caption": "B-17G“Sentimental Journey”亮相奇诺航展（Chino Airshow）。",
+      "author": "Airwolfhound",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B17_-_Chino_Airshow_2014_(framed).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing B-17 Flying Fortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Boeing B-17 'Flying Fortress'",
+      "publisher": "U.S. Air Force Air Education and Training Command (AETC), History and Research",
+      "url": "https://www.aetc.af.mil/Portals/88/Documents/history/AFD-070130-081.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Boeing B-17G 'Flying Fortress'",
+      "publisher": "Planes of Fame Air Museum",
+      "url": "https://www.planesoffame.org/aircraft/plane-B-17G",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "General-purpose bomb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General-purpose_bomb",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

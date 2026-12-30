@@ -1,0 +1,207 @@
+{
+  "id": "an-124",
+  "familyId": "an-124-family",
+  "name": {
+    "zh": "安-124“鲁斯兰”",
+    "en": "Antonov An-124 Ruslan",
+    "aliases": ["An-124", "Ruslan", "鲁斯兰", "安-124", "Condor"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "antonov", "role": "prime", "note": "安东诺夫设计局研制；曾在基辅和乌里扬诺夫斯克两地生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1982-12-24",
+  "introduced": "1986",
+  "summary": "安东诺夫研制的四发重型战略运输机，1982年12月24日首飞、1986年开始服役；货舱可载150吨级超尺寸货物，苏联解体后主要转入商业货运。俄罗斯与乌克兰的生产/改进计划因政治和产业中断而受阻；截至2026年4月，安东诺夫航空仍保有7架An-124。",
+  "overview": [
+    {
+      "text": "An-124是苏联为弥补重型空运能力不足而研制的战略运输机，1971年启动设计、1979年开始装配，1982年12月24日首飞，1986年完成国家试验并开始服役。它由安东诺夫设计局设计，在基辅和乌里扬诺夫斯克两地生产；基本型最大商载150吨、最大起飞重量405吨，可运载主战坦克、导弹、桥梁和卫星等超尺寸货物。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    {
+      "text": "An-124采用上单翼、四台D-18T涡扇、常规尾翼和机头/尾部货舱门，货舱长36米、宽6.4米、高4.4米，容积约1,040立方米；机身可调节姿态（跪式）以方便装卸，配24轮起落架和机载30吨级吊车。飞控采用电传与常规机械操纵的混合架构，部分通道保留机械操纵，以提高单个液压回路故障后的冗余。",
+      "sourceIds": ["s1", "s2", "s5"]
+    },
+    {
+      "text": "苏联解体后，An-124主要用于商业超重货物运输，Antonov Airlines、Volga-Dnepr等是主要运营商。2022年俄乌冲突后，安东诺夫机队迁至德国莱比锡运营；截至2026年4月，安东诺夫航空保有7架An-124，其中仅4架服务西方市场。俄乌重启生产的计划因政治和产业中断而停滞，目前全球仍有30余架An-124在用，后续改进包括An-124-100M-150和俄罗斯的An-124-102方案。",
+      "sourceIds": ["s1", "s4", "s7"]
+    }
+  ],
+  "tags": ["战略运输机", "重型运输机", "An-124", "鲁斯兰", "安东诺夫", "超尺寸货物", "D-18T", "heavy lift"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 8, "note": "基本/军用型约8人：正副驾驶、领航员、主任飞行工程师、电气工程师、无线电员和2名装载员；经航电和系统升级的An-124-100可减至4人" },
+    "passengers": { "typical": 88, "max": 88, "note": "上层舱可载88名乘客；主货舱可加装托盘座椅（部分改型资料给最多350人，但主货舱仅部分增压）" },
+    "troops": { "typical": 0, "max": 0, "note": "主货舱仅部分增压，通常不用于大规模伞降；人员运输以上层舱为主" },
+    "notes": "典型载货任务为超尺寸、超重货物；主货舱地板为全钛合金，可承受重型车辆和大型工业设备。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 69.1, "unit": "m", "basis": "reported", "note": "226 ft 8 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 73.3, "unit": "m", "basis": "reported", "note": "240 ft 6 in", "sourceIds": ["s1"] },
+    "height": { "value": 21.08, "unit": "m", "basis": "reported", "note": "69 ft 2 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 628, "unit": "m²", "basis": "reported", "note": "6,760 sq ft", "sourceIds": ["s1"] },
+    "notes": "尺寸为An-124系列数据；An-124-100/-100M-150沿用同一机体方案。"
+  },
+  "weights": {
+    "empty": { "value": 175000, "unit": "kg", "basis": "reported", "note": "基本型使用空重；民用An-124-100的使用空重约193,000 kg（Volga-Dnepr资料）", "sourceIds": ["s6"] },
+    "maxTakeoff": { "value": 405000, "unit": "kg", "basis": "reported", "note": "基本型；An-124-100取证值392,000 kg，An-124-100M-150为402,000 kg", "sourceIds": ["s6"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 150000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "设计/军用最大商载；民用An-124-100取证商载120,000 kg，An-124-100M-150恢复到150,000 kg。",
+      "sourceIds": ["s1", "s2", "s6"]
+    },
+    "volume": { "value": 1040, "unit": "m³", "basis": "reported", "note": "Antonov Airlines宣传资料给1,040 m³；货舱尺寸36×6.4×4.4 m", "sourceIds": ["s3", "s1"] },
+    "notes": "机头和尾部均有货舱门；主货舱可载超尺寸货物，机载吊车可起吊约30吨，另可绞盘装载约120吨货物。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 865, "unit": "km/h", "basis": "reported", "note": "最大巡航速度；典型巡航800–850 km/h", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 850, "unit": "km/h", "basis": "reported", "note": "800–850 km/h（FL328–394）", "sourceIds": ["s1"] },
+    "range": { "value": 3700, "unit": "km", "basis": "reported", "note": "最大商载（An-124-100口径120 t）时；80 t载荷时8,400 km，40 t时11,500 km", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 14000, "unit": "km", "basis": "reported", "note": "最大燃油、最小载荷转场", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 12000, "unit": "m", "basis": "reported", "note": "最大取证高度", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 640.1, "unit": "kg/m²", "basis": "reported", "note": "约131.1 lb/sq ft", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.23, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "性能为An-124-100M系列公开参数；载重—航程随发动机型和任务构型变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Progress D-18T",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 226.8, "unit": "kN", "basis": "reported", "note": "约51,000 lbf；An-124-100M-150换装D-18T series 4", "sourceIds": ["s1", "s2"] },
+      "notes": "四台发动机翼下吊挂，配反推力装置以缩短着陆滑跑距离。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控与常规机械操纵混合架构",
+    "features": ["主操纵面采用电传飞控", "部分通道保留常规机械操纵", "多套液压回路提供余度，单回路故障后仍可控制", "配自动飞行控制系统"],
+    "notes": "An-124并非全电传飞机；其混合架构在采用电传的同时保留机械操纵备份。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架2组双轮（4轮），左右主起落架各5组双轮（20轮），共24轮",
+    "notes": "液压收放；油气减震，可在未铺装跑道起降，并能调整机身姿态以便从机头货门装卸。",
+    "sourceIds": ["s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-124/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "伏尔加-第聂伯航空公司的一架安-124“鲁斯兰”重型运输机（RA-82042）在莫斯科多莫杰多沃机场进近",
+      "caption": "伏尔加-第聂伯航空的安-124“鲁斯兰”（RA-82042）在莫斯科多莫杰多沃机场进近（2008年7月）",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2_%D0%90%D0%BD-124_9773054055093,_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_-_%D0%94%D0%BE%D0%BC%D0%BE%D0%B4%D0%B5%D0%B4%D0%BE%D0%B2%D0%BE_RP2297.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "ramp",
+      "type": "detail",
+      "src": "/media/aircraft/an-124/ramp.jpg",
+      "width": 1600,
+      "height": 432,
+      "alt": "安-124-100运输机打开机头货舱门并收起前起落架，使机身前倾以便从前方装载货物",
+      "caption": "安-124-100（安-124家族的民用改进型）打开机头货舱门并让机身前倾，便于从前方装入超限货物",
+      "author": "Mike Young",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AN124RampDown.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/an-124/three-view.png",
+      "width": 1600,
+      "height": 920,
+      "alt": "安-124“鲁斯兰”重型运输机三视图线图，包括正视、俯视和侧视",
+      "caption": "安-124“鲁斯兰”三视图线图",
+      "author": "Malyszkz",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-124_3-view.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-124 Ruslan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-124_Ruslan",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "AN-124 RUSLAN",
+      "publisher": "Antonov",
+      "url": "https://antonov.com/en/history/an-124-ruslan",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "AN-124-100 / AN-124-100M-150 Ruslan",
+      "publisher": "Antonov Airlines",
+      "url": "https://www.antonov.com/en/file/V5hQc2hGrJGRs?inline=1",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "In-Depth: Only 4 AN-124s Serve the West: Inside the Deepening Heavy Lift Crisis That Has No Fix for a Decade",
+      "publisher": "Breakbulk News",
+      "url": "https://breakbulk.news/in-deph-only-4-an-124s-serve-the-west-inside-the-deepening-heavy-lift-crisis-that-has-no-fix-for-a-decade/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Antonov An-124 (Air Force Magazine, August 1985)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/app/uploads/1985/08/August1985.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Antonov An-124 Condor",
+      "publisher": "Combataircraft.com",
+      "url": "https://www.combataircraft.com/aircraft/Antonov-An-124-Condor/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "Where Are The World's Largest Military Transport Aircraft Right Now?",
+      "publisher": "Simple Flying",
+      "url": "https://simpleflying.com/worlds-largest-military-transport-aircraft-tracked/",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

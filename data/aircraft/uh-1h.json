@@ -1,0 +1,216 @@
+{
+  "id": "uh-1h",
+  "familyId": "uh-1-family",
+  "name": {
+    "zh": "UH-1H“易洛魁”",
+    "en": "Bell UH-1H Iroquois",
+    "aliases": ["UH-1H", "Huey", "休伊", "Iroquois", "H-1H"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["us"],
+  "organizations": [
+    {
+      "id": "bell",
+      "role": "prime",
+      "note": "贝尔直升机公司（现贝尔/德事隆）研制并生产；UH-1H 为 Model 205 系列的发动机升级型"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1966",
+  "introduced": "1967-09",
+  "summary": "UH-1“休伊”系列产量最大的单发型号，换装 T53-L-13 发动机并使用加长机身，可载 14 名兵员或 6 副担架，曾在越南战争中执行空运、医疗后送和火力支援任务，至今仍在多国服役。",
+  "overview": [
+    {
+      "text": "UH-1H 是 UH-1D（贝尔 Model 205）的动力升级型，1966 年首飞，1967 年 9 月开始交付，累计生产 5,435 架，是 UH-1 系列产量最大的型号。它换装 1,400 shp 的 Lycoming T53-L-13 涡轴发动机，机身与旋翼布局沿用 UH-1D，高温高原性能和载重能力得到改善。",
+      "sourceIds": ["s1", "s4"]
+    },
+    {
+      "text": "该型典型乘员为 1 至 4 人，可载 11 至 14 名士兵或 6 副担架，最大起飞重量 4,309 kg，最大速度约 204 km/h，实用升限 3,800 m。机身两侧可装 7.62 mm 机枪，外挂架可挂 70 mm 火箭巢，但多数运输任务只以舱门机枪自卫。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "美国陆军在 2000 年代逐步以 UH-60 和 UH-72 替换 UH-1，2011 年科珀斯克里斯蒂陆军仓库送走其最后一架 UH-1H；但该型仍在希腊、菲律宾、黎巴嫩等用户服役，贝尔也继续以 Huey II 升级包为现役 UH-1H 机队延寿。",
+      "sourceIds": ["s1", "s3", "s5", "s6"]
+    }
+  ],
+  "tags": ["通用直升机", "多用途直升机", "UH-1H", "休伊", "Huey", "Iroquois", "utility helicopter"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 4, "note": "通常为飞行员、副驾驶及 1 至 2 名舱门机枪手/机组成员" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用通用运输构型，不计旅客座位" },
+    "troops": { "typical": 11, "max": 14, "note": "另可载 6 副担架及 1 名医护" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 17.618, "unit": "m", "basis": "reported", "note": "含旋翼；史密斯森学会藏品记录机身长 12.6 m", "sourceIds": ["s1", "s2"] },
+    "rotorDiameter": { "value": 14.63, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.407, "unit": "m", "basis": "reported", "note": "尾桨转动状态；史密斯森学会藏品记录 4.2 m", "sourceIds": ["s1", "s2"] },
+    "notes": "主旋翼两叶半刚性、尾桨两叶；滑橇式起落架。"
+  },
+  "weights": {
+    "empty": { "value": 2363, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 4309, "unit": "kg", "basis": "reported", "note": "9,500 lb；任务总重约 4,100 kg", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 1760,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "含 11–14 名兵员、6 副担架及随行医护，或等量货物；机身外挂约 1,810 kg",
+      "sourceIds": ["s1", "s6"]
+    }
+  },
+  "performance": {
+    "maxSpeed": { "value": 204, "unit": "km/h", "basis": "reported", "note": "最大起飞重量下；另有 230 km/h 的最大速度记载", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 204, "unit": "km/h", "basis": "reported", "note": "最大起飞重量、1,700 m 高度", "sourceIds": ["s1"] },
+    "range": { "value": 511, "unit": "km", "basis": "reported", "note": "最大燃油、海平面、无余油", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 3800, "unit": "m", "basis": "reported", "note": "最大起飞重量", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 8.1, "unit": "m/s", "basis": "reported", "note": "海平面、最大起飞重量", "sourceIds": ["s1"] },
+    "notes": "数据取自 Jane's All the World's Aircraft 1987-88 的 UH-1H 规格。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Lycoming T53-L-13",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1000,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "1,400 shp；受传动限制最大可用约 820 kW（1,100 shp）",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵，双套操纵",
+    "features": ["单液压系统助力主操纵", "总距杆自动调速", "双套操纵与并列仪表", "两叶半刚性旋翼配稳定杆"],
+    "notes": "部分 UH-1H 已将尾桨操纵钢索改为推拉杆；未见电传飞控。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "skid",
+    "retractable": false,
+    "notes": "不可收放滑橇；可加装雪橇或充气浮筒。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1810,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "希腊陆军公布的最大外挂载荷 4,000 lb（1,810 kg）；实际武器构型通常低于该值",
+      "sourceIds": ["s6"]
+    },
+    "hardpoints": 2,
+    "gun": "1–2× 7.62 mm 舱门机枪（典型为 M60）",
+    "weapons": [
+      {
+        "weaponId": "hydra-70",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "可在机身两侧外挂架挂 2.75 in（70 mm）火箭巢；越南战争期间为 UH-1 武装型的主要武器之一，后期 MCAS 还可扩展为 4 个武器站。",
+        "sourceIds": ["s1", "s6"]
+      }
+    ],
+    "notes": "部分用户还使用 7.62 mm/12.7 mm 机枪、20 mm 机炮、炸弹和反坦克导弹；本目录只收录有公开资料的 70 mm 火箭弹。最大外挂载荷为希腊陆军公开值，实际武器构型通常低于此值。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/uh-1h/hero.jpg",
+      "width": 1280,
+      "height": 836,
+      "alt": "美国国家航空航天局（NASA）兰利研究中心的一架 UH-1H“休伊”直升机在研究中心机库前低空悬停",
+      "caption": "NASA 兰利研究中心的一架 UH-1H“休伊”直升机结束在肯尼迪航天中心为期五年的航天飞机保障任务后返航（2011年8月）。",
+      "author": "NASA/George Homich",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_Langley%27s_Bell_UH-1H_Huey.jpg",
+      "sourceTitle": "File:NASA Langley's Bell UH-1H Huey.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/uh-1h/photo-2.jpg",
+      "width": 2195,
+      "height": 1469,
+      "alt": "日本陆上自卫队的一架 UH-1H 直升机停在习志野演习场，机身侧面挂载87式地雷散布装置",
+      "caption": "日本陆上自卫队东部方面直升机队的 UH-1H 在习志野演习场参加第1空降团2011年首次空降训练，机身侧面装有87式地雷散布装置（2011年1月9日）。",
+      "author": "Los688",
+      "license": { "name": "CC0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JGSDF_UH-1H_%26_Type87_mine_dispenser_20110109-01.JPG",
+      "sourceTitle": "File:JGSDF UH-1H & Type87 mine dispenser 20110109-01.JPG"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/uh-1h/three-view.png",
+      "width": 1600,
+      "height": 1288,
+      "alt": "贝尔 UH-1H 伊罗魁直升机三视线图，包含俯视、侧视和前视",
+      "caption": "美国陆军 UH-1H/UH-1V 操作手册（TM 55-1520-210-10）中的三视线图（1986年）。",
+      "author": "Headquarters, Department of the Army",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_UH-1H_Iroquois_3-view_line_drawing.png",
+      "sourceTitle": "File:Bell UH-1H Iroquois 3-view line drawing.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bell UH-1 Iroquois",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_UH-1_Iroquois",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Bell UH-1H Iroquois “Huey” Smokey III",
+      "publisher": "National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/bell-uh-1h-iroquois-huey-smokey-iii/nasm_A19960005000",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "CCAD Says “So Long” to UH-1H Huey",
+      "publisher": "U.S. Army",
+      "url": "https://www.army.mil/article/62617/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Bell UH-1H - Civilian",
+      "publisher": "Royal International Air Tattoo",
+      "url": "https://www.airtattoo.com/riat-2019/aircraft/bell-uh-1h-civilian",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "Bell Huey II fact sheet",
+      "publisher": "Bell (Textron)",
+      "url": "https://www.bellflight.com/-/media/site-specific/bell-flight/documents/products/huey-ii/bell-huey-ii-fact-sheet.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "UH-1H HUEY",
+      "publisher": "Hellenic Army",
+      "url": "https://stelexi.army.gr/opika-sustimata/uh-1h-huey/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

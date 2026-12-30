@@ -1,0 +1,242 @@
+{
+  "id": "b-52g",
+  "familyId": "b-52-family",
+  "name": {
+    "zh": "B-52G“同温层堡垒”",
+    "en": "Boeing B-52G Stratofortress",
+    "aliases": ["B-52G", "B-52", "Stratofortress", "同温层堡垒"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "B-52系列研制生产者，B-52G共生产193架，是产量最大的B-52改型" }
+  ],
+  "status": "retired",
+  "firstFlight": "1958-08-31",
+  "introduced": "1959-02-13",
+  "retired": "1994",
+  "summary": "B-52G是B-52系列产量最多的型号（193架），采用整体式湿翼、取消独立副翼并将尾炮手前移，1959年服役。G型后期经改装可携12枚AGM-86B空射巡航导弹；1991年海湾战争中B-52G首次大量使用Mk 82等常规炸弹并发射巡航导弹，1994年全部退役。",
+  "overview": [
+    {
+      "text": "B-52G于1958年8月31日首飞、1959年2月13日服役，共生产193架，是B-52家族中产量最大的型号。G型采用整体式“湿翼”油箱，翼下增加带外挂油箱的湿挂点，取消了传统独立副翼、改由扰流片负责滚转，垂直尾翼缩短约2.4米，水喷射系统容量增至1,200美加仑，机头雷达罩加大，尾炮手则由后机身移至前部座舱，通过雷达瞄准遥控尾部炮塔。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "B-52G采用8台普惠J57-P-43WB涡喷发动机，单台带水喷射推力约13,750磅力；机长49.05米、翼展56.4米、机高12.4米、翼面积371.6平方米，空重76,405千克，最大起飞重量221,353千克（488,000磅）。乘员6人。公开规格给出的最大速度约1,046千米/小时，巡航速度842千米/小时，航程12,070千米，转场航程12,822千米，实用升限15,240米。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "B-52G的进攻武器包括Mk 82 500磅通用炸弹和AGM-86B空射巡航导弹。1980年代共有194架B-52G/H经过改装以携带AGM-86，B-52G在两翼下挂架共携12枚（每侧6枚）；执行巡航导弹任务的G型还加装了翼根整流罩，以满足SALT II条约的识别要求。1991年海湾战争中，B-52G大量投掷Mk 82炸弹，并首次在实战中发射AGM-86C常规空射巡航导弹；本档案的武器列表按任务要求仅列Mk 82与AGM-86B，G型在海湾战争中也使用过M117等弹药。",
+      "sourceIds": ["s1", "s4", "s5"]
+    },
+    {
+      "text": "B-52G在冷战期间承担战略核威慑和常规轰炸双重任务，1991年海湾战争是其服役后期最重要的常规作战行动。随着B-52H成为唯一在役型号，B-52G自1980年代末开始退役，1994年全部退出现役；最后1架B-52G根据《新削减战略武器条约》于2013年12月完成拆解。",
+      "sourceIds": ["s1", "s4", "s6"]
+    }
+  ],
+  "tags": ["战略轰炸机", "B-52G", "同温层堡垒", "AGM-86B", "空射巡航导弹", "海湾战争", "bomber"],
+  "occupancy": {
+    "crew": {
+      "min": 6,
+      "max": 6,
+      "note": "机长、副驾驶、2名轰炸领航员、电子战官、尾部射手（尾炮手移至前部座舱）"
+    },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "B-52G将尾炮手从后机身移至前部座舱；B-52H尾炮撤装后乘员进一步减为5人。",
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 49.05,
+      "unit": "m",
+      "basis": "reported",
+      "note": "160英尺10.9英寸；另见约159英尺（48.5米）的博物馆标注，差异来自来源与测量口径",
+      "sourceIds": ["s3"]
+    },
+    "wingspan": { "value": 56.4, "unit": "m", "basis": "reported", "note": "185英尺", "sourceIds": ["s2"] },
+    "height": { "value": 12.4, "unit": "m", "basis": "reported", "note": "40英尺8英寸", "sourceIds": ["s2"] },
+    "wingArea": { "value": 371.6, "unit": "m²", "basis": "reported", "note": "约4,000平方英尺", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "empty": { "value": 76405, "unit": "kg", "basis": "reported", "note": "约168,445磅", "sourceIds": ["s3"] },
+    "maxTakeoff": { "value": 221353, "unit": "kg", "basis": "reported", "note": "约488,000磅", "sourceIds": ["s2", "s3"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1046,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约650英里/小时；部分博物馆页面将其标为巡航速度，G型速度数据的来源口径不完全一致",
+      "sourceIds": ["s2"]
+    },
+    "cruiseSpeed": { "value": 842, "unit": "km/h", "basis": "reported", "note": "约523英里/小时", "sourceIds": ["s3"] },
+    "range": { "value": 12070, "unit": "km", "basis": "reported", "note": "约7,500英里（博物馆航程数据）", "sourceIds": ["s2"] },
+    "ferryRange": { "value": 12822, "unit": "km", "basis": "reported", "note": "约7,967英里", "sourceIds": ["s3"] },
+    "serviceCeiling": { "value": 15240, "unit": "m", "basis": "reported", "note": "约50,000英尺", "sourceIds": ["s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 8,
+      "designation": "Pratt & Whitney J57-P-43WB",
+      "type": "涡喷发动机（带水喷射增推，无加力）",
+      "thrustDry": {
+        "value": 61.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台带水喷射推力约13,750磅力；干推力略低",
+        "sourceIds": ["s3"]
+      },
+      "notes": "8台发动机成对吊挂在翼下；水喷射用于短时提高起飞和爬升推力。",
+      "sourceIds": ["s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械飞控，配稳定增补与自动驾驶系统",
+    "features": [
+      "整体式湿翼，机翼内集成油箱",
+      "取消独立副翼，扰流片负责滚转控制",
+      "可调水平安定面",
+      "尾炮手前移至前部座舱，遥控尾部炮塔"
+    ],
+    "notes": "G型取消了早期B-52的小型副翼，滚转完全由扰流片负责；尾炮手移至前部座舱，通过雷达遥控尾部炮塔。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "wheelConfig": "自行车式纵列主起落架＋翼尖辅助轮",
+    "notes": "主起落架可左右偏转以应对侧风；翼尖辅助轮可收放，用于起降时支撑机翼。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 31751,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "约70,000磅，B-52系列公开最大载弹量；B-52G实际载弹量随挂载方案、任务剖面和是否携巡航导弹而变化。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 2,
+    "gun": "4×12.7毫米M2机枪（尾部，炮手前移至驾驶舱后遥控）",
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "note": "500磅级通用炸弹；1991年海湾战争中B-52G大量投掷Mk 82，美国空军统计共投放17,678枚。",
+        "sourceIds": ["s4"]
+      },
+      {
+        "weaponId": "agm-86b-alcm",
+        "roles": ["land-attack"],
+        "integration": "integrated",
+        "note": "1980年代共有194架B-52G/H改装以携带AGM-86，B-52G在两翼下挂架共携12枚（每侧6枚）；执行巡航导弹任务的G型加装翼根整流罩。",
+        "sourceIds": ["s1", "s5"]
+      }
+    ],
+    "notes": "B-52G的常规任务主力弹种为Mk 82 500磅炸弹，AGM-86B为其核巡航导弹；G型还可使用M117等常规弹药，部分G型被改装用于反舰/防区外任务。本档案按任务要求列Mk 82与AGM-86B。尾部4挺机枪为B-52D/G构型，B-52H改为20毫米M61并最终撤装。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-52g/hero.jpg",
+      "width": 1920,
+      "height": 1260,
+      "alt": "第416轰炸联队的 B-52G 机翼下挂载 AGM-86B 空射巡航导弹飞行",
+      "caption": "第416轰炸联队的 B-52G“同温层堡垒”机翼下挂载 AGM-86B 空射巡航导弹，1988年。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-52G_with_AGM-86B_ALCMs.JPEG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b-52g/photo-2.jpg",
+      "width": 1800,
+      "height": 1197,
+      "alt": "B-52G“同温层堡垒”飞行中，8台发动机成对吊挂在翼下",
+      "caption": "B-52G“同温层堡垒”飞行中（美国空军国家博物馆藏图）。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-52G_in_flight_061026-F-1234S-020.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "detail",
+      "src": "/media/aircraft/b-52g/photo-3.jpg",
+      "width": 1920,
+      "height": 1278,
+      "alt": "B-52G 弹舱内挂载的 Mk 82 高阻炸弹",
+      "caption": "B-52G-105-BW 弹舱内的 Mk 82 高阻炸弹，1984年“Harvest Coconut”演习。",
+      "author": "SSgt. D. McMichael, USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mk_82_bombs_in_B-52G_1984.JPEG",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Boeing B-52 Stratofortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Boeing B-52G Stratofortress",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-52g-stratofortress",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "B-52G Stratofortress",
+      "publisher": "Hill Aerospace Museum",
+      "url": "https://www.aerospaceutah.org/b-52g-stratofortress/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Operation Desert Storm: B-52 Specific",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/Portals/1/documents/Operation%20Desert%20Storm%2025th%20Anniversary/IQ_Builder_Operation_Desert_Storm_B-52_Specific.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "AGM-86 ALCM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-86_ALCM",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s6",
+      "title": "Final B-52G eliminated under New START",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/467809/final-b-52g-eliminated-under-new-start/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

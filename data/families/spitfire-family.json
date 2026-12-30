@@ -1,0 +1,79 @@
+{
+  "id": "spitfire-family",
+  "name": { "zh": "超级马林“喷火”系列", "en": "Supermarine Spitfire family" },
+  "aliases": ["Spitfire", "喷火", "Supermarine Spitfire"],
+  "summary": "“喷火”家族从 1936 年的 Type 300 原型起步，Mk I 在 1938 年服役，经 Mk V、Mk IX 等 Merlin 发动机改型以及 Mk XIV 等 Griffon 发动机改型持续发展，是皇家空军二战期间的主力战斗机。",
+  "timeline": [
+    {
+      "id": "type-300",
+      "designation": "Type 300（K5054）",
+      "designationEn": "Supermarine Type 300 prototype",
+      "year": "1936",
+      "status": "prototype",
+      "summary": "1936 年 3 月 5 日首飞，装 Rolls-Royce Merlin C 发动机，采用 R. J. Mitchell 设计的椭圆翼；随后发展为 Spitfire Mk I。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "spitfire-mk-i",
+      "designation": "Spitfire Mk I",
+      "designationEn": "Supermarine Spitfire Mk I",
+      "year": "1938",
+      "status": "retired",
+      "summary": "1938 年开始服役，初期装 8 挺 .303 机枪，是不列颠空战中皇家空军的主力之一。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "spitfire-mk-ix",
+      "designation": "Spitfire Mk IX",
+      "designationEn": "Supermarine Spitfire Mk IX",
+      "year": "1942",
+      "status": "retired",
+      "aircraftId": "spitfire-mk-ix",
+      "summary": "1942 年 6 月服役；以 Mk V 机体结合 Merlin 61/66 双级增压发动机，共生产 5,656 架，是“喷火”产量第二大的型号。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "spitfire-mk-xiv",
+      "designation": "Spitfire Mk XIV",
+      "designationEn": "Supermarine Spitfire Mk XIV",
+      "year": "1943",
+      "status": "retired",
+      "summary": "1943 年首飞的 Griffon 发动机改型，装 Griffon 65（约 2,050 hp）和五叶螺旋桨，1944 年服役，是 Griffon 系列的主要生产型。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Supermarine Spitfire",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Supermarine Spitfire variants: specifications, performance and armament",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire_variants:_specifications,_performance_and_armament",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Supermarine Spitfire (late Merlin-powered variants)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire_(late_Merlin_powered_variants)",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "Supermarine Spitfire V/IX",
+      "publisher": "Italian Air Force (Aeronautica Militare)",
+      "url": "https://www.aeronautica.difesa.it/en/2023/05/26/spitfire-v-ix/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

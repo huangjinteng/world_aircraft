@@ -1,0 +1,216 @@
+{
+  "id": "tu-16k",
+  "familyId": "tu-16-family",
+  "name": {
+    "zh": "图-16K-10“獾”C型",
+    "en": "Tupolev Tu-16K-10 Badger C",
+    "aliases": ["Tu-16K", "Tu-16K-10", "Badger C", "图-16K", "獾C"]
+  },
+  "categoryId": "bomber",
+  "countryIds": ["su"],
+  "organizations": [
+    { "id": "tupolev", "role": "prime", "note": "图波列夫设计局负责图-16系列及Tu-16K-10反舰导弹载机的设计与改装" }
+  ],
+  "status": "retired",
+  "firstFlight": "1958",
+  "introduced": "1961",
+  "retired": "1993",
+  "summary": "苏联图-16的海军型反舰导弹载机，北约代号Badger C，主要武器为1枚半埋于机腹弹舱的K-10S（KS-10）导弹。1958年原型机完成，1961年进入苏联海军航空兵，1990年代随图-16系列退役。",
+  "overview": [
+    {
+      "text": "Tu-16K-10（Badger C）是图-16家族的海军反舰导弹载机改型。改装研究于1955年开始，1958年原型机完成，1959年开始批产；1958—1963年共生产216架（另有约220架的说法）。1961年10月，该型开始进入苏联海军航空兵服役。图-16基础型则于1952年4月27日首飞，1954年起交付部队。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Tu-16K-10沿用图-16的中单后掠翼、两台翼根涡喷发动机和6—7门23毫米机炮；机头玻璃罩换成大型雷达整流罩（Badger C的识别特征），机腹弹舱半埋携带1枚K-10S，弹舱内还设有导弹加注油箱和雷达操作员小舱。全机乘员6—7人，机长34.80米、翼展33.00米、机高10.36米、翼面积164.65平方米，最大起飞重量79,000千克。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "K-10S（KS-10，北约代号AS-2 Kipper）是苏联1961年服役的超音速反舰导弹，发射重量约4,533千克，射程约260—350千米，通常携带核战斗部。载机机头雷达负责目标探测，导弹中段由无线电指令修正，末段转入主动雷达制导；Tu-16K-10每架携1枚。",
+      "sourceIds": ["s2", "s4"]
+    },
+    {
+      "text": "Tu-16K-10装备苏联海军航空兵，部分飞机后来改装为可兼用KSR-2/KSR-5的Tu-16K-10-26，或转作侦察、电子战平台。图-16系列在苏联/俄罗斯服役至1993年，K-10导弹系统也在1990年代初随载机退役；中国授权生产的轰-6则继续独立发展。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["战略轰炸机", "图-16", "Tu-16K-10", "反舰导弹", "海军航空兵", "冷战", "bomber"],
+  "occupancy": {
+    "crew": { "min": 6, "max": 7, "note": "图-16系列乘员6—7人；K-10型按任务编成通常为7人，公开资料对具体分工说法不一" },
+    "passengers": { "typical": 0, "max": 0, "note": "轰炸机，无旅客座位" },
+    "notes": "K-10S由机头YeN雷达和机载指令系统引导，弹舱内设有雷达操作员压力舱。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 34.8, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 33, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 10.36, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 164.65, "unit": "m²", "basis": "reported", "note": "维基百科取165 m²", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 37200, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 79000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1050,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "图-16基础型最大速度；FAS所列Badger C任务速度约445/480节（824/889千米/小时）",
+      "sourceIds": ["s1", "s2"]
+    },
+    "cruiseSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "FAS将Tu-16K速度列为750—850千米/小时",
+      "sourceIds": ["s2"]
+    },
+    "range": {
+      "value": 7200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "图-16基础型航程；FAS另列Badger C作战半径1,350海里",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": { "value": 12800, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingLoading": { "value": 460, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.24, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Mikulin AM-3M-500",
+      "type": "涡喷发动机",
+      "thrustDry": { "value": 93.2, "unit": "kN", "basis": "reported", "note": "单台约21,000磅；图-16系列后期动力，部分资料称PD-3M-500/RD-3M-500", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械飞控，配自动稳定与自动驾驶仪",
+    "features": [
+      "液压机械操纵面，配自动稳定/自动驾驶仪",
+      "中单后掠翼、两台翼根涡喷发动机布局",
+      "机头大型雷达整流罩，用于K-10S的目标探测与制导"
+    ],
+    "notes": "公开资料对图-16飞控余度描述有限；上述按图-16系列常规配置归纳。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式",
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4533,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Tu-16K-10的典型载荷为1枚K-10S反舰导弹，发射重量约4,533千克；该值不是图-16基础轰炸型的最大炸弹载荷（约9,000千克）。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "hardpoints": 0,
+    "internalStations": 1,
+    "gun": "6—7× 23毫米 AM-23机炮（背、腹遥控炮塔和尾炮塔）",
+    "weapons": [
+      {
+        "weaponId": "ks-10",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "note": "Tu-16K-10的标准武器；1枚K-10S（KS-10）半埋于机腹弹舱，由机头雷达提供目标信息与制导。导弹1961年服役，1990年代随载机退役。",
+        "sourceIds": ["s1", "s2", "s4"]
+      }
+    ],
+    "notes": "本档案对应Tu-16K家族中的Tu-16K-10（Badger C），即KS-10（K-10S）导弹载机；后续Tu-16K-10-26、Tu-16K-11-16、Tu-16K-26等使用KSR系列导弹，未在本档案重复登记。图-16K-10是否保留常规炸弹能力，公开资料表述不一，故未登记航空炸弹。",
+    "sourceIds": ["s1", "s2", "s3"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-16k/hero.jpg",
+      "width": 1620,
+      "height": 1089,
+      "alt": "苏联图-16K-10“獾”C 飞越美国海军“游骑兵”号航空母舰",
+      "caption": "苏联图-16K-10（北约代号“獾”C）飞越美国海军“游骑兵”号航空母舰（CV-61），1989年。",
+      "author": "U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USS_Ranger_CV-61_with_Tu-16_1989.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/tu-16k/photo-2.jpg",
+      "width": 1920,
+      "height": 1198,
+      "alt": "图-16K-10-26 导弹载机飞行中",
+      "caption": "图-16K 家族参考图：图-16K-10-26（由 K-10 改装、可兼容 KSR-2/KSR-5 的后续导弹载机型）飞行中，1984年；并非 K-10 本体。",
+      "author": "U.S. Navy / DefenseImagery (DD-ST-84-07874)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tu-16badger_2.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "orthographic",
+      "src": "/media/aircraft/tu-16k/photo-3.jpg",
+      "width": 1600,
+      "height": 1459,
+      "alt": "图波列夫图-16家族三视图线图",
+      "caption": "图-16 家族参考图：图波列夫图-16三视图线图，展示家族基本气动布局，并非图-16K-10 专属图纸。",
+      "author": "Kaboldy",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-16.svg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Tu-16 BADGER (TUPOLEV)",
+      "publisher": "Federation of American Scientists (FAS)",
+      "url": "https://nuke.fas.org/guide/russia/bomber/tu-16.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Tu-16 BADGER (TUPOLEV) Variants",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/wmd/world/russia/tu-16-variants.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "K-10S",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K-10S",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

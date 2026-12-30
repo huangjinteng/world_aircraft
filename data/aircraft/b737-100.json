@@ -1,0 +1,129 @@
+{
+  "id": "b737-100",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737-100",
+    "en": "Boeing 737-100",
+    "aliases": ["737-100", "B737-100", "Boeing 737-100", "737 Original"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "retired",
+  "firstFlight": "1967-04-09",
+  "introduced": "1968-02-10",
+  "summary": "波音 737 家族的原始型，采用 JT8D 低涵道比涡扇和 28.65 m 短机身，1967 年首飞、1968 年由汉莎航空投入运营；仅生产 30 架，已全部退役，首架原型机（NASA 515）现陈列于西雅图飞行博物馆。",
+  "overview": [
+    {
+      "text": "737-100 于 1965 年 2 月启动，是波音为 60–100 座级短程航线研制的双发窄体客机。原型机 1967 年 4 月 9 日首飞，1968 年 2 月 10 日由汉莎航空投入商业运营；总产量仅 30 架，最后一架于 1969 年 10 月 31 日交付马来西亚—新加坡航空。与后续 737-200 相比，100 型机身更短、载客量更低，很快被加长型取代。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "该机长 28.65 m、翼展 28.35 m，装两台普惠 JT8D-7 涡扇（每台 14,000 lbf），典型两舱 85 座、单舱最多 118 座，用于短程、低密度航线。机身截面和系统设计随后被 737 全系列沿用；早期反推力装置曾出现扰流问题，1968 年起波音改进了尾喷口和反推构型。首架 737-100 后来由 NASA 用作研究机（NASA 515），2003 年退役后成为唯一保存下来的该型飞机。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 Original", "波音", "JT8D", "首代737", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 85, "max": 118, "note": "两舱 85 座（12F+73Y）；单舱 30 in 座椅间距 118 座，最大撤离限制另有 124 座口径。"},
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {"value": 28.65, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "wingspan": {"value": 28.35, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "height": {"value": 11.23, "unit": "m", "basis": "reported", "sourceIds": ["s1"]},
+    "notes": "机身宽 3.76 m；机翼和尾翼布局与 737-200 基本通用。"
+  },
+  "weights": {
+    "empty": {"value": 28123, "unit": "kg", "basis": "reported", "note": "62,000 lb；使用空重，随构型和设备变化。", "sourceIds": ["s1"]},
+    "maxTakeoff": {"value": 49895, "unit": "kg", "basis": "reported", "note": "110,000 lb。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 18.4, "unit": "m³", "basis": "reported", "note": "650 ft³；下货舱容积。", "sourceIds": ["s1"]},
+    "notes": "早期型机内货舱容量有限，主要服务短程客运。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1", "s3"]},
+    "cruiseSpeed": {"value": 796, "unit": "km/h", "basis": "reported", "note": "典型巡航 Mach 0.745，约 796 km/h（430 kn）。", "sourceIds": ["s3"]},
+    "range": {"value": 2852, "unit": "km", "basis": "reported", "note": "1,540 nmi；典型载客构型。", "sourceIds": ["s1", "s3"]},
+    "serviceCeiling": {"value": 10668, "unit": "m", "basis": "reported", "note": "35,000 ft；经飞行手册批准可至 37,000 ft。", "sourceIds": ["s1", "s2"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney JT8D-7",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": {"value": 62.3, "unit": "kN", "basis": "reported", "note": "14,000 lbf；后续可选 JT8D-7A/7B、-9、-15、-17 等改型。", "sourceIds": ["s1", "s2"]},
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵（钢索、滑轮与液压助力）",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "襟翼与起落架液压收放", "双人制驾驶舱，早期采用机械式仪表"],
+    "note": "737 原始布局，未采用电传飞控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "主起落架收放后机轮外露，无主舱门；与 737-200 共用起落架布局。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-100/hero.jpg",
+      "alt": "汉莎航空波音 737-100（D-ABEI）在苏黎世机场，摄于 1981 年",
+      "caption": "汉莎航空的波音 737-100（D-ABEI）在苏黎世机场，摄于 1981 年 8 月；汉莎航空是 737-100 的启动客户。",
+      "author": "Eduard Marmet",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_737-100_in_Zurich_1981.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "orthographic",
+      "type": "orthographic",
+      "src": "/media/aircraft/b737-100/orthographic.png",
+      "alt": "波音 737-100 侧视、俯视、前视与机身剖面四视图",
+      "caption": "波音 737-100 四视图（侧视、俯视、前视及机身剖面），由 Julien.scavini 于 2011 年绘制。",
+      "author": "Julien.scavini",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-100_v1.0.png",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "general-arrangement",
+      "type": "blueprint",
+      "src": "/media/aircraft/b737-100/general-arrangement.png",
+      "alt": "波音 737-100 总体布置三视图（NASA 1975 年报告）",
+      "caption": "波音 737-100 总体布置三视图，出自 NASA 1975 年关于 NASA 515 研究机主动控制技术验证的研究报告。",
+      "author": "Unknown author (NASA report)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GeneralArrangment-737-100.png",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "Just How Small Was The Original Boeing 737?", "publisher": "Simple Flying", "url": "https://simpleflying.com/original-boeing-737-size/", "accessedAt": "2026-12-30", "type": "news"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

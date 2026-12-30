@@ -1,0 +1,79 @@
+{
+  "id": "x-15-family",
+  "name": { "zh": "X-15 系列火箭动力试验机", "en": "North American X-15 family" },
+  "aliases": ["X-15", "X-15A", "X-15A-2", "X-15A-3", "X-15B"],
+  "summary": "北美航空为美国空军、NASA 等研制的火箭动力高超声速试验机系列：1959 年首飞的 X-15 共完成 199 次飞行，X-15A-2 是速度最快的改型（Mach 6.72）；X-15B 轨道型和 X-15A-3 三角翼改型停留在方案阶段。",
+  "timeline": [
+    {
+      "id": "x-15",
+      "designation": "X-15（基本型）",
+      "designationEn": "North American X-15",
+      "year": "1959",
+      "status": "retired",
+      "summary": "1959 年 6 月 8 日由斯科特·克罗斯菲尔德完成首次无动力滑翔，同年 9 月 17 日完成首次动力飞行；共建造 3 架，由 B-52 母机在空中投放，装 Reaction Motors XLR99 火箭发动机。X-15 系列共完成 199 次飞行，1968 年 10 月 24 日由 X-15-1 完成最后一次；1967 年 10 月 3 日创下 Mach 6.72 的有人动力飞机速度纪录，1963 年 8 月 22 日由 X-15-3 达到 108,000 m 的系列最高高度。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "x-15a-2",
+      "designation": "X-15A-2",
+      "designationEn": "North American X-15A-2",
+      "year": "1964",
+      "status": "retired",
+      "aircraftId": "x-15a-2",
+      "summary": "X-15-2 在 1962 年 11 月 9 日着陆事故后由北美航空重建，机身加长约 0.7 m，加装外挂推进剂箱和烧蚀隔热层；1964 年 6 月 25 日首飞。1967 年 10 月 3 日，威廉·“皮特”·奈特驾驶该机达到 Mach 6.72（7,274 km/h），创下有人动力飞机速度纪录；记录飞行后停飞，1969 年 10 月移交美国空军国家博物馆。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "x-15b",
+      "designation": "X-15B（轨道型方案）",
+      "designationEn": "X-15B orbital variant (proposal)",
+      "year": "1958",
+      "status": "cancelled",
+      "summary": "1958—1959 年研究的轨道型方案，拟以 Navaho 或 Titan 助推器将 X-15 送入轨道；随着 NACA 改组为 NASA 并转向水星载人航天计划，该方案被取消，未制造飞行器。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "x-15a-3",
+      "designation": "X-15A-3（三角翼改型方案）",
+      "designationEn": "X-15A-3 delta-wing variant (proposal)",
+      "year": "1963",
+      "status": "cancelled",
+      "summary": "1963 年前后提出的三角翼改型方案，拟将 X-15-3 改装为三角翼以追求 Mach 8 一级性能；受计划调整和经费限制，该方案未进入制造阶段。",
+      "sourceIds": ["f1", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "North American X-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_X-15",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "North American X-15A-2",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195761/north-american-x-15a-2/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "X-15: Extending the Frontiers of Flight",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/01/601242main_X15ExtendingFrontiersFlight-ebook.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "X-15B: The Spaceplane That Almost Was",
+      "publisher": "International Astronautical Federation",
+      "url": "https://iafastro.directory/iac/archive/browse/IAC-06/E4/3/4149/",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

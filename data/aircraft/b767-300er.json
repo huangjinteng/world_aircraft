@@ -1,0 +1,140 @@
+{
+  "id": "b767-300er",
+  "familyId": "b767-family",
+  "name": {
+    "zh": "波音 767-300ER",
+    "en": "Boeing 767-300ER",
+    "aliases": ["767-300ER", "Boeing 767-300ER", "767-300ER 增程型"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "boeing", "role": "prime", "note": "波音民用飞机公司研制与生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1986-12-09",
+  "introduced": "1988-03-03",
+  "summary": "波音 767-300 的增程型，1986 年 12 月 9 日首飞、1988 年 3 月 3 日由美国航空投入运营。采用两台高涵道比涡扇、双人玻璃驾驶舱和七列双通道客舱，典型两舱 261 座，航程约 11,070 km。它是 767 系列最成功的型号，2017 年时已交付 583 架；截至 2026 年仍有大量客运、货运和军用改型在役。",
+  "overview": [
+    {
+      "text": "767 于 1978 年 7 月启动，1981 年 9 月 26 日首飞、1982 年 9 月 8 日由联合航空投入运营；767-300 于 1986 年 1 月 30 日首飞、当年 10 月 20 日由日本航空投入运营。增程型 767-300ER 于 1984 年宣布，1986 年 12 月 9 日首飞，1987 年 3 月获美国航空首批确认订单，1988 年 3 月 3 日投入运营。设计改进使最大起飞重量从 407,000 lb 提高到 412,000 lb（约 186.9 t）。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "767 是波音首款宽体双发，采用超临界机翼、常规尾翼、七列（2-3-2）双通道客舱和 LD2 集装器。767-300ER 机长 54.94 m、翼展 47.57 m、高 16.03 m，翼面积 283.3 m²；空重 90,011 kg，最大起飞重量 186,880 kg，货舱容积 114.1 m³（可装 30 个 LD2）。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "动力可选 Pratt & Whitney PW4000、General Electric CF6-80C2 或 Rolls-Royce RB211-524H；PW4060 单台 60,000 lbf（约 267 kN）。典型两舱 261 座，全经济 290 座（增加出口门可达 299 座）；最大使用速度 Mach 0.86，巡航约 850 km/h，航程约 11,070 km（5,980 nmi），升限 43,100 ft（13,137 m）。公开规格表另列 5,760 nmi（10,670 km）与 261 座布局。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "767-300ER 是 767 系列最成功的型号，2017 年时已交付 583 架且无未交付订单；客运型此后停产，但 767-300F 全货型于 1995 年 10 月投入服务，仍在生产。截至 2026 年，达美航空是最大客运运营商，美国联合航空等仍在使用 767-300ER；许多退役客机被改装为 767-300BCF/PCF 货机。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["宽体客机", "双发客机", "双通道客机", "波音767", "Boeing 767-300ER", "ETOPS", "货运平台", "在役"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2, "note": "双人制飞行机组" },
+    "passengers": { "typical": 261, "max": 299, "note": "典型两舱 261 座；全经济 290 座，增加出口门可达 299 座；达美现行 767-300ER 布局为 216 座" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": { "value": 54.94, "unit": "m", "basis": "reported", "note": "180 ft 3 in", "sourceIds": ["s1"] },
+    "wingspan": { "value": 47.57, "unit": "m", "basis": "reported", "note": "156 ft 1 in，不含翼尖小翼；可加装融合式翼尖小翼", "sourceIds": ["s1"] },
+    "height": { "value": 16.03, "unit": "m", "basis": "reported", "note": "52 ft 7 in", "sourceIds": ["s1"] },
+    "wingArea": { "value": 283.3, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 90011, "unit": "kg", "basis": "reported", "note": "198,440 lb，使用空重（OEW）", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 186880, "unit": "kg", "basis": "reported", "note": "412,000 lb；-300ER 不同构型的最大起飞重量由 380,000 lb 至 412,000 lb 不等", "sourceIds": ["s1", "s2"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 52700, "unit": "kg", "basis": "reported", "note": "767-300F 全货型最大业载，航程约 3,225 nmi；客机仅腹舱载货", "sourceIds": ["s1"] },
+    "volume": { "value": 114.1, "unit": "m³", "basis": "reported", "note": "4,030 ft³，客机腹舱货容，含 30 个 LD2 集装器位置", "sourceIds": ["s1"] },
+    "notes": "最大业载与货舱容积分别对应 767-300F 货机和 767-300ER 客机，使用时需按构型区分。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 917, "unit": "km/h", "basis": "calculated", "note": "最大使用 Mach 0.86；按 35,000 ft 标准声速换算约 917 km/h", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 850, "unit": "km/h", "basis": "reported", "note": "459 kn，约 39,000 ft 巡航", "sourceIds": ["s1"] },
+    "range": { "value": 11070, "unit": "km", "basis": "reported", "note": "5,980 nmi，系列概览所列 -300ER 典型航程；公开规格表列 5,760 nmi（10,670 km）", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 13137, "unit": "m", "basis": "reported", "note": "43,100 ft", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney PW4060",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": { "value": 266.9, "unit": "kN", "basis": "reported", "note": "单台 60,000 lbf；可选 GE CF6-80C2 或 Rolls-Royce RB211-524H", "sourceIds": ["s1"] },
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力主操纵面 + 数字电传扰流板/襟翼（与 757 共用基本形式）",
+    "features": ["常规钢索/液压助力主操纵面", "扰流板电传操纵", "双人玻璃座舱（EFIS/EICAS）", "CAT IIIb 自动着陆"],
+    "note": "767 是波音首款采用双人玻璃座舱的客机，与 757 通用型别等级；1984 年成为首款获 FAA CAT IIIb 自动着陆认证的飞机。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧四轮小车",
+    "notes": "可收放前三点式起落架，主起落架为四轮小车。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b767-300er/hero.jpg",
+      "alt": "西捷航空波音 767-300ER（C-FOGT）在多伦多降落",
+      "caption": "西捷航空波音 767-300ER（C-FOGT）降落多伦多，Aaron Davis 摄。",
+      "author": "Aaron Davis",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WestJet_Boeing_767-300ER_C-FOGT.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "jal-767-346er",
+      "type": "photo",
+      "src": "/media/aircraft/b767-300er/jal-767-346er.jpg",
+      "alt": "日本航空波音 767-346ER（JA615J）在东京羽田机场滑行，2019 年 3 月",
+      "caption": "日本航空波音 767-346ER（JA615J）在东京羽田机场滑行，2019 年 3 月 12 日；767-346ER 为 767-300ER 的日航客户型号。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_767-346ER_%E2%80%98JA615J%E2%80%99_Japan_Airlines_(32667333977).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "flight-deck",
+      "type": "cockpit",
+      "src": "/media/aircraft/b767-300er/flight-deck.jpg",
+      "alt": "联合航空波音 767-322ER（N670UA）驾驶舱内景",
+      "caption": "联合航空波音 767-322ER（N670UA）驾驶舱；767-322ER 属于 767-300ER 的客户型号，本图为其驾驶舱。",
+      "author": "Timo Breidenstein",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B767-322_flight_deck.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Boeing 767", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_767", "accessedAt": "2026-12-30", "type": "wikipedia" },
+    { "id": "s2", "title": "767 Airplane Characteristics for Airport Planning (Rev. K)", "publisher": "Boeing", "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/767_REV_K.pdf", "accessedAt": "2026-12-30", "type": "official" },
+    { "id": "s3", "title": "Boeing 767-300ER Seat Maps, Specs & Amenities", "publisher": "Delta Air Lines", "url": "https://www.delta.com/intl/en/aircraft/boeing/767-300er", "accessedAt": "2026-12-30", "type": "reference" }
+  ],
+  "lastReviewed": "2026-12-30"
+}

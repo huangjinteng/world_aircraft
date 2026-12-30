@@ -1,0 +1,290 @@
+{
+  "id": "j-7e",
+  "familyId": "j-7-family",
+  "name": {
+    "zh": "歼-7E",
+    "en": "Chengdu J-7E",
+    "aliases": ["J-7E", "歼-7E", "J-7IV", "歼-7IV", "Fishcan-D"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "chengdu-aircraft",
+      "role": "prime",
+      "note": "成都飞机工业公司（成飞）研制；西北工业大学提出并参与双三角翼方案。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1990-05-18",
+  "introduced": "1993",
+  "summary": "歼-7E 是歼-7II 的双三角翼大改型，1990 年首飞、1993 年设计定型并交付，换装涡喷-13F 发动机并改善中低空机动性、航程与起降性能，曾是中国空军 20 世纪 90 年代的主力战机之一，现已退役。",
+  "overview": [
+    {
+      "text": "歼-7E 是成都飞机工业公司 1987 年在歼-7II 基础上启动的大改型，最初称歼-7IV，由陆英育任总设计师，双三角翼方案由西北工业大学沙伯南提出。原型机于 1990 年 5 月 18 日首飞，1993 年 5 月设计定型、当年交付部队，2001 年停产，共生产 260 余架，成为 20 世纪 90 年代中国空军的主力机种之一，并衍生了歼-7G、歼-7L 和表演型歼-7EB/GB。",
+      "sourceIds": ["s2", "s3", "s4", "s7"]
+    },
+    {
+      "text": "歼-7E 保留机头进气道和单发布局，改用带前缘机动襟翼的双三角翼，翼展增至 8.32 m、翼面积 24.88 m²，换装涡喷-13F 发动机，加装平显武器瞄准系统、大气数据计算机和改进型航电，并采用压力加油系统。公开报道称其机动性能提升约 20%、续航能力提升约 20%、起降性能提升约 10%，近距格斗能力较歼-7II 提高约 84%。",
+      "sourceIds": ["s3", "s4", "s5", "s6", "s7"]
+    },
+    {
+      "text": "该型定位为昼间近距格斗战斗机，未装火控雷达，主要依靠测距雷达、平显和近距红外空空导弹作战；为增加载油取消左侧 30 mm 机炮，恢复单炮配置，机翼下挂架增至 4 个（含机腹挂架共 5 个），整机载弹量提高到 1,600 kg，可使用霹雳-5 系列和霹雳-8 近距导弹，并保留火箭弹和航空炸弹等对地火力。",
+      "sourceIds": ["s2", "s4", "s5", "s6"]
+    },
+    {
+      "text": "歼-7E 自 1993 年起装备中国空军并长期担任主力，1995 年起“八一”飞行表演队换装歼-7EB；退役后部分歼-7EB 重新武装并回到部队。歼-7 系列至 2001 年停产；据中文维基百科，歼-7 已从中国空军退役（标注退役年份为 2024 年）。2026 年初公开报道称，最后一支装备歼-7 的部队已启动换装，预计当年完成，歼-7 将彻底退出作战一线；部分退役飞机转用于训练、教学或封存。",
+      "sourceIds": ["s2", "s3", "s7", "s8"]
+    }
+  ],
+  "tags": ["第二代战斗机", "昼间歼击机", "单发", "双三角翼", "歼-7E", "J-7E", "Fishcan-D"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "notes": "单座单发；歼教-7 双座教练型不属于本档案。",
+    "sourceIds": ["s1", "s3", "s7"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.885,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含空速管；中文维基百科规格表另记不含空速管 13.46 m，公开资料的测量基准不一。",
+      "sourceIds": ["s7", "s9"]
+    },
+    "wingspan": { "value": 8.32, "unit": "m", "basis": "reported", "sourceIds": ["s7", "s9"] },
+    "height": { "value": 4.125, "unit": "m", "basis": "reported", "sourceIds": ["s7"] },
+    "wingArea": { "value": 24.88, "unit": "m²", "basis": "reported", "sourceIds": ["s7"] },
+    "notes": "中文维基百科 J-7E 规格表与中新网公开数据为主要依据；机长、升限等存在口径差异，参见各字段备注。"
+  },
+  "weights": {
+    "empty": { "value": 5292, "unit": "kg", "basis": "reported", "sourceIds": ["s7"] },
+    "maxTakeoff": {
+      "value": 9100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料另列正常起飞重量 7,540 kg。",
+      "sourceIds": ["s7", "s9"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2175,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大平飞速度；中新网按约 Mach 2.0 表述。",
+      "sourceIds": ["s7", "s9"]
+    },
+    "ferryRange": {
+      "value": 2200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "转场航程，按两个 500 升和一个 800 升副油箱条件（中文维基百科）。",
+      "sourceIds": ["s7", "s9"]
+    },
+    "combatRadius": { "value": 850, "unit": "km", "basis": "reported", "sourceIds": ["s7"] },
+    "serviceCeiling": {
+      "value": 17500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "最大升限；中文维基百科 J-7E 规格表记为 18,800 m，公开资料存在差异。",
+      "sourceIds": ["s7", "s9"]
+    },
+    "rateOfClimb": {
+      "value": 195,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "最大爬升率，约 11,700 m/min。",
+      "sourceIds": ["s7"]
+    },
+    "notes": "表列数值主要采用中文维基百科 J-7E 规格表与中新网公开数据；不同来源对机长、升限和最大速度的统计口径不同。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供 J-7E 的完整数值化飞行包线；此处仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s7", "s9"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "涡喷-13F（WP-13F）",
+      "type": "带加力涡轮喷气发动机",
+      "thrustAfterburner": {
+        "value": 64.7,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "加力推力约 6.6 吨力；公开资料也写作 64.72 kN。",
+        "sourceIds": ["s6"]
+      },
+      "notes": "歼-7E 以涡喷-13F 替换歼-7II 使用的涡喷-7乙，推力增加、油耗降低；涡喷-13F 加力推力约 6.6 吨力，涡喷-7乙约 6.1 吨力。",
+      "sourceIds": ["s4", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵系统",
+    "features": ["带前缘机动襟翼的双三角翼", "液压助力器驱动平尾与副翼", "平尾与副翼载荷设计改进"],
+    "notes": "公开资料未提及歼-7E 采用电传飞控；试飞和部队使用中曾出现与机翼、助力器相关的操纵问题，后经改进解决。",
+    "sourceIds": ["s3", "s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1", "s3", "s7"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "歼-7E 加强挂载能力后整机载弹量提高到 1,600 kg。",
+      "sourceIds": ["s2", "s6"]
+    },
+    "hardpoints": 5,
+    "gun": "1× 30 mm 30-1 型机炮（备弹 60 发）",
+    "weapons": [
+      {
+        "weaponId": "pl-5",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "霹雳-5 系列近距红外制导空空导弹，体量较轻，适合歼-7E 等轻型战斗机使用。",
+        "sourceIds": ["s6"]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "250 千克级无制导航空炸弹，用于对地攻击；歼-7E 增加挂载能力后保留了对地火力。",
+        "sourceIds": ["s5", "s6"]
+      }
+    ],
+    "notes": "机翼下 4 个挂架（每侧 2 个，外侧可挂副油箱），机腹中心线另有 1 个挂架，通常用于挂副油箱；歼-7E 取消左侧机炮、恢复单炮配置以增加机内载油。",
+    "sourceIds": ["s2", "s5", "s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "orthographic",
+      "src": "/media/aircraft/j-7e/hero.png",
+      "width": 1600,
+      "height": 1460,
+      "alt": "歼-7E（图中标注为 Chengdu F-7E / F-7MG）俯视与侧视双视图剪影",
+      "caption": "歼-7E 双三角翼俯视与侧视剪影（图中标注为“Chengdu F-7E / F-7MG”）；此图为两视图线稿而非实机照片。",
+      "author": "Greg Goebel",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_J-7E.png",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2-family",
+      "type": "photo",
+      "src": "/media/aircraft/j-7e/photo-2-family.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "巴基斯坦空军 F-7PG 战斗机飞行中",
+      "caption": "巴基斯坦空军 F-7PG 战斗机；F-7PG 是歼-7E 系列经 J-7MG 衍生的双三角翼外贸改型，并非歼-7E 本体，此处作家族参考。",
+      "author": "Asuspine",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakistan_Air_Force_Chengdu_F-7PG_inflight.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3-family",
+      "type": "photo",
+      "src": "/media/aircraft/j-7e/photo-3-family.jpg",
+      "width": 1600,
+      "height": 1072,
+      "alt": "歼-7II 战斗机空中飞行",
+      "caption": "歼-7II 战斗机（歼-7E 的前身改型）；此处作为歼-7 家族参考图，并非歼-7E 本体。",
+      "author": "U.S. Department of Defense / American Forces Information Service",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:In_flight_air-to-air_left_front_view_of_a_PRC_F-7II_fighter_aircraft_-_DPLA.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chengdu J-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1393958063"
+    },
+    {
+      "id": "s2",
+      "title": "List of Chengdu J-7 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Chengdu_J-7_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "1392665342"
+    },
+    {
+      "id": "s3",
+      "title": "歼-7E首飞30周年｜为国造飞机，是他一生最大的心愿",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/kt/9876823.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "歼7首飞60周年：传奇这样诞生",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/yaowen/2026/01-17/gDa0PNQr.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "中国战机制造商名机巡礼：歼-7 利剑出鞘，出口冠军",
+      "publisher": "新华网（中国军网综合）",
+      "url": "http://www.xinhuanet.com/mil/2015-03/26/c_127623713_11.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "通向终极米格21之路——歼-7E/G系列战机全记录",
+      "publisher": "中国军网·中国军事图片中心（转自新浪军事）",
+      "url": "http://photo.81.cn/bqtk/2014-10/23/content_6192760.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "歼-7",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-7",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia",
+      "revision": "96155779"
+    },
+    {
+      "id": "s8",
+      "title": "传奇落幕：最后一支歼-7部队换装，空军又能多上千架无人备用机？",
+      "publisher": "搜狐号（张天圣）",
+      "url": "https://www.sohu.com/a/977661633_121629194",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s9",
+      "title": "中国空军飞行跳伞表演结束 难度高于国庆阅兵",
+      "publisher": "中国新闻网",
+      "url": "http://www.chinanews.com.cn/gn/news/2009/11-15/1965149.shtml",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "b-29-family",
+  "name": { "zh": "B-29“超级堡垒”系列", "en": "Boeing B-29 Superfortress family" },
+  "aliases": ["B-29", "Superfortress", "超级堡垒"],
+  "summary": "B-29系列是二战中采用增压座舱、遥控炮塔和中央火控系统的四发重型轰炸机家族；B-29A为战时定型的改进型，战后还衍生出加油机、气象侦察机、侦察机和B-50等型号。",
+  "timeline": [
+    {
+      "id": "xb-29",
+      "designation": "XB-29",
+      "designationEn": "Boeing XB-29",
+      "year": "1942",
+      "status": "prototype",
+      "summary": "1942年9月21日首飞；采用增压座舱、遥控炮塔和中央火控系统，是B-29系列的技术验证原型。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "b-29",
+      "designation": "B-29",
+      "designationEn": "Boeing B-29 Superfortress",
+      "year": "1943",
+      "status": "retired",
+      "summary": "B-29的首个量产型，1943年起由波音威奇托、贝尔亚特兰大和马丁奥马哈工厂生产，共2,513架；1944年5月投入实战，其中46架按Silverplate规格改装用于原子弹任务。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "b-29a",
+      "designation": "B-29A",
+      "designationEn": "Boeing B-29A Superfortress",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "b-29a",
+      "summary": "B-29的改进量产型，1943年起在波音伦顿工厂生产，共1,119架；采用更坚固的三段式机翼结构，前上部炮塔自第20生产批次起增为4挺机枪，是二战末期的主力型号，SAC最后一架B-29A轰炸机于1954年11月退役。",
+      "sourceIds": ["f1", "f4", "f5"]
+    },
+    {
+      "id": "b-29b",
+      "designation": "B-29B",
+      "designationEn": "Boeing B-29B Superfortress",
+      "year": "1945",
+      "status": "retired",
+      "summary": "1945年投入使用的低空轰炸型，由贝尔工厂生产311架；拆除除尾部以外的防御武器，换装AN/APQ-7“鹰”式雷达，用于对日燃烧弹空袭。",
+      "sourceIds": ["f1", "f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Boeing B-29 Superfortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Boeing B-29 Superfortress",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196252/boeing-b-29-superfortress/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Boeing B-29 Superfortress",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/Exhibits-and-Events/Aircraft/boeing-b-29-superfortress",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Boeing B-29 Superfortress variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress_variants",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f5",
+      "title": "Post-World War II Bombers, 1945–1973",
+      "publisher": "U.S. Air Force Historical Division (Knaack, DTIC AD-A209273)",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/ADA209273.pdf",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ]
+}

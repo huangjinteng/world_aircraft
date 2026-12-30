@@ -1,0 +1,247 @@
+{
+  "id": "j-8b",
+  "familyId": "j-8-family",
+  "name": {
+    "zh": "歼-8B（歼-8II）",
+    "en": "Shenyang J-8B",
+    "aliases": ["J-8B", "J-8II", "歼-8II", "歼-8B", "Finback-B"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "shenyang-aircraft",
+      "role": "prime",
+      "note": "沈阳飞机工业公司研制；歼-8II 大改方案由沈阳飞机设计研究所负责。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1984-06-12",
+  "introduced": "1988",
+  "summary": "歼-8B 是歼-8II 的高空高速截击型，1984 年 6 月首飞，改两侧进气、锥形雷达罩和七挂点布局，并在后续 02 批次上整合单脉冲火控雷达与霹雳-8等武器；基型已退出作战序列，歼-8 系列的改进型仍有部分在役。",
+  "overview": [
+    {
+      "text": "歼-8II（后称歼-8B）针对歼-8早期型机头进气道限制雷达天线的不足，改为两侧进气与锥形雷达罩，重新设计前机身并采用面积律修形，翼下与机腹共 7 个外挂点，换装两台涡喷-13A-II 发动机。原型机于 1984 年 6 月 12 日首飞，1988 年 10 月获批生产并进入部队。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "受“八二工程”中断影响，歼-8B 的 02 批次改为换装国产 208A 单脉冲火控雷达，并增加使用霹雳-8及阿斯派德（A弹）的能力，同时补充大气数据计算机与平视显示器。02 批次 1989 年 11 月首飞，1995 年 12 月完成设计定型；受配套雷达与导弹进度影响，有限的中距拦射能力形成较晚。",
+      "sourceIds": ["s2"]
+    },
+    {
+      "text": "歼-8B 保留 1 门 23 毫米机炮，可挂载霹雳-5、霹雳-8等近距空空导弹以及火箭弹和航空炸弹；其高空高速截击定位和后续歼-8D、歼-8F 的发展，使其成为 20 世纪 90 年代中国空中截击体系的重要组成部分。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "tags": ["第二代战斗机", "高空高速截击机", "单座", "双发", "歼-8B", "J-8II", "Finback-B"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位。" },
+    "notes": "单座双发；歼教-8等双座型不属于本档案。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.39,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含空速管；另一常见数据为不含空速管 20.53 m。该组数值取自 F-8IIM 公开规格，歼-8B 各批次尺寸略有差异。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": { "value": 9.344, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.41, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 42.2, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "公开资料多沿用歼-8II/F-8IIM 的尺寸数据；“长约 21 m、翼展约 9.3 m”是较稳定的口径。"
+  },
+  "weights": {
+    "empty": {
+      "value": 10371,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "F-8IIM 空重；歼-8B 各批次与改装状态不同，约为 10 吨级。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 18879,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "F-8IIM 最大起飞重量；歼-8B 常见公开值约 17.8 吨，存在口径差异。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2400,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大速度约 Mach 2.2；实际数值随高度、外挂和发动机状态变化。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 3 个副油箱的作战半径（F-8IIM 公开数据）；另行接受空中加油时约 900 km。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": {
+      "value": 224,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "海平面最大爬升率（F-8IIM 公开数据）。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "性能数据主要采用公开的 F-8IIM 规格；歼-8B 不同批次、不同载重和挂载条件下的实际性能存在差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅依据最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "涡喷-13A-II（WP-13A-II）",
+      "type": "带加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 47.1,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "公开资料约 4,800 kgf 级。",
+        "sourceIds": ["s1"]
+      },
+      "thrustAfterburner": {
+        "value": 68.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "公开资料约 7,000 kgf 级；F-8IIM 资料所列 WP-13B 数据略有差异。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "歼-8B 由歼-8A 的单发涡喷-7 改为双发涡喷-13 系列，提高推重比与高空高速性能。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械操纵系统",
+    "features": [
+      "常规机械传动配合液压助力器",
+      "静稳定布局，以高空高速截击为主要设计目标",
+      "后续改进批次增加平显与数字化航电"
+    ],
+    "notes": "公开资料未显示歼-8B 采用电传飞控；歼-8IIACT 等主动控制验证机属于后续试验平台。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；机腹整流罩和进气道布局与早期机头进气型不同。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按 5 枚 500 kg 级炸弹或 10 枚 250 kg 级炸弹的外挂能力估算，具体组合受挂架与任务构型限制。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 7,
+    "gun": "1× 23 mm 23-III 型机炮",
+    "weapons": [
+      {
+        "weaponId": "pl-5",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "霹雳-5系列近距红外空空导弹，可用于歼-8B 的近距空战。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "02 批次改进后增加使用霹雳-8的能力；公开资料同时提到阿斯派德（A弹），该弹未列入本站武器白名单。",
+        "sourceIds": ["s2", "s3"]
+      }
+    ],
+    "notes": "1 个机腹中心线挂点和 6 个翼下挂点；可挂副油箱、火箭弹和航空炸弹。早期歼-8B 的中距拦射能力受配套雷达与导弹进度限制。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-8b/hero.jpg",
+      "width": 1600,
+      "height": 1057,
+      "alt": "大汤山中国航空博物馆展出的歼-8B 战斗机",
+      "caption": "大汤山中国航空博物馆展出的歼-8B（歼-8II）战斗机，2002 年 8 月摄。",
+      "author": "Olaf Bichel（Sotkaa 上传）",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-8B(w).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-8b/photo-2.jpg",
+      "width": 1024,
+      "height": 623,
+      "alt": "歼-8II“长须鲸-B”战斗机",
+      "caption": "沈阳歼-8II（北约代号“长须鲸-B”）战斗机。",
+      "author": "Flavio Mucia (AMB Brescia)",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-8II_(Finback-B).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/j-8b/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "2022 年 8 月在锦明服务区展出的歼-8II 战斗机",
+      "caption": "2022 年 8 月，在锦明服务区（Jinming Service Area）展出的歼-8II 战斗机。",
+      "author": "Windmemories",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220804_J-8II_Fighter_on_Display_at_Jinming_Service_Area_01.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "歼-8",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-8",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "J-8 / J-8II",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/j-8.htm",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

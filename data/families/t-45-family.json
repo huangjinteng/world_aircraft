@@ -1,0 +1,86 @@
+{
+  "id": "t-45-family",
+  "name": { "zh": "T-45“苍鹰”系列", "en": "McDonnell Douglas T-45 Goshawk family" },
+  "aliases": ["T-45", "Goshawk", "苍鹰", "T-45 Goshawk", "T-45C"],
+  "summary": "麦克唐纳-道格拉斯与英国宇航在“鹰”60 基础上为美国海军研制的舰载喷气教练机家族。T-45A 于 1988 年首飞、1991 年服役，T-45C 自 1997 年起改用“21 世纪座舱”数字化航电，随后全部 T-45A 升级至 C 标准；该机长期承担海军/海军陆战队中级与高级喷气训练，并通过 SLEP 延寿至 2030 年代。",
+  "timeline": [
+    {
+      "id": "t-45b",
+      "designation": "T-45B",
+      "designationEn": "T-45B (proposed land-based variant)",
+      "year": "1984",
+      "status": "cancelled",
+      "summary": "拟议的陆基型，采用美海军规格座舱但取消航母起降能力；海军 1984 年放弃该方案，转而升级 TA-4J 和 T-2C。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-45a",
+      "designation": "T-45A",
+      "designationEn": "T-45A Goshawk",
+      "year": "1988",
+      "status": "retired",
+      "summary": "首款生产型，1988 年 4 月 16 日首飞，1991 年服役，采用模拟式座舱；共建造 83 架，2003 年起按 RAMP 全部升级为 T-45C 标准，现役飞机均已按 C 标准使用。",
+      "sourceIds": ["f1", "f3", "f4"]
+    },
+    {
+      "id": "t-45c",
+      "designation": "T-45C“苍鹰”",
+      "designationEn": "T-45C Goshawk",
+      "year": "1997",
+      "status": "in-service",
+      "aircraftId": "t-45c",
+      "summary": "数字化座舱改型，1994 年 3 月首飞，1997 年起交付；配玻璃座舱、平显和惯性导航，2003 年起成为全机队标准。2025 年起机队推进 SLEP 延寿，首架完成 SLEP 的飞机于 2026 年 8 月交付。",
+      "sourceIds": ["f1", "f2", "f3", "f5", "f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "McDonnell Douglas T-45 Goshawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_T-45_Goshawk",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "T-45 Goshawk",
+      "publisher": "U.S. Naval Air Systems Command (NAVAIR)",
+      "url": "https://www.navair.navy.mil/product/T-45-Goshawk-0",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "T-45教练机",
+      "publisher": "科普中国（中国科协主办）",
+      "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=332472&business_type=100&classify=0",
+      "accessedAt": "2026-12-30",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "T-45A Goshawk Training Aircraft",
+      "publisher": "United States Navy Fact File",
+      "url": "https://www.navy.mil/DesktopModules/ArticleCS/Print.aspx?Article=2166516&ModuleId=724&PortalId=1",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "FRCSE returns first T-45 SLEP aircraft to the Fleet",
+      "publisher": "Fleet Readiness Center Southeast / DVIDS",
+      "url": "https://www.dvidshub.net/news/573869/frcse-returns-first-t-45-slep-aircraft-fleet",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "FRCSE Inducts T-45 Goshawks to Service Life Extension Production Line",
+      "publisher": "Naval Aviation News",
+      "url": "https://navalaviationnews.navy.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=59&ModuleId=75509&Article=4348208",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ]
+}

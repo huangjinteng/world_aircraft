@@ -1,0 +1,63 @@
+{
+  "id": "f-14-family",
+  "name": { "zh": "F-14“雄猫”系列", "en": "Grumman F-14 Tomcat family" },
+  "aliases": ["F-14", "Tomcat", "雄猫", "Grumman Tomcat"],
+  "summary": "F-14“雄猫”是格鲁曼为美国海军研制的双座双发变后掠翼舰载战斗机，1970 年首飞，以 AWG-9 雷达和 AIM-54“不死鸟”导弹承担航母编队远程防空，衍生出换装 F110 发动机的 F-14B 和数字化的 F-14D；美国海军于 2006 年退役该型，伊朗是唯一仍有 F-14A 的出口用户，其现况在 2026 年战争中变得不明。",
+  "timeline": [
+    {
+      "id": "f-14a",
+      "designation": "F-14A",
+      "designationEn": "Grumman F-14A Tomcat",
+      "year": "1970",
+      "status": "unknown",
+      "aircraftId": "f-14a",
+      "summary": "首种生产型，1970 年 12 月 21 日首飞，1974 年随航母首次部署，装 TF30 发动机和 AWG-9 火控系统；美国海军 2006 年退役，伊朗剩余的 F-14A 在 2026 年战争后状态无法确认。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-14b",
+      "designation": "F-14B（原 F-14A+）",
+      "designationEn": "Grumman F-14B Tomcat",
+      "year": "1986",
+      "status": "retired",
+      "summary": "换装通用电气 F110-GE-400 加力涡扇发动机的改型，1986 年首飞，1991 年由 F-14A+ 改称 F-14B；共新造 38 架、由 F-14A 改装 43 架，随美国海军于 2000 年代中期退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-14d",
+      "designation": "F-14D",
+      "designationEn": "Grumman F-14D Super Tomcat",
+      "year": "1990",
+      "status": "retired",
+      "summary": "最终改型，装 F110-GE-400 发动机、AN/APG-71 雷达、数字化航电与玻璃座舱，兼有改进的对地攻击能力；1990 年首飞，共新造 37 架、改装 18 架，2006 年随美国海军全部退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-14-super-tomcat-21",
+      "designation": "F-14“超级雄猫21”（ST-21）",
+      "designationEn": "Grumman Super Tomcat 21",
+      "year": "1994",
+      "status": "cancelled",
+      "summary": "格鲁曼在 1990 年代中期提出的深度升级方案，计划换装 F110-GE-429 发动机、改进雷达、航电与燃油容量，但未获采购；美国海军最终选择 F/A-18E/F“超级大黄蜂”。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Grumman F-14 Tomcat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Grumman F-14A Tomcat",
+      "publisher": "The Museum of Flight",
+      "url": "https://www.museumofflight.org/exhibits-and-events/aircraft/grumman-f-14a-tomcat",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}

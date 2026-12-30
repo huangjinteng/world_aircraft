@@ -1,6 +1,6 @@
 {
   "id": "flanker-family",
-  "name": { "zh": "苏-27/侧卫系列", "en": "Sukhoi Su-27 Flanker family" },
+  "name": { "zh": "侧卫家族：苏-27 / 歼-11 / 歼-15 / 歼-16", "en": "Flanker family (Su-27 / J-11 / J-15 / J-16)" },
   "aliases": ["侧卫", "Flanker", "苏-27系列", "歼-11系列", "歼-15系列", "歼-16系列"],
   "summary": "以苏联苏-27（T-10S）为基础发展出的重型双发战斗机家族，涵盖苏-30、苏-33、苏-34、苏-35等俄罗斯改型，以及中国歼-11、歼-15、歼-16等衍生型号，是20世纪末以来产量最大、改型最丰富的重型战斗机系列之一。",
   "timeline": [
@@ -100,6 +100,7 @@
       "designationEn": "Shenyang J-11",
       "year": "1998",
       "status": "in-service",
+      "aircraftId": "j-11",
       "summary": "沈飞按1996年协议用俄罗斯散件组装的苏-27SK，1998年12月首架完成首飞；中国由此掌握侧卫机体生产，为后续国产化改进奠定基础。",
       "sourceIds": ["f6"]
     },
@@ -136,6 +137,7 @@
       "designationEn": "Shenyang J-11A",
       "year": "2000",
       "status": "in-service",
+      "aircraftId": "j-11a",
       "summary": "在歼-11 基础上改进的国产化批次，2000年前后开始生产，换用改进的 N001V 雷达并具备发射 R-77 的能力；歼-11/歼-11A 合计生产约104–105架。",
       "sourceIds": ["f6"]
     },
@@ -154,6 +156,7 @@
       "designationEn": "Shenyang J-11B",
       "year": "2004",
       "status": "in-service",
+      "aircraftId": "j-11b",
       "summary": "换装国产1493型雷达、综合航电、数字电传和 WS-10 系列发动机的国产化改型，2004年首飞，2007年首批量产机服役；可挂霹雳-12、霹雳-8等武器。",
       "sourceIds": ["f6"]
     },
@@ -163,6 +166,7 @@
       "designationEn": "Shenyang J-11BS",
       "year": "2007",
       "status": "in-service",
+      "aircraftId": "j-11bs",
       "summary": "歼-11B 的串列双座型，2007年首飞，2010年起交付空军和海军；换用数字电传飞控，是歼-16 的重要技术基础。",
       "sourceIds": ["f11"]
     },
@@ -182,6 +186,7 @@
       "designationEn": "Shenyang J-15 (Flanker-X2)",
       "year": "2009",
       "status": "in-service",
+      "aircraftId": "j-15",
       "summary": "沈飞研制的单座重型舰载战斗机，2009年8月31日首飞，2013年交付海军航空兵；采用滑跃起飞、拦阻着舰，加强起落架和机体，配尾钩与折叠机翼。",
       "sourceIds": ["f7"]
     },
@@ -219,6 +224,7 @@
       "designationEn": "Shenyang J-11D",
       "year": "2015",
       "status": "cancelled",
+      "aircraftId": "j-11d",
       "summary": "换装有源相控阵雷达、WS-10B 发动机和新飞控的改进型，2015–2016年建造三架原型机后项目终止；其航电技术后来用于歼-15 改进型。",
       "sourceIds": ["f6"]
     },
@@ -248,6 +254,7 @@
       "designationEn": "Shenyang J-15D / J-15DH",
       "year": "2016",
       "status": "in-service",
+      "aircraftId": "j-15d",
       "summary": "双座舰载电子战飞机，2016年10月首飞，2024年公开并投入部署；装翼尖电子战吊舱和翼下/机腹干扰吊舱，适配辽宁舰、山东舰的滑跃起飞，2025年9月官方公开名称为歼-15DH。",
       "sourceIds": ["f7", "f9"]
     },
@@ -257,6 +264,7 @@
       "designationEn": "Shenyang J-11BG",
       "year": "2019",
       "status": "in-service",
+      "aircraftId": "j-11bg",
       "summary": "歼-11B 的升级型，2019年起公开，换装浅灰色雷达罩并被认为升级有源相控阵雷达，可兼容霹雳-10、霹雳-15；雷达型号未获官方确认。",
       "sourceIds": ["f6"]
     },

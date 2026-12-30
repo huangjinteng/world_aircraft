@@ -1,4 +1,10 @@
+import fs from "node:fs";
 import { expect, test } from "@playwright/test";
+
+const aircraftIndex = JSON.parse(
+  fs.readFileSync("src/generated/aircraft-index.json", "utf8"),
+) as Array<{ categoryId: string }>;
+const fighterCount = aircraftIndex.filter((entry) => entry.categoryId === "fighter").length;
 
 test.describe("世界飞机大全", () => {
   test("home exposes the archive and category entry points", async ({ page }) => {
@@ -25,7 +31,7 @@ test.describe("世界飞机大全", () => {
     const sidebar = page.locator("aside").first();
     await sidebar.locator("label").filter({ hasText: "战斗机" }).first().click();
     await expect(page).toHaveURL(/cat=fighter/);
-    await expect(page.getByText(/共 19 款/)).toBeVisible();
+    await expect(page.getByText(new RegExp(`共 ${fighterCount} 款`))).toBeVisible();
 
     await sidebar.locator("label").filter({ hasText: "中国" }).first().click();
     await expect(page).toHaveURL(/country=cn/);
@@ -64,6 +70,28 @@ test.describe("世界飞机大全", () => {
     await page.goto("/manufacturer/lockheed-martin-skunk-works");
     await expect(page.getByRole("heading", { level: 1, name: "洛克希德·马丁臭鼬工厂" })).toBeVisible();
     await expect(page.getByRole("link", { name: /查看 F-35A/ }).first()).toBeVisible();
+  });
+
+  test("expanded families and historical records are browsable", async ({ page }) => {
+    await page.goto("/aircraft/bf-109e-3");
+    await expect(
+      page.getByRole("heading", { level: 1, name: /Bf 109E-3/ }),
+    ).toBeVisible();
+
+    await page.goto("/aircraft/c-5m");
+    await expect(page.getByRole("heading", { level: 1, name: /C-5M/ })).toBeVisible();
+
+    await page.goto("/family/737-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: "波音 737 系列" }),
+    ).toBeVisible();
+    await expect(page.getByText("737-800").first()).toBeVisible();
+
+    await page.goto("/family/flanker-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: /歼-11 \/ 歼-15 \/ 歼-16/ }),
+    ).toBeVisible();
+    await expect(page.getByText("歼-16D").first()).toBeVisible();
   });
 
   test("mobile filter dialog works", async ({ page }) => {

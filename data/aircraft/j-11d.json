@@ -1,0 +1,226 @@
+{
+  "id": "j-11d",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "歼-11D",
+    "en": "Shenyang J-11D",
+    "aliases": ["J-11D", "歼11D", "D1101", "歼-11B深度改进型"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shenyang-aircraft", "role": "prime" }
+  ],
+  "status": "cancelled",
+  "firstFlight": "2015-04-29",
+  "summary": "歼-11B的深度改进型，换装有源相控阵雷达、WS-10B发动机、改进机体和飞控。首架原型机D1101于2015年4月29日首飞，2015年至2016年中期共建造3架原型机。项目未进入量产或服役，公开资料多认为已终止；其航电技术被认为转用于海军歼-15改进型。",
+  "overview": [
+    {
+      "text": "歼-11D是歼-11B的深度改进型，换装新型有源相控阵雷达、WS-10B发动机、改进机体和飞控，公开报道还提到空中受油能力。首架原型机D1101于2015年4月29日首飞；2015年至2016年中期共建造3架原型机，此后未出现批产或服役记录。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "项目前途在公开资料中存在分歧：2019年简氏曾援引中国消息称，试飞院纪录片显示歼-11D已通过国家试飞阶段，项目并未取消，并可能与歼-20争夺预算和资源；但维基百科等后续资料称项目在3架原型机后终止，其航电技术转用于海军歼-15改进型（媒体旧称歼-15B）。截至2026年，未发现歼-11D服役或批产的公开证据，本档案按取消、未服役处理；官方未正式宣布终止或重启。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "公开资料未给出歼-11D的雷达型号、发动机推力和武器集成细节；其有源相控阵雷达和航电成果被认为后来用于歼-15T（媒体旧称歼-15B）等海军改进型，但具体技术转移范围未获官方确认。中国军网2026年4月的歼-11家族节目以A/B/BG/BS为主要介绍对象，未提及D型已服役；歼-11D从未装备作战部队，本档案与家族时间线均按取消、未服役记载。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["四代半战斗机", "单座", "侧卫家族", "有源相控阵雷达", "WS-10B", "原型机", "未服役", "Flanker"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 21.9, "unit": "m", "basis": "estimated", "note": "按歼-11B/苏-27平台估计；歼-11D未公布尺寸", "sourceIds": ["s5"] },
+    "wingspan": { "value": 14.7, "unit": "m", "basis": "estimated", "note": "按歼-11B/苏-27平台估计", "sourceIds": ["s5"] },
+    "height": { "value": 5.92, "unit": "m", "basis": "estimated", "note": "按歼-11B/苏-27平台估计", "sourceIds": ["s5"] },
+    "wingArea": { "value": 62, "unit": "m²", "basis": "estimated", "note": "按苏-27平台公开值估计", "sourceIds": ["s5"] }
+  },
+  "weights": {
+    "empty": {
+      "value": 16380,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-11B/苏-27SK平台空重估计；歼-11D增加AESA等设备，实际空重未公布",
+      "sourceIds": ["s5"]
+    },
+    "maxTakeoff": { "value": 33000, "unit": "kg", "basis": "estimated", "note": "按歼-11B/歼-11系列公开最大起飞重量估计；歼-11D未公布", "sourceIds": ["s7"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2500, "unit": "km/h", "basis": "estimated", "note": "按歼-11B/苏-27公开值估计；歼-11D未公布", "sourceIds": ["s7"] },
+    "range": { "value": 3530, "unit": "km", "basis": "estimated", "note": "按苏-27SK公开值估计；歼-11D未公布", "sourceIds": ["s5"] },
+    "serviceCeiling": { "value": 18500, "unit": "m", "basis": "estimated", "note": "按苏-27/歼-11公开升限估计；歼-11D未公布", "sourceIds": ["s5"] },
+    "rateOfClimb": { "value": 300, "unit": "m/s", "basis": "estimated", "note": "按苏-27公开值估计；歼-11D未公布", "sourceIds": ["s5"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "歼-11D未服役，也未公布数值化飞行包线；此处按歼-11B/苏-27公开性能生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shenyang WS-10B",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 135,
+        "unit": "kN",
+        "basis": "estimated",
+        "note": "公开资料称歼-11D换装WS-10B；135 kN取歼-16所用WS-10B的公开值，歼-11D未单独公布",
+        "sourceIds": ["s1", "s6"]
+      },
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "改进型数字电传飞控",
+    "features": ["放宽静稳定性布局", "数字式电传操纵", "三轴控制"],
+    "note": "公开资料称歼-11D采用新的飞控系统，但未公布余度、控制律和计算机型号；项目未服役，相关改进未形成作战状态。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；陆基型，无着舰尾钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "按歼-11B/歼-11系列公开最大载弹量8吨估计；歼-11D未公布",
+      "sourceIds": ["s7"]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮，150 发",
+    "weapons": [
+      {
+        "weaponId": "pl-8",
+        "roles": ["air-to-air"],
+        "integration": "planned",
+        "note": "按歼-11B系列的近距格斗导弹能力记载；歼-11D未服役，未见公开实弹记录",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "planned",
+        "note": "按歼-11B系列的中距空空导弹能力记载；歼-11D未服役，未见公开实弹记录",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "planned",
+        "note": "公开报道称歼-11D将具备霹雳-10能力，但项目未服役，未形成作战集成",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "planned",
+        "note": "公开报道称歼-11D将具备霹雳-15能力，但项目未服役，未形成作战集成",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "歼-11D未进入量产或服役，武器清单按歼-11B继承能力和公开报道中的规划能力记载；四项武器均标为planned，不能视为已集成。",
+    "sourceIds": ["s1", "s2", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-11d/hero.jpg",
+      "width": 1280,
+      "height": 1007,
+      "alt": "作为歼-11D家族参考的歼-11B战斗机飞行中，翼下挂载导弹。",
+      "caption": "2014年美国海军拍摄的歼-11B战斗机。此图为歼-11D的家族参考图，并非歼-11D原型机。",
+      "author": "U.S. Navy",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese-j-11.jpg",
+      "sourceTitle": "File:Chinese-j-11.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/j-11d/photo-2.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "作为歼-11D家族参考的歼-11B战斗机放下起落架低空飞行。",
+      "caption": "2014年5月摄于沈阳的歼-11B战斗机，起落架已放下。此图为歼-11D的家族参考图，并非歼-11D原型机。",
+      "author": "Gary Todd",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-11_Fighter_(14152071251).jpg",
+      "sourceTitle": "File:Shenyang J-11 Fighter (14152071251).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "外媒：歼11D堪称中国版苏35 装备歼16先进雷达",
+      "publisher": "人民网（转载环球网）",
+      "url": "http://military.people.com.cn/n/2015/0504/c1011-26942368.html",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "J-11D and J-20 programmes vying for supremacy, Chinese sources indicate",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/j-11d-and-j-20-programmes-vying-for-supremacy-chinese-sources-indicate",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "《一分钟看懂武器装备》——“歼-11”家族",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/bq_208581/16456218.html",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s6",
+      "title": "Shenyang J-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s7",
+      "title": "空中梯队｜规模数量历史之最 歼-15首秀",
+      "publisher": "新华网（转载新京报）",
+      "url": "http://www.news.cn/mil/2015-09/06/c_128198674_7.htm",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

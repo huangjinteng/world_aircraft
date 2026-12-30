@@ -1,0 +1,175 @@
+{
+  "id": "f-15a",
+  "familyId": "f-15-family",
+  "name": {
+    "zh": "F-15A“鹰”",
+    "en": "McDonnell Douglas F-15A Eagle",
+    "aliases": ["F-15A", "Eagle", "鹰", "F-15", "YF-15"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["us"],
+  "organizations": [
+    { "id": "mcdonnell-douglas", "role": "prime", "note": "由麦克唐纳·道格拉斯公司在圣路易斯研制生产" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1972-07-27",
+  "introduced": "1975",
+  "summary": "F-15A 是美国空军为夺取制空权而研制的单座双发重型战斗机，凭借 F100 发动机、低翼载和大推重比获得优异的爬升与机动性能，1972 年首飞。美国空军的 F-15A 已全部退役，但以色列的 F-15A/B/C/D“Baz”机队截至 2026 年仍有部队在役。",
+  "overview": [
+    {
+      "text": "F-15 源于美国空军 1960 年代末的 F-X 制空战斗机计划。1969 年 12 月麦克唐纳·道格拉斯方案中选，首架 F-15A 于 1972 年 7 月 27 日首飞，1974 年 11 月开始交付，1975 年达到初始作战能力。F-15A 为单座制空型，共生产 384 架；其双座教练/战斗型称为 F-15B（原 TF-15A）。",
+      "sourceIds": ["s1"]
+    },
+    {
+      "text": "F-15A 采用双发、双垂尾、固定后掠翼布局，装两台普惠 F100-PW-100 加力涡扇发动机、AN/APG-63 脉冲多普勒雷达和控制增稳系统，具备下视下射能力。固定武器为 1 门 20 mm M61A1 机炮，典型空战构型为 4 枚 AIM-7“麻雀”中距弹加 4 枚 AIM-9“响尾蛇”近距弹，后期可使用 AIM-7F 和 AIM-9L。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "美国空军的 F-15A 在 1990 年代逐步转交空军国民警卫队，部分飞机经 MSIP 升级获得 AIM-120 能力，最终于 2000 年代末至 2011 年全部退役。此后以色列成为 F-15A 的主要使用国，其 F-15A/B/C/D 统称“Baz”，2026 年公开报道称仍有两个中队在役，并计划由 F-15IA 逐步替换。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "tags": ["第四代战斗机", "制空战斗机", "单座", "重型战斗机", "F-15改型", "鹰", "Eagle"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.43, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 13.03, "unit": "m", "basis": "reported", "note": "博物馆列 42 ft 9 in；另有 13.05 m 说法。", "sourceIds": ["s2"] },
+    "height": { "value": 5.63, "unit": "m", "basis": "reported", "note": "博物馆列 18 ft 5.5 in；另有 5.69 m 说法。", "sourceIds": ["s2"] },
+    "wingArea": { "value": 56.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 12247, "unit": "kg", "basis": "reported", "note": "27,000 lb，希尔航空博物馆所列 F-15A 数值。", "sourceIds": ["s3"] },
+    "maxTakeoff": { "value": 25401, "unit": "kg", "basis": "reported", "note": "56,000 lb。", "sourceIds": ["s3"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2655, "unit": "km/h", "basis": "reported", "note": "高空 Mach 2.5；博物馆亦列最大速度 Mach 2.5。", "sourceIds": ["s1", "s2"] },
+    "ferryRange": { "value": 4023, "unit": "km", "basis": "reported", "note": "博物馆列航程 2,500 miles，未注明是否带副油箱。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 19812, "unit": "m", "basis": "reported", "note": "65,000 ft；皮马博物馆列 62,000 ft。", "sourceIds": ["s1", "s2"] },
+    "thrustToWeight": { "value": 1.17, "unit": "ratio", "basis": "reported", "note": "皮马博物馆所列正常重量状态。", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线，此处由最大速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney F100-PW-100",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 64.9, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 106.4, "unit": "kN", "basis": "reported", "note": "皮马博物馆列单台 23,930 lbf。", "sourceIds": ["s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "控制增稳系统（CAS）",
+    "features": ["三轴模拟式控制增稳", "机械/液压备份", "无电传飞控"],
+    "notes": "F-15A 使用模拟式控制增稳系统，数字电传飞控直到 F-15EX 才引入。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，可收放；非舰载型，机翼不可折叠。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 7300, "unit": "kg", "basis": "reported", "note": "16,000 lb，为 F-15 系列公开挂载能力；实际随构型变化。", "sourceIds": ["s1"] },
+    "gun": "1× 20 mm M61A1“火神”六管机炮，940 发",
+    "weapons": [
+      { "weaponId": "aim-7f-sparrow", "roles": ["air-to-air"], "integration": "integrated", "note": "机身半埋挂架挂载 4 枚 AIM-7 系列中距空空导弹。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "翼下/翼尖挂架挂载 4 枚 AIM-9 系列近距空空导弹，后期型可使用 AIM-9L。", "sourceIds": ["s1"] }
+    ],
+    "notes": "典型空战构型为 4 枚 AIM-7 + 4 枚 AIM-9；后期经 MSIP 升级的 F-15A 还可使用 AIM-120。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-15a/hero.webp",
+      "width": 1600,
+      "height": 1062,
+      "alt": "美国空军 F-15A 战斗机（序列号 73-085）",
+      "caption": "美国空军 F-15A“鹰”（序列号 73-085）。",
+      "author": "Dsdugan",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:18-15-286-F15A.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/f-15a/photo-2.jpg",
+      "width": 1600,
+      "height": 1272,
+      "alt": "F-15A 首架原型机（S/N 71-0280）",
+      "caption": "F-15A 首架原型机（S/N 71-0280），可见原型机的方形翼尖与未切口的平尾。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15A_first_prototype_1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/f-15a/photo-3.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "英国杜克斯福德美国航空博物馆外陈列的 F-15A（76-0020）",
+      "caption": "英国杜克斯福德美国航空博物馆外陈列的 F-15A（76-0020）。",
+      "author": "Mark Harkin",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:76-0020_F-15A_Eagle_(9419531893).jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "McDonnell Douglas F-15 Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "McDonnell Douglas F-15A Eagle",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/designation/f-15a/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "McDonnell Douglas F-15A-19-MC Eagle",
+      "publisher": "Hill Aerospace Museum",
+      "url": "https://www.aerospaceutah.org/museum/our-collections/aircraft-collection/f-15a-eagle/",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Israel To Buy Extra F-15IA And F-35I Squadrons",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/israel-to-buy-extra-f-15ia-and-f-35i-squadrons",
+      "accessedAt": "2026-12-30",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-30"
+}

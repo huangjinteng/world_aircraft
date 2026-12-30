@@ -1,0 +1,118 @@
+{
+  "id": "b737-max-9",
+  "familyId": "737-family",
+  "name": {
+    "zh": "波音 737 MAX 9",
+    "en": "Boeing 737 MAX 9",
+    "aliases": ["737 MAX 9", "737-9", "B737 MAX 9", "MAX 9", "Boeing 737-9"]
+  },
+  "categoryId": "airliner",
+  "countryIds": ["us"],
+  "organizations": [{"id": "boeing", "role": "prime", "note": "研制、总装与客户支持"}],
+  "status": "in-service",
+  "firstFlight": "2017-04-13",
+  "introduced": "2018-03",
+  "summary": "737 MAX 家族的加长型，典型两舱 193 座、最大 220 座；2017 年首飞、2018 年交付并在泰国狮航投入运营，2024 年 1 月阿拉斯加航空 1282 航班门塞脱落事故后接受检查。",
+  "overview": [
+    {
+      "text": "737 MAX 9 用于替换 737-900ER，机身较 MAX 8 加长，2012 年 2 月由狮子航空集团订购 201 架启动。首架于 2017 年 3 月 7 日出厂，4 月 13 日首飞，2018 年 2 月取得 FAA 型号合格证；首架于 2018 年 3 月 21 日交付狮子航空集团，并由泰国狮航在当月投入运营。",
+      "sourceIds": ["s1", "s4", "s5"]
+    },
+    {
+      "text": "该机长 42.16 m、翼展 35.9 m，典型两舱 193 座、最大 220 座，下货舱 1,811 ft³，最大起飞重量 88,310 kg，航程 3,300 nmi（6,112 km）。2024 年 1 月 5 日阿拉斯加航空 1282 航班在空中发生门塞（plug door）脱落，随后 FAA 对 MAX 9 实施临时停飞和检查要求；经检查后机队分批恢复运营，波音也据此改进生产质量。2026 年 MAX 9 仍是 MAX 家族的重要成员。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["窄体客机", "单通道客机", "737 MAX", "波音", "LEAP-1B", "MAX 9", "narrow-body"],
+  "occupancy": {
+    "crew": {"min": 2, "max": 2, "note": "双人制飞行机组"},
+    "passengers": {"typical": 193, "max": 220, "note": "典型两舱 193 座（16J+177Y）；最大 220 座。"},
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {"value": 42.16, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"]},
+    "wingspan": {"value": 35.9, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s3"]},
+    "height": {"value": 12.3, "unit": "m", "basis": "reported", "note": "与 MAX 8 相同的尾翼和起落架布局。", "sourceIds": ["s1"]},
+    "notes": "机身长 138 ft 4 in。"
+  },
+  "weights": {
+    "maxTakeoff": {"value": 88310, "unit": "kg", "basis": "reported", "note": "194,700 lb。", "sourceIds": ["s1"]}
+  },
+  "cargo": {
+    "volume": {"value": 51.3, "unit": "m³", "basis": "reported", "note": "1,811 ft³；下货舱容积。", "sourceIds": ["s1"]},
+    "notes": "机身较 MAX 8 加长，货舱容积相应增加。"
+  },
+  "performance": {
+    "maxSpeed": {"value": 876, "unit": "km/h", "basis": "reported", "note": "最大使用 Mach 0.82；按 35,000 ft 标准大气换算约 876 km/h。", "sourceIds": ["s1"]},
+    "cruiseSpeed": {"value": 844, "unit": "km/h", "basis": "reported", "note": "巡航 Mach 0.79；按 35,000 ft 标准大气换算约 844 km/h。", "sourceIds": ["s1"]},
+    "range": {"value": 6112, "unit": "km", "basis": "reported", "note": "3,300 nmi。", "sourceIds": ["s1"]},
+    "serviceCeiling": {"value": 12497, "unit": "m", "basis": "reported", "note": "41,000 ft。", "sourceIds": ["s1"]},
+    "notes": "速度按 Mach 数换算；实际性能随构型、载重、高度与环境条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "CFM International LEAP-1B27（可选 1B28）",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {"value": 117.4, "unit": "kN", "basis": "reported", "note": "26,400 lbf（LEAP-1B27 基本额定）；可选 LEAP-1B28，基本额定 27,900 lbf（124.1 kN）。", "sourceIds": ["s1", "s3", "s6"]},
+      "sourceIds": ["s1", "s3", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械/液压主操纵，扩展扰流板电传操纵，配 MCAS",
+    "features": ["钢索、滑轮与液压助力驱动主操纵面", "扩展扰流板采用电传操纵", "MCAS 机动特性增强系统（事故后修改）", "驾驶盘（yoke）操纵"],
+    "note": "MAX 沿用 737 的机械/液压主操纵体制以保持型别通用性；MCAS 用于补偿更大发动机短舱带来的俯仰特性，在两起空难后由 FAA/EASA 要求修改。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；前起落架双轮，主起落架每侧双轮",
+    "notes": "前起落架为容纳 LEAP-1B 加长约 8 in（约 20 cm），主起落架和支撑结构相应加强；与 MAX 8 共用起落架布局。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b737-max-9/hero.jpg",
+      "alt": "阿拉斯加航空波音 737 MAX 9（N960AK）飞越西雅图-塔科马国际机场",
+      "caption": "阿拉斯加航空波音 737 MAX 9（N960AK）于 2023 年 3 月飞越西雅图-塔科马国际机场",
+      "author": "KirkXWB",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_737_Max_9.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/b737-max-9/photo-2.jpg",
+      "alt": "波音 737 MAX 9（N7379E）在 2017 年巴黎航展进行飞行展示",
+      "caption": "波音 737 MAX 9（N7379E）在 2017 年巴黎国际航展进行飞行展示",
+      "author": "Clemens Vasters",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N7379E_-_Boeing_737_MAX_9.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {"id": "s1", "title": "Boeing 737 MAX", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_737_MAX", "accessedAt": "2026-12-30", "type": "wikipedia"},
+    {"id": "s2", "title": "Type Certificate Data Sheet A16WE", "publisher": "Federal Aviation Administration", "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID161888576820261020201007.0001", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s3", "title": "737 MAX", "publisher": "Boeing", "url": "https://www.boeing.com/commercial/737max", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s4", "title": "Boeing Delivers First 737 MAX 9", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2018-03-21-Boeing-Delivers-First-737-MAX-9", "accessedAt": "2026-12-30", "type": "official"},
+    {"id": "s5", "title": "Pictures: Boeing begins 737 MAX 9 flight-test effort", "publisher": "FlightGlobal", "url": "https://www.flightglobal.com/news/articles/pictures-boeing-begins-737-max-9-flight-test-effor-436238/", "accessedAt": "2026-12-30", "type": "news"},
+    {"id": "s6", "title": "Appraisal: CFM LEAP-1B", "publisher": "ISTAT", "url": "https://www.istat.org/ISTAT-Online/ISTAT-Online/Aircraft-Supporting-Assets/ArtMID/1205/ArticleID/1639/Appraisal-CFM-LEAP-1B", "accessedAt": "2026-12-30", "type": "reference"}
+  ],
+  "lastReviewed": "2026-12-30"
+}

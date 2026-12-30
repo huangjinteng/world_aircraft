@@ -1,0 +1,63 @@
+{
+  "id": "mig-21-family",
+  "name": { "zh": "米格-21“鱼窝”系列", "en": "Mikoyan-Gurevich MiG-21 family" },
+  "aliases": ["MiG-21", "Fishbed", "鱼窝", "米格-21"],
+  "summary": "米格-21 是苏联研制的单座单发超音速战斗机家族，1955 年原型机首飞，经 F-13、PF、MF 等改型发展到 bis，产量巨大并广泛出口，参加过越南战争、中东战争和印巴冲突等多场局部战争；截至 2026 年仍有少量 bis 及其衍生型在部分国家服役。",
+  "timeline": [
+    {
+      "id": "mig-21f-13",
+      "designation": "米格-21F-13",
+      "designationEn": "Mikoyan-Gurevich MiG-21F-13",
+      "year": "1960",
+      "status": "retired",
+      "summary": "首种大规模生产的昼间截击型，1960 年前后投产，装 R-11F-300 发动机、1 门 30 mm 机炮，可挂 K-13 近距空空导弹；除苏联外还出口并授权捷克斯洛伐克生产，现已退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-21pf",
+      "designation": "米格-21PF",
+      "designationEn": "Mikoyan-Gurevich MiG-21PF",
+      "year": "1964",
+      "status": "retired",
+      "summary": "全天候截击型，装 RP-21“萨菲尔”雷达和 R-11F2-300 发动机，取消内部机炮，以 R-3R 雷达制导导弹和 K-13 为主；1960 年代中期起大量出口，现已基本退役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-21mf",
+      "designation": "米格-21MF",
+      "designationEn": "Mikoyan-Gurevich MiG-21MF",
+      "year": "1970",
+      "status": "retired",
+      "summary": "1970 年前后投产的多用途改型，换装 R-13-300 发动机和 RP-22 雷达，重新加装 23 mm 机炮并增强对地攻击能力，出口多国；大多数用户已退役该型。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mig-21bis",
+      "designation": "米格-21bis",
+      "designationEn": "Mikoyan-Gurevich MiG-21bis",
+      "year": "1972",
+      "status": "in-service",
+      "aircraftId": "mig-21bis",
+      "summary": "系列最后的主要批产改型，换装 R-25-300 发动机，增加翼下挂点并兼容 R-60 导弹，1972 年投产；截至 2026 年仍有少数国家使用。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mikoyan-Gurevich MiG-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+      "accessedAt": "2026-12-30",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Mikoyan-Gurevich MiG-21",
+      "publisher": "San Diego Air & Space Museum",
+      "url": "https://sandiegoairandspace.org/collection/item/mikoyan-gurevich-mig-21",
+      "accessedAt": "2026-12-30",
+      "type": "official"
+    }
+  ]
+}
