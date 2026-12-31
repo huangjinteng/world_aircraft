@@ -1,0 +1,122 @@
+{
+  "id": "tu-22-family",
+  "name": {
+    "zh": "图-22 家族：苏联首款超音速轰炸机（Blinder）",
+    "en": "Tupolev Tu-22 family (Blinder)"
+  },
+  "aliases": [
+    "图-22系列",
+    "Tu-22 family",
+    "Blinder",
+    "105A"
+  ],
+  "summary": "图波列夫在 1950 年代研制的苏联首种批产超音速轰炸机家族，以图-22 轰炸型为起点，派生出侦察型、Kh-22 导弹载机、电子战型和教练型，共生产约 311 架；其后续的图-22M“逆火”是另立的变后掠翼设计，不属于本家族。",
+  "timeline": [
+    {
+      "id": "tu-22",
+      "designation": "图-22（Blinder）",
+      "designationEn": "Tupolev Tu-22 (Blinder)",
+      "year": "1962",
+      "status": "retired",
+      "aircraftId": "tu-22",
+      "summary": "图-22 的基本型/家族总称；原型“105”1958 年 6 月 21 日首飞，首批批产图-22B 1960 年下线，1962 年进入远程航空兵和海军航空兵服役，乘员 3 人，可挂常规炸弹或 Kh-22 导弹。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-22b",
+      "designation": "图-22B（Blinder-A）",
+      "designationEn": "Tupolev Tu-22B",
+      "year": "1960",
+      "status": "retired",
+      "summary": "首种批产轰炸型，喀山第 22 厂制造，仅生产 15 架（一说 20 架），多数用于训练和试验；出口型称图-22A，曾交付伊拉克和利比亚。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-22r",
+      "designation": "图-22R（Blinder-C）",
+      "designationEn": "Tupolev Tu-22R",
+      "year": "1962",
+      "status": "retired",
+      "summary": "侦察型，保留轰炸能力，1962 年服役，共生产约 127 架，其中 62 架交付海军航空兵；可加装空中受油探管和多种侦察设备。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-22k",
+      "designation": "图-22K（Blinder-B）",
+      "designationEn": "Tupolev Tu-22K",
+      "year": "1965",
+      "status": "retired",
+      "summary": "Kh-22 导弹载机，1965 年起生产、1968 年 12 月服役，共 76 架；弹舱改为半埋挂 1 枚 Kh-22，配 Leninets PN 制导雷达。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-22u",
+      "designation": "图-22U（Blinder-D）",
+      "designationEn": "Tupolev Tu-22U",
+      "year": "1962",
+      "status": "retired",
+      "summary": "串列双座教练型，座舱抬高以容纳教员，取消尾炮，不具备作战能力；共生产 46 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-22p",
+      "designation": "图-22P（Blinder-E）",
+      "designationEn": "Tupolev Tu-22P",
+      "status": "retired",
+      "summary": "电子战型，最初用于电子情报收集，部分改装为远程支援干扰机，配合图-22K 导弹载机作战。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-22rd",
+      "designation": "图-22RD / 图-22KD / 图-22UD",
+      "designationEn": "Tu-22RD / KD / UD",
+      "status": "retired",
+      "summary": "加装空中受油系统的改型，分别由侦察型、导弹载机和教练型发展而来，显著增加作战半径。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-22kp",
+      "designation": "图-22KP / KPD",
+      "designationEn": "Tupolev Tu-22KP",
+      "year": "1968",
+      "status": "retired",
+      "summary": "约 1968 年出现的电子战/导弹载机改型，装“Kurs-N”信号情报设备，可携带 Kh-22P 反辐射导弹。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-22",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-22",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

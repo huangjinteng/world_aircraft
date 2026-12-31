@@ -1,0 +1,157 @@
+{
+  "id": "ch-5-family",
+  "name": {
+    "zh": "彩虹-4 / 彩虹-5 系列",
+    "en": "CASC CH-4 / CH-5 Rainbow series"
+  },
+  "aliases": ["彩虹-4/5 系列", "CH-4/CH-5 系列", "Rainbow 4/5"],
+  "summary": "彩虹-4 与彩虹-5 是中国航天科技集团十一院研制的中空长航时察打一体无人机，彩虹-4 于 2014 年公开并大量出口，彩虹-5 于 2015 年首飞、机体和载荷更大；两者构成彩虹系列中型察打无人机的主力。",
+  "timeline": [
+    {
+      "id": "ch-4",
+      "designation": "彩虹-4",
+      "designationEn": "CASC CH-4",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "在彩虹-3 基础上发展的中空长航时察打一体无人机，机身采用复合材料，2014 年 9 月正式公开，并在“和平使命-2014”联合演习中参演；已出口伊拉克、沙特阿拉伯、巴基斯坦、印度尼西亚等国。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ch-4a",
+      "designation": "彩虹-4A",
+      "designationEn": "CASC CH-4A",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "彩虹-4 的侦察型，航程约 3,500–5,000 km、续航约 30–40 小时；2014 年前后随彩虹-4 系列公开，后续出口巴基斯坦等国。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ch-4b",
+      "designation": "彩虹-4B",
+      "designationEn": "CASC CH-4B",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "彩虹-4 的武装侦察型，设 6 个外挂点，最大外挂载荷约 250–345 kg，可挂载 AR-1/AR-2 空地导弹及 AR 系列精确制导弹药；已出口多国并用于实战。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ch-5",
+      "designation": "彩虹-5",
+      "designationEn": "CASC CH-5 Rainbow",
+      "year": "2015",
+      "status": "in-service",
+      "aircraftId": "ch-5",
+      "summary": "2015 年 8 月在甘肃首飞，2016 年珠海航展首次公开，2017 年进入批量生产；翼展约 21 m、最大起飞重量 3.3 吨、最大升限 8,300 m、续航约 40 小时，6 个外挂点最多可挂 16 枚武器。2024 年伊拉克陆军航空兵成为首个公开确认的出口用户。",
+      "sourceIds": ["f1", "f2", "f4", "f5", "f6", "f8", "f9", "f10"]
+    },
+    {
+      "id": "ch-4c",
+      "designation": "彩虹-4C",
+      "designationEn": "CASC CH-4C",
+      "year": "2018",
+      "status": "testing",
+      "summary": "彩虹-4 的改进型，据报道在多任务挂载能力、发电机、数据处理和电子架构方面加强，并可选装新型电子侦察舱；2018 年初在西北试验基地进行打靶试飞、准备量产，后续服役情况未见官方确认。",
+      "sourceIds": ["f3"]
+    },
+    {
+      "id": "ch-5a",
+      "designation": "彩虹-5A",
+      "designationEn": "CASC CH-5A",
+      "year": "2021",
+      "status": "unknown",
+      "summary": "2021 年 6 月明斯克 MILEX-2021 展会上，航天长征国际贸易公司以“CH-5A/CH-5B”名义推介彩虹-5 的出口型；公开资料对其具体构型、性能和是否列装缺乏权威说明，可能为出口配置而非独立服役型号。",
+      "sourceIds": ["f7"]
+    },
+    {
+      "id": "ch-5b",
+      "designation": "彩虹-5B",
+      "designationEn": "CASC CH-5B",
+      "year": "2021",
+      "status": "unknown",
+      "summary": "与 CH-5A 同时在 2021 年 MILEX-2021 展会上以出口型名义出现。部分非权威资料称 CH-5A 偏侦察、CH-5B 偏打击，但中国官方和 CASC 未公布二者差异，本档案只记录其公开亮相，不对性能和服役状态作推断。",
+      "sourceIds": ["f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "CASC Rainbow",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "彩虹-5无人机",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9-5%E6%97%A0%E4%BA%BA%E6%9C%BA",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "彩虹四號無人機",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9%E5%9B%9B%E8%99%9F%E7%84%A1%E4%BA%BA%E6%A9%9F",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "彩虹-5无人机首飞成功",
+      "publisher": "中国航天科技集团（中国航天报）",
+      "url": "http://zhuanti.spacechina.com/n1069543/c1070622/content.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "“彩虹-5”无人机将“火眼金睛”和“金箍棒”集于一身",
+      "publisher": "人民网-军事频道",
+      "url": "http://military.people.com.cn/n1/2018/1108/c1011-30389083.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "中国航展：水、陆、空无人装备倍受关注",
+      "publisher": "中华人民共和国国防部网（央广军事）",
+      "url": "http://www.mod.gov.cn/gfbw/gfjy_index/zyhd/4829149.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "航空长征国际贸易公司在白俄罗斯展会上推出自主研发的新型无人机",
+      "publisher": "俄罗斯卫星通讯社",
+      "url": "https://big5.sputniknews.cn/20210624/1033949825.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "Iraqi Army Aviation Command identifies itself as CH-5 UAV operator",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/iraqi-army-aviation-command-identifies-itself-as-ch-5-uav-operator",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f9",
+      "title": "Iraq deploys CH-5 UAVs to Ain al-Asad",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/iraq-deploys-ch-5-uavs-to-ain-al-asad",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f10",
+      "title": "珠海航展·细品｜“炸弹卡车”彩虹-5全挂载霸气亮相",
+      "publisher": "澎湃新闻/新浪军事",
+      "url": "https://mil.sina.cn/2018-11-06/detail-ihmutuea7603265.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

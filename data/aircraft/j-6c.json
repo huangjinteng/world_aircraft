@@ -1,0 +1,332 @@
+{
+  "id": "j-6c",
+  "familyId": "j-6-family",
+  "name": {
+    "zh": "歼-6C",
+    "en": "Shenyang J-6C",
+    "aliases": ["J-6C", "歼-6丙", "J-6C 昼间战斗机", "F-6C", "Farmer"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "shenyang-aircraft",
+      "role": "prime",
+      "note": "沈阳飞机制造厂（112厂）按米格-19S 重新试制并批产；出口型编号 F-6C。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1963-09",
+  "introduced": "1964",
+  "retired": "2010-06-12",
+  "summary": "歼-6C（歼-6丙）是沈阳飞机厂按米格-19S 昼间型重新试制、定型的单座双发超音速歼击机，1963 年 9 月首飞、1964 年起交付，装 3 门 30 mm 机炮并可挂炸弹、火箭弹和空空导弹，曾是中国空军 60—70 年代主力，已从中国空军全部退役。",
+  "overview": [
+    {
+      "text": "歼-6C（歼-6丙，工厂产品 55，出口型 F-6C）是歼-6 系列中按苏制米格-19S 白天型资料重新试制、定型的昼间型。1962 年初沈阳飞机厂开始按米格-19S 资料重制；1963 年 9 月首飞，12 月通过国家验收定型并投入批产，1964 年起交付部队。中文维基百科记其首飞日为 1963 年 9 月 23 日、累计生产约 3,562 架，这些细目尚缺一手资料互证。中国航空工业集团的纪事文章则将 1963 年定型的这一昼间型称为“歼6丙（后改称歼6）”，说明歼-6丙/J-6C 与后续统称歼-6 之间存在命名演变。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "歼-6C 为单座双发、后掠中单翼布局，装 2 台涡喷-6（WP-6）加力涡轮喷气发动机；固定武器为 3 门 30 mm 30-1 型机炮（翼根两门各 70 发、机头下方一门 55 发，共 210 发）。翼下 4 个挂点可挂炸弹、57 mm 火箭发射巢和副油箱，中国新闻网/环球网资料将歼-6 挂点可挂炸弹列为 50—250 kg 级；公开参考网站还将 PL-2/PL-5 近距红外空空导弹列为歼-6 的可选挂载。",
+      "sourceIds": ["s1", "s4", "s5", "s6", "s7"]
+    },
+    {
+      "text": "歼-6 系列从 1964 年交付使用至 1986 年停产，累计生产数千架，是中国空军装备数量最多、服役时间最长的国产超音速战斗机。最后一批作战部队的歼-6 于 2006 年 8 月退役，2010 年 6 月 12 日正式退出空军编制序列；部分状态较好的机体后被改装为无人靶机或攻击机继续使用。出口型 F-6C 曾交付阿尔巴尼亚、巴基斯坦、朝鲜、孟加拉国、索马里、缅甸等国，截至 2023 年底，朝鲜、缅甸、苏丹、坦桑尼亚等仍有少量 F-6 系列飞机在役。",
+      "sourceIds": ["s1", "s2", "s4"]
+    }
+  ],
+  "tags": ["第二代战斗机", "超音速", "昼间战斗机", "双发", "歼-6C", "J-6C", "F-6C", "Farmer"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位。" },
+    "notes": "单座双发；歼教-6 双座教练型不属于本档案。",
+    "sourceIds": ["s1", "s4"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.64,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含空速管；不带空速管 12.54 m；中文维基百科另记 13.025 m。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "wingspan": {
+      "value": 9.0,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基百科与中文维基百科；中国军网资料记 9.04 m。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "height": {
+      "value": 3.885,
+      "unit": "m",
+      "basis": "reported",
+      "note": "中国军网资料记 3.89 m；中文维基百科记 3.854 m。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "wingArea": {
+      "value": 25.16,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "中国军网与中文维基百科记 25.0 m²。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "notes": "公开资料对歼-6 各子型尺寸的统计口径略有差异，表列采用英文维基百科 J-6 规格并参考中文资料。"
+  },
+  "weights": {
+    "empty": {
+      "value": 5172,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基百科列 5,172—5,447 kg 区间，随子型和设备不同。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 8820,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "中国军网/央广转新华网资料所列最大起飞重量；正常起飞重量 7,400 kg（无外挂）。英文维基百科另列无外挂 7,560 kg、带副油箱 8,662 kg、带副油箱与火箭巢 8,832 kg。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "notes": "最大起飞重量随外挂状态变化，表中为公开资料的常见值。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1540,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大速度；英文维基百科同时给出约 Mach 1.3 和 Mach 1.45 的表述，中国军网资料记 11,000 m 高度最大平飞速度 Mach 1.36、中文维基百科记 1,255 km/h（14,000 m）。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "cruiseSpeed": {
+      "value": 900,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": ["s4"]
+    },
+    "range": {
+      "value": 1400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "机内燃油；中文维基百科记 1,520 km。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "ferryRange": {
+      "value": 2200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱；中国军网资料记最大航程（带副油箱）2,200 km。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "combatRadius": {
+      "value": 640,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带两个副油箱；英文维基百科。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 17900,
+      "unit": "m",
+      "basis": "reported",
+      "note": "开加力；公开资料区间为 17,500—17,900 m，军用功率升限约 15,800 m。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "rateOfClimb": {
+      "value": 180,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "notes": "不同来源对歼-6 的速度、航程和升限口径差异较大，已在各字段备注；表中倾向采用英文维基百科 J-6 规格并与中国军网数据互校。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-6C 的完整数值化飞行包线；此处仅依据最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2", "s4"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "涡喷-6（WP-6，后期改型资料称 WP-6A）",
+      "type": "带加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 25.5,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": ["s1", "s4"]
+      },
+      "thrustAfterburner": {
+        "value": 31.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "中国军网资料记 2×31.87 kN，英文维基百科记单台 31.8 kN。",
+        "sourceIds": ["s1", "s4"]
+      },
+      "notes": "涡喷-6 仿自苏联 RD-9；部分资料将后期改进型写作涡喷-6A，型号名称存在口径差异。",
+      "sourceIds": ["s1", "s4"]
+    }
+  ],
+  "flightControl": {
+    "system": "硬式机械操纵系统，配液压助力",
+    "features": ["两套液压系统，用于操纵水平尾翼、副翼及可调喷口", "常规静稳定布局", "无电传飞控"],
+    "notes": "机翼上表面装有导流片，下表面扰流片与副翼操纵联动。",
+    "sourceIds": ["s4"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "液压收放前三点式；主起落架 KT-37 机轮（660×200B），前起落架 KT-38 机轮（500×180A）。",
+    "sourceIds": ["s4"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "4 个翼下挂点，每点可挂 250 kg 以下炸弹；全机最大外挂约 500 kg。GlobalSecurity 另列最多 6 个挂点（每翼 3 个）。",
+      "sourceIds": ["s1", "s4", "s6"]
+    },
+    "hardpoints": 4,
+    "gun": "3× 30 mm 30-1 型机炮（翼根两门各 70 发、机头下方一门 55 发，共 210 发）",
+    "weapons": [
+      {
+        "weaponId": "pl-5",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "近距红外空空导弹。Airforce Technology、GlobalSecurity 与英文维基百科均将 PL-5 列为歼-6 可选挂载；早期歼-6C 以 PL-2 为主（本库未收录），PL-5 应视为后期或部分飞机的能力，具体整合批次与挂载数量缺少一手资料。",
+        "sourceIds": ["s1", "s5", "s6"]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "250 kg 级航空炸弹；中国新闻网/环球网资料称歼-6 翼下挂点可挂 50—250 kg 炸弹。本库以 FAB-250 条目对应 250 kg 级航弹。",
+        "sourceIds": ["s1", "s7"]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "100 kg 级航空炸弹；歼-6 可挂 50—250 kg 级炸弹，本库以 OFAB-100 对应 100 kg 级航弹。",
+        "sourceIds": ["s7"]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "57 mm 航空火箭弹，以 UB-8-57 等火箭发射巢挂载；中国新闻网/环球网资料明确所列。",
+        "sourceIds": ["s6", "s7"]
+      }
+    ],
+    "notes": "机翼下可挂空空导弹、火箭、炸弹和副油箱；常用 4 个翼下挂点，每点适配 250 kg 级以下外挂。PL-5 的适用性见武器备注。",
+    "sourceIds": ["s1", "s4", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-6c/hero.jpg",
+      "width": 1280,
+      "height": 961,
+      "alt": "巴基斯坦空军第 23 中队的沈飞 F-6C（歼-6C 出口型，机号 8923）静态展示，机头进气、座舱与后掠翼清晰可见",
+      "caption": "巴基斯坦空军第 23 中队的沈飞 F-6C（歼-6C 出口型，机号 8923），2022 年摄",
+      "author": "Pr0pulsion 123",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_F-6C_Farmer.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "kucove-front-right",
+      "type": "photo",
+      "src": "/media/aircraft/j-6c/f6-kucove.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "阿尔巴尼亚库乔韦机场的歼-6C（F-6 出口型，机号 3-39）右前方视角，机头进气道与空速管清晰可见",
+      "caption": "阿尔巴尼亚库乔韦机场的歼-6C（F-6 出口型，机号 3-39）",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F6_at_Kucove._%2811278593483%29.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "albanian-j6c",
+      "type": "photo",
+      "src": "/media/aircraft/j-6c/albanian-j6c.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "阿尔巴尼亚库乔韦机场的歼-6C（机号 3-39）左前方视角，银色机身与机头进气道清晰可见",
+      "caption": "阿尔巴尼亚库乔韦机场的歼-6C（机号 3-39），与上图同一架飞机",
+      "author": "Gerd 72",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-6C_Albanian_Air_Force.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "歼-6",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "峥嵘75 | 1958年超声速歼击机歼6首飞",
+      "publisher": "中国航空新闻网",
+      "url": "https://www.cannews.com.cn/guanzhu/2026/03-18/514zX0GD.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "国产歼6战机正式退出空军编制序列",
+      "publisher": "央广网（新浪财经转载）",
+      "url": "https://finance.sina.cn/sa/2010-06-12/detail-ikkntiam5437461.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Shenyang J-6 / F-6 Farmer Fighter Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/shenyangj6-f6fighter/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "J-6 (Jianjiji-6 Fighter aircraft 6) / F-6",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/j-6-specs.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "中国歼6战机击落美机20多架无一损伤 被呼万岁",
+      "publisher": "中国新闻网（来源：环球网）",
+      "url": "https://www.chinanews.com.cn/mil/2012/10-18/4259048.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

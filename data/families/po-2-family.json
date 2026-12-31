@@ -1,0 +1,130 @@
+{
+  "id": "po-2-family",
+  "name": {
+    "zh": "波-2（乌-2）家族：多用途教练/夜间袭扰双翼机",
+    "en": "Polikarpov Po-2 (U-2) family"
+  },
+  "aliases": [
+    "Po-2 family",
+    "U-2 family",
+    "Po-2/U-2",
+    "波-2系列",
+    "乌-2系列",
+    "Кукурузник"
+  ],
+  "summary": "波-2（乌-2）家族是波利卡尔波夫设计局1920年代末研制的双翼多用途飞机系列，以初级教练型为核心，派生出租用/农用、救护、联络侦察、夜间轻轰炸和强击等改型，并授权波兰生产CSS-13，是航空史上产量最高的双翼机系列之一。",
+  "timeline": [
+    {
+      "id": "u-2-prototype",
+      "designation": "U-2原型",
+      "designationEn": "Polikarpov U-2 prototype",
+      "year": "1928",
+      "status": "prototype",
+      "summary": "装M-11星形发动机的首批原型，1928年1月7日由M. M. 格罗莫夫首飞（英文信息框另列1927年6月24日）；1928年底完成试验，1929年开始批产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "po-2",
+      "designation": "波-2（乌-2）",
+      "designationEn": "Po-2 (U-2)",
+      "year": "1929",
+      "status": "retired",
+      "aircraftId": "po-2",
+      "summary": "基本教练型，1929年起在列宁格勒第23厂生产，1944年由U-2改名Po-2；苏联与波兰合计产量约2万—3.3万架，是苏联空军和航空俱乐部的主要初级教练机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "u-2vs",
+      "designation": "U-2VS（Po-2VS）",
+      "designationEn": "U-2VS / Po-2VS",
+      "year": "1942",
+      "status": "retired",
+      "summary": "军用夜间轻轰炸型，在下翼加装炸弹挂架、后座装ShKAS机枪；可带50/100 kg炸弹，最大炸弹载荷约250 kg。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "u-2lnb",
+      "designation": "U-2LNB",
+      "designationEn": "U-2LNB",
+      "year": "1942",
+      "status": "retired",
+      "summary": "1942年起生产的苏军夜间攻击型，武器与挂载同U-2VS；伟大卫国战争期间大量用于夜间袭扰。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "u-2lsh",
+      "designation": "U-2LSh",
+      "designationEn": "U-2LSh",
+      "year": "1942",
+      "status": "retired",
+      "summary": "双座强击型（也称U-2VOM-1），后座装ShKAS机枪，可带120 kg炸弹和4枚RS-82火箭。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "u-2s",
+      "designation": "U-2S",
+      "designationEn": "U-2S",
+      "year": "1934",
+      "status": "retired",
+      "summary": "卫生救护型，1934年起使用；可在后机身或翼下挂舱内运载担架和医护人员。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "u-2ap",
+      "designation": "U-2AP",
+      "designationEn": "U-2AP",
+      "year": "1930",
+      "status": "retired",
+      "summary": "农用喷粉/喷洒型，后座改为200—250 kg药箱；1930—1940年产量约1,235架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "css-13",
+      "designation": "CSS-13",
+      "designationEn": "CSS-13 (Polish Po-2)",
+      "year": "1948",
+      "status": "retired",
+      "summary": "波兰WSK-Okęcie和WSK-Mielec按许可生产的Po-2，1948—1956年约生产500架；波兰生产延续到1959年。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Polikarpov Po-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polikarpov_Po-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393862553"
+    },
+    {
+      "id": "f2",
+      "title": "У-2",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

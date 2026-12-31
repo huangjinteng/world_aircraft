@@ -1,0 +1,292 @@
+{
+  "id": "mi-14",
+  "familyId": "mi-14-family",
+  "name": {
+    "zh": "米尔 Mi-14",
+    "en": "Mil Mi-14",
+    "aliases": [
+      "Mi-14",
+      "米-14",
+      "Haze",
+      "雾霭",
+      "Haze-A",
+      "V-14"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "mil",
+      "role": "designer",
+      "note": "米尔设计局研制；1973 年起由喀山第 387 厂批产（喀山直升机厂未在组织目录中单列）。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1967-08-01",
+  "introduced": "1976-05-11",
+  "summary": "Mi-14（北约代号 Haze）是苏联米尔设计局以 Mi-8 为基础研制的岸基两栖反潜直升机，1967 年首飞、1976 年进入苏联海军服役。它采用船形机身和可收放起落架，可在水面起降，主要型别包括反潜型 Mi-14PL、扫雷型 Mi-14BT 和搜救型 Mi-14PS，共生产约 300 架；目前仍有少量在波兰、乌克兰和格鲁吉亚等国服役。",
+  "overview": [
+    {
+      "text": "1965 年 4 月，苏联决定研制新一代岸基反潜直升机以取代 Mi-4，新机内部代号 V-14。它在 Mi-8 基础上改为类似“海王”的船形机身，可在水面起降，起落架可收放，机身两侧设有浮筒，机腹设水密武器舱。首架原型于 1967 年 8 月 1 日首飞，最初装 TV2-117 发动机；由于航电和 TV3-117 发动机可靠性问题，喀山直到 1973 年才开始批产，1976 年 5 月 11 日正式服役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Mi-14PL 反潜型配有搜索雷达、吊放声呐和磁探仪，机组 4 人，可携带一条鱼雷、一枚核深水炸弹或 8 枚深水炸弹，武器可放在机腹水密舱内或外挂。Mi-14PS 搜救型装有探照灯、滑动舱门和救援绞车，可携带多艘救生艇；Mi-14BT 扫雷型拆除反潜设备，改为拖曳扫雷具。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Mi-14 主要装备苏联海军航空兵，并出口波兰、东德、保加利亚、古巴、利比亚、叙利亚等国。苏联解体后俄罗斯海军逐步退役，但波兰对其进行了延寿和改装，乌克兰、格鲁吉亚等国仍有少量使用。2016 年俄罗斯直升机公司曾表示正在研究恢复生产的可行性，但未作最终决定。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "反潜直升机",
+    "两栖直升机",
+    "Mi-14",
+    "Haze",
+    "米-14",
+    "舰载反潜",
+    "amphibious"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 4,
+      "note": "飞行员、副驾驶、随机机械师、武器系统操作员"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 18.38,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身长；俄文资料列含旋翼全长 25.24 m、机身长 18.3 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 21.29,
+      "unit": "m",
+      "basis": "reported",
+      "note": "五叶主旋翼；尾桨直径约 3.91 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 6.93,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "机身宽约 2.5 m，两侧浮筒使全宽约 3.8 m；主旋翼面积 356 m²。"
+  },
+  "weights": {
+    "empty": {
+      "value": 8900,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基列 11,750 kg，与其载重/燃油数据不相容；此处采用俄文资料。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 14000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文资料列最大起飞重量 14,500 kg、正常起飞 13,400 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 2000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "反潜作战载荷约 2,000 kg（含武器与任务设备）；搜救型可载救生艇和物资。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 230,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 210,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文资料列实用航程 800 km；作战半径约 200 km。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "ferryRange": {
+      "value": 1135,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 200,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 3500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列 4,000 m、静升限 1,600 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV3-117MT",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1454,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 1,454 kW（1,950 hp）；俄文资料列 TV3-117M 起飞 2,000 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械液压式主旋翼操纵，配自动驾驶仪",
+    "features": [
+      "单旋翼带尾桨布局，尾桨位于左舷",
+      "船形机身与两侧浮筒，可在水面起降",
+      "四点式可收放起落架",
+      "吊放声呐、磁探仪与搜索雷达（Mi-14PL）"
+    ],
+    "notes": "沿用 Mi-8 的操纵与传动体系，但主减速器、尾桨位置和机身结构均有较大改动。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "四点式：前部双轮、后部主轮；主轮收入机身两侧鼓包",
+    "notes": "可收放，便于在岸基机场和舰艇甲板使用；机身两侧浮筒在迫降水面时提供浮力。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-14/hero.jpg",
+      "width": 2309,
+      "height": 1430,
+      "alt": "波兰海军一架 Mi-14 反潜直升机参加北约 Noble Mariner 演习",
+      "caption": "波兰海军一架 Mi-14 反潜直升机参加 2007 年北约 Noble Mariner 演习。",
+      "author": "Ministerstwo Obrony Narodowej（波兰国防部）",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manewry_NATO_Noble_Mariner_(cropped).jpg",
+      "sourceTitle": "File:Manewry NATO Noble Mariner (cropped).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-14/photo-2.jpg",
+      "width": 1280,
+      "height": 727,
+      "alt": "波兰海军一架 Mi-14PŁ（编号 1011）在拉多姆航展静态展示",
+      "caption": "波兰海军 Mi-14PŁ（编号 1011）在 2005 年拉多姆航展静态展示。",
+      "author": "Wikimedia Commons contributor",
+      "license": {
+        "name": "CC BY-SA 2.5",
+        "url": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-14_of_Polish_Navy_(reg._1011)%2C_static_display%2C_Radom_AirShow_2005%2C_Poland.jpg",
+      "sourceTitle": "File:Mil Mi-14 of Polish Navy (reg. 1011), static display, Radom AirShow 2005, Poland.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-14",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ми-14",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

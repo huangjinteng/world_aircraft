@@ -1,0 +1,116 @@
+{
+  "id": "yak-52-family",
+  "name": {
+    "zh": "雅克-52 家族：初级与特技教练机",
+    "en": "Yak-52 family"
+  },
+  "aliases": [
+    "Yak-52 family",
+    "Yak-52",
+    "Iak-52",
+    "Yak-52M",
+    "雅克-52系列",
+    "Як-52"
+  ],
+  "summary": "苏联雅科夫列夫设计局在雅克-50基础上发展的串列双座初级/特技教练机家族，包含苏联自用型、罗马尼亚 Aerostar 生产的 Iak-52 及西方化改型、轻攻击型雅克-52B 和2000年代的雅克-52M/雅克-52B2 等改进型。",
+  "timeline": [
+    {
+      "id": "yak-52",
+      "designation": "雅克-52",
+      "designationEn": "Yakovlev Yak-52",
+      "year": "1979",
+      "status": "in-service",
+      "aircraftId": "yak-52",
+      "summary": "1976年首飞、1979年服役的串列双座初级/特技教练机，装 M-14P 星形活塞发动机；自1970年代末至1998年在罗马尼亚 Aerostar 生产，大量用于苏联 DOSAAF 及后续民间/军方用户。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "iak-52",
+      "designation": "Iak-52",
+      "designationEn": "IAR/Aerostar Iak-52",
+      "year": "1977",
+      "status": "in-service",
+      "summary": "罗马尼亚 Aerostar 按许可证生产的型号，1977—1998年生产；除原苏联发动机外，还发展出多种西方化仪表和发动机改型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-52b",
+      "designation": "雅克-52B",
+      "designationEn": "Yakovlev Yak-52B",
+      "year": "1983",
+      "status": "prototype",
+      "summary": "1983年发展的轻攻击型（计划命名雅克-54），翼下挂2个 UB-32-57 火箭发射巢，可载 S-5 火箭弹；仅1架原型，现藏莫尼诺。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "iak-52w-tw",
+      "designation": "Iak-52W / Iak-52TW",
+      "designationEn": "Aerostar Iak-52W / Iak-52TW",
+      "status": "in-service",
+      "summary": "Aerostar 的西方化型，装西方仪表；TW改为尾轮并增加翼内油箱（总容量280 L）。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-52m",
+      "designation": "雅克-52M",
+      "designationEn": "Yakovlev Yak-52M",
+      "year": "2004",
+      "status": "testing",
+      "summary": "现代化改进型，2004年4月16日首飞；换装 M-14Kh 发动机、三叶螺旋桨、新航电和 SKZ-94MYA 应急离机系统，俄方自2003年起对部分现役机实施改装。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-52b2",
+      "designation": "雅克-52B2",
+      "designationEn": "Yakovlev Yak-52B2",
+      "year": "2025",
+      "status": "testing",
+      "summary": "2025年公开的无人机拦截改型，装全景雷达、气象雷达和机载计算机，后座乘员使用12号半自动卡宾枪；公开照片显示其处于试验/试用阶段。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "utl-450",
+      "designation": "UTL-450",
+      "designationEn": "Motor Sich UTL-450",
+      "year": "2016",
+      "status": "prototype",
+      "summary": "乌克兰 Motor Sich 在2016年推出的涡桨改型，换装 AI-450S 涡桨发动机。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-52",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-52",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1376032020"
+    },
+    {
+      "id": "f2",
+      "title": "Як-52",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-52",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

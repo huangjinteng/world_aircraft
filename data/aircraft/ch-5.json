@@ -1,0 +1,277 @@
+{
+  "id": "ch-5",
+  "familyId": "ch-5-family",
+  "name": {
+    "zh": "彩虹-5",
+    "en": "CASC CH-5 Rainbow",
+    "aliases": ["CH-5", "彩虹-5", "彩虹五号", "Rainbow 5", "Caihong-5"]
+  },
+  "categoryId": "uav",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "casc",
+      "role": "prime",
+      "note": "中国航天科技集团；所属航天空气动力技术研究院（十一院）研制，航天长征国际贸易公司负责出口推介"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2015-08",
+  "introduced": "2024",
+  "summary": "彩虹-5 是中国航天科技集团所属航天空气动力技术研究院研制的中空长航时察打一体无人机，2015 年首飞，采用推进式布局和活塞动力，具有大载荷、长航时特点，可执行侦察监视与对地精确打击任务。",
+  "overview": [
+    {
+      "text": "彩虹-5 由中国航天科技集团十一院研制，2015 年 8 月在甘肃完成首次飞行试验，当年 8 月 30 日央视报道其首飞成功；2016 年首次在珠海航展公开亮相。2017 年该机进入批量生产阶段并在河北完成量产型试飞，2018 年珠海航展上以全挂载构型展出。",
+      "sourceIds": ["s1", "s2", "s3", "s6"]
+    },
+    {
+      "text": "彩虹-5 采用大展弦比机翼、V 形尾翼和推进式螺旋桨布局，前三点式起落架可收放；公开数据为翼展约 21 m、机长约 11 m、最大起飞重量 3.3 吨、任务载荷 500–1,000 kg，最大速度 300 km/h、巡航速度约 220 km/h、最大升限 8,300 m、最大续航约 40 小时（厂家和改进型宣称 60 小时以上）。机头下方可装光电转塔，机腹可配合成孔径雷达，机头大型卫星通信天线支持超视距实时视频/数据传输。",
+      "sourceIds": ["s1", "s2", "s4", "s5", "s6"]
+    },
+    {
+      "text": "彩虹-5 拥有 6 个外挂点，配双联挂架时最多可挂 16 枚对地武器（另有报道称 12 枚），可使用的弹药包括 AR 系列空地导弹和“飞腾”系列精确制导炸弹。当前武器目录未收录这些弹药，因此本档案不填写武器 ID，仅在备注中说明。",
+      "sourceIds": ["s4", "s5", "s6"]
+    },
+    {
+      "text": "2024 年 4 月，伊拉克陆军航空兵在 IQDEX 展会上公开将彩虹-5 列为在役装备，简氏称其“已订购、可能已经接收”；2026 年 2 月，简氏报道三架彩虹-5 已转场至安巴尔省阿萨德空军基地，其中一架在四个挂架上挂有导弹。公众可核实的使用记录主要来自伊拉克，中国国内用户和装备数量没有官方公开说明，因此不据此推断产量或战果。",
+      "sourceIds": ["s7", "s8"]
+    }
+  ],
+  "tags": ["察打一体无人机", "中空长航时无人机", "彩虹-5", "CH-5", "航天科技集团", "MALE", "UAV", "Rainbow 5"],
+  "occupancy": {
+    "crew": {
+      "min": 0,
+      "max": 0,
+      "note": "无人机，机上无乘员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无载人能力。"
+    },
+    "notes": "由地面站遥控或按预编程航线自主飞行。据简氏 2026 年报道，伊拉克使用的彩虹-5 地面控制站设 3 个席位，分别负责任务规划、飞行控制和载荷控制。",
+    "sourceIds": ["s1", "s2", "s7", "s8"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11,
+      "unit": "m",
+      "basis": "reported",
+      "note": "中文维基百科及公开资料列约 11 m；英文维基百科未列机长。",
+      "sourceIds": ["s2"]
+    },
+    "wingspan": {
+      "value": 21,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基百科列 21 m；中文维基百科另列 22 m，部分报道称 20 余米。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "不同来源对翼展的记载为 21–22 m，可能对应不同批次/构型；机高未见可靠公开数据，未填写。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 3300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料多列最大起飞重量约 3.3 吨；早期报道称“起飞重量可达 3.3 吨”，不同构型有差异。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "notes": "公开资料未给出可靠的固定空重；本档案以最大起飞重量和任务载荷描述其重量级别。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 1000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "任务/外挂载荷。英文维基百科列 1,000 kg，中文维基百科列最大外挂 1.33 吨；人民网 2018 年报道列任务载荷 500 kg，可能为早期型或不同任务构型。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    "notes": "6 个外挂点，配双联挂架时最多可挂 16 枚武器；公开资料列出的 AR 系列空地导弹和“飞腾”系列制导炸弹未收录于当前武器目录，因此本档案不填写武器 ID。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 300,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "人民网 2018 年报道列最大飞行速度 300 km/h；其他资料多列巡航速度 180–220 km/h。",
+      "sourceIds": ["s4"]
+    },
+    "cruiseSpeed": {
+      "value": 220,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "中文维基百科公开数据。",
+      "sourceIds": ["s2"]
+    },
+    "range": {
+      "value": 7000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "中文维基百科列新型号最大航程 5,000–7,000 km；英文维基百科称最大航程 10,000 km。两者均为公开宣传口径，未获独立核实。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 8300,
+      "unit": "m",
+      "basis": "reported",
+      "note": "人民网 2018 年报道列最大升限 8,300 m，并称换装重油发动机后升限达到 9,000 m；英文维基百科列约 9,000 m，换装约 300 kW 发动机后据称可达 12,000 m。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "notes": "长航时数据口径差异较大：人民网 2018 年称最大续航 40 小时，英文维基百科称改进型可达 60 小时，中文维基百科另有 20–30 小时的任务/空载口径；本档案不把宣传最大值当作标准任务性能。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "涡轮增压活塞发动机（早期型）；改进型据称换装约 300 kW 级活塞发动机",
+      "type": "活塞发动机（推进式；部分改型资料称换装涡桨/重油发动机）",
+      "power": {
+        "value": 300,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "300 kW 为英文维基百科所述较新型号发动机功率；早期型功率未公开，部分资料称采用航空汽油活塞发动机、改进型换用重油或涡桨发动机，均未获官方确认。",
+        "sourceIds": ["s1", "s6"]
+      },
+      "sourceIds": ["s1", "s2", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "遥控/自主飞行控制系统与卫星数据链（具体飞控体制未公开）",
+    "features": [
+      "卫星通信天线，支持超视距实时视频/数据传输",
+      "预编程航线自主飞行与地面站遥控",
+      "光电吊舱与合成孔径雷达等任务载荷（按构型选装）",
+      "公开资料称可与 CH-3/CH-4 无人机共享数据链并协同编组"
+    ],
+    "note": "飞控余度、数据链型号和抗干扰能力未公开；上述能力来自公开宣传、航展报道和使用记录。",
+    "sourceIds": ["s1", "s2", "s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式起落架；2018 年珠海航展公开展示显示其主起落架在起飞后可收入机身内。",
+    "sourceIds": ["s6"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ch-5/hero.jpg",
+      "width": 1280,
+      "height": 957,
+      "alt": "2022 年珠海航展上静态展示的彩虹-5（CH-5）无人机，机头下方装有光电转塔",
+      "caption": "2022 年 11 月，在第十四届中国航展（珠海）上静态展示的彩虹-5 中空长航时察打一体无人机，机身可见“CH-5”标识。",
+      "author": "Infinty 0",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-5_at_Airshow_China_Zhuhai_2022.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ch-5/photo-2.jpg",
+      "width": 1280,
+      "height": 957,
+      "alt": "参考图，不是该改型本体：2022 年珠海航展上静态展示的彩虹-4（CH-4）无人机",
+      "caption": "参考图，不是该改型本体：2022 年珠海航展上静态展示的彩虹-4（CH-4）无人机。彩虹-4 是彩虹-5 之前的同系列产品，尺寸与载荷较小。",
+      "author": "Infinty 0",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-4_at_Airshow_China_Zhuhai_2022.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/ch-5/photo-3.jpg",
+      "width": 1280,
+      "height": 720,
+      "alt": "参考图，不是该改型本体：印度尼西亚空军涂装的彩虹-4B（CH-4B）无人机在地面展出",
+      "caption": "参考图，不是该改型本体：2024 年 10 月，印度尼西亚空军列装的彩虹-4B（CH-4B）无人机在雅加达独立广场参加阅兵展示。",
+      "author": "Jauhsekali",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH-4B_UAV_Indonesian_Air_Force_051024_1.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CASC Rainbow",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CASC_Rainbow",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "彩虹-5无人机",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BD%A9%E8%99%B9-5%E6%97%A0%E4%BA%BA%E6%9C%BA",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "彩虹-5无人机首飞成功",
+      "publisher": "中国航天科技集团（中国航天报）",
+      "url": "http://zhuanti.spacechina.com/n1069543/c1070622/content.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "“彩虹-5”无人机将“火眼金睛”和“金箍棒”集于一身",
+      "publisher": "人民网-军事频道",
+      "url": "http://military.people.com.cn/n1/2018/1108/c1011-30389083.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "中国航展：水、陆、空无人装备倍受关注",
+      "publisher": "中华人民共和国国防部网（央广军事）",
+      "url": "http://www.mod.gov.cn/gfbw/gfjy_index/zyhd/4829149.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "珠海航展·细品｜“炸弹卡车”彩虹-5全挂载霸气亮相",
+      "publisher": "澎湃新闻/新浪军事",
+      "url": "https://mil.sina.cn/2018-11-06/detail-ihmutuea7603265.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Iraqi Army Aviation Command identifies itself as CH-5 UAV operator",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/iraqi-army-aviation-command-identifies-itself-as-ch-5-uav-operator",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s8",
+      "title": "Iraq deploys CH-5 UAVs to Ain al-Asad",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/iraq-deploys-ch-5-uavs-to-ain-al-asad",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

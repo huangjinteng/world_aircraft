@@ -1,0 +1,121 @@
+{
+  "id": "be-200-family",
+  "name": {
+    "zh": "别里耶夫 Be-200 家族：牵牛星",
+    "en": "Beriev Be-200 family (Altair)"
+  },
+  "aliases": [
+    "Be-200 family",
+    "别-200 系列",
+    "Altair",
+    "Альтаир",
+    "Be-210",
+    "Be-220"
+  ],
+  "summary": "别里耶夫设计局与伊尔库茨克航空生产联合体合作研制的喷气式两栖多用途飞机家族，以 Be-200 灭火/多用途型为核心，发展到俄紧急情况部使用的 Be-200ChS/ES、海军搜救型 Be-200PS，以及未实现的 Be-210 客运型、Be-220 海上巡逻型和换发方案。",
+  "timeline": [
+    {
+      "id": "be-200",
+      "designation": "Be-200“牵牛星”",
+      "designationEn": "Beriev Be-200 Altair",
+      "year": "1998",
+      "status": "in-service",
+      "aircraftId": "be-200",
+      "summary": "1998 年 9 月 24 日陆上首飞、1999 年 9 月 10 日水上首飞；基本多用途型，可消防、客运、货运、搜救和海上巡逻。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "be-200chs",
+      "designation": "Be-200ChS / Be-200ES",
+      "designationEn": "Beriev Be-200ChS / Be-200ES",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "按俄罗斯紧急情况部要求研制的多用途型，首架生产型于 2003 年 7 月 31 日交付；出口型称 Be-200ES，典型 44 座。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-200e",
+      "designation": "Be-200E",
+      "designationEn": "Beriev Be-200E",
+      "status": "in-service",
+      "summary": "Be-200ES 的英语座舱出口型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-200ps",
+      "designation": "Be-200PS",
+      "designationEn": "Beriev Be-200PS",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "俄罗斯海军航空兵使用的搜索救护型，2020–2021 年交付 2 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-210",
+      "designation": "Be-210",
+      "designationEn": "Beriev Be-210",
+      "status": "cancelled",
+      "summary": "计划中的纯客运型，最多 72 座；未投入批产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-220",
+      "designation": "Be-220",
+      "designationEn": "Beriev Be-220",
+      "status": "cancelled",
+      "summary": "计划中的海上巡逻型；未投入批产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-200rr",
+      "designation": "Be-200RR",
+      "designationEn": "Beriev Be-200RR",
+      "status": "cancelled",
+      "summary": "计划换装罗尔斯·罗伊斯 BR715 发动机的西方市场型，2004 年联合研究后放弃。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-200chs-146",
+      "designation": "Be-200ChS-146",
+      "designationEn": "Beriev Be-200ChS-146",
+      "status": "cancelled",
+      "summary": "计划换装 SaM146 发动机的改型，因 SaM146 含北约国家部件及后续供应中断而搁置。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Beriev Be-200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_Be-200",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Бе-200",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5-200",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

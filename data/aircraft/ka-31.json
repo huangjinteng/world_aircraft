@@ -1,0 +1,270 @@
+{
+  "id": "ka-31",
+  "familyId": "ka-27-family",
+  "name": {
+    "zh": "卡莫夫 Ka-31",
+    "en": "Kamov Ka-31",
+    "aliases": [
+      "Ka-31",
+      "卡-31",
+      "Helix",
+      "Helix-E",
+      "Ka-29RLD",
+      "Ka-252RLD"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "kamov",
+      "role": "designer",
+      "note": "卡莫夫设计局研制，在 Ka-27/Ka-29 基础上发展；批产由库梅尔陶航空生产厂承担。"
+    },
+    {
+      "id": "russian-helicopters",
+      "role": "manufacturer",
+      "note": "现属俄罗斯直升机控股；出口型和 Ka-31R 由库梅尔陶生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1987",
+  "introduced": "1995",
+  "summary": "Ka-31（北约代号 Helix）是苏联/俄罗斯卡莫夫设计局在 Ka-27/Ka-29 基础上研制的舰载预警直升机，1987 年首飞、1995 年加入俄罗斯海军。机腹装有可收放的 E-801“眼睛”雷达天线，可探测空中和水面目标并为舰队提供目标指示，已出口中国和印度，目前仍有少量在役。",
+  "overview": [
+    {
+      "text": "1985 年，苏联海军要求研制一种能部署在航母和其他直升机舰艇上的预警直升机，以补充雅克-44 舰载预警机。新机最初称 Ka-252RLD，以 Ka-27/Ka-29 为基础，1986 年完成全尺寸模型和初步设计，1987 年首飞。1988 年开始国家试验，1990–1991 年在“库兹涅佐夫”号航母上进行舰上试验；苏联解体后项目一度受挫，但仍于 1995 年被俄罗斯海军接受服役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Ka-31 取消了 Ka-29 的光电转塔，加长机身并改装可收放的 E-801“眼睛”L 波段雷达。6 m 宽的平板天线在机腹下方以每秒一周的速度旋转，可同时跟踪 40 个目标，对战斗机类目标的探测距离约 110 km、对舰船约 200 km，数据通过数据链传给舰艇。为给雷达和任务设备供电，机上增设 TA-8Ka 辅助动力装置；起落架可收起以避免干扰天线；动力为两台 TV3-117VMA 涡轴发动机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Ka-31 的出口型先后交付印度（1999、2001、2009 年分批订购，共 14 架）和中国（2008 年订购 9 架，2010–2011 年交付）。俄罗斯海军使用 Ka-31R，另在 Ka-31R 基础上发展了陆基型 Ka-35。英文资料列机组 2 人，俄文资料列 3 人，两者存在差异。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "预警直升机",
+    "舰载直升机",
+    "共轴双旋翼",
+    "Ka-31",
+    "Helix",
+    "卡-31",
+    "雷达哨戒"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3,
+      "note": "英文资料列 2 人；俄文资料列 3 人"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.25,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身长；旋翼折叠时长约 12.5 m，俄文资料列机身长 11.6 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 15.9,
+      "unit": "m",
+      "basis": "reported",
+      "note": "两副三叶共轴反转旋翼，每副直径 15.9 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5.6,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列 5.5 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "机身宽约 3.8 m；机腹雷达天线直径约 6 m。"
+  },
+  "weights": {
+    "empty": {
+      "value": 5520,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 12500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文资料列 12,500 kg；俄文资料列正常起飞 11,400 kg、最大 12,500 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 250,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 205,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料列 220 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 600,
+      "unit": "km",
+      "basis": "reported",
+      "note": "雷达天线收起、最大燃油；俄文资料列实用航程 680 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列动态升限 5,000 m、静升限 3,500 m；部分报道以 3,500 m 作为典型巡逻高度。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV3-117VMA",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1864,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台起飞/应急功率 1,864 kW（2,500 hp）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式共轴旋翼操纵，配自动导航与悬停稳定系统",
+    "features": [
+      "共轴反转三叶旋翼，无尾桨",
+      "可收放起落架，避免干扰雷达",
+      "机腹可旋转/收放 E-801 雷达天线",
+      "自动悬停与航路跟踪"
+    ],
+    "notes": "机体沿用 Ka-27/29 的共轴旋翼与传动体系，针对旋转天线增加了专用导航稳定设备。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "other",
+    "retractable": true,
+    "wheelConfig": "四点式：前二后二",
+    "notes": "可收放；旋翼工作时起落架收起并贴合机身，避免遮挡旋转雷达。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ka-31/hero.jpg",
+      "width": 1024,
+      "height": 679,
+      "alt": "俄罗斯海军一架卡-31 预警直升机飞行中",
+      "caption": "俄罗斯海军一架 Ka-31 预警直升机飞行中（2005 年）。",
+      "author": "Dmitriy Pichugin",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Navy_Kamov_Ka-31.jpg",
+      "sourceTitle": "File:Russian Navy Kamov Ka-31.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ka-31/photo-2.jpg",
+      "width": 1024,
+      "height": 682,
+      "alt": "2007 年莫斯科航展上的卡-31 预警直升机",
+      "caption": "2007 年莫斯科航展（MAKS-2007）上的 Ka-31 预警直升机。",
+      "author": "jno",
+      "license": {
+        "name": "CC BY-SA 1.0",
+        "url": "https://creativecommons.org/licenses/by-sa/1.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ka-31-2007.jpg",
+      "sourceTitle": "File:Ka-31-2007.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kamov Ka-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-31",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ка-31",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-31",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "an-10-family",
+  "name": {
+    "zh": "安-10 家族",
+    "en": "Antonov An-10 family"
+  },
+  "aliases": [
+    "An-10",
+    "安-10",
+    "Ukraina",
+    "Cat"
+  ],
+  "summary": "从“产品U”原型到 An-10A、An-10TS 军用型和未实现的加长方案，安东诺夫第一款四发涡桨客机见证了苏联支线客机的大型化尝试。",
+  "timeline": [
+    {
+      "id": "an-10-prototype",
+      "designation": "An-10 原型",
+      "designationEn": "Antonov An-10 prototype",
+      "year": "1957",
+      "status": "prototype",
+      "summary": "1955年底启动的“产品U”四发客机，1957年3月7日首飞。原型采用 An-8 的布局但机身加大、改用圆形截面增压客舱，早期装 NK-4 发动机，后改 AI-20。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-10",
+      "designation": "An-10",
+      "designationEn": "Antonov An-10",
+      "year": "1959",
+      "status": "retired",
+      "aircraftId": "an-10",
+      "summary": "1959年7月22日由苏联民航投入莫斯科—辛菲罗波尔航线，早期85座，装 AI-20A 或 NK-4 发动机；共建造104架（含原型和静力试验机体），1972年后逐步退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-10a",
+      "designation": "An-10A",
+      "designationEn": "Antonov An-10A",
+      "year": "1959",
+      "status": "retired",
+      "summary": "1959年12月起生产的改进型，装 AI-20K 发动机，减重并提高商载，座位增至89–100座；后续高密度布局可达117–118座，1962年单机改装达132座。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-10ts",
+      "designation": "An-10TS",
+      "designationEn": "Antonov An-10TS",
+      "status": "retired",
+      "summary": "军用运输/救护型，共订购45架，其中38架曾借给民航使用；可载约100名伞兵或14,000千克货物。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-10b",
+      "designation": "An-10B（132座型）",
+      "designationEn": "Antonov An-10B",
+      "year": "1962",
+      "status": "retired",
+      "summary": "1962年改装的132座高密度型，增加客舱排数和座椅，尾部及燃油系统也有改动；仅制造1架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-10kp",
+      "designation": "An-10KP",
+      "designationEn": "Antonov An-10KP",
+      "status": "retired",
+      "summary": "由1架 An-10（CCCP-11854）改装的空中指挥所，长期驻东德施佩伦贝格机场。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-10v",
+      "designation": "An-10V / An-16",
+      "designationEn": "Antonov An-10V / An-16",
+      "year": "1963",
+      "status": "planned",
+      "summary": "加长机身、加大客舱的174座方案，可载174人在1,600千米航程或128人在3,000千米航程使用；1963年开始研究但从未建造。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-10",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1368039192"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-10",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-10",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

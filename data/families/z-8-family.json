@@ -1,0 +1,139 @@
+{
+  "id": "z-8-family",
+  "name": {
+    "zh": "直-8 系列",
+    "en": "Changhe Z-8 family"
+  },
+  "aliases": ["Z-8 系列", "直-8/直-18 系列", "Zhi-8 family"],
+  "summary": "直-8 是昌河飞机工业集团在法国 SA 321“超黄蜂”基础上测绘仿制的三发大型运输直升机，历经国产化、换发、航电升级和高原型、宽体型发展，形成直-8A/B/G/L 与直-18 等型号，覆盖海陆空多军种运输、搜救和特种任务。",
+  "timeline": [
+    {
+      "id": "z-8",
+      "designation": "直-8",
+      "designationEn": "Changhe Z-8",
+      "year": "1985",
+      "status": "in-service",
+      "summary": "在法国 SA 321“超黄蜂”基础上测绘仿制的三发大型运输直升机，1985 年 12 月 11 日首飞，1989 年 8 月首架运输型交付海军，1994 年完成设计定型；早期产量约十余架，主要供海军航空兵使用。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "z-8a",
+      "designation": "直-8A",
+      "designationEn": "Changhe Z-8A",
+      "year": "1995",
+      "status": "in-service",
+      "summary": "面向空军和陆航的国产化运输型，据公开报道 1995 年 12 月 22 日首飞、1999 年通过技术鉴定、2002 年前后装备陆军航空兵；通过减重、取消浮筒和换用涡轴-6A 等措施改善高原与悬停性能，但受发动机和高原能力限制，产量不高。",
+      "sourceIds": ["f2", "f5"]
+    },
+    {
+      "id": "z-8b",
+      "designation": "直-8B",
+      "designationEn": "Changhe Z-8B",
+      "status": "in-service",
+      "summary": "陆军运输型，在直-8A/直-8F 基础上改进，采用数字化座舱与电子飞行控制系统并取消浮筒；公开资料未给出其确切首飞年份，该型已批量装备陆军航空兵，与米-17 系列共同承担运输任务。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "z-8g",
+      "designation": "直-8G（直-18A）",
+      "designationEn": "Changhe Z-8G",
+      "year": "2014",
+      "status": "in-service",
+      "aircraftId": "z-8g",
+      "summary": "直-8/直-18 系列的高原型运输型，换装三台涡轴-6C 发动机与玻璃座舱，2014 年首飞，2018 年前后服役，2019 年 10 月天津直博会首次公开亮相。",
+      "sourceIds": ["f6", "f7", "f8"]
+    },
+    {
+      "id": "z-18",
+      "designation": "直-18",
+      "designationEn": "Changhe Z-18",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "以直-8F 为基础的大改型，重新设计机身下部并采用复合材料旋翼和玻璃座舱；2014 年公开，发展出直-18A 运输/高原型、直-18F 反潜型和直-18J 预警型。",
+      "sourceIds": ["f6", "f7"]
+    },
+    {
+      "id": "z-8l",
+      "designation": "直-8L",
+      "designationEn": "Changhe Z-8L",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "宽体运输型，机身货舱宽度由 1.8 m 增至 2.4 m，并把燃油箱系统移至机身两侧短翼内，可搭载“山猫”全地形车；2017 年底首飞，2019 年首次曝光，2020 年起交付部队，优先装备空中突击部队。",
+      "sourceIds": ["f1", "f9"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Changhe Z-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "直-8",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "中国大型运输直升机从这里起飞",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com/mobile/c/2024-11-26/604390.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "老兵新传 | 直8从运输机到多任务“平台”",
+      "publisher": "中国航空新闻网（中国航空报）",
+      "url": "https://www.cannews.com.cn/chanye/2026/03-26/PDAAwK6D.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "大器晚成—中国海军直8系列直升机",
+      "publisher": "网易军事",
+      "url": "https://m.163.com/local/article/5HDJP3ES00011232.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Changhe Z-18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-18",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f7",
+      "title": "China Introduces New Transport Helicopter",
+      "publisher": "Aviation International News (AIN)",
+      "url": "https://www.ainonline.com/aviation-news/defense/2018-01-10/china-introduces-new-transport-helicopter",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "海拔4500米以上可起飞，最高能飞6000米的直-8G亮相直博会",
+      "publisher": "央视网",
+      "url": "http://news.cctv.com/2019/10/11/ARTI8Ws7zE1pwjQK8Aqs5lbb191011.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "直8L宽体直升机曝光 优先服役我军空中突击部队(图)",
+      "publisher": "新浪军事（观察者网）",
+      "url": "http://mil.news.sina.com.cn/china/2020-08-20/doc-iivhvpwy2050287.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

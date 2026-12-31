@@ -1,0 +1,348 @@
+{
+  "id": "pe-3",
+  "familyId": "pe-2-family",
+  "name": {
+    "zh": "佩-3",
+    "en": "Petlyakov Pe-3",
+    "aliases": [
+      "Pe-3",
+      "佩-3",
+      "Pe-3bis",
+      "Petlyakov Pe-3bis"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "petlyakov",
+      "role": "prime",
+      "note": "彼得利亚科夫设计局在 Pe-2 基础上改进；第39厂（莫斯科，后撤往伊尔库茨克）和第22厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1941-08-07",
+  "introduced": "1941",
+  "retired": "1945",
+  "summary": "佩-3是彼得利亚科夫设计局在佩-2俯冲轰炸机基础上改装的远程重型战斗机与夜间战斗机，1941年8月首飞，共生产约360架。它以 Pe-2 的机体加装燃油、机枪和机炮，战时承担要地防空、护航和侦察任务，1945年前后退役。",
+  "overview": [
+    {
+      "text": "1941年7月德军夜袭莫斯科后，苏联急需一种能立即投产的远程重型战斗机。彼得利亚科夫设计局在佩-2基础上用极短时间完成改装：取消俯冲减速板、增加燃油、强化机头和机背火力。原型机于1941年8月7日首飞，随后在第39厂投产；1942年起转产改进的 Pe-3bis，1944年由第22厂完成最后一批，累计约360架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Pe-3保留 Pe-2 的全金属双发下单翼、双垂尾和后三点起落架布局，装两台 M-105RA 液冷V12发动机。Pe-3bis 的典型武装为1门20毫米 ShVAK 机炮、2挺12.7毫米 UBK 机身机枪、1挺12.7毫米 UBT 机背机枪和1挺7.62毫米 ShKAS 尾机枪；机内弹舱可带约700千克炸弹，部分飞机还加装 RS-82/RS-132 火箭弹导轨。取消俯冲减速板并增加燃油后，Pe-3 的航程和留空时间优于 Pe-2，但机动性和俯冲轰炸能力有所取舍。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Pe-3最初装备第95高速轰炸机团，随后改称第95战斗机团并编入莫斯科防空军，第9、40、54、208、511等团也曾使用。早期飞机缺乏正面装甲、战损较大，后续生产大多交给侦察部队，也有少数用于夜间拦截和护航。1942年起在 Pe-3 上试验 Gneiss-2 机载雷达，芬兰曾缴获1架（PE-301）并用于侦察；1945年前后该型从苏军退役。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "重型战斗机",
+    "夜间战斗机",
+    "Pe-3",
+    "佩-3",
+    "彼得利亚科夫",
+    "二战",
+    "苏联空军",
+    "heavy fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员和领航员/射手"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.66,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 17.13,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.93,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文规格未列高度；俄文资料列 Pe-3 高度3.93 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 40.5,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 5858,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Pe-3bis 空重；俄文资料列 Pe-3 为5,730 kg、Pe-3bis 为5,815 kg，口径略有差异。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格列 gross weight 8,000 kg；俄文资料列正常起飞7,880 kg、Pe-3bis 最大起飞7,870 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "不同生产批次和燃油/挂载构型下重量差异较大。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 530,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "5,050 m 高度；俄文资料给5,000 m 高度535 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料给2,150 km，可能对应不同载油和任务剖面。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9100,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文规格值；不同资料约9,000–9,100 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 9.3,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "notes": "性能为 Pe-3bis 公开数据；实际性能受批次、发动机状态和挂载影响。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov M-105RA",
+      "type": "液冷 V12 活塞发动机",
+      "power": {
+        "value": 820,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约820 kW；俄文资料给 M-105R 1,100 hp、Pe-3bis 的 VK-105PF2 为1,210 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "三叶恒速螺旋桨；发动机短舱后部兼作主起落架舱。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": [
+      "副翼、升降舵和方向舵由机械传动",
+      "配平调整片可调",
+      "未采用电传飞控"
+    ],
+    "notes": "基于 Pe-2 的机械操纵布局；Pe-3 拆除了俯冲减速板并增加燃油，主操纵面仍为机械传动。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主轮向后收入发动机短舱，尾轮可收放",
+    "notes": "主起落架为双支柱结构，着陆特性对飞行员要求较高。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常投弹构型最大约700 kg（2×250 kg 机身挂架 + 2×100 kg 发动机短舱挂架）；俄文资料另列战斗载荷400 kg、过载700 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "internalStations": 4,
+    "gun": "1× 20 mm ShVAK 机炮（机头，250发）；2× 12.7 mm UBK 机枪（机身，共500发）；1× 12.7 mm UBT 机枪（机背，300发）；1× 7.62 mm ShKAS 机枪（尾锥，250发，后期拆除）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "发动机短舱内的挂架各挂1枚100 kg 炸弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "机身弹舱挂架可各挂1枚250 kg 炸弹，与2枚100 kg 炸弹合计约700 kg。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "部分飞机在翼下加装4–6枚 RS-82/RS-132 火箭弹导轨，用于对地攻击。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "rs-132",
+        "roles": [
+          "air-to-ground",
+          "anti-ship"
+        ],
+        "integration": "integrated",
+        "note": "与 RS-82 共用翼下导轨，用于对地和对舰攻击。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "Pe-3 拆除了 Pe-2 的俯冲减速板和部分弹舱挂架，最大载弹量降至约700 kg；部分飞机尾部装有 DAG-10 航空榴弹发射器，后期生产批次还拆除过尾机枪和部分机炮。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pe-3/hero.jpg",
+      "width": 600,
+      "height": 316,
+      "alt": "佩-3双发重型战斗机的历史照片，可见双发、发动机短舱和机背机枪塔",
+      "caption": "佩-3（Pe-3）重型/夜间战斗机的历史照片。",
+      "author": "anonimus",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petljakov_Pe_3-4.jpg",
+      "sourceTitle": "File:Petljakov Pe 3-4.jpg"
+    },
+    {
+      "id": "three-view",
+      "type": "orthographic",
+      "src": "/media/aircraft/pe-3/three-view.jpg",
+      "width": 768,
+      "height": 986,
+      "alt": "佩-3三视图线图，包含正视、俯视与侧视",
+      "caption": "佩-3三视图（原图日期标注1941年9月9日；CC0 发布）。",
+      "author": "anonimus",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petljakov_Pe-3_draw.gif",
+      "sourceTitle": "File:Petljakov Pe-3 draw.gif"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Petlyakov Pe-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393416200"
+    },
+    {
+      "id": "s2",
+      "title": "Пе-3",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

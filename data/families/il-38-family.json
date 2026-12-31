@@ -1,0 +1,80 @@
+{
+  "id": "il-38-family",
+  "name": {
+    "zh": "伊尔-38 反潜巡逻机系列",
+    "en": "Ilyushin Il-38 family (May)"
+  },
+  "aliases": [
+    "Il-38 family",
+    "Il-38",
+    "Il-38N",
+    "Il-38SD",
+    "Ил-38",
+    "May",
+    "Dolphin"
+  ],
+  "summary": "由 Il-18 涡桨客机改装的远程反潜/海上巡逻机家族，1961年首飞、1967年服役；包括基础型 Il-38、空中受油试验型 Il-38M、印度升级型 Il-38SD 和俄罗斯 Il-38N，曾出口印度，并长期在北极、太平洋和印度洋方向执行海上巡逻任务。",
+  "timeline": [
+    {
+      "id": "il-38",
+      "designation": "伊尔-38",
+      "designationEn": "Ilyushin Il-38 (May)",
+      "year": "1961",
+      "status": "in-service",
+      "aircraftId": "il-38",
+      "summary": "反潜/海上巡逻基础型，1961年9月28日首飞、1967年服役，1967–1972年生产；装4台 AI-20M，机头下方装“Berkut”搜索雷达，尾部装磁异探测仪，俄罗斯海军经升级后仍在使用。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "il-38m",
+      "designation": "伊尔-38M",
+      "designationEn": "Ilyushin Il-38M",
+      "status": "prototype",
+      "summary": "加装空中受油探管的试验型，用于验证探头—锥套加油系统，系统最终未被采用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-38sd",
+      "designation": "伊尔-38SD",
+      "designationEn": "Ilyushin Il-38SD",
+      "status": "retired",
+      "summary": "印度海军的升级型，装 Sea Dragon 搜索跟踪系统，可挂 Kh-35E 反舰导弹；印度海军自1977年起共使用7架 Il-38，其中3架升级为 SD 标准，2023年10月31日全部退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-38n",
+      "designation": "伊尔-38N",
+      "designationEn": "Ilyushin Il-38N",
+      "status": "in-service",
+      "summary": "俄罗斯海军的现代化升级型，装 Novella-P-38 搜索跟踪系统，公开资料称对空探测约90千米、对海跟踪半径约320千米、可同时跟踪32个目标；已交付8架，2017年报道称海军计划升级约30架。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ил-38",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-38",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "mi-6",
+  "familyId": "mi-6-family",
+  "name": {
+    "zh": "米尔 Mi-6",
+    "en": "Mil Mi-6",
+    "aliases": [
+      "Mi-6",
+      "米-6",
+      "Hook",
+      "钩子",
+      "Hook-A",
+      "V-6"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "mil",
+      "role": "designer",
+      "note": "米尔设计局（OKB-329）研制；1959–1980 年在莫斯科第 23 厂和罗斯托夫第 168 厂批产（生产厂未在组织目录中单列）。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1957-06-05",
+  "summary": "Mi-6（北约代号 Hook）是苏联米尔设计局研制的重型运输直升机，1957 年 6 月 5 日首飞、1959 年起批产，曾是当时世界上最大、最快的量产直升机。它装两台 D-25V 涡轴发动机，可载 70 名士兵或 12,000 kg 内部货物，并借助短翼提高巡航升力，长期承担苏军和民航的重型运输任务，俄罗斯于 2002 年将其停飞。",
+  "overview": [
+    {
+      "text": "Mi-6 源自 1954 年苏联部长会议提出的重型运输直升机要求，设计局代号 V-6（产品 50）。首架原型 1957 年 6 月 5 日首飞，最初装两台 TV-2VM 涡轴发动机，第二架起换装 D-25V。批量生产于 1959 年开始，先后在莫斯科第 23 厂和罗斯托夫第 168 厂进行，持续到 1980 年 Mi-26 投产后才结束，俄文资料称共生产约 926 架。Mi-6 创造过多项世界速度与载重纪录。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "该机采用五叶 35 m 主旋翼、四叶尾桨和两台 D-25V 涡轴发动机；机身两侧短翼在巡航时可提供约 20% 的升力。后部蚌壳式货舱门和跳板便于装卸车辆和大型货物。机组 6 人，可载 70 名士兵、90 名乘客或 41 副担架，内部最大载重 12,000 kg，外挂吊载 8,000 kg；领航员舱可装 12.7 mm A-12.7 机枪。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Mi-6 长期是苏联军队和 Aeroflot 的主力重型运输直升机，并出口阿尔及利亚、埃及、印度尼西亚、伊拉克、越南等国。除运输型外还发展出 Mi-6A、Mi-6T、Mi-6PS 搜救型、Mi-6PZh 消防型、Mi-6VzPU/Mi-22 空中指挥所等改型。俄罗斯于 2002 年 10 月因适航证被撤销而停飞；乌兹别克斯坦等国据称仍有少量残存，但已无规模使用。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "重型运输直升机",
+    "Mi-6",
+    "Hook",
+    "米-6",
+    "涡轴",
+    "纪录直升机"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 6,
+      "max": 6,
+      "note": "飞行员、副驾驶、领航员、随机工程师、无线电员、随机机械员"
+    },
+    "passengers": {
+      "typical": 90,
+      "max": 90,
+      "note": "客运型可载 90 人"
+    },
+    "troops": {
+      "typical": 70,
+      "max": 70,
+      "note": "军用运输型亦可载 41 副担架和 2 名医护"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 33.165,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身加尾梁长度；含旋翼总长约 41.74 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 35,
+      "unit": "m",
+      "basis": "reported",
+      "note": "五叶主旋翼；尾桨直径约 6.3 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 9.156,
+      "unit": "m",
+      "basis": "reported",
+      "note": "停机高度。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "短翼面积 35 m²，用于提高巡航升力；主旋翼面积 962.1 m²。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 44000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 40,500 kg；最大允许起飞重量 44,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部最大货物 12,000 kg；外挂吊载最大 8,000 kg（受起飞重量限制）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 300,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 250,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 970,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,000 m 高度、40,500 kg 起飞重量条件下。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 1450,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 4500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "42,500 kg 以下；更重时约 3,000 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Soloviev D-25V",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 4100,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台起飞功率 4,100 kW（5,500 shp）；3,100 m、250 km/h 时约 2,312 kW。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式主旋翼操纵，配四通道自动驾驶仪",
+    "features": [
+      "五叶主旋翼与四叶尾桨",
+      "两台涡轴发动机经共同主减速器驱动",
+      "短翼在巡航时提供约 20% 升力",
+      "四通道自动驾驶仪（AP-31/AP-34 系列）"
+    ],
+    "notes": "操纵系统为不可逆液压助力，自动驾驶仪仅作有限权限修正；主旋翼桨叶带加温防冰。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定前三点式，双前轮和低压主轮；尾梁下方有辅助尾橇。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-6/hero.jpg",
+      "width": 1024,
+      "height": 621,
+      "alt": "1965 年巴黎航展上展示的苏联民航 Mi-6（CCCP-06174）",
+      "caption": "苏联民航 Aeroflot 的 Mi-6（CCCP-06174）在 1965 年巴黎航展上展出。",
+      "author": "RuthAS",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-6_CCCP-06174_LEB_19.06.65_edited-3.jpg",
+      "sourceTitle": "File:Mil Mi-6 CCCP-06174 LEB 19.06.65 edited-3.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/mi-6/flight.jpg",
+      "width": 1085,
+      "height": 723,
+      "alt": "一架停放在奥拉宁堡机场的米尔 Mi-6 重型运输直升机",
+      "caption": "一架停放在奥拉宁堡机场的 Mi-6 重型运输直升机。",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi-6_(cropped).jpg",
+      "sourceTitle": "File:Mi-6 (cropped).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ми-6",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

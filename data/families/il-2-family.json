@@ -56,6 +56,7 @@
       "designationEn": "Ilyushin Il-10",
       "year": "1944",
       "status": "retired",
+      "aircraftId": "il-10",
       "summary": "Il-2的后继型号，1944年4月18日首飞，战后继续生产并出口；Il-2与Il-10合计生产42,330架，捷克斯洛伐克还按许可证生产Avia B-33。",
       "sourceIds": ["f1", "f5"]
     }

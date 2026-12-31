@@ -1,0 +1,112 @@
+{
+  "id": "j-6-family",
+  "name": { "zh": "歼-6 系列", "en": "Shenyang J-6 family" },
+  "aliases": ["J-6", "歼-6", "歼-6 系列", "Farmer", "F-6"],
+  "summary": "沈阳飞机厂在米格-19 基础上仿制发展的双发超音速歼击机家族，涵盖昼间型歼-6/J-6C、全天候截击型歼-6A/J-6D、双座教练型歼教-6和战术侦察型歼侦-6等；1958 年首飞，1964 年起批量交付，累计生产数千架，曾是中国空军数量最多的主力机型，2010 年正式退出空军编制序列，部分机体后改为无人机使用。",
+  "timeline": [
+    {
+      "id": "j-6",
+      "designation": "J-6",
+      "designationEn": "Shenyang J-6",
+      "year": "1959",
+      "status": "retired",
+      "summary": "歼-6系列的基本型（工厂产品 47，东风-102/59 式），以米格-19S 为蓝本；1959 年 9 月 30 日首飞，后因质量问题返修，1963 年按米格-19S 资料重新试制定型；1986 年停产，2010 年 6 月 12 日正式退出空军编制序列。",
+      "sourceIds": ["f1", "f2", "f3", "f4"]
+    },
+    {
+      "id": "j-6a",
+      "designation": "J-6A",
+      "designationEn": "Shenyang J-6A",
+      "year": "1958",
+      "status": "retired",
+      "summary": "全天候截击型，按米格-19P 试制，1958 年 12 月 17 日首飞；装截击雷达，早期批次质量不稳定、未获部队认可，后重新试制；出口编号 F-6A，已退役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "j-6c",
+      "designation": "J-6C",
+      "designationEn": "Shenyang J-6C",
+      "year": "1963",
+      "status": "retired",
+      "aircraftId": "j-6c",
+      "summary": "歼-6丙（工厂产品 55，出口型 F-6C），米格-19S 昼间型的改进生产型，装 3 门 30 mm 机炮并在垂尾根部加装减速伞；1963 年 9 月首飞、12 月定型，1964 年起交付，累计产量约 3,562 架；已退役。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5"]
+    },
+    {
+      "id": "j-6d",
+      "designation": "J-6D",
+      "designationEn": "Shenyang J-6D",
+      "status": "retired",
+      "summary": "在歼-6A 基础上发展的雷达截击型，将雷达罩移到进气道分隔板以容纳国产雷达；英文资料亦称 J-6Xin/J-6III，中文维基百科另记其 1963 年首飞、仅少量生产、改用涡喷-6A 并保留 1 门机炮，首飞年份与产量尚无共识。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "jj-6",
+      "designation": "JJ-6（歼教-6）",
+      "designationEn": "Shenyang JJ-6",
+      "year": "1970",
+      "status": "retired",
+      "summary": "双座教练型，机身加长 84 cm 以容纳第二座舱，保留 1 门 30 mm 机炮；1970 年 11 月 6 日首飞，出口编号 FT-6，已退役。",
+      "sourceIds": ["f1", "f6"]
+    },
+    {
+      "id": "jz-6",
+      "designation": "JZ-6（歼侦-6）",
+      "designationEn": "Shenyang JZ-6",
+      "year": "1967",
+      "status": "retired",
+      "summary": "战术侦察型，以机身照相设备舱替代机炮；1967 年 5 月首飞，出口编号 FR-6，部分飞机服役至 2006 年前后。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Shenyang J-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "歼-6",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "峥嵘75 | 1958年超声速歼击机歼6首飞",
+      "publisher": "中国航空新闻网",
+      "url": "https://www.cannews.com.cn/guanzhu/2026/03-18/514zX0GD.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "国产歼6战机正式退出空军编制序列",
+      "publisher": "央广网（新浪财经转载）",
+      "url": "https://finance.sina.cn/sa/2010-06-12/detail-ikkntiam5437461.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Shenyang J-6 / F-6 Farmer Fighter Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/shenyangj6-f6fighter/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f6",
+      "title": "J-6 (Jianjiji-6 Fighter aircraft 6) / F-6",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/j-6-specs.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "z-8g",
+  "familyId": "z-8-family",
+  "name": {
+    "zh": "直-8G",
+    "en": "Changhe Z-8G",
+    "aliases": ["Z-8G", "直-8G", "直-8高原型", "Z-18A", "直-18A"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "changhe-aircraft",
+      "role": "prime",
+      "note": "昌河飞机工业集团生产；中国直升机设计研究所（602 所）参与直-8 系列研制"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2014",
+  "introduced": "2018",
+  "summary": "直-8G 是昌河飞机工业集团在直-8/直-18 系列基础上发展的大型高原运输直升机，换装三台涡轴-6C 发动机并采用玻璃座舱与综合化航电，可在高海拔、低气压环境下执行人员、物资和吊挂运输。",
+  "overview": [
+    {
+      "text": "直-8G 是直-8 家族的高原型。直-8 系列自 1985 年首飞后不断改进改型，航空工业称已形成 40 多个改型；直-8G 在研制中曾称直-18、直-18A，后按高原用途改称直-8G（“G”指高原）。该机于 2014 年首飞，2018 年 1 月前后已由解放军投入使用；2019 年 10 月 10 日首次在天津直博会公开亮相。",
+      "sourceIds": ["s1", "s2", "s4", "s6", "s10"]
+    },
+    {
+      "text": "与早期直-8 相比，直-8G 换装三台涡轴-6C 涡轴发动机（单台约 1,300 kW），最大起飞重量 13.8 吨，采用全玻璃化座舱、综合化航电和机头地形跟踪雷达，机身尾部保留尾门/尾跳板，可运载人员、担架、小型车辆或执行外吊任务。公开资料称其可载 27–30 名官兵或 5 吨货物，载 5 吨货物时航程约 1,000 公里。",
+      "sourceIds": ["s1", "s2", "s5", "s7", "s8"]
+    },
+    {
+      "text": "高原性能是直-8G 的重点：央视网 2019 年报道称该机可在海拔 4,500 米以上起飞、最高能飞 6,000 米；外媒报道则称直-18A 在青藏高原试飞中曾达到约 9,000 米高度，两者可能分别对应使用升限与试飞记录。航空工业称直-8G 是中国首款国产高原直升机，也是国内首次装配防除冰设备并完成防除冰喷洒塔定型试验考核的直升机；其具体产量和部队编制未公开。",
+      "sourceIds": ["s1", "s2", "s3", "s6"]
+    }
+  ],
+  "tags": ["运输直升机", "高原直升机", "直-8G", "Z-8G", "13吨级", "国产直升机", "plateau helicopter"],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3,
+      "note": "公开资料一般列为 2–3 人：正副驾驶，部分任务编有随机机械师/机务长。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "军用运输直升机，按兵员/物资运输配置，不设旅客座位。"
+    },
+    "troops": {
+      "typical": 27,
+      "max": 30,
+      "note": "直-18A/直-8G 公开资料称可载 27–30 名官兵或 15 副担架；直-8 早期型可载 27 名全副武装士兵或 39 名无武装人员。"
+    },
+    "notes": "机舱可运载人员、担架、小型车辆或货物，并可外吊轻型装备；不同构型的座椅和担架配置不同。",
+    "sourceIds": ["s1", "s5", "s7"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 23.05,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-18 系列公开数据（含旋翼的机体总长）；直-8G 具体尺寸未由官方单独公布。",
+      "sourceIds": ["s1"]
+    },
+    "rotorDiameter": {
+      "value": 19,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-18 系列五叶主旋翼直径；早期直-8 主旋翼直径为 18.9 m。",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 7,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-18 系列公开数据；直-8 基本型公开数据为 6.66 m。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "直-8G/直-18A 的尺寸来自直-18 系列公开资料，不同来源对是否含旋翼、尾桨的计量口径不一。"
+  },
+  "weights": {
+    "empty": {
+      "value": 7000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-18 系列公开空重；直-8A 为 7,095 kg，直-8G 换装新发动机和航电后空重未公布。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 13800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-8G/直-18A 为 13.8 吨级；AIN 与直-18 公开资料均列此值。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "直-8 早期型最大起飞重量为 13,000 kg（内载燃油时约 10,592 kg）；直-8G 的 13,800 kg 为直-18 系列公开数据。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 5000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-18A 公开数据：载 5 吨货物时航程可达约 1,000 公里；另有报道称其最大外吊能力约 5 吨。",
+      "sourceIds": ["s1", "s5"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 336,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "直-18 系列公开数据；直-8G 量产型在不同高度、挂载下的实际速度会降低。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载 5 吨货物时航程约 1,000 公里（直-18A 公开数据）；新浪 2018 年报道也列最大航程约 1,000 公里。",
+      "sourceIds": ["s1", "s5"]
+    },
+    "serviceCeiling": {
+      "value": 6000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "央视网 2019 年报道称直-8G 可在海拔 4,500 米以上起飞、最高能飞 6,000 米；直-18A 高原试飞曾达约 9,000 米，官方未给出统一口径。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "notes": "直-8G 的高原性能数据官方公布有限，以上数值为公开报道和直-18 系列资料；最大速度、航程与升限可能因发动机批次、挂载和试飞条件不同而变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "WZ-6C（涡轴-6C）",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1300,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约 1,300 kW（约 1,740 shp）；早期直-8 使用涡轴-6，单台最大起飞功率约 1,128 kW。",
+        "sourceIds": ["s1", "s8"]
+      },
+      "sourceIds": ["s1", "s8"]
+    }
+  ],
+  "flightControl": {
+    "system": "综合化航电与玻璃座舱，配自动飞行控制/增稳系统（具体飞控体制未公开）",
+    "features": ["全玻璃化座舱", "综合化航电系统", "机头地形跟踪雷达", "尾门/尾跳板布局"],
+    "note": "公开资料多强调直-8G 采用玻璃座舱和数字化航电，但官方未公布飞控余度、是否采用电传操纵等细节；本档案仅记录可核实的座舱、雷达与布局特征。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "直-18/直-8G 报道采用可收放式起落架；早期直-8 为不可收放前三点式，起落架位于机身两侧短翼/浮筒下方。",
+    "sourceIds": ["s9", "s10"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/z-8g/hero.jpg",
+      "width": 1280,
+      "height": 1707,
+      "alt": "参考图，不是该改型本体：海军型直-18 运输直升机吊挂轻型车辆飞行",
+      "caption": "参考图，不是该改型本体：2024 年珠海航展期间进行吊挂演示的海军型直-18 运输直升机。直-18 与直-8G 同属直-8 发展谱系，但并非直-8G 本体。",
+      "author": "Z3144228",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-18_China_Navy.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/z-8g/photo-2.png",
+      "width": 1280,
+      "height": 587,
+      "alt": "参考图，不是该改型本体：2024 年珠海航展地面上的直-8L 宽体运输直升机",
+      "caption": "参考图，不是该改型本体：2024 年珠海航展上的直-8L 宽体运输直升机。直-8L 是直-8 家族的宽体改型，与高原型直-8G 不同。",
+      "author": "中国新闻社",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-8l_cns_2024.png",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/z-8g/photo-3.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "参考图，不是该改型本体：2025 年长春航空展上静态展示的直-8KA 运输直升机",
+      "caption": "参考图，不是该改型本体：2025 年空军航空开放活动（长春航空展）上静态展示的直-8KA 运输直升机。直-8KA 为空军型，并非高原型直-8G。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z-8KA_at_China%27s_Air_Force_Aviation_Open_Activity_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Changhe Z-18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-18",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "China Introduces New Transport Helicopter",
+      "publisher": "Aviation International News (AIN)",
+      "url": "https://www.ainonline.com/aviation-news/defense/2018-01-10/china-introduces-new-transport-helicopter",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "老兵新传 | 直8从运输机到多任务“平台”",
+      "publisher": "中国航空新闻网（中国航空报）",
+      "url": "https://www.cannews.com.cn/chanye/2026/03-26/PDAAwK6D.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "中国大型运输直升机从这里起飞",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com/mobile/c/2024-11-26/604390.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "美媒称解放军装备新直升机直-18：用于空中突击作战",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/2018-01-14/detail-ifyqptqv9140689.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "海拔4500米以上可起飞，最高能飞6000米的直-8G亮相直博会",
+      "publisher": "央视网",
+      "url": "http://news.cctv.com/2019/10/11/ARTI8Ws7zE1pwjQK8Aqs5lbb191011.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "揭秘直8，空中灭火的“杀手锏”（图）",
+      "publisher": "人民网",
+      "url": "http://military.people.com.cn/n/2014/0711/c386701-25271301.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "AVIC AC313A conducts maiden sortie",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/helicopters/2022/05/avic-ac313a-conducts-maiden-sortie/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s9",
+      "title": "俄称中国直18直升机配最新发动机 使用复合材料",
+      "publisher": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/mil/2015/01-07/6944796.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s10",
+      "title": "Changhe Z-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

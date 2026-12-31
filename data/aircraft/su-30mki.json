@@ -1,0 +1,449 @@
+{
+  "id": "su-30mki",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-30MKI",
+    "en": "Sukhoi Su-30MKI",
+    "aliases": [
+      "Su-30MKI",
+      "苏-30MKI",
+      "Flanker-H",
+      "侧卫-H"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制并负责设计整合；印度批次由印度斯坦航空有限公司（HAL）在纳西克按许可生产（HAL 尚未收入组织目录）。"
+    },
+    {
+      "id": "irkut",
+      "role": "manufacturer",
+      "note": "俄罗斯批次由伊尔库茨克航空工厂生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-07-01",
+  "introduced": "2002",
+  "summary": "Su-30MKI 是苏霍伊为印度空军研制的双座双发多用途战斗机，1997 年 7 月 1 日首飞，2002 年起交付，由俄罗斯供应并在印度斯坦航空有限公司（HAL）按许可生产。该机采用鸭翼、三维推力矢量 AL-31FP 发动机和 N011M Bars 无源相控阵雷达，兼定制空、对地和对海打击。印度空军已接收 272 架，并正推进约 84 架的“Super Sukhoi”升级。",
+  "overview": [
+    {
+      "text": "Su-30MKI 是苏霍伊为印度空军专门研制的双座双发多用途战斗机，型号中的 I 即指印度。它在 Su-27UB 和 Su-30 基础上发展，由俄罗斯提供设计和关键系统，印度斯坦航空有限公司（HAL）在纳西克按许可生产；原型于 1997 年 7 月 1 日首飞，首架俄罗斯制造的量产机于 2002 年交付，HAL 组装的首架机于 2004 年 11 月进入印度空军服役。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "text": "该型采用三翼面布局，增加鸭翼，装 2 台带推力矢量喷管的 AL-31FP 发动机；机载 N011M“Bars”无源相控阵雷达可同时跟踪多目标并引导 R-27、R-73、R-77 等导弹，航电系统整合了俄罗斯、印度、法国和以色列设备。它兼具制空、争夺制空权和对地/对海精确打击能力，12 个外挂点、最大约 8,130 kg 载荷，是印度空军规模最大的战斗机机队；其技术路线还衍生出马来西亚 Su-30MKM、阿尔及利亚 Su-30MKA 和俄罗斯 Su-30SM。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "截至 2024 年印度已接收 272 架 Su-30MKI，2024 年 12 月又追加订购 12 架。印度正推进约 84 架的“Super Sukhoi”中期升级，计划换装有源相控阵雷达、印度国产电子战系统和新型武器，使该机服役到 2050 年代以后。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "多用途战斗机",
+    "苏-30",
+    "Su-30MKI",
+    "Flanker-H",
+    "推力矢量",
+    "印度空军",
+    "multirole-fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "串列双座：前座飞行员、后座武器系统操作员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座多用途战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.935,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 14.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 6.36,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 62,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 18400,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 38800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "典型任务重量 26,090 kg；机内燃油 9,640 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2120,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空 Mach 2.0；低空 1,350 km/h；Su-30 条目正文称带鸭翼型最大速度降至 Mach 1.75。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空；低空 1,270 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 8000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 2 次空中加油。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 17300,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 300,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 401,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31FP",
+      "type": "带推力矢量喷管的加力涡扇发动机",
+      "thrustDry": {
+        "value": 76.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "7,770 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 122.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 123 kN / 12,500 kgf。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "notes": "AL-31FP 配二维推力矢量喷管，偏转 ±15°；两台发动机外倾 32°，使推力矢量可产生俯仰、偏航和滚转力矩。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（四余度）",
+    "features": [
+      "四余度数字电传",
+      "放宽静稳定",
+      "鸭翼",
+      "三维推力矢量（AL-31FP）",
+      "自动迎角/过载限制"
+    ],
+    "notes": "鸭翼与推力矢量配合，使 Su-30MKI 具备过失速机动能力；飞控为四余度，后座可通过宽视场多功能显示器管理武器。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；前起落架双轮，主起落架单轮；机头左侧带可收放空中受油探头。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 8130,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "部分资料列约 8,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮",
+    "weapons": [
+      {
+        "weaponId": "r-77-1",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "Su-30MKI 使用 R-77（RVV-AE）主动雷达制导导弹；本目录以 r-77-1（RVV-SD）代表同一系列，型别不完全相同。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "r-27",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-27ER/ET、R-27R/T 中距空空导弹，最多 6 枚。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-73 近距空空导弹，最多 6 枚。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "kh-29",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-29T/L 电视或激光制导空地导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "kh-59",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-59ME 电视制导空地导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "kh-31",
+        "roles": [
+          "anti-ship",
+          "anti-radiation"
+        ],
+        "integration": "integrated",
+        "note": "Kh-31A 反舰型、Kh-31P 反辐射型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-8 80 mm 火箭弹（B-8 火箭巢）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "印度型常用 OFAB-250-270 等 250 kg 级炸弹；本目录以 fab-250 代表该级别。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-500T 500 kg 级通用炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "OFAB-100-120 100 kg 级高爆炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "12 个挂点（翼尖 2、翼下 6、发动机短舱下 2、机腹中线 2），部分资料称使用复合挂架可增至 14 个；最大载弹量约 8,130 kg。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-30mki/hero.jpg",
+      "width": 2200,
+      "height": 1285,
+      "alt": "印度空军苏-30MKI 战斗机在 Aero India 2011 起飞",
+      "caption": "2011 年 2 月 11 日，印度空军苏-30MKI 在班加罗尔 Aero India 2011 航展上起飞。",
+      "author": "Ministry of Defence, Government of India",
+      "license": {
+        "name": "GODL-India",
+        "url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAF_Su-30MKI_taking_off_at_Aero_India_2011.jpg",
+      "sourceTitle": "File:IAF Su-30MKI taking off at Aero India 2011.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/su-30mki/flight.jpg",
+      "width": 7360,
+      "height": 4140,
+      "alt": "印度空军苏-30MKI 战斗机在百里基地降落",
+      "caption": "2023 年 1 月 20 日，印度空军苏-30MKI 在日本百里基地降落。",
+      "author": "名古屋太郎",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:230120_Indian_Air_Force_SU-30_landing_at_Hyakuri_Air_Base.jpg",
+      "sourceTitle": "File:230120 Indian Air Force SU-30 landing at Hyakuri Air Base.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-30MKI",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-30",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-30",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Sukhoi flies first canard-equipped Su-30",
+      "publisher": "FlightGlobal (Flight International)",
+      "url": "https://www.flightglobal.com/fixed-wing/1997/07/sukhoi-flies-first-canard-equipped-su-30/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "UAC to Observe Silver Jubilee of Made-for-India Su-30MKI",
+      "publisher": "DefenceMirror",
+      "url": "https://defensemirror.com/news/32163",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

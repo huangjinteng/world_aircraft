@@ -1,0 +1,265 @@
+{
+  "id": "a-50",
+  "familyId": "a-50-family",
+  "name": {
+    "zh": "别里耶夫 A-50",
+    "en": "Beriev A-50",
+    "aliases": [
+      "A-50",
+      "A-50U",
+      "Mainstay",
+      "预警机",
+      "Shmel",
+      "Шмель"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "beriev",
+      "role": "prime",
+      "note": "以伊尔-76 为平台完成 A-50 的预警机改装设计；任务系统由 Vega 等单位配套。"
+    },
+    {
+      "id": "ilyushin",
+      "role": "designer",
+      "note": "伊尔-76 运输机平台的设计方。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1978",
+  "introduced": "1985",
+  "summary": "别里耶夫 A-50（北约代号 Mainstay）是以伊尔-76 运输机为平台的苏联预警与指挥控制飞机，机背 9 米直径旋转雷达罩内装 Vega-M“熊蜂”雷达，1985 年服役。苏联时期共生产约 40 余架，A-50U 换装数字化任务系统，印度则使用采用以色列 EL/W-2090 雷达的 A-50EI。",
+  "overview": [
+    {
+      "text": "A-50 用于取代图-126“苔藓”预警机，由别里耶夫设计局以伊尔-76 为平台改装，任务电子系统由莫斯科 Vega 等科研生产单位提供。首架于 1978 年首飞，1985 年进入苏联防空军服役，生产持续到 1992 年苏联解体前后，公开资料给出的产量约 40–42 架。全机乘员约 15 人，其中 5 人为飞行机组、10 人为雷达与指挥操作员，机背旋转雷达罩直径约 9 米。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "公开资料对 A-50 雷达性能的表述并不统一：有资料称可探测 650 km 外的空中目标和 300 km 外的地面目标、同时跟踪 150 个目标，也有资料给出 230 km 的跟踪距离。A-50 可同时引导最多 10 架战斗机执行截击或对地攻击任务，在距基地 1,000 km 处可巡逻约 4 小时，并可由伊尔-78 空中加油。平台沿用伊尔-76 的四台 D-30KP 涡扇发动机、前三点式起落架和常规液压操纵系统，最大起飞重量约 190 吨。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏联解体后 A-50 由俄罗斯继承，主要部署于伊万诺沃第 2457 航空基地。A-50M 增加空中受油能力，改用“舍梅尔-2”雷达；A-50U 自 2003 年开始研制，换装数字化航电并改善乘员休息、厨房和卫生间条件，首架于 2011 年 10 月 31 日交付，截至 2023 年已交付 8 架，并成为后续 A-100 预警机方案的基础。印度空军的 A-50EI 则采用伊尔-76TD 平台、PS-90A-76 发动机和以色列 EL/W-2090 雷达。A-50 在叙利亚和俄乌冲突中均有使用，2024 年以来有 A-50U 被击落的公开报道。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "预警机",
+    "预警指挥",
+    "伊尔-76",
+    "别里耶夫",
+    "A-50",
+    "Mainstay"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 15,
+      "max": 15,
+      "note": "5 名飞行机组（2 名飞行员、3 名其他飞行人员）与 10 名任务操作员。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 46.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 50.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 14.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 300,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 61000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 190000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "以伊尔-76MD 为平台时约 190,000 kg；以伊尔-76M 为平台时为 170,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 750,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航速度 750–800 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 7500,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "内部燃油、最大任务载荷时续航约 4 小时。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Soloviev D-30KP",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 117.68,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "单台 26,445 lbf；A-50EI 换装 PS-90A-76。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械式操纵",
+    "features": [
+      "伊尔-76 平台常规操纵系统",
+      "自动飞行控制",
+      "A-50M 起具备空中受油能力"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "沿用伊尔-76 的前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/a-50/hero.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "飞行中的别里耶夫 A-50 预警机，机背旋转雷达罩清晰可见",
+      "caption": "别里耶夫 A-50 预警机飞行中，机背可见直径约 9 米的旋转雷达罩。",
+      "author": "Dmitry Terekhov",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beriev_A-50_(4322158996).jpg",
+      "sourceTitle": "File:Beriev A-50 (4322158996).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/a-50/flight.jpg",
+      "width": 2849,
+      "height": 1780,
+      "alt": "1988 年美国军机拍摄的苏联 A-50 预警机右舷空对空照片",
+      "caption": "1988 年 8 月拍摄的苏联 A-50 预警机右舷空对空照片。",
+      "author": "U.S. military (uploaded by Victor12)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beriev_A-50_color.jpg",
+      "sourceTitle": "File:Beriev A-50 color.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Beriev A-50",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_A-50",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "А-50",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90-50",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

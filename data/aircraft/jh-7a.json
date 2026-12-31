@@ -1,0 +1,296 @@
+{
+  "id": "jh-7a",
+  "familyId": "jh-7-family",
+  "name": {
+    "zh": "歼轰-7A“飞豹”",
+    "en": "Xian JH-7A Flying Leopard II",
+    "aliases": ["歼轰-7A", "JH-7A", "FBC-1A", "FBC-1M", "飞豹II", "Flounder"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "xian-aircraft",
+      "role": "prime",
+      "note": "西安飞机工业集团生产；第一飞机设计研究院（原603所）设计。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2002-07-01",
+  "introduced": "2004",
+  "summary": "歼轰-7的深度改进型，2002年7月1日首飞、2004年起服役，换装JL-10A雷达、全数字电传和综合航电，挂点与载弹量提高，可发射YJ-83K、YJ-91、KD-88和LS-6等精确制导武器，目前仍是中国空军和海军航空兵的现役歼击轰炸机。",
+  "overview": [
+    {
+      "text": "歼轰-7A是西安飞机设计研究所（603所）为满足精确对地、对海打击需求在基本型基础上发展的改进型。1999年启动重点型号研制，2002年7月1日首飞，2004年起先后进入海军航空兵和空军服役。研制中采用全机三维数字化设计和电子预装配，是中国较早实现无纸化设计的军用飞机之一。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "与基本型相比，JH-7A采用整体式风挡、取消翼刀，换装JL-10A“神鹰”脉冲多普勒雷达、综合化航电和全数字化电传操纵系统；外挂点由7个增加到9个（中文资料亦有10个的说法，可能把进气道下方任务吊舱挂点计入），最大载弹量提高到9,000 kg，可使用YJ-83K反舰导弹、YJ-91反辐射导弹、KD-88对地导弹和LS-6制导炸弹等精确制导武器。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "2019年8月，JH-7AII（亦写作JH-7A2）的型号名称在“航空飞镖”国际军事比赛报道中首次出现；2021年珠海航展上JH-7A2以展板形式正式公开，称其可挂载防区外空面导弹、激光制导炸弹和布撒器。JH-7B是2012年首飞、后来未量产的超音速反舰改进型。截至2026年公开报道，JH-7A/A2仍在中国空军和海军航空兵服役；2025年公开评估约有200架JH-7A在役（非官方数据）。有分析认为其将随歼-16数量增加逐步退役，但官方未公布时间表。",
+      "sourceIds": ["s1", "s5", "s6", "s7"]
+    }
+  ],
+  "tags": ["歼击轰炸机", "精确打击", "反舰", "对地攻击", "飞豹II", "fighter-bomber", "precision strike"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座歼击轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.32,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 12.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 6.22,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 42.2,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "notes": "不同公开资料尺寸略有差异，另有翼展12.7 m、机高6.575 m等数值；基本型与A型外形尺寸接近。"
+  },
+  "weights": {
+    "empty": {
+      "value": 14500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料所列JH-7A空重；中文资料亦将14,500 kg列作系列值。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 28475,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基JH-7A规格表与中文维基系列参数所列最大起飞重量。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1808,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开值1,808 km/h；英文维基另注Mach 1.52，与其他资料给出的Mach 1.7–1.75不一致，可能对应不同高度或构型。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "combatRadius": {
+      "value": 900,
+      "unit": "km",
+      "basis": "estimated",
+      "note": "无空中受油时的估计作战半径；另有空中受油一次约1,760 km的估计值。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 16000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；图示仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "西安涡扇-9“秦岭”",
+      "type": "带加力涡扇发动机",
+      "thrustDry": {
+        "value": 54.29,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": ["s1", "s3"]
+      },
+      "thrustAfterburner": {
+        "value": 91.26,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": ["s1", "s3"]
+      },
+      "notes": "涡扇-9为罗尔斯·罗伊斯Spey Mk 202的授权生产/国产化型。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "全数字电传飞控",
+    "features": ["全数字化电传操纵系统", "串列双座双套操纵装置", "常规后掠上单翼布局"],
+    "notes": "公开资料称JH-7A采用全数字化电传操纵系统；具体余度构型未公开。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；陆基型，无舰载拦阻钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料所列最大外挂载荷（含副油箱与武器）；基本型约6,500 kg。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "hardpoints": 9,
+    "gun": "1× 23 mm GSh-23L 双管机炮（备弹300发）",
+    "weapons": [
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "notes": "YJ-83K系列空射反舰导弹；出口型为C-802AK。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-91",
+        "roles": ["anti-radiation"],
+        "integration": "integrated",
+        "notes": "YJ-91反辐射型；另有反舰型存在的说法。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "kd-88",
+        "roles": ["air-to-ground", "land-attack"],
+        "integration": "integrated",
+        "notes": "KD-88空射防区外对地攻击导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "ls-6",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "LS-6系列卫星制导滑翔炸弹（500/250 kg级）。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "500 kg级无制导航空炸弹；taxonomy以FAB-500代表同级，实际使用中国自用500 kg级航弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "pl-5",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "PL-5近距红外空空导弹，用于自卫。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "9个挂点包括6个翼下、2个翼尖和1个机腹挂点；中文资料另有10个挂点的说法，可能计入进气道下方任务吊舱挂点。公开资料还列出PL-8、PL-12、LD-10、CM-102、YJ-81/YJ-83系列、Kh-29及LT/GB/LS/FT系列制导炸弹等，部分未在taxonomy白名单中单列。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "media": [
+    {
+      "id": "jh-7a-open-day-2025",
+      "type": "photo",
+      "src": "/media/aircraft/jh-7a/jh-7a-open-day-2025.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "2025 年空军航空开放活动（长春）上静态展示的歼轰-7A 歼击轰炸机，深色雷达罩，串列双座，进气道装有红色保护罩",
+      "caption": "2025 年空军航空开放活动（长春）上静态展示的歼轰-7A，机头雷达罩为深色，进气道加装红色保护罩。",
+      "author": "颐园居",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JH-7A_at_China%27s_Air_Force_Aviation_Open_Day_20250921.jpg",
+      "sourceTitle": "File:JH-7A at China's Air Force Aviation Open Day 20250921.jpg"
+    },
+    {
+      "id": "jh-7a-zhuhai-2008",
+      "type": "photo",
+      "src": "/media/aircraft/jh-7a/jh-7a-zhuhai-2008.jpg",
+      "width": 1280,
+      "height": 683,
+      "alt": "2008 年珠海航展上飞行中的歼轰-7A 歼击轰炸机，浅灰涂装，机号 30790，翼下挂有副油箱",
+      "caption": "2008 年珠海航展上进行飞行展示的歼轰-7A（机号 30790），翼下挂有副油箱。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xian_JH-7A.jpg",
+      "sourceTitle": "File:Xian JH-7A.jpg"
+    },
+    {
+      "id": "jh-7a-planaf-yantai",
+      "type": "photo",
+      "src": "/media/aircraft/jh-7a/jh-7a-planaf-yantai.png",
+      "width": 1024,
+      "height": 768,
+      "alt": "海军航空兵涂装的歼轰-7A 歼击轰炸机在烟台莱山机场地面滑行，机号 82658",
+      "caption": "海军航空兵某部的歼轰-7A（机号 82658）在烟台莱山机场地面滑行，可见该型在海军航空兵中的使用。",
+      "author": "Czip001",
+      "license": { "name": "CC BY-SA 3.0", "url": "https://creativecommons.org/licenses/by-sa/3.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jh-7a_naval_yt.png",
+      "sourceTitle": "File:Jh-7a naval yt.png"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an JH-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_JH-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385764062"
+    },
+    {
+      "id": "s2",
+      "title": "1988年“飞豹”歼击轰炸机首飞成功",
+      "publisher": "中国航空工业集团有限公司（AVIC）",
+      "url": "https://www.avic.com/c/2026-04-08/642415.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "殲轟-7",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AE%B2%E8%BD%9F-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "96155746"
+    },
+    {
+      "id": "s5",
+      "title": "Upgraded JH-7 fighter-bomber in service with PLAAF",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/upgraded-jh-7-fighter-bomber-in-service-with-plaaf",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "PLA introduces JH-7A2 fighter bomber at Airshow China; updated version carries extra surface attack weapons",
+      "publisher": "People's Daily（Global Times）",
+      "url": "https://peoplesdaily.pdnews.cn/china/er/30001185586",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "国际军事赛 陆改良歼轰-7AⅡ上阵",
+      "publisher": "旺报 / 中时新闻网",
+      "url": "https://www.chinatimes.com/cn/newspapers/20190819000073-260301?chdtv",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

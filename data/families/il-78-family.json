@@ -1,0 +1,116 @@
+{
+  "id": "il-78-family",
+  "name": {
+    "zh": "伊尔-78 空中加油机系列",
+    "en": "Ilyushin Il-78 family (Midas)"
+  },
+  "aliases": [
+    "Il-78 family",
+    "Il-78",
+    "Il-78M",
+    "Midas",
+    "Ил-78",
+    "Il-78MKI",
+    "Il-78M-90A"
+  ],
+  "summary": "在 Il-76MD 战略运输机基础上发展的四发空中加油机家族，1983年首飞；基本型 Il-78、增大载油的 Il-78M、印度 Il-78MKI、巴基斯坦 Il-78MP、现代化 Il-78-2 和换装 Il-76MD-90A 平台的 Il-78M-90A 等构成主要谱系，是俄罗斯远程航空兵的主要加油机。",
+  "timeline": [
+    {
+      "id": "il-78",
+      "designation": "伊尔-78",
+      "designationEn": "Ilyushin Il-78 (Midas)",
+      "year": "1983",
+      "status": "in-service",
+      "aircraftId": "il-78",
+      "summary": "1983年6月26日首飞、1987年6月服役的基本型，装3个 UPAZ-1 加油吊舱；可输送燃油57.7吨（机内）或85.7吨（加装两个货舱油箱），保留运输能力，1984–1993年生产32架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "il-78m",
+      "designation": "伊尔-78M",
+      "designationEn": "Ilyushin Il-78M",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "1987年3月7日首飞、同年服役的专用加油型；设3个固定货舱油箱，最大起飞重量210吨，可输送约105.7吨，取消货舱门和装卸设备，只保留不工作的货桥，共生产13架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-78e",
+      "designation": "伊尔-78E",
+      "designationEn": "Ilyushin Il-78E",
+      "year": "1989",
+      "status": "retired",
+      "summary": "出口型，仅建造1架并交付利比亚（1989年购入），该机在2015年米提加机场袭击中被毁。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-78mki",
+      "designation": "伊尔-78MKI",
+      "designationEn": "Ilyushin Il-78MKI",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "印度出口型，共6架，2003–2004年交付；装 Cobham Mk.32B 加油吊舱，可同时为俄制与西方制式飞机加油。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-78mp",
+      "designation": "伊尔-78MP",
+      "designationEn": "Ilyushin Il-78MP",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "巴基斯坦多用途加油/运输型，共4架；货舱内装可拆卸油箱和3个 UPAZ-1 吊舱，2009–2011年由乌克兰库存飞机翻修后交付。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-78m-90a",
+      "designation": "伊尔-78M-90A（Il-478）",
+      "designationEn": "Ilyushin Il-78M-90A",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "基于 Il-76MD-90A 的升级型，2018年1月25日首飞；2020年12月订购10架，2021年起批产。据2026年公开报道，该型已通过国家试验并开始交付俄罗斯空天军。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-78-2",
+      "designation": "伊尔-78-2（现代化升级）",
+      "designationEn": "Ilyushin Il-78-2",
+      "year": "2019",
+      "status": "testing",
+      "summary": "利用 Il-78M-90A/Il-76MD-90A 的新部件对 Il-78/78M 进行现代化升级，换装新航电、干扰弹发射器和3个 UPAZ-1M 吊舱，服役寿命从30年延长到40年；首架2019年8月25日下线。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-78",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ил-78",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-78",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

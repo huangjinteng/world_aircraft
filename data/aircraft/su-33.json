@@ -1,0 +1,397 @@
+{
+  "id": "su-33",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-33",
+    "en": "Sukhoi Su-33",
+    "aliases": [
+      "Su-33",
+      "苏-33",
+      "Su-27K",
+      "T-10K",
+      "Flanker-D",
+      "侧卫-D"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；共青城尤里·加加林航空工厂（KnAAPO）生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1987-08-17",
+  "introduced": "1998-08-31",
+  "summary": "Su-33（原 Su-27K）是苏霍伊为苏联／俄罗斯航母研制的单座舰载战斗机，1987 年 8 月 17 日首飞，1998 年 8 月 31 日正式服役。它增加鸭翼、折叠机翼、加强起落架和着舰钩，可在滑跃甲板上起飞并拦阻着舰，主要武器为 R-27 和 R-73 空空导弹。该机仅生产约 24 架，目前由俄罗斯海军航空兵使用，并已在 2016 年随“库兹涅佐夫”号参加叙利亚行动。",
+  "overview": [
+    {
+      "text": "Su-33（最初称 Su-27K）是苏霍伊为苏联海军 1143.5 型航母研制的舰载防空/多用途战斗机。首架 T-10K 原型于 1987 年 8 月 17 日首飞，1989 年 11 月 1 日首次在“第比利斯”号（后来的“库兹涅佐夫海军元帅”号）上完成拦阻着舰；1998 年 8 月 31 日正式进入俄罗斯海军服役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "为适应滑跃起飞和拦阻着舰，Su-33 增加了鸭翼、可折叠机翼和平尾、升级飞控、加强起落架和双前轮，并装着舰钩与空中受油探头，机翼面积增至 67.84 m²，换装 AL-31F3 发动机。它保留 N001 雷达和 12 个挂点，可带 8 枚 R-27、4 枚 R-73 和 6,500 kg 载荷；受机重和滑跃起飞的限制，其多用途能力不如后来发展的岸基改型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏联解体后该机只生产了约 24 架，俄罗斯海军航空兵第 279 团是唯一用户；Su-33 自 2016 年起加装 SVP-24 瞄准系统，2016 年 11–12 月随“库兹涅佐夫”号参加叙利亚行动，是其首次实战。MiG-29K 已作为补充进入俄海军，但 Su-33 经过延寿和发动机更新后仍计划继续服役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "舰载战斗机",
+    "苏-33",
+    "Su-33",
+    "Flanker-D",
+    "滑跃起飞",
+    "俄罗斯海军",
+    "carrier-fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座舰载战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.19,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基百科列 21.18 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 14.7,
+      "unit": "m",
+      "basis": "reported",
+      "note": "折叠后 7.40 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5.93,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基百科列 5.72 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 67.84,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 18400,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 33000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 29,940 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2300,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "10,000 m 高度（Mach 2.17）；海平面 1,300 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 17000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 246,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 483,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.83,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31F3",
+      "type": "加力涡扇发动机",
+      "thrustDry": {
+        "value": 74.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 125.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "俄文维基百科列常规加力 122.6 kN、应急 125.5 kN；后期升级可使用 AL-31F-M1。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（在 Su-27 基础上改进）",
+    "features": [
+      "电传飞控",
+      "鸭翼",
+      "折叠机翼与平尾",
+      "着舰钩",
+      "可动前缘缝翼"
+    ],
+    "notes": "为舰载起降增大了增升装置和鸭翼，改善低速大迎角操纵；着舰时由航母拦阻索制动。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放，前起落架双轮；起落架和机体加强，配拦阻钩，可在滑跃甲板起飞并拦阻着舰。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 12,
+    "gun": "1× 30 mm GSh-30-1 机炮（150 发）",
+    "weapons": [
+      {
+        "weaponId": "r-27",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-27R/ER/T/ET 中距空空导弹，最多 8 枚；R-27EM 还具备拦截反舰导弹的能力。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-73 近距空空导弹，最多 4 枚。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-8 80 mm 火箭弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-500 500 kg 级通用炸弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "kh-31",
+        "roles": [
+          "anti-ship",
+          "anti-radiation"
+        ],
+        "integration": "unconfirmed",
+        "note": "英文维基百科规格表列出 Kh-31A 反舰型和 Kh-31P 反辐射型；俄文维基百科的 Su-33 武装表未列，实际集成和使用情况未见公开确认。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "12 个挂点，最大载弹量 6,500 kg；主要空战武器为 8 枚 R-27 和 4 枚 R-73，也可挂 S-8/S-13/S-25 火箭弹和炸弹。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-33/hero.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯海军苏-33 舰载战斗机飞行",
+      "caption": "2016 年 11 月 21 日拍摄的俄罗斯海军苏-33 舰载战斗机。",
+      "author": "Ministry of Defence of the Russian Federation",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NorthFleet287Old-05.jpg",
+      "sourceTitle": "File:NorthFleet287Old-05.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/su-33/photo-2.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "苏-33 舰载战斗机从库兹涅佐夫号航母返回北莫尔斯克",
+      "caption": "2017 年 2 月，苏-33 随航母舰载机队从“库兹涅佐夫号”返回北莫尔斯克。",
+      "author": "Russian Ministry of Defence",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Return_of_aircraft_and_helicopters_from_the_Admiral_Kuznetsov_to_Severomorsk_(14).jpg",
+      "sourceTitle": "File:Return of aircraft and helicopters from the Admiral Kuznetsov to Severomorsk (14).jpg"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/su-33/photo-3.jpg",
+      "width": 500,
+      "height": 334,
+      "alt": "苏-33 舰载战斗机在航母上进行起降训练",
+      "caption": "2005 年 8 月 17 日，一架苏-33 在巴伦支海“库兹涅佐夫号”航母上进行起降训练。",
+      "author": "Presidential Press Service",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_is_landing_on_the_carrier.jpg",
+      "sourceTitle": "File:Aircraft is landing on the carrier.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-33",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-33",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-33",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-33",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

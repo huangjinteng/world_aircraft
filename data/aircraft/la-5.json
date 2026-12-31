@@ -1,0 +1,315 @@
+{
+  "id": "la-5",
+  "familyId": "la-5-family",
+  "name": {
+    "zh": "拉-5",
+    "en": "Lavochkin La-5",
+    "aliases": [
+      "La-5",
+      "LaG-5",
+      "拉-5",
+      "Ла-5",
+      "La-5FN"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "lavochkin",
+      "role": "prime",
+      "note": "拉沃契金设计局（OKB-21/301）在拉格-3基础上研制；第21、99等厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1942-03",
+  "introduced": "1942-07",
+  "summary": "拉-5是拉沃契金设计局1942年在拉格-3机体上换装什韦佐夫ASh-82星形发动机而成的单座活塞战斗机，1942年3月首飞、7月进入量产，是二战中后期苏联空军的主力机型之一。它在中低空的性能与火力明显优于拉格-3，经拉-5F、拉-5FN等改进共生产约9,920架，并直接发展出拉-7。",
+  "overview": [
+    {
+      "text": "1942年初，拉格-3因M-105液冷发动机供应紧张和性能落后而面临停产，拉沃契金设计组在拉格-3机体上换装ASh-82两排星形发动机，原型于1942年3月21日首飞。5月20日决定在第21厂量产，最初称LaG-5，1942年9月8日改名La-5；首批飞机1942年7月下线，8月开始参战。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "拉-5沿用了拉格-3的木质机身和机翼，但更换发动机后中低空爬升、速度和加速性大幅改善；基本型装M-82A，拉-5F换装M-82F并采用降低的后机身和新型座舱盖，拉-5FN装带直接燃油喷射的M-82FN（1,850 hp），成为最重要的后期改型。武装为2门20 mm ShVAK机炮（每门170发，后期型改B-20），翼下2个挂架可各带1枚100 kg级炸弹。公开规格（La-5FN）：最大速度648 km/h（6,250 m），实用升限11,000 m，航程765 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "拉-5的发动机控制仍需飞行员分别调节油门、混合比、螺旋桨桨距和散热器襟翼，座舱隔热和通风也较差；但结构简单、维护方便、对跑道要求低。La-5及La-5FN在斯大林格勒、库尔斯克等战役中大量使用，1942—1945年苏联空军损失约2,591架。除苏联外，捷克斯洛伐克、波兰和蒙古也少量使用，捷克斯洛伐克战后将其用到1940年代末；双座教练型La-5UTI长期用于La-5/La-7飞行员的改装训练。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "二战",
+    "活塞战斗机",
+    "拉-5",
+    "La-5",
+    "星形发动机",
+    "苏联空军",
+    "东线",
+    "WWII fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.67,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.54,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 17.5,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "公开规格对应La-5FN；基本型和La-5F的外形尺寸略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2706,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3402,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大起飞重量；公开规格另列正常起飞重量3,168 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "不同来源对La-5基本型、La-5F与La-5FN的重量分别列出，本档案采用La-5FN公开规格；俄文维基称La-5最初量产型起飞重量约3,380 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 648,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,250 m高度；海平面583 km/h。俄文维基列La-5F为557 km/h（海平面）/590 km/h（6,200 m），La-5FN未单列完整数据。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 765,
+      "unit": "km",
+      "basis": "reported",
+      "note": "La-5FN公开规格；俄文维基另述La-5FN巡航发动机功率下留空时间约40分钟。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 16.7,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约3,290 ft/min；La-5FN公开规格。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 181,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "数据对应La-5FN；早期La-5/La-5F的功率和高速性能更低，各来源的发动机功率口径（额定/起飞）不完全一致。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov ASh-82FN (M-82FN)",
+      "type": "两排14缸风冷星形活塞发动机，带两级机械增压器和直接燃油喷射",
+      "power": {
+        "value": 1460,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约1,960 hp（La-5FN）；基本型装M-82A，La-5F装M-82F。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "早期La-5装M-82A（约1,700 hp），La-5F装M-82F；发动机以两排星形气缸布局著称，维护较液冷发动机简单。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式混合操纵（副翼/升降舵硬式拉杆、方向舵钢索）",
+    "features": [
+      "机械式主操纵，无液压助力",
+      "液压驱动襟翼，主起落架由液压收放",
+      "发动机油门、混合比、桨距、增压器和散热器需飞行员手动分别调节",
+      "无自动增稳或电传飞控"
+    ],
+    "notes": "操纵杆力在600 km/h以上明显增大；低速方向舵效能偏弱。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主轮向内收入中央翼，尾轮可收放",
+    "notes": "主轮带气动刹车；可在简易前线机场起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2个翼下挂架，每架1枚100 kg级炸弹。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 2,
+    "gun": "2×20 mm ShVAK机炮（每门170发）；后期生产型换装2×20 mm Berezin B-20机炮",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "翼下两个挂架各可挂1枚100 kg级炸弹（公开资料泛称杀伤/燃烧炸弹），最大载弹量约200 kg。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "本档案所见公开规格未列出La-5的火箭挂载，故不录火箭武器。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/la-5/hero.jpg",
+      "width": 1102,
+      "height": 616,
+      "alt": "苏联拉-5F战斗机在飞行中，试飞员V.拉斯托尔古耶夫驾驶",
+      "caption": "苏联拉-5F战斗机飞行照片，试飞员V.拉斯托尔古耶夫在座舱内，摄于第1乌克兰方面军前线。",
+      "author": "Неизвестен",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9B%D0%B0-5%D0%A4_%D0%92._%D0%A0%D0%B0%D1%81%D1%82%D0%BE%D1%80%D0%B3%D1%83%D0%B5%D0%B2%D0%B0_%D0%B2_%D0%BF%D0%BE%D0%BB%D0%B5%D1%82%D0%B5.jpg",
+      "sourceTitle": "File:Советский истребитель Ла-5Ф В. Расторгуева в полете.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/la-5/museum.jpg",
+      "width": 3264,
+      "height": 2448,
+      "alt": "莫斯科卫国战争博物馆展出的拉-5战斗机复制机",
+      "caption": "莫斯科卫国战争博物馆展出的拉-5（第4近卫歼击航空团G. D.科斯特列夫座机“白15”涂装的复制机）。",
+      "author": "Mike1979 Russia",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La-5_Moscow.jpg",
+      "sourceTitle": "File:La-5 Moscow.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lavochkin La-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavochkin_La-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385447218"
+    },
+    {
+      "id": "s2",
+      "title": "Ла-5",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

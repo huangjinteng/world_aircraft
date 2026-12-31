@@ -1,0 +1,175 @@
+{
+  "id": "y-8c",
+  "familyId": "y-8-family",
+  "name": {
+    "zh": "运-8C",
+    "en": "Shaanxi Y-8C",
+    "aliases": ["Y-8C", "运-8C", "Y-8 运输型"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shaanxi-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "1990-12-17",
+  "introduced": "1993",
+  "summary": "运-8C是陕飞在运-8基础上发展的全气密舱军用运输型，1990年12月17日首飞，1992—1993年设计定型并交付部队，是1990年代中国空军运输机的重要型号。可载16吨集中货物或20吨散装货物，其气密平台后来用于空警-200等特种机，并出口委内瑞拉、缅甸、哈萨克斯坦。",
+  "overview": [
+    {
+      "text": "运-8C是运-8系列的全气密舱军用运输型。运-8由陕飞在苏联安-12基础上测绘仿制，1974年12月首飞、1980年设计定型；针对基本型货舱不气密、难以长时间远距离运送人员的问题，运-8C于1985年完成方案论证、1987年立项，1990年12月17日在城固机场首飞。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "text": "该型将非气密货舱改为全气密舱，把内开式货舱门改为下开式货桥门，重新设计空调和氧气系统，并取消尾部跳伞观察窗；取消机腹油箱后，公开资料称其航程比运-8基本型缩短约2,000 km。可全天候飞行，货舱长15.7 m、容积137 m³，可载16吨集中货物或20吨散装货物、最长19米超长货物。",
+      "sourceIds": ["s2", "s5"]
+    },
+    {
+      "text": "运-8C于1992年12月设计定型（中国航空报后续文章称1993年设计定型并于同年交付部队），1990年代成为中国空军运输机的重要型号。其气密平台后来用于空警-200预警机；运-8C先后出口委内瑞拉、缅甸、哈萨克斯坦。公开资料仍将运-8系列列为在役，Y-8C的具体现役规模未公开。",
+      "sourceIds": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "tags": ["军用运输机", "中型运输机", "运-8C", "Y-8C", "气密货舱", "四发涡桨", "空警-200平台"],
+  "occupancy": {
+    "crew": { "min": 5, "max": 5, "note": "运-8系列运输型为五人驾驶体制：正副驾驶、领航员、通信员、空中机械师；基本型另设1名尾炮射击员共6人。Y-8C按运输型记5人。" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用运输机构型，不设固定旅客座位。" },
+    "troops": { "typical": 96, "max": 96, "note": "可载96名武装士兵；伞降构型可载82名伞兵；搜救构型可装72副担架，或运载60名重伤员、23名轻伤员和3名医护人员。" },
+    "notes": "货舱为全气密结构，长15.7 m、容积137 m³；可载16吨集中货物或20吨散装货物。",
+    "sourceIds": ["s2", "s5", "s6"]
+  },
+  "dimensions": {
+    "length": { "value": 34, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "wingspan": { "value": 38, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 11, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "货舱长15.7 m、容积137 m³。"
+  },
+  "weights": {
+    "maxTakeoff": { "value": 61000, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxLanding": { "value": 58000, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "公开资料未单列Y-8C空重；性能表另列最大载油量14.566吨。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 16000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "可载16吨集中货物或20吨散装货物；性能表另列商载15吨，口径不一。",
+      "sourceIds": ["s2", "s5"]
+    },
+    "volume": { "value": 137, "unit": "m³", "basis": "reported", "sourceIds": ["s5"] },
+    "notes": "货舱长15.7 m，可载最长19米的超长货物；采用下开式货桥门。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 640, "unit": "km/h", "basis": "reported", "sourceIds": ["s2"] },
+    "cruiseSpeed": { "value": 550, "unit": "km/h", "basis": "reported", "sourceIds": ["s2"] },
+    "range": { "value": 3440, "unit": "km", "basis": "reported", "note": "最大载油状态；Y-8C取消机腹油箱后，中文维基称航程比基本型降低约2,000 km。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 10050, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "notes": "Y-8C公开性能表：最大起飞重量61吨、最大着陆重量58吨、起飞滑跑距离1,270 m、着陆滑跑距离1,050 m。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "涡桨-6（WJ-6）",
+      "type": "涡轮螺旋桨发动机",
+      "power": { "value": 4250, "unit": "hp", "basis": "reported", "note": "单台4,250轴马力（约3,170 kW）；Y-8C提高了发动机功率，公开资料未细分其具体改型。", "sourceIds": ["s2"] },
+      "notes": "四发涡桨，配可逆桨距螺旋桨。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": ["副翼、升降舵和方向舵采用常规机械传动", "未采用电传飞控", "四发涡桨配可逆桨距螺旋桨"],
+    "notes": "公开资料未提及电传飞控；本档案按常规机械操纵记录。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；主起落架收入机身两侧整流鼓包，配低压轮胎，可在简易和未铺装跑道起降。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/y-8c/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "滑行在珠海机场地面的解放军空军运-8C 运输机（机号 20148），白色机身配蓝色腰线、领航员玻璃机头和四发涡桨",
+      "caption": "2012 年 11 月，在珠海机场滑行的解放军空军运-8C（机号 20148），该机为参加 2012 年珠海航展而来。该机保留运-8 家族的领航员玻璃机头与四发涡桨布局。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaanxi_Y-8.jpg",
+      "sourceTitle": "File:Shaanxi Y-8.jpg"
+    },
+    {
+      "id": "in-flight",
+      "type": "photo",
+      "src": "/media/aircraft/y-8c/in-flight.jpg",
+      "width": 1001,
+      "height": 601,
+      "alt": "从侧下方拍摄的解放军空军运-8C（机号 20246），起飞后四台涡桨发动机与高置机翼清晰可见",
+      "caption": "2011 年 9 月拍于开封机场，解放军空军一架运-8C（机号 20246）起飞后爬升。",
+      "author": "kevinmcgill (Flickr)",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaanxi_Y-8_(6161610759).jpg",
+      "sourceTitle": "File:Shaanxi Y-8 (6161610759).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shaanxi Y-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "运-8",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "军用运输机（运-8系列）",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://m.avic.com/sycd/ywly/jyysj/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "实现跨越的航迹——写在运8C气密型飞机首飞30周年之际",
+      "publisher": "中国航空报",
+      "url": "https://ep.cannews.com.cn/index.php?banmianid=2343&c=PhonePaper&id=87975&m=showWen&paperid=7",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "运八飞机已经发展到20余种机型",
+      "publisher": "人民网（新浪军事转载）",
+      "url": "http://mil.news.sina.com.cn/2005-12-08/0801336361.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "缅甸运8坠机事故细节曝光 或是人货混装违规操作所致",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/zgjq/2017-06-20/detail-ifyhfnqa4494372.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

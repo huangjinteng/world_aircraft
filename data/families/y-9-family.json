@@ -1,0 +1,138 @@
+{
+  "id": "y-9-family",
+  "name": { "zh": "运-9系列", "en": "Shaanxi Y-9 family" },
+  "aliases": ["运-9", "Y-9", "运9", "Y-9 系列"],
+  "summary": "在运-8III类平台基础上发展的20吨级四发涡桨中型运输机家族，2010年首飞、2012年服役；衍生出口型Y-9E、电子侦察Y-9JZ、心理战Y-9XZ、预警KJ-500、反潜KQ-200等特种改型。",
+  "timeline": [
+    {
+      "id": "y-9-prototype",
+      "designation": "Y-9 原型机",
+      "designationEn": "Y-9 prototype",
+      "year": "2010",
+      "status": "prototype",
+      "summary": "源于2002年前后的Y-8X项目，由陕飞在安东诺夫协助下改进机头、后机身与尾翼；2010年11月首飞。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "y-9",
+      "designation": "Y-9 运输型",
+      "designationEn": "Y-9 transport",
+      "year": "2012",
+      "status": "in-service",
+      "aircraftId": "y-9",
+      "summary": "2012年进入解放军空军服役，2017年12月形成完全作战能力；载重20吨级，可载106名重装兵或132名伞兵、9个空投货盘。",
+      "sourceIds": ["f1", "f2", "f4"]
+    },
+    {
+      "id": "y-9jz",
+      "designation": "Y-9JZ（高新8号）",
+      "designationEn": "Y-9JZ (GX-8) ELINT aircraft",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "海军电子情报侦察型，2012年初开始服役；亦称Y-9JB、高新8号，机头有大型雷达罩，机身两侧有四块矩形整流罩，机腹装光电转塔，用于取代运-8JB（高新2号）。",
+      "sourceIds": ["f1", "f2", "f7"]
+    },
+    {
+      "id": "y-9xz",
+      "designation": "Y-9XZ（高新9号）",
+      "designationEn": "Y-9XZ (GX-9) psychological warfare aircraft",
+      "year": "2012",
+      "status": "in-service",
+      "summary": "空军心理战飞机，2012年公开；在运-8XZ（高新7号）基础上改用运-9平台，强化对民用通信网络等目标的宣传与干扰能力。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "kj-500",
+      "designation": "空警-500（Y-9W/高新10号）",
+      "designationEn": "KJ-500 (Y-9W/GX-10) AEW&C aircraft",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "以运-9为载机的预警机，2015年服役，2015年9月3日阅兵首次公开；机背固定雷达罩内装三面有源相控阵雷达，形成360度覆盖，另有可空中受油的KJ-500A改型。",
+      "sourceIds": ["f1", "f2", "f6", "f8"]
+    },
+    {
+      "id": "kq-200",
+      "designation": "空潜-200（Y-9Q/高新6号）",
+      "designationEn": "KQ-200 (Y-9Q/GX-6) ASW patrol aircraft",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "海军反潜巡逻机，2011年原型机首次出现，2015年4月首批量产机交付海军航空兵并逐步普及；机尾装磁异探测器、机身设内部武器舱。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "y-9e",
+      "designation": "Y-9E",
+      "designationEn": "Y-9E export variant",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "出口型，2017年缅甸订购；公开资料称换装普惠加拿大PW150B发动机，可改作特种任务平台。此后交付纳米比亚、哈萨克斯坦等用户。",
+      "sourceIds": ["f1", "f2", "f3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Shaanxi Y-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "运-9",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Y-9E",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://enm.avic.com/mobile/c/2021-06-24/525885.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "新中国成立70周年航空工业影视录——运输机",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com/mobile/c/2019-08-19/520657.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "人民空军首架运9落地珠海",
+      "publisher": "中国航空工业集团有限公司（中国航空新闻网）",
+      "url": "https://www.avic.com/c/2026-12-01/650029.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "China’s latest special mission aircraft",
+      "publisher": "Key.Aero / AIR International",
+      "url": "https://www.key.aero/article/chinas-latest-special-mission-aircraft",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "Shaanxi Y-9JZ",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-9JZ",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f8",
+      "title": "空警-500",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A9%BA%E8%AD%A6-500",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pe-8-family",
+  "name": {
+    "zh": "佩-8 / TB-7 家族",
+    "en": "Petlyakov Pe-8 / TB-7 family"
+  },
+  "aliases": [
+    "Pe-8",
+    "TB-7",
+    "ANT-42",
+    "佩-8",
+    "ТБ-7"
+  ],
+  "summary": "从 ANT-42/TB-7 原型到 Pe-8 批产型、ASh-82 发动机型和战后 Pe-8ON 专机，彼得利亚科夫四发重型轰炸机经历了苏联战略轰炸机的早期探索，产量有限但使用贯穿整个卫国战争。",
+  "timeline": [
+    {
+      "id": "ant-42",
+      "designation": "ANT-42（TB-7）",
+      "designationEn": "Tupolev ANT-42 / TB-7",
+      "year": "1936",
+      "status": "prototype",
+      "summary": "1934年苏联空军提出替换 TB-3 的四发重型轰炸机要求，图波列夫设计局内彼得利亚科夫团队提出 ANT-42 方案；1936年12月27日原型首飞。早期原型在机身内装第五台发动机驱动中央增压器（ATsN-2），为高空性能试验机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pe-8",
+      "designation": "Pe-8",
+      "designationEn": "Petlyakov Pe-8",
+      "year": "1940",
+      "status": "retired",
+      "aircraftId": "pe-8",
+      "summary": "1940年开始交付的批产重型轰炸机，最初编号 TB-7，1942年彼得利亚科夫遇难后改称 Pe-8。装四台 AM-35A 发动机，共生产93架；1941年8月首次远程空袭柏林，此后主要用于夜间轰炸德国后方目标，战后逐步退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pe-8-diesel",
+      "designation": "Pe-8（ACh-30 / M-40 柴油机型）",
+      "designationEn": "Pe-8 with Charomskiy diesel engines",
+      "year": "1941",
+      "status": "retired",
+      "summary": "1941年部分 Pe-8 换装 Charomskiy M-40 或 ACh-30 柴油机，航程显著增加，但发动机可靠性不足；到1941年底大多数飞机又换回 AM-35A。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pe-8-ash82",
+      "designation": "Pe-8（ASh-82 发动机型）",
+      "designationEn": "Pe-8 with Shvetsov ASh-82 engines",
+      "year": "1942",
+      "status": "retired",
+      "summary": "1942年底起换装 Shvetsov ASh-82 星形发动机，可靠性改善，航程接近柴油机型；由于排气布置与发动机短舱后部炮塔冲突，拆除了短舱后部机枪。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pe-8on",
+      "designation": "Pe-8ON",
+      "designationEn": "Petlyakov Pe-8ON",
+      "year": "1944",
+      "status": "retired",
+      "summary": "1944年完成的特别任务型（Osobogo Naznacheniya），装 ACh-30B 柴油机，设12个座位和约1,200千克货舱，用作政府专机和远程运输。是否完全拆除武装，不同资料说法不一。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Petlyakov Pe-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1332737210"
+    },
+    {
+      "id": "f2",
+      "title": "Пе-8",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

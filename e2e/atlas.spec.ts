@@ -26,6 +26,29 @@ test.describe("世界飞机大全", () => {
     await expect(page.getByRole("link", { name: /查看 图-160M/ })).toBeVisible();
   });
 
+  test("search input keeps IME composition intact and commits it once", async ({ page }) => {
+    await page.goto("/browse");
+    const input = page.getByRole("searchbox", { name: "在图鉴中搜索" });
+    await input.focus();
+    const client = await page.context().newCDPSession(page);
+
+    for (const text of ["l", "li", "lie", "lie'", "lie'b", "lie'ba", "lie'bao"]) {
+      await client.send("Input.imeSetComposition", {
+        text,
+        selectionStart: text.length,
+        selectionEnd: text.length,
+      });
+      await page.waitForTimeout(20);
+    }
+
+    await expect(page).not.toHaveURL(/q=/);
+    await client.send("Input.insertText", { text: "猎豹" });
+    await expect(input).toHaveValue("猎豹");
+    await expect
+      .poll(() => new URL(page.url()).searchParams.get("q"))
+      .toBe("猎豹");
+  });
+
   test("sidebar filters update the URL and result set", async ({ page }) => {
     await page.goto("/browse");
     const sidebar = page.locator("aside").first();
@@ -37,6 +60,54 @@ test.describe("世界飞机大全", () => {
     await expect(page).toHaveURL(/country=cn/);
     const activeChips = page.locator("button", { hasText: "中国" });
     await expect(activeChips.first()).toBeVisible();
+  });
+
+  test("selecting a manufacturer keeps sidebar and page scroll positions", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/browse");
+
+    const before = await page.evaluate(() => {
+      const outer = document.querySelector<HTMLElement>("aside > div");
+      const list = document.querySelector<HTMLElement>("aside .hide-scrollbar");
+      if (!outer || !list) throw new Error("filter sidebar not found");
+      outer.scrollTop =
+        list.getBoundingClientRect().top - outer.getBoundingClientRect().top + outer.scrollTop - 40;
+      list.scrollTop = 600;
+      const viewport = list.getBoundingClientRect();
+      for (const label of list.querySelectorAll<HTMLElement>("label")) {
+        const rect = label.getBoundingClientRect();
+        if (rect.top > viewport.top + 20 && rect.bottom < viewport.bottom - 20) {
+          return {
+            x: rect.left + rect.width / 2,
+            y: rect.top + rect.height / 2,
+            pageTop: window.scrollY,
+            sidebarTop: outer.scrollTop,
+            listTop: list.scrollTop,
+          };
+        }
+      }
+      throw new Error("no visible manufacturer row");
+    });
+
+    await page.mouse.click(before.x, before.y);
+    await expect(page).toHaveURL(/org=/);
+
+    const readScroll = () =>
+      page.evaluate(() => {
+        const outer = document.querySelector<HTMLElement>("aside > div");
+        const list = document.querySelector<HTMLElement>("aside .hide-scrollbar");
+        return {
+          pageTop: window.scrollY,
+          sidebarTop: outer?.scrollTop ?? -1,
+          listTop: list?.scrollTop ?? -1,
+        };
+      });
+
+    await expect.poll(readScroll).toEqual({
+      pageTop: before.pageTop,
+      sidebarTop: before.sidebarTop,
+      listTop: before.listTop,
+    });
   });
 
   test("aircraft detail renders performance, lineage and sources", async ({ page }) => {
@@ -148,6 +219,28 @@ test.describe("世界飞机大全", () => {
     await expect(page.getByRole("heading", { level: 1, name: /火神.*B\.2/ })).toBeVisible();
   });
 
+  test("JH-7 and China/Pakistan coverage additions are browsable", async ({ page }) => {
+    await page.goto("/manufacturer/xian-aircraft");
+    await expect(page.getByRole("link", { name: /查看 歼轰-7A/ }).first()).toBeVisible();
+
+    await page.goto("/aircraft/jh-7a");
+    await expect(page.getByRole("heading", { level: 1, name: /歼轰-7A/ })).toBeVisible();
+
+    await page.goto("/family/jh-7-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: "歼轰-7“飞豹”系列" }),
+    ).toBeVisible();
+
+    await page.goto("/browse?q=枭龙");
+    await expect(page.getByRole("link", { name: /查看 JF-17 Block 3/ }).first()).toBeVisible();
+
+    await page.goto("/aircraft/ag600m");
+    await expect(page.getByRole("heading", { level: 1, name: /AG600M/ })).toBeVisible();
+
+    await page.goto("/aircraft/ch-5");
+    await expect(page.getByRole("heading", { level: 1, name: "彩虹-5" })).toBeVisible();
+  });
+
   test("mobile filter dialog works", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/browse");
@@ -158,5 +251,22 @@ test.describe("世界飞机大全", () => {
     await page.getByRole("button", { name: /查看 .* 款结果/ }).click();
     await expect(page).toHaveURL(/cat=airliner/);
     await expect(page.getByRole("link", { name: /查看 C919/ }).first()).toBeVisible();
+  });
+
+  test("v0.6 Soviet design bureau additions are browsable", async ({ page }) => {
+    await page.goto("/aircraft/su-24m");
+    await expect(page.getByRole("heading", { level: 1, name: /苏-24M/ })).toBeVisible();
+
+    await page.goto("/aircraft/tu-128");
+    await expect(page.getByRole("heading", { level: 1, name: /图-128/ })).toBeVisible();
+
+    await page.goto("/family/m-4-family");
+    await expect(
+      page.getByRole("heading", { level: 1, name: /米亚西舍夫 M-4\/3M 系列/ }),
+    ).toBeVisible();
+    await expect(page.getByRole("link", { name: /3M/ }).first()).toBeVisible();
+
+    await page.goto("/browse?org=beriev");
+    await expect(page.getByRole("link", { name: /查看 别里耶夫 Be-200 牵牛星/ }).first()).toBeVisible();
   });
 });

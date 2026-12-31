@@ -1,0 +1,272 @@
+{
+  "id": "tu-104",
+  "familyId": "tu-104-family",
+  "name": {
+    "zh": "图-104",
+    "en": "Tupolev Tu-104",
+    "aliases": [
+      "Tu-104",
+      "图-104",
+      "Camel",
+      "骆驼"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局以图-16 轰炸机为基础研制。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1955-06-17",
+  "introduced": "1956-09-15",
+  "retired": "1986",
+  "summary": "图-104（北约代号 Camel）是苏联第一款喷气客机，也是世界上第二种投入定期航线的喷气客机，由 Tupolev 于 1950 年代在图-16 轰炸机基础上研制，1955 年首飞、1956 年投入莫斯科—伊尔库茨克航线。它以 2 台米库林 AM-3 涡喷发动机和 50–115 座布局承担远程国内与国际航线，共生产约 200 架，1986 年完成最后一次飞行。",
+  "overview": [
+    {
+      "text": "1950 年代初期，苏联民航需要比活塞式客机更快的远程运输工具。图波列夫设计局保留图-16 的机翼、发动机和尾翼，重新设计了更宽、增压的机身，原型于 1955 年 6 月 17 日由 Yu. 阿拉舍耶夫驾驶首飞。1956 年 9 月 15 日，图-104 开始执飞莫斯科—鄂木斯克—伊尔库茨克航线，飞行时间由 13 小时 50 分缩短到 7 小时 40 分；在英国“彗星”停飞后，它一度是 1956 至 1958 年间全球唯一仍在运营的喷气客机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-104 采用两台布置在翼根的米库林 AM-3 涡喷发动机、后掠翼和常规尾翼，主机组成包括两名飞行员、领航员、飞行工程师和报务员，领航员坐在带玻璃的“轰炸机式”机头内。飞机为当时少数可执行远程航线的喷气客机，但操纵较重、着陆速度高，低速时容易失速；原型和早期型装有减速伞，以缩短着陆距离。除苏联民航外，捷克斯洛伐克航空是唯一出口客户，接收了 6 架图-104A。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-104 的主要型别包括初始型（50 座，29 架）、图-104A（AM-3M 发动机，70 座，80 架）、加长机身的图-104B（AM-3M-500 发动机，100 座，95 架，多数改装为 115 座）、专机型图-104D、失重训练型图-104AK、试验型图-104E 和部队运输型图-104TS 等。苏联民航于 1979 年 3 月停飞图-104，部分飞机转交军方作专机和航天员失重训练；1981 年一次军机事故后，全部剩余飞机停飞，最后一架于 1986 年 11 月飞往乌里扬诺夫斯克博物馆。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气客机",
+    "窄体客机",
+    "图波列夫",
+    "Tu-104",
+    "Camel",
+    "苏联民航"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 7,
+      "max": 7,
+      "note": "技术数据采用图-104B：两名飞行员、领航员、飞行工程师、报务员及乘务人员。"
+    },
+    "passengers": {
+      "typical": 100,
+      "max": 115,
+      "note": "初始型 50 座，图-104A 为 70 座，图-104B 为 100 座，后期图-104B-115 改装为 115 座。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 40.06,
+      "unit": "m",
+      "basis": "reported",
+      "note": "技术数据采用图-104B（后期批产型）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 34.54,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 11.9,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 183,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 43800,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 78100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文 Wikipedia 规格表将其列为 Gross weight（起飞总重），未单列最大起飞重量；此处按最大起飞重量记录并保留原标签差异。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 950,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 800,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "在 10,000–12,000 m 高度为 750–850 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2750,
+      "unit": "km",
+      "basis": "reported",
+      "note": "8,150 kg 商载并保留 5,650 kg 燃油时 2,750 km；12,000 kg 商载时 2,120 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 10,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Mikulin AM-3M-500",
+      "type": "涡轮喷气发动机",
+      "thrustDry": {
+        "value": 95,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台推力；初期型图-104 用 AM-3（约 66.7 kN），图-104A 用 AM-3M（约 85 kN）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机布置在翼根，沿用图-16 的安装方式。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（非电传）",
+    "features": [
+      "常规机械式主操纵",
+      "后掠翼布局",
+      "配减速伞辅助着陆减速"
+    ],
+    "note": "早期喷气客机采用常规机械操纵；大后掠翼带来较高的着陆速度和低速失速倾向，原型机装有减速伞以缩短着陆距离。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，主起落架收入机翼，前起落架收入机身。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-104/hero.jpg",
+      "width": 1950,
+      "height": 1300,
+      "alt": "莫斯科伏努科沃机场附近的图-104 客机",
+      "caption": "莫斯科伏努科沃机场附近的图-104 纪念机（2008 年摄）。",
+      "author": "Anthony Ivanoff",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-104_near_Vnukovo_Airport_-_Moscow.JPG",
+      "sourceTitle": "File:Tupolev Tu-104 near Vnukovo Airport - Moscow.JPG"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-104/flight.jpg",
+      "width": 2048,
+      "height": 1360,
+      "alt": "俄罗斯空军的图-104 客机（48 红）",
+      "caption": "俄罗斯空军涂装的图-104（48 红）在契卡洛夫斯克机场（2012 年摄）。",
+      "author": "Aeroprints.com",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:48_Red_Tupolev_Tu.104_Russian_Airforce_(7384858974).jpg",
+      "sourceTitle": "File:48 Red Tupolev Tu.104 Russian Airforce (7384858974).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-104",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-104",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-104",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-104",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

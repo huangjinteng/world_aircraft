@@ -1,0 +1,116 @@
+{
+  "id": "m-55-family",
+  "name": {
+    "zh": "米亚西舍夫 M-17 / M-55 家族：神秘",
+    "en": "Myasishchev M-17 / M-55 family (Mystic)"
+  },
+  "aliases": [
+    "M-55 family",
+    "M-17",
+    "M-55",
+    "Geophysica",
+    "Стратосфера",
+    "Mystic",
+    "地球物理"
+  ],
+  "summary": "米亚西舍夫设计局的高空双尾撑飞机家族，源自反高空气球的“主题 34”截击机方案，经单发 M-17“平流层”侦察机发展为双发 M-55“地球物理”研究机，并衍生出双座教练型 M-55UTS 和未建造的改进方案。",
+  "timeline": [
+    {
+      "id": "subject-34",
+      "designation": "“主题 34”/“海鸥”",
+      "designationEn": "Myasishchev Subject 34 / Chaika",
+      "year": "1978",
+      "status": "prototype",
+      "summary": "反高空气球截击机原型，单座涡喷双尾撑布局，计划装两枚空对空导弹和两门 GSh-23 机炮；1978 年 12 月滑行试验时意外离地并坠毁。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "m-17",
+      "designation": "M-17“平流层”（Mystic-A）",
+      "designationEn": "Myasishchev M-17 Stratosphera",
+      "year": "1982",
+      "status": "retired",
+      "summary": "由“主题 34”发展的单发高空侦察机，1982 年 5 月 26 日首飞，装 RD-36-51 涡喷发动机；1990 年创造 21,830 m 高度纪录，至少建造 2 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "m-17rn",
+      "designation": "M-17RN",
+      "designationEn": "Myasishchev M-17RN",
+      "year": "1987",
+      "status": "prototype",
+      "summary": "1987 年替代 M-17 的改进方案，后发展为 M-55；换装两台 D-30 涡扇发动机、加长机身舱段并缩小翼展。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "m-55",
+      "designation": "M-55“地球物理”（Mystic-B）",
+      "designationEn": "Myasishchev M-55 Geophysica",
+      "year": "1988",
+      "status": "in-service",
+      "aircraftId": "m-55",
+      "summary": "1988 年 8 月 16 日首飞的双发涡扇研究/侦察机，共建造 5 架，升限 21,500 m，创造 15 项世界纪录，现仍有 1 架可飞。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "m-55uts",
+      "designation": "M-55UTS",
+      "designationEn": "Myasishchev M-55UTS",
+      "status": "prototype",
+      "summary": "双座教练型，在原座舱后方增加第二个驾驶舱，占用部分航电和传感器舱位，其余与 M-55 相同。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "m-55sh",
+      "designation": "M-55Sh",
+      "designationEn": "Myasishchev M-55Sh",
+      "status": "cancelled",
+      "summary": "计划中的对地攻击型，未建造。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "geophysica-2",
+      "designation": "“地球物理-2”",
+      "designationEn": "Geophysica 2",
+      "status": "cancelled",
+      "summary": "基于 M-55 的更先进地球科学研究机方案，采用改进气动布局和加长机身，未建造。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Myasishchev M-55",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myasishchev_M-55",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "М-55 (самолёт)",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C-55_(%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

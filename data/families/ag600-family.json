@@ -1,0 +1,128 @@
+{
+  "id": "ag600-family",
+  "name": { "zh": "AG600“鲲龙”系列", "en": "AVIC AG600 Kunlong family" },
+  "aliases": ["AG600", "鲲龙", "AG600M", "AG600 系列"],
+  "summary": "中国为森林灭火与水上救援研制的大型水陆两栖飞机家族，2009年立项；技术验证机2017年陆上首飞、2018年水上首飞、2020年海上首飞，全状态新构型灭火机AG600M于2025年取得型号合格证和生产许可证、2026年投入运营并开展领先试用。",
+  "timeline": [
+    {
+      "id": "ag600-land-first-flight",
+      "designation": "AG600 技术验证机（陆上首飞）",
+      "designationEn": "AG600 prototype - land first flight",
+      "year": "2017",
+      "status": "prototype",
+      "summary": "2017年12月24日在珠海金湾机场首飞，迈出国产大型水陆两栖飞机的第一步；2016年7月总装下线。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ag600-water-first-flight",
+      "designation": "AG600 水上首飞",
+      "designationEn": "AG600 water first flight",
+      "year": "2018",
+      "status": "prototype",
+      "summary": "2018年10月20日在湖北荆门漳河水库完成水上起降首飞。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ag600-sea-first-flight",
+      "designation": "AG600 海上首飞",
+      "designationEn": "AG600 sea first flight",
+      "year": "2020",
+      "status": "prototype",
+      "summary": "2020年7月26日在青岛附近海域完成海上首飞。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "ag600m",
+      "designation": "AG600M 灭火型",
+      "designationEn": "AG600M firefighting variant",
+      "year": "2022",
+      "status": "in-service",
+      "aircraftId": "ag600m",
+      "summary": "全状态新构型灭火机；2022年5月31日陆上首飞、8月29日水上首飞，2023年2月研制批四架全部完成首飞。2025年4月获型号合格证、6月获生产许可证，批产前三架完成生产交付；2026年首次投入运营并开展领先试用。",
+      "sourceIds": ["f2", "f3", "f4", "f5", "f6", "f7", "f9"]
+    },
+    {
+      "id": "ag600m-rescue",
+      "designation": "AG600M 救援型（搜救构型）",
+      "designationEn": "AG600M search and rescue variant",
+      "year": "2025",
+      "status": "testing",
+      "summary": "AG600系列的水上救援/搜救构型，与灭火型并行发展；2022年公开计划于2025年取得救援型适航证，但截至2026年底未见公开取证或交付报道，仍处研制和适航推进阶段，具体进度待确认。",
+      "sourceIds": ["f4"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "AVIC AG600",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AVIC_AG600",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "第四架AG600M首飞成功",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com.cn/c/2023-02-28/576363.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "我国自主研制的AG600飞机取得型号合格证",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com.cn/c/2025-04-24/611314.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "AG600M“鲲龙”全状态新构型灭火机水上首飞成功",
+      "publisher": "国务院国有资产监督管理委员会（中国航空工业集团）",
+      "url": "http://www.sasac.gov.cn/n2588025/n2588124/c25928110/content.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "鲲龙先锋 | 以可靠服务护航AG600领先试用",
+      "publisher": "中国航空新闻网",
+      "url": "https://www.cannews.com.cn/guanzhu/2026/12-24/PDEGmq81.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Update: China's amphibious AG600 aircraft greenlighted for mass production",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20250611/769392cb387b4cbbb4714c5b486ff8db/c.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "铸就应急救援的“生命方舟”（弘扬科学家精神）",
+      "publisher": "人民日报",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202601/22/content_30134754.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "航空工业通飞：走好我们的长征路",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com/c/2026-11-09/649226.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f9",
+      "title": "民航中南地区管理局颁发AG600大型水陆两栖飞机生产许可证",
+      "publisher": "中国民用航空局中南地区管理局",
+      "url": "https://zn.caac.gov.cn/gdtpxw/art/2025/art_9c5638b4bed4ef790d245ab371b6cd87.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

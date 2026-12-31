@@ -1,0 +1,260 @@
+{
+  "id": "m-55",
+  "familyId": "m-55-family",
+  "name": {
+    "zh": "米亚西舍夫 M-55 地球物理",
+    "en": "Myasishchev M-55 Geophysica",
+    "aliases": [
+      "M-55",
+      "Geophysica",
+      "Геофизика",
+      "Mystic-B",
+      "M-55UTS",
+      "M-17"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "myasishchev",
+      "role": "prime",
+      "note": "米亚西舍夫实验机器制造厂（OKB/EMZ）研制，斯摩棱斯克航空厂生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1988-08-16",
+  "summary": "米亚西舍夫 M-55“地球物理”（北约代号 Mystic-B）是苏联在 M-17 高空侦察机基础上发展的双发涡扇研究机，用于 20 公里以上高空的侦察、气象和地球物理观测。该机 1988 年首飞，共建造 5 架；其双尾撑、大展弦比机翼的布局与洛克希德 U-2 类似，曾创造多项世界高度纪录。",
+  "overview": [
+    {
+      "text": "1960 年代美国开始使用高空气球侦察苏联领土，米亚西舍夫设计局提出“主题 34”（Chaika）单座涡喷双尾撑截击机方案，计划装备空对空导弹和 23 毫米机炮；原型在 1978 年 12 月的滑行试验中意外离地并坠毁。此后设计转为侦察用途，1982 年 5 月 26 日 M-17“平流层”首飞，采用单台 RD-36-51 涡喷发动机，并在 1990 年创造 21,830 m 的量级高度纪录。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "1980 年代，M-17 改进为 M-17RN，即后来的 M-55“地球物理”，1988 年 8 月 16 日首飞。M-55 加长机身舱段，换装两台索洛维耶夫 D-30-V12 不加力涡扇发动机，缩小翼展并整合约 1.5 吨的任务传感器。飞机为全金属半硬壳结构、双尾撑布局，机翼为大展弦比超临界翼型，前机身布置单座驾驶舱和任务设备舱。公开数据为机长 22.867 m、翼展 37.46 m、机高 4.8 m、翼面积 131.6 m²、空重 13,995 kg、最大起飞重量 23,800 kg；最大速度 750 km/h（20,000 m 高度，英文维基列为不可超过速度）、升限 21,500 m、航程 4,965 km，可在 17,000 m 高度续航约 6.5 小时。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "M-55 共建造 5 架，包括 1 架双座教练型 M-55UTS。1993 年 9 月 21 日，试飞员维克托·瓦先科夫驾驶 M-55 在阿赫图宾斯克将 20–25 吨级飞机的量级高度纪录提高到 21,360 m；该机累计创造 15 项国际航空联合会世界纪录。苏联解体后，M-55 被用于北极平流层（1996–1997 年）和南极（1999 年）等国际科学观测，俄罗斯目前仍保留 1 架可飞飞机；2023 年英国国防部认为俄方有意将其重新投入军用。计划中的 M-55Sh 对地攻击型和“地球物理-2”研究机均未建造。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "高空侦察",
+    "地球物理研究",
+    "双尾撑",
+    "涡扇",
+    "米亚西舍夫",
+    "M-55",
+    "Geophysica"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1,
+      "note": "单座；双座教练型 M-55UTS 为 2 人。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.867,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料记 22.67 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 37.46,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.8,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料记 4.83 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 131.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 13995,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文资料记 14,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 23800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量约 23,400 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 750,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "20,000 m 高度；英文维基列为不可超过速度（Vne），俄文维基给出 743 km/h；5,000 m 高度限速 332 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4965,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文资料记 17,000 m 高度最大航程 5,000 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 21500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料记 21,550 m；实际创纪录高度为 21,360 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "17,000 m 高度续航约 6.5 小时；爬升至 21,000 m 约需 35 分钟。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Soloviev D-30-V12",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 93.192,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "英文资料标注为不加力 D-30-V12；俄文资料称 D-30-10V，单台额定 88.26 kN。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机布置在机身舱段后部。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵",
+    "features": [
+      "双尾撑、大展弦比机翼布局",
+      "常规机械式主操纵",
+      "单座（M-55UTS 双座教练型）"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，可在常规跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/m-55/hero.jpg",
+      "width": 800,
+      "height": 600,
+      "alt": "2005 年莫斯科航展上的米亚西舍夫 M-55 地球物理研究机",
+      "caption": "2005 年莫斯科航展（MAKS）静态展示的 M-55“地球物理”研究机。",
+      "author": "Rebrov Aleksandr",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myasishchev_M-55_in_2005.jpg",
+      "sourceTitle": "File:Myasishchev M-55 in 2005.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/m-55/flight.jpg",
+      "width": 2250,
+      "height": 1450,
+      "alt": "俄罗斯空军百年庆典活动上的米亚西舍夫 M-55 地球物理研究机",
+      "caption": "俄罗斯空军成立百年庆典活动中的 M-55“地球物理”研究机。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myasishchev_M-55_Geophysica.jpg",
+      "sourceTitle": "File:Myasishchev M-55 Geophysica.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Myasishchev M-55",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myasishchev_M-55",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "М-55 (самолёт)",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C-55_(%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

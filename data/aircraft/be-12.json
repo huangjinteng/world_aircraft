@@ -1,0 +1,266 @@
+{
+  "id": "be-12",
+  "familyId": "be-12-family",
+  "name": {
+    "zh": "别里耶夫 Be-12 海鸥",
+    "en": "Beriev Be-12 Chayka",
+    "aliases": [
+      "Be-12",
+      "别-12",
+      "Chayka",
+      "Чайка",
+      "海鸥",
+      "Mail",
+      "Be-12PS"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "beriev",
+      "role": "prime",
+      "note": "别里耶夫设计局研制，塔甘罗格第 86 厂批产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1960-10-18",
+  "introduced": "1968-11-29",
+  "summary": "别里耶夫 Be-12“海鸥”（北约代号 Mail）是苏联在 1960 年代服役的双发涡桨两栖反潜机，沿用了 Be-6 的海鸥翼和双垂尾布局，但改用涡桨发动机并加装可收放起落架，可在水面和陆地机场起降。该机 1960 年首飞，1963–1973 年生产约 140 架，曾广泛执行反潜巡逻与海上搜救任务，俄罗斯目前仍保有少量 Be-12PS。",
+  "overview": [
+    {
+      "text": "1956 年苏联决定研制专用反潜两栖飞机，Be-12 由别里耶夫设计局在 Be-6 的使用经验上发展而来。它只沿用了海鸥翼、船式机身和双椭圆垂尾等基本布局，机体、设备与动力装置均为全新设计。首架原型 1960 年 10 月 18 日首飞，1961 年 7 月在图希诺航空节首次公开；1965 年完成国家试验，1968 年 11 月 29 日由苏联国防部正式采用。生产从 1963 年持续到 1973 年，连同原型和静力试验机共建成约 143 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Be-12 采用两台 AI-20D 涡桨发动机和可收放的尾轮式起落架，既能从水面滑行起降，也能使用陆地跑道；船身不密封，机头设有领航员、飞行员舱位，中部为无线电员。其反潜搜索与攻击系统包括“倡议-2B”搜索雷达、“巴库”声呐浮标系统、APM-60 磁异探测器以及“西尔维娅”瞄准计算装置；可携带声呐浮标、反潜炸弹、鱼雷和水雷，正常战斗载荷约 1,500 kg、超载约 3,000 kg。机尾有辅助动力装置，便于在无岸基保障的水面自主起动发动机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "除基本反潜型外，Be-12 还发展出生商改进的 Be-12N、搜索救护的 Be-12PS、用于核深弹试验的 Be-12SK、灭火型 Be-12P，以及为 Be-200 灭火系统做验证的 Be-12P-200。苏联解体后俄罗斯和乌克兰分别继承了一批飞机；截至 2024 年，俄罗斯海军航空兵仍有约 6 架 Be-12PS 在使用，乌克兰的 2 架处于不能飞行的状态。该机在俄乌冲突期间仍被用于黑海方向的海上巡逻。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "两栖飞机",
+    "反潜战",
+    "涡桨",
+    "别里耶夫",
+    "Be-12",
+    "Mail"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 4
+    },
+    "notes": "机组 4 人：两名飞行员、领航员和无线电员；部分搜救型增加机组人员。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 30.11,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 29.84,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 7.94,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 99,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料给出翼展 30.2 m、机高 7.4 m，与英文维基数据略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 24000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 36000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量约 29,500 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 530,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3300,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 298,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料给出最大速度 550 km/h、航程 4,000 km、升限 12,100 m，与英文维基差异较大，本条目采用英文维基数据。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ivchenko Progress AI-20D",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 3964,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约 5,316 hp；四叶恒速螺旋桨。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "机尾另装一台 TG-16 辅助动力装置，用于地面/水面起动发动机和供电。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（无助力）",
+    "features": [
+      "双套驾驶操纵",
+      "机械式主操纵",
+      "AP-6E 自动驾驶仪"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "两栖设计：船身可在水面起降，同时装有可收放的主起落架和尾轮，可在陆地跑道使用。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/be-12/hero.jpg",
+      "width": 4000,
+      "height": 2252,
+      "alt": "陈列于瓦季姆·扎多罗日内技术博物馆的别里耶夫 Be-12 两栖反潜机",
+      "caption": "陈列于莫斯科州瓦季姆·扎多罗日内技术博物馆的 Be-12，2026 年 8 月摄。",
+      "author": "Sergey A.",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260811_Vadim_Zadorozhniy_museum_-_Beriev_Be-12_01.jpg",
+      "sourceTitle": "File:20260811 Vadim Zadorozhniy museum - Beriev Be-12 01.jpg"
+    },
+    {
+      "id": "taxi",
+      "type": "photo",
+      "src": "/media/aircraft/be-12/taxi.jpg",
+      "width": 1500,
+      "height": 1000,
+      "alt": "别里耶夫 Be-12 两栖反潜机滑行",
+      "caption": "Be-12 两栖反潜机滑行；该机保留海鸥翼、双垂尾和船式机身。",
+      "author": "Alexander Kopitar",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Be-12_taxi.jpg",
+      "sourceTitle": "File:Be-12 taxi.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Beriev Be-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_Be-12",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Бе-12",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5-12",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

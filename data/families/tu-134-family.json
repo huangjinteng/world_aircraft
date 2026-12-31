@@ -1,0 +1,127 @@
+{
+  "id": "tu-134-family",
+  "name": {
+    "zh": "图-134 家族：苏联短程喷气客机",
+    "en": "Tupolev Tu-134 family (Crusty)"
+  },
+  "aliases": [
+    "图-134系列",
+    "Tu-134 family",
+    "Crusty"
+  ],
+  "summary": "由图-124 深度改进而来的苏联短程双发喷气客机家族，以图-134/图-134A/图-134B 为主力，衍生出专机、教练、侦察和航天试验型；凭借尾置发动机、T 形尾翼和适应简易跑道的能力，成为华约国家最普及的短程喷气客机之一。",
+  "timeline": [
+    {
+      "id": "tu-124a",
+      "designation": "图-124A（图-134 原型）",
+      "designationEn": "Tupolev Tu-124A",
+      "year": "1963",
+      "status": "prototype",
+      "summary": "图-134 的原型，1960 年立项时称图-124A，1963 年 7 月 29 日首飞；两架原型机保留了图-124 的部分机体特征，1965 年后改称图-134。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134",
+      "designation": "图-134",
+      "designationEn": "Tupolev Tu-134 (Crusty)",
+      "year": "1967",
+      "status": "retired",
+      "aircraftId": "tu-134",
+      "summary": "带领航员玻璃机头的初始批产型，1966 年起在哈尔科夫生产，1967 年 9 月 9 日投入定期航线；早期装 D-30 第一系列发动机，载客 64–72 人，共生产 79 架（含原型和预生产型）。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134a",
+      "designation": "图-134A",
+      "designationEn": "Tupolev Tu-134A",
+      "year": "1970",
+      "status": "retired",
+      "summary": "1970 年 4 月起批产的主要改型，换装带反推的 D-30 第二系列发动机，机身加长 2.1 m，载客 76 人，后期出口型增至 84 人；大量出口华约国家。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134b",
+      "designation": "图-134B",
+      "designationEn": "Tupolev Tu-134B",
+      "year": "1980",
+      "status": "in-service",
+      "summary": "1980 年 3 月起生产的改进型，取消领航员、以“Groza-134”雷达替代玻璃机头，机组减为 3 人，载客 80 人；后期 B-3 型换装 D-30 第三系列发动机，朝鲜高丽航空的 2 架图-134B-3 仍在有限使用。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134d",
+      "designation": "图-134D",
+      "designationEn": "Tupolev Tu-134D",
+      "year": "1973",
+      "status": "cancelled",
+      "summary": "1973–1976 年研究的重大改进方案，采用椭圆截面机身、新机翼和更大功率发动机，因让位于雅克-42 而取消。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134ubl",
+      "designation": "图-134UBL / UBK / BSh",
+      "designationEn": "Tupolev Tu-134UBL",
+      "status": "retired",
+      "summary": "轰炸机/远程航空兵机组教练型，加大、改型机头并安装图-22M、图-160 式雷达罩，用于图-160 和图-22M 机组训练；UBK 为海军型，BSh 为图-22M 教练型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134sh",
+      "designation": "图-134Sh / Sh-1 / Sh-2",
+      "designationEn": "Tupolev Tu-134Sh",
+      "status": "retired",
+      "summary": "领航员教练型，客舱内布置 12 个领航员工作台并装“Rubin-1”或“Initsiativa”雷达；Sh-1 用于远程航空兵，Sh-2 用于前线航空兵。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-134ak",
+      "designation": "图-134AK",
+      "designationEn": "Tupolev Tu-134AK",
+      "status": "retired",
+      "summary": "专机/要员运输型，24 座一等舱加 13 座“豪华”舱，部分配专用通信设备，主要用于空军和政府运输。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-134",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-134",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-134",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-134",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

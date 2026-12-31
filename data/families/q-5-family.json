@@ -1,0 +1,147 @@
+{
+  "id": "q-5-family",
+  "name": { "zh": "强-5 系列", "en": "Nanchang Q-5 family" },
+  "aliases": ["Q-5", "强-5", "强击五型", "Fantan", "A-5"],
+  "summary": "南昌飞机厂（洪都机械厂）以歼-6/米格-19 为基础发展的单座双发超音速强击机家族，1965 年首飞、1969 年投产，先后发展出强-5、强-5A/B/C、强-5D/E/F、强-5J/L/N 等改型，2017 年从中国空军退役；出口型 A-5/A-5C 仍在缅甸、苏丹等国服役。",
+  "timeline": [
+    {
+      "id": "q-5",
+      "designation": "Q-5",
+      "designationEn": "Nanchang Q-5",
+      "year": "1965",
+      "status": "retired",
+      "summary": "强-5 基型，1965 年 6 月 4 日首飞，1969 年投产、1970 年起交付；单座双发超音速强击机，早期有 6 个外挂点，装 2 门 23 mm 机炮，可挂炸弹、火箭和空空导弹；已退役。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "q-5a",
+      "designation": "Q-5A（强-5Ⅰ）",
+      "designationEn": "Nanchang Q-5A",
+      "year": "1981",
+      "status": "retired",
+      "summary": "强-5I（强-5A）1976 年开始研制、1980 年底首飞、1981 年 10 月 20 日决定量产；取消机腹内部弹舱改为整体油箱，载油量增加 70% 以上，载弹量提高到 2,000 kg，航程增至 2,120 km。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "q-5b",
+      "designation": "Q-5B（强-5ⅠA）",
+      "designationEn": "Nanchang Q-5B",
+      "year": "1985",
+      "status": "retired",
+      "summary": "强-5IA（强-5B），1985 年 1 月起批产；加装雷达告警接收机、干扰弹投放器，改进射轰-1I 瞄准具，并在每侧翼下增设挂架以挂 PL-2/PL-5、炸弹或火箭。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "q-5c",
+      "designation": "Q-5C（强-5Ⅱ）",
+      "designationEn": "Nanchang Q-5C",
+      "year": "1986",
+      "status": "retired",
+      "summary": "强-5II（强-5C），1986 年开始研制；加装全向雷达告警接收机，部分飞机换装 205 型多普勒导航雷达。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "q-5d",
+      "designation": "Q-5D",
+      "designationEn": "Nanchang Q-5D",
+      "year": "1997",
+      "status": "retired",
+      "summary": "1996 年 11 月立项，1997 年 7 月 22 日首飞、11 月 27 日完成定型试飞，1998 年起陆续交付；在强-5C 基础上改进，采用多普勒/GPS 组合导航、激光测距/目标指示、平显和新型瞄准具。",
+      "sourceIds": ["f1", "f2", "f7"]
+    },
+    {
+      "id": "q-5e",
+      "designation": "Q-5E",
+      "designationEn": "Nanchang Q-5E",
+      "year": "1999",
+      "status": "retired",
+      "aircraftId": "q-5e",
+      "summary": "强-5E 是强-5D 基础上的激光制导炸弹投放型，1999 年 3 月首飞；外挂点减至 7 个，靠近翼尖的挂架可挂 2 枚 LS-500J 激光制导炸弹，并换装新计算机、惯导/GPS 和电子战系统；新华网称早期 E/F 验证后未装备部队，中国经济网称 2004 年后小批量生产；强-5 系列于 2017 年退役。",
+      "sourceIds": ["f1", "f2", "f4", "f8"]
+    },
+    {
+      "id": "q-5j",
+      "designation": "Q-5J（JQ-5J）",
+      "designationEn": "Nanchang Q-5J",
+      "year": "2005",
+      "status": "prototype",
+      "summary": "洪都自筹资金研制的双座教练攻击型，2005 年 2 月 28 日首飞；可承担训练、前向空中管制和精确制导弹药投放等任务，公开资料未见批量服役的确切记录。",
+      "sourceIds": ["f1", "f2", "f6"]
+    },
+    {
+      "id": "q-5l",
+      "designation": "Q-5L",
+      "designationEn": "Nanchang Q-5L",
+      "year": "2005",
+      "status": "retired",
+      "summary": "强-5C 的昼夜全天候升级型，2005 年 4 月首飞；加装低光电视/前视红外、平显、GPS/惯导、塔康和干扰弹投放器，可投放 LS-500J 激光制导炸弹，具备夜战能力。",
+      "sourceIds": ["f1", "f2", "f5"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Nanchang Q-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanchang_Q-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "強-5",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/強-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "峥嵘75 | 1965年强5强击机首飞",
+      "publisher": "中国航空新闻网",
+      "url": "https://www.cannews.com.cn/guanzhu/2026/03-18/K18mX06r.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "自强不息的“不死小强”：中国强5强击机发展史",
+      "publisher": "新华网（来源：新浪军事）",
+      "url": "http://www.xinhuanet.com//mil/2015-01/15/c_127387787_23.htm",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "自强不息的“不死小强”：中国强5强击机发展史（续）",
+      "publisher": "新华网（来源：新浪军事）",
+      "url": "http://www.xinhuanet.com//mil/2015-01/15/c_127387787_24.htm",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "中国 Q-5J强击教练机",
+      "publisher": "辽宁省人民政府网站（转载环球军事网）",
+      "url": "https://rfb.ln.gov.cn/rfb/rfzs/7514E1E0DCB9408DAABEA3C00587A393/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "强-5D",
+      "publisher": "百度百科",
+      "url": "https://baike.baidu.com/item/%E5%BC%BA-5D/17573295",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f8",
+      "title": "强-5E",
+      "publisher": "中国经济网（来源：新旅游报）",
+      "url": "http://www.ce.cn/aero/aircraft/avic/qiang_5/model/201203/07/t20120307_549778.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

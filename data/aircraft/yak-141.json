@@ -1,0 +1,445 @@
+{
+  "id": "yak-141",
+  "familyId": "yak-141-family",
+  "name": {
+    "zh": "雅克-141",
+    "en": "Yakovlev Yak-141",
+    "aliases": [
+      "Yak-141",
+      "Yak-41",
+      "Yak-41M",
+      "Як-141",
+      "Freestyle",
+      "雅克-141",
+      "雅克141"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "yakovlev",
+      "role": "prime",
+      "note": "雅科夫列夫设计局（OKB-115）研制。"
+    }
+  ],
+  "status": "cancelled",
+  "firstFlight": "1987-03-09",
+  "summary": "雅克-141（又称雅克-41，北约代号 Freestyle）是雅科夫列夫为苏联海军研制的超音速垂直起降战斗机，计划取代雅克-38。它采用一台带转向喷口的主发动机和两台升力发动机，1987年3月首飞，1991年完成舰上起降试验后因资金中断而取消，仅建造4架原型，从未服役。",
+  "overview": [
+    {
+      "text": "雅克-141的内部编号为 изделие 48，研制始于1973年，目标是取代雅克-38、为苏联航母提供超音速舰队防空战斗机。雅科夫列夫先研究双发方案（因单发失效时推力不对称而放弃），最终选择一台带可转向喷管的 R-79V-300 主发动机加两台 RD-41 升力发动机的布局；升力发动机位于座舱后方，与垂线成85°安装。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "为兼顾垂直/短距起降与超音速飞行，雅克-141采用高位后掠翼（可折叠）、全动尾翼和带加力燃烧室的主发动机；悬停与低速段的姿态控制由翼尖和机头下方的反应控制喷口完成，发动机由数字系统控制。座舱为增压式，装自动弹射座椅；起落架为前三点式，前轮向后、主轮向前收入机身。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "原型机于1987年3月9日在茹科夫斯基首飞，1989年12月29日完成悬停，1990年6月13日完成从垂直起飞到水平飞行的转换；1991年4月开始在萨基的模拟甲板试验，9月26日首次在“巴库”号（后改名“戈尔什科夫海军上将”号）航母上起降。项目于1991年秋因资金中断暂停，随后取消；共建造4架原型，其中一架1992年曾在范堡罗航展公开展示。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "垂直起降",
+    "超音速",
+    "验证机",
+    "雅克-141",
+    "Yak-141",
+    "Yak-41",
+    "Freestyle",
+    "VTOL"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 18.36,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 10.105,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 31.7,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 11650,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 19500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1800,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2100,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 250,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Tumansky R-79V-300",
+      "type": "带加力燃烧室和可转向喷管的涡扇发动机",
+      "thrustDry": {
+        "value": 108,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 152,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "主发动机尾喷管可向下偏转提供垂直推力。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "count": 2,
+      "designation": "Rybinsk (RKBM) RD-41",
+      "type": "升力涡喷发动机",
+      "thrustDry": {
+        "value": 41.7,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台；总升力推力约83.4 kN。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "两台升力发动机安装在座舱后方，与垂线成85°；用于垂直起飞和悬停。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规气动操纵面 + 数字式发动机控制",
+    "features": [
+      "主发动机喷口可偏转",
+      "两台升力发动机与主发动机协同",
+      "翼尖和机头反应控制喷口用于悬停操纵",
+      "自动弹射座椅"
+    ],
+    "notes": "发动机由数字系统控制；悬停和低速操纵依靠从发动机引气的反作用喷口。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；前轮向后、主轮向前收入机身。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "短距起飞（约120米滑跑）状态；俄文维基列垂直起飞时约1,000 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 5,
+    "gun": "1× 30 mm GSh-30-1 机炮（120发）",
+    "weapons": [
+      {
+        "weaponId": "r-73",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "R-73近距空空导弹，公开资料列为设计挂载。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "r-27",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "R-27中距空空导弹，公开资料列为设计挂载。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "r-77-1",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "公开资料列R-77；目录所收为R-77-1改进型，型别不同。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "r-60",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "俄文维基列R-60为可选近距导弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "kh-31",
+        "roles": [
+          "anti-ship",
+          "anti-radiation"
+        ],
+        "integration": "planned",
+        "note": "Kh-31超音速空射导弹，公开资料列为设计挂载。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "kh-25",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "Kh-25战术空地导弹，公开资料列为设计挂载。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "S-8火箭弹，公开资料列S-8KO火箭发射巢。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "S-5火箭弹，公开资料列S-5K火箭发射巢。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "OFAB-100（列表写作OFAB-100-120）航空炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "FAB-250航空炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "FAB-500航空炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "以上为公开资料列出的设计/计划挂载方案。雅克-141仅建造4架原型，1991年项目取消，未见量产服役；故各武器统一标为 planned。R-77在目录中对应 r-77-1（改进型，型别不同）；Kh-35、S-13、S-24、OFAB-500、ZAB-500 等未列入目录。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-141/hero.jpg",
+      "width": 1600,
+      "height": 954,
+      "alt": "1992年范堡罗航展上进行悬停演示的雅克-141垂直起降战斗机",
+      "caption": "1992年范堡罗航展上进行悬停演示的雅克-141。",
+      "author": "Ken Videan",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-141_at_1992_Farnborough_Airshow_(2).jpg",
+      "sourceTitle": "File:Yakovlev Yak-141 at 1992 Farnborough Airshow (2).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/yak-141/flight.jpg",
+      "width": 1024,
+      "height": 703,
+      "alt": "1992年范堡罗航展上静态展示的雅克-141",
+      "caption": "1992年范堡罗航展上静态展示的雅克-141。",
+      "author": "Anthony Noble",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-141_at_1992_Farnborough_Airshow.jpg",
+      "sourceTitle": "File:Yakovlev Yak-141 at 1992 Farnborough Airshow.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-141",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-141",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1394177206"
+    },
+    {
+      "id": "s2",
+      "title": "Як-141",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-141",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

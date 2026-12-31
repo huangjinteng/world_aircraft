@@ -1,0 +1,365 @@
+{
+  "id": "su-15",
+  "familyId": "su-15-family",
+  "name": {
+    "zh": "苏-15TM",
+    "en": "Sukhoi Su-15TM",
+    "aliases": [
+      "Su-15",
+      "Su-15TM",
+      "苏-15",
+      "苏-15TM",
+      "Flagon-F",
+      "Flagon",
+      "细颈瓶"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；新西伯利亚航空工厂批量生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1971-12",
+  "introduced": "1971",
+  "retired": "1994",
+  "summary": "苏-15TM 是苏-15 截击机家族的后期主力型，1971 年起服役，换装 Taifun-M 雷达和尖拱形雷达罩，是苏联国土防空军 1970–1980 年代的高空高速截击平台。它可挂 R-8/R-98 中距导弹和 R-60 近距导弹，最大速度约 2,230 km/h、升限 18,100 m，但不具备下视下射能力。随着 MiG-23P、MiG-31 和 Su-27 的服役，Su-15 系列在苏联解体前后陆续退役。",
+  "overview": [
+    {
+      "text": "苏-15 是苏霍伊在 1960 年代初为苏联国土防空军发展的双发超音速截击机，用来接替 Su-9 和 Su-11。T-58 原型于 1962 年 5 月 30 日首飞，1965 年 4 月正式服役，此后成为苏联防空部队 1960–1980 年代的主力截击机之一。该机为让机头容纳大型雷达而采用两侧进气道，并长期依赖地面引导和数据链完成高空高速拦截。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏-15TM 是这一系列中产量最大的后期型，1971 年底开始试飞，换装 Taifun-M 雷达和尖拱形雷达罩，可挂 R-8/R-98 中距空空导弹，并增加了 R-60 近距空空导弹和 UPK-23-250 机炮吊舱的使用能力。其高空最大速度约 2,230 km/h，实用升限约 18,100 m，爬升率 228 m/s，体现了典型的“高空高速、地面引导”截击机思路；但该机缺乏下视下射能力，随后被具备该能力的 MiG-23P 和 MiG-31 逐步取代。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "按不同资料，苏-15 各型总产量约 1,290–1,300 架，其中 Su-15TM 约 450 架（1971–1975 年生产）。该机没有出口，仅由苏联防空军使用；苏联解体后，俄罗斯于 1994 年、乌克兰于 1996 年相继将其退役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "截击机",
+    "苏-15",
+    "Su-15TM",
+    "Flagon-F",
+    "国土防空军",
+    "双发超音速",
+    "interceptor"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座截击机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.03,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含空速管；英文维基百科列 19.56 m，二者的测量口径可能不同。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 9.34,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 4.843,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基百科列 4.84 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 36.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "俄文维基百科数据对应 Su-15TM。"
+  },
+  "weights": {
+    "empty": {
+      "value": 10874,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 17900,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 17,094 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2230,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "12,000–13,000 m 高度，带 2 枚 R-8/R-60；海平面约 1,300 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 1380,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "combatRadius": {
+      "value": 725,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ferryRange": {
+      "value": 1700,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 18100,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基百科列 18,500 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 228,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "以 Su-15TM 数据为主；最大速度约合 Mach 2.1–2.16，具体取决于高度和挂载。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Tumansky R-13F-300",
+      "type": "加力涡喷发动机",
+      "thrustDry": {
+        "value": 40.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "4,100 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 64.7,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "6,600 kgf；英文维基百科列约 70 kN。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "不可逆液压助力机械操纵（配 SAU-58 自动飞行控制）",
+    "features": [
+      "不可逆液压助力",
+      "硬式/钢索机械传动",
+      "全动式平尾",
+      "SAU-58 自动控制系统",
+      "Vozdukh-1M 地面引导数据链"
+    ],
+    "notes": "Su-15 依赖地面引导拦截，后期型可由 SAU-58 自动控制接近目标并在末段交给飞行员；不具备下视下射能力。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；早期三角翼型起降性能较差，1969 年起采用加大翼展的双三角翼改进。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 6,
+    "gun": "无内置机炮；可挂 2× UPK-23-250 机炮吊舱（每具 23 mm GSh-23L）",
+    "weapons": [
+      {
+        "weaponId": "r-8",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-8/K-8 系列（后期为 R-98）；Su-15TM 通常挂 2 枚 R-98（R-8M）系列导弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "r-60",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "Su-15TM 增加 R-60/R-60M 近距导弹，可挂 2 枚。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "UB-16 火箭巢发射的 S-5 57 mm 火箭弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "6 个挂点，最大载弹量 1,500 kg；可挂 UPK-23-250 机炮吊舱和 S-5 火箭巢，部分资料还列出 FAB-250/FAB-500 炸弹。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-15/hero.jpg",
+      "width": 4706,
+      "height": 3137,
+      "alt": "莫斯科胜利公园展出的苏-15TM 截击机（11 红）",
+      "caption": "2017 年 8 月 26 日在莫斯科波克罗纳亚山胜利公园展出的苏-15TM 截击机（11 红，c/n 1015329）。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-15TM_%E2%80%9911_red%E2%80%99_(38608195161).jpg",
+      "sourceTitle": "File:Sukhoi Su-15TM ’11 red’ (38608195161).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/su-15/photo-2.jpg",
+      "width": 5432,
+      "height": 3621,
+      "alt": "苏-15TM 截击机翼下挂有 R-8 导弹的侧面特写（11 红）",
+      "caption": "同一架苏-15TM 截击机的侧面特写，翼下可见一枚 R-8 系列导弹；该机换装 Taifun-M 雷达和尖拱形雷达罩，北约代号 Flagon-F。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-15TM_%E2%80%9911_red%E2%80%99_(38551023806).jpg",
+      "sourceTitle": "File:Sukhoi Su-15TM ’11 red’ (38551023806).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-15",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

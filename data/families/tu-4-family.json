@@ -1,0 +1,119 @@
+{
+  "id": "tu-4-family",
+  "name": {
+    "zh": "图-4 家族：苏联的“超级空中堡垒”",
+    "en": "Tupolev Tu-4 family"
+  },
+  "aliases": [
+    "图-4系列",
+    "Tu-4 family",
+    "Bull",
+    "B-4"
+  ],
+  "summary": "以逆向仿制 B-29 起步的苏联四发活塞式重型轰炸机家族，以图-4 轰炸型为核心，发展出核航弹载机、反舰导弹载机、运输/侦察型以及图-70 客机、图-85 远程轰炸机等改型；中国还以图-4 平台试制了 KJ-1 预警机。",
+  "timeline": [
+    {
+      "id": "tu-4",
+      "designation": "图-4",
+      "designationEn": "Tupolev Tu-4 (Bull)",
+      "year": "1947",
+      "status": "retired",
+      "aircraftId": "tu-4",
+      "summary": "四发重型轰炸机，1947 年 5 月首飞，1949 年起服役；装 ASh-73TK 发动机和 10 门 23 mm 机炮，共生产 847 架，苏联 1960 年代初退出一线。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-4a",
+      "designation": "图-4A",
+      "designationEn": "Tupolev Tu-4A",
+      "status": "retired",
+      "summary": "核航弹载机改型，用于 RDS-1、RDS-3、RDS-5 等核试验；标准图-4 不能携带这些核航弹，因此对弹舱和挂架进行了专门改装。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-4k",
+      "designation": "图-4K / KS",
+      "designationEn": "Tupolev Tu-4K (KS)",
+      "status": "retired",
+      "summary": "反舰导弹载机，翼下挂 2 枚 KS-1“彗星”反舰导弹，是苏联早期空射反舰导弹的探索型号。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-4d",
+      "designation": "图-4D",
+      "designationEn": "Tupolev Tu-4D (Tu-76)",
+      "status": "retired",
+      "summary": "伞兵/部队运输型，由轰炸型改装约 300 架，也称图-76；另有一架图-4T 伞兵运输试验机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-4r",
+      "designation": "图-4R",
+      "designationEn": "Tupolev Tu-4R",
+      "status": "retired",
+      "summary": "远程侦察型，拆除或改装部分轰炸设备，加装航摄与侦察设备。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-70",
+      "designation": "图-70",
+      "designationEn": "Tupolev Tu-70",
+      "status": "prototype",
+      "summary": "以图-4 为基础的远程客机方案，采用全新机身，只制成原型机，未投入批产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-85",
+      "designation": "图-85",
+      "designationEn": "Tupolev Tu-85",
+      "status": "cancelled",
+      "summary": "图-4 的远程轰炸机改进型，改用更大功率发动机并重新设计机身和机翼，仅完成原型试验，未批产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "kj-1",
+      "designation": "KJ-1（空警一号）",
+      "designationEn": "KJ-1 AEW&C",
+      "year": "1969",
+      "status": "cancelled",
+      "summary": "中国在图-4 机体上加装 843 型旋转雷达罩改装的预警机原型，1969 年立项，因地面杂波等问题未达要求，1979 年项目取消。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-4",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

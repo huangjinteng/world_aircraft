@@ -1,0 +1,123 @@
+{
+  "id": "jl-9-family",
+  "name": {
+    "zh": "教练-9“山鹰”系列",
+    "en": "Guizhou JL-9 Shan Ying family"
+  },
+  "aliases": ["JL-9 系列", "山鹰 系列", "FTC-2000 系列", "Shan Ying family"],
+  "summary": "教练-9“山鹰”是贵航在歼教-7 基础上发展的双座超音速高级教练机，空军型号为教练-9（JL-9），海军型号为教练-9G，出口编号为 FTC-2000；后续又发展出 FTC-2000S 和 FTC-2000G 轻型多用途战斗/教练机。",
+  "timeline": [
+    {
+      "id": "ftc-2000",
+      "designation": "FTC-2000“山鹰”",
+      "designationEn": "Guizhou FTC-2000",
+      "year": "2001",
+      "status": "in-service",
+      "summary": "教练-9 的出口编号和外贸称谓，2001 年在珠海航展首次公开；与国内型号教练-9 同源，采用串列双座、单发涡喷和两侧进气布局。",
+      "sourceIds": ["f1", "f2", "f5"]
+    },
+    {
+      "id": "jl-9",
+      "designation": "教练-9（JL-9）“山鹰”",
+      "designationEn": "Guizhou JL-9",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "空军型，2003 年 12 月 13 日原型首飞，2005 年完成鉴定试飞，2010 年空军开始领先使用，2011 年通过设计定型审查并正式列装部队。",
+      "sourceIds": ["f1", "f2", "f3", "f5"]
+    },
+    {
+      "id": "jl-9g",
+      "designation": "教练-9G“海山鹰”",
+      "designationEn": "Guizhou JL-9G",
+      "year": "2009",
+      "status": "in-service",
+      "aircraftId": "jl-9g",
+      "summary": "海军型，2009 年原型首飞，2011 年首次公开，2013 年前后装备海军航空兵；采用 DSI 进气道、加大机翼并加强起落架，主要用于滑跃起飞和舰载机飞行员的岸基模拟着舰训练，而非真正的拦阻着舰。",
+      "sourceIds": ["f1", "f2", "f6", "f7"]
+    },
+    {
+      "id": "ftc-2000s",
+      "designation": "FTC-2000S",
+      "designationEn": "Guizhou FTC-2000S",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "苏丹出口型。2016 年苏丹订购 FTC-2000S（基于 FTC-2000/教练-9 的出口构型），随后交付苏丹空军使用；苏丹装备数量有限，部分飞机在苏丹内战中损失。",
+      "sourceIds": ["f2", "f1"]
+    },
+    {
+      "id": "ftc-2000g",
+      "designation": "FTC-2000G“神鹰”",
+      "designationEn": "Guizhou FTC-2000G",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "在教练-9G 基础上研制的轻型多用途战斗/教练机，重新设计机翼和尾翼、采用 DSI 进气道，外挂点增至 7 个、最大载弹量约 3 吨；2018 年 9 月 28 日首飞，2020 年 12 月首笔出口合同生效（缅甸），2022 年起交付。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f8"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Guizhou JL-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guizhou_JL-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "JL-9 (航空機)",
+      "publisher": "Wikipedia（日本語）",
+      "url": "https://ja.wikipedia.org/wiki/JL-9_(%E8%88%AA%E7%A9%BA%E6%A9%9F)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "新中国成立70周年 航空工业影像录——教练机",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com.cn/c/2019-07-22/520701.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "China's GAIC reveals first export order for FTC-2000G aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/chinas-gaic-reveals-first-export-order-for-ftc-2000g-aircraft",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "一个机型满足所有需求 FTC-2000战机成功出口",
+      "publisher": "凤凰网",
+      "url": "https://news.ifeng.com/a/20160319/47971942_0.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "中国新型FTC2000G多用途战机成功出口 比枭龙还便宜",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/zgjq/2016-03-18/detail-ifxqnski7724528.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "Chinese navy struggles to find pilots for aircraft carriers",
+      "publisher": "South China Morning Post (SCMP)",
+      "url": "https://www.scmp.com/news/china/military/article/3194213/chinese-navy-struggles-find-enough-pilots-3-aircraft-carriers",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "贵飞2020：历史交汇点上的改变",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com.cn/mobile/c/2021-01-26/517992.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

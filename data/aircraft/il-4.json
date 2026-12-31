@@ -1,0 +1,310 @@
+{
+  "id": "il-4",
+  "familyId": "il-4-family",
+  "name": {
+    "zh": "伊尔-4",
+    "en": "Ilyushin Il-4",
+    "aliases": [
+      "Il-4",
+      "DB-3F",
+      "ДБ-3Ф",
+      "Ил-4",
+      "Bob",
+      "伊尔-4",
+      "DB-3F（Il-4）"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局（OKB-39）在 DB-3 基础上改进研制；由多家苏联航空工厂批产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1939-05-21",
+  "introduced": "1940",
+  "retired": "1950",
+  "summary": "伊尔-4（原型称 DB-3F）是伊留申设计局在 DB-3 基础上发展的双发远程轰炸机，1939年5月21日首飞、1940年起交付部队，1942年3月正式改称伊尔-4。它以较长的航程承担远程轰炸、海上巡逻和鱼雷攻击任务，是苏德战争时期苏联远程航空兵与海军航空兵的重要机型，总产量超过5,200架，1950年代初陆续退役。",
+  "overview": [
+    {
+      "text": "20世纪30年代末，伊留申设计局在 DB-3 的基础上以提高性能、简化批产为目标发展 DB-3F：重新设计机翼和机体结构、以杜拉铝代替部分钢材、简化燃油系统，并加长机头以改善领航员/轰炸员舱的空间。原型于1939年5月21日由弗拉基米尔·科基纳基首飞，1940年1月投产，1942年3月按苏联国防委员会命令改称伊尔-4。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "伊尔-4为全金属双发下单翼布局，后期装两台 M-88B 星形活塞发动机，机组通常3–4人。自卫武器为机头、腹部的 ShKAS 机枪和背部 UBT 12.7毫米机枪，正常载弹约1,000千克、最大2,500–2,700千克，可挂载50–500千克级炸弹和水雷，海军型还可外挂45-36系列鱼雷。1943年起部分飞机采用略后掠的外翼前缘以改善纵向稳定性，并加装火焰抑制器和新的无线电、导航设备。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "战争期间伊尔-4装备远程航空兵和海军航空兵，执行远程轰炸、布设水雷、海上侦察与鱼雷攻击等任务，也参与了对柏林的远程空袭；芬兰等少数国家使用过缴获的 DB-3F。生产持续到1945年，少量飞机在1946年完成，战后部分机体改装为照相侦察、运输和飞行试验平台，1950年代初退出现役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "远程轰炸机",
+    "鱼雷轰炸机",
+    "二战",
+    "活塞发动机",
+    "伊尔-4",
+    "Il-4",
+    "DB-3F",
+    "bomber"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 4,
+      "note": "通常3人：飞行员、领航员/轰炸员、射手-报务员；1940年后部分机组增设腹部机枪手，英文维基列为4人。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "轰炸机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.76,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 21.44,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 66.7,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料列机长14.8米、翼展21.44米、翼面积66.7平方米。"
+  },
+  "weights": {
+    "empty": {
+      "value": 5800,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 12120,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料列空重约5,564–5,800千克、计算最大起飞重量约10,150千克，差异来自改型、发动机和年份。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 410,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,500米高度；俄文资料列6,000米高度约406千米/小时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大机内燃油；带1,000千克炸弹时约2,600千米，俄文资料列3,000–3,300千米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8700,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列实用升限约8,300–9,400米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 6.1,
+      "unit": "m/s",
+      "basis": "calculated",
+      "note": "按爬升至5,000米需13.6分钟折算；俄文资料列约4.4米/秒。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "各批次、各工厂和发动机安装情况差异较大，数值为公开资料的典型值。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Tumansky M-88B",
+      "type": "14缸气冷星形活塞发动机",
+      "power": {
+        "value": 820,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约1,100 hp；早期型装 M-87B（约708千瓦），后期部分飞机换装 M-88 系列改进型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "DB-3F 原型最初沿用 DB-3M 的 M-87B；批产型改用 M-88，后期主要为 M-88B。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（钢索、拉杆与滑轮）",
+    "features": [
+      "常规机械式主操纵，无动力助力",
+      "副翼、升降舵和方向舵配配平片",
+      "后期型采用略后掠外翼前缘以改善纵向稳定性",
+      "部分飞机装 APG-1/AVP-12 自动驾驶仪或 AK-1 航向仪，但并非全机队标准装备"
+    ],
+    "notes": "俄文资料指出，机舱无加温、长时间飞行需飞行员持续操纵；自动驾驶仪因产量不足只在少量飞机上使用。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主起落架向内收入发动机短舱，尾轮不可收放。",
+    "notes": "主起落架为双支柱油气减震结构，可在土质前线机场起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基列最多2,700千克炸弹或水雷；俄文资料列正常约1,000千克、最大2,500千克，另有对地攻击时翼下加挂1,000千克的说法。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "gun": "2×7.62毫米 ShKAS 机枪（机头、腹部）+ 1×12.7毫米 UBT 背部机枪；早期部分飞机为3挺 ShKAS。",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "100千克级通用炸弹。俄文资料称机翼弹舱的 Der-21 挂架可挂50/100千克炸弹，翼下 Der-31 挂架也可挂100千克级炸弹；翼下 Der-19 挂架最大可挂500千克级炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "notes": "除炸弹外，海军型可在机腹鱼雷架挂1枚45-36AN/AVA鱼雷或MAV-1水雷；武器目录暂无对应鱼雷/水雷 ID，未列入 weapons。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-4/hero.jpg",
+      "width": 3191,
+      "height": 1388,
+      "alt": "莫斯科胜利公园展出的伊尔-4 双发轰炸机正面，机翼、发动机短舱和机头座舱清晰可见",
+      "caption": "莫斯科胜利公园（Poklonnaya Hill）展出的伊尔-4 远程轰炸机，2005年8月摄。",
+      "author": "Mike1979 Russia",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il-4_front_view_Moscow.jpg",
+      "sourceTitle": "File:Il-4 front view Moscow.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/il-4/flight.jpg",
+      "width": 4905,
+      "height": 3424,
+      "alt": "芬兰空军涂装的 DB-3F 轰炸机侧后方，机身编号 DF-25，停放在机场草地上",
+      "caption": "芬兰空军使用过的 DB-3F（伊尔-4，机号 DF-25）停在卢奥内特järvi机场，1944年4月摄。",
+      "author": "Niilo Helander",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iljushin_DB-3F_(SA-kuva_148731).jpg",
+      "sourceTitle": "File:Iljushin DB-3F (SA-kuva 148731).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-4",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

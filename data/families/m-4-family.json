@@ -1,0 +1,142 @@
+{
+  "id": "m-4-family",
+  "name": {
+    "zh": "米亚西舍夫 M-4/3M 系列：锤子 / Bison",
+    "en": "Myasishchev M-4 / 3M family (Bison)"
+  },
+  "aliases": [
+    "M-4 family",
+    "M-4/3M",
+    "Bison",
+    "锤子",
+    "M-4 系列",
+    "3M 系列",
+    "VM-T"
+  ],
+  "summary": "米亚西舍夫设计局研制的苏联四发喷气式战略轰炸机家族，从 M-4 到主要改进型 3M，再到导弹载机、海上侦察型和 M-4-2/3MS-2/3MN-2 空中加油机，最后由 3M 改装的 VM-T 承担“能源—暴风雪”超大型航天部件运输。",
+  "timeline": [
+    {
+      "id": "m-4-prototype",
+      "designation": "M-4 原型（101M）",
+      "designationEn": "Myasishchev 101M / M-4 prototype",
+      "year": "1953",
+      "status": "prototype",
+      "summary": "OKB-23 的“主题 25”方案原型，1953 年 1 月 20 日首飞；1954 年 5 月 1 日红场阅兵首次公开。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "m-4",
+      "designation": "M-4“锤子”",
+      "designationEn": "Myasishchev M-4 Molot (Bison-A)",
+      "year": "1955",
+      "status": "retired",
+      "aircraftId": "m-4",
+      "summary": "首种生产型战略轰炸机，1955 年服役；四台 AM-3A 涡喷、后掠翼和自行车式起落架，最大载弹量 24,000 kg，航程约 5,600 km，1994 年最后一批加油型退役。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "3m",
+      "designation": "3M",
+      "designationEn": "Myasishchev 3M (Bison-B)",
+      "year": "1956",
+      "status": "retired",
+      "aircraftId": "3m",
+      "summary": "M-4 的主要改进型，1956 年 3 月 27 日首飞、1958 年服役；换装 VD-7 发动机、加大机翼、加装受油探管，航程约 11,850 km，各型累计产量约 74 架。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "3md",
+      "designation": "3MD",
+      "designationEn": "Myasishchev 3MD (Bison-C)",
+      "year": "1960",
+      "status": "retired",
+      "summary": "带专用搜索雷达的远程海上侦察/导弹载机，可挂 P-6 等反舰导弹；1960 年生产 9 架后因 OKB 撤销而停产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "3ms-3mn",
+      "designation": "3MS / 3MN",
+      "designationEn": "Myasishchev 3MS / 3MN (Bison-B)",
+      "year": "1958",
+      "status": "retired",
+      "summary": "3MS 因 VD-7 可靠性问题换装 RD-3M-500A 发动机，3MN 使用降低推力的 VD-7B；两者均有航电升级型。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "m-4-2",
+      "designation": "M-4-2",
+      "designationEn": "Myasishchev M-4-2",
+      "status": "retired",
+      "summary": "由 M-4 改装的软管—锥套式空中加油机，拆除防御武器并在弹舱内安装燃油箱和加油设备，使用至 1994 年。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "3ms-2-3mn-2",
+      "designation": "3MS-2 / 3MN-2",
+      "designationEn": "Myasishchev 3MS-2 / 3MN-2",
+      "status": "retired",
+      "summary": "由 3MS、3MN 轰炸机改装的空中加油机；1970–1980 年代多数存世 3M 被改装，部分机体后来用于 VM-T。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "vm-t",
+      "designation": "VM-T“阿特兰特”",
+      "designationEn": "Myasishchev VM-T Atlant",
+      "year": "1981",
+      "status": "retired",
+      "aircraftId": "vm-t",
+      "summary": "由 3MN-2 加油机改装的超大型货物运输机，1981 年首飞，用于运输“能源—暴风雪”部件，1989 年被安-225取代。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Myasishchev M-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myasishchev_M-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "М-4 (самолёт)",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C-4_(%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Molot M-4 / Mya-4 / 3M, Myasishchev 'Bison'",
+      "publisher": "Federation of American Scientists (nuke.fas.org)",
+      "url": "https://nuke.fas.org/guide/russia/bomber/m-4.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

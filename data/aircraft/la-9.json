@@ -1,0 +1,340 @@
+{
+  "id": "la-9",
+  "familyId": "la-9-family",
+  "name": {
+    "zh": "拉-9",
+    "en": "Lavochkin La-9",
+    "aliases": [
+      "La-9",
+      "拉-9",
+      "Ла-9",
+      "Fritz"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "lavochkin",
+      "role": "prime",
+      "note": "拉沃契金设计局（OKB-301）研制；第21厂（高尔基）与第99厂（乌兰乌德）生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1946",
+  "introduced": "1946-08",
+  "summary": "拉-9是拉沃契金设计局在二战后研制的全金属单座活塞战斗机，1946年由“130”原型发展而来并投产，是苏联最后一批量产活塞战斗机之一。它采用层流翼型和四门23 mm机炮，速度和火力较拉-7提高，但面对喷气式战斗机已显落后。各来源对该机总产量记载不一（1,559架或含教练型1,882架），苏联1952年前后将其退役，部分飞机出口中国和朝鲜。",
+  "overview": [
+    {
+      "text": "拉-9是拉-126/“130”原型的发展型，1946年1月第21厂制成“130”原型，同年完成试飞；8月在高尔基第21厂开始批量生产，第99厂（乌兰乌德）也参与。与拉-7相比，拉-9改用全金属机身和层流翼型，取消木质结构以减轻重量并增加内油，装ASh-82FN发动机和四门同步NS-23机炮。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "公开规格（La-9）：机长8.63 m（俄文维基8.6 m）、翼展9.8 m（俄文10 m）、机高3.56 m、翼面积17.6 m²（俄文18 m²）；空重2,638 kg、正常起飞重量3,425 kg、最大3,676 kg；ASh-82FN功率1,380 kW（1,850 hp）。最大速度690 km/h，实用升限10,800 m（俄文11,000 m），航程1,735 km，爬升率17.7 m/s（俄文列24 m/s）。四门NS-23机炮每门75发；俄文维基一处称总备弹600发，与其规格表的75发/门不一致。拉-9出厂时没有炸弹挂架。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "text": "拉-9从1947年起在苏联空军和防空军服役，1952年因喷气战斗机换装而退出一线。中国自1950年起接收129架，朝鲜获得40架，均在1950年代使用；据科捷利尼科夫记述，1953年朝鲜方面把拉-9临时加装炸弹挂架、每机带2枚50 kg炸弹用作夜间轻型轰炸机，这与苏联原厂无挂架的构型不同。中国最后5架于1959年退役。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "战后战斗机",
+    "活塞战斗机",
+    "拉-9",
+    "La-9",
+    "全金属",
+    "层流翼",
+    "苏联空军",
+    "战后初期"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.63,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.56,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 17.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基规格；俄文维基列机长8.6 m、翼展10 m、机高3.6 m、翼面积18 m²，存在小幅差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2638,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3676,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基另列正常起飞重量3,425 kg；俄文维基列空重2,600 kg、正常3,400 kg、最大3,700 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "数据对应La-9单座战斗机；全金属结构使内油和武器重量较拉-7提高。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 690,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基未注明高度；俄文维基列高空690 km/h、海平面640 km/h、巡航380 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 1735,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基1,735 km；俄文维基列1,700 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10800,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基10,800 m；俄文维基列11,000 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 17.7,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "英文维基17.7 m/s；俄文维基列24 m/s，差异较大。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingLoading": {
+      "value": 150,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "数据对应La-9；爬升率等性能在不同来源间差异明显，可能与试飞重量和发动机状态有关。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov ASh-82FN",
+      "type": "两排14缸风冷星形活塞发动机，带单级两速机械增压器和直接燃油喷射",
+      "power": {
+        "value": 1380,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约1,850 hp。拉-5FN条目将同型发动机按1,460 kW（1,960 hp）列出，不同来源对额定/起飞功率口径不一。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "三叶恒速螺旋桨；拉-9的发动机安装和整流罩较拉-7进一步改善。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式混合操纵（升降舵/副翼硬式拉杆、方向舵钢索）",
+    "features": [
+      "机械式主操纵，无液压助力",
+      "襟翼由液压驱动",
+      "全金属操纵面，配配平调整片",
+      "无自动增稳或电传飞控"
+    ],
+    "notes": "拉-9的飞行员评价以稳定、易维护为主；无加力或助力装置，高速时杆力仍然较重。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主轮向内收入机翼，尾轮可收放",
+    "notes": "主轮带油气减震支柱和刹车；尾轮为可收放式。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "仅指1953年朝鲜战场临时加装挂架后的2×50 kg炸弹；苏联原厂La-9无炸弹挂架。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "gun": "4×23 mm NS-23同步机炮，每门75发（另有俄文资料称总备弹600发）",
+    "weapons": [
+      {
+        "weaponId": "fab-50",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "unconfirmed",
+        "note": "La-9 原厂无挂架；仅 1953 年朝鲜战场有临时加挂 2×50 kg 炸弹执行夜间袭扰的记载，使用 FAB-50 条目对应，集成状态标为 unconfirmed。",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "notes": "La-9 是纯机炮战斗机，苏联原厂构型无炸弹或火箭挂架；1953 年朝鲜战场的临时改装每机挂 2 枚 50 kg 炸弹（FAB-50 级），仅用于夜间袭扰，集成状态标为 unconfirmed。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/la-9/hero.jpg",
+      "width": 1560,
+      "height": 1152,
+      "alt": "2006年新西兰瓦纳卡Warbirds Over Wanaka航展上的拉-9活塞战斗机",
+      "caption": "2006年新西兰瓦纳卡Warbirds Over Wanaka航展上展出的可飞行拉-9。",
+      "author": "Mpj17",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LavochkinLa-9.jpg",
+      "sourceTitle": "File:LavochkinLa-9.jpg"
+    },
+    {
+      "id": "warbirds",
+      "type": "photo",
+      "src": "/media/aircraft/la-9/warbirds.jpg",
+      "width": 1500,
+      "height": 1014,
+      "alt": "2010年瓦纳卡航展上编号ZK-LIX、白28的拉-9战斗机",
+      "caption": "2010年4月瓦纳卡航展上编号ZK-LIX（“白28”）的拉-9；该机为现存可飞行的战后苏联活塞战斗机之一。",
+      "author": "Paul Nelhams",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZKLIX_(5375367968).jpg",
+      "sourceTitle": "File:ZKLIX (5375367968).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lavochkin La-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavochkin_La-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391542485"
+    },
+    {
+      "id": "s2",
+      "title": "Ла-9",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Истребитель Ла-9 — Глава «За рубежом»",
+      "publisher": "ВикиЧтение (В. Р. Котельников, «Истребитель Ла-9»)",
+      "url": "https://military.wikireading.ru/h8gmE6ycwz",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Истребитель Ла-9 (страница 11)",
+      "publisher": "Мир Букв (Н. В. Якубович, В. Р. Котельников)",
+      "url": "https://mirbukv.net/chitat/istrebitel-la-9-yakubovich?p=11",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

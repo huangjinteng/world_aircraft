@@ -1,0 +1,157 @@
+{
+  "id": "z-9-family",
+  "name": {
+    "zh": "直-9 系列",
+    "en": "Harbin Z-9 family"
+  },
+  "aliases": ["Z-9 系列", "直-9/直-19 系列", "Haitun family"],
+  "summary": "直-9 是哈飞引进法国 SA 365N“海豚”专利后逐步国产化的双发轻型直升机，衍生出直-9A/B/C/D、武装型直-9W/WA/WZ 和出口型直-9E 等，承担运输、反潜、反舰、搜救、武装侦察和舰载训练等任务，并出口多个国家。",
+  "timeline": [
+    {
+      "id": "z-9",
+      "designation": "直-9",
+      "designationEn": "Harbin Z-9",
+      "year": "1981",
+      "status": "in-service",
+      "aircraftId": "z-9",
+      "summary": "引进法国 SA 365N1“海豚”专利生产的双发轻型多用途直升机，1981 年首飞（另有 1982 年完成首架装配的记载），1983 年开始服役；采用涵道尾桨和可收放前三点式起落架。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "z-9a",
+      "designation": "直-9A",
+      "designationEn": "Harbin Z-9A",
+      "year": "1990",
+      "status": "in-service",
+      "summary": "按许可证组装的 AS 365N2 型，使用功率更高的“阿赫耶”1C1 发动机；在首批 50 架直升机中，28 架为基本型直-9、22 架为直-9A，1990 年前后完成组装，后逐步被国产化型取代。",
+      "sourceIds": ["f2", "f9"]
+    },
+    {
+      "id": "z-9b",
+      "designation": "直-9B",
+      "designationEn": "Harbin Z-9B",
+      "year": "1992",
+      "status": "in-service",
+      "summary": "国产化型，在直-9A-100 基础上发展，1992 年 1 月 16 日首飞，部件国产化率约 70%，采用 11 片复合材料尾桨；1993 年转入小批量生产，1994 年进入部队服役。",
+      "sourceIds": ["f1", "f2", "f3", "f9"]
+    },
+    {
+      "id": "z-9c",
+      "designation": "直-9C",
+      "designationEn": "Harbin Z-9C",
+      "year": "1994",
+      "status": "in-service",
+      "summary": "舰载反潜/搜救型，1989 年 5 月开始安排研制、1991 年 7 月获国家批准，1994 年 12 月首飞（中文维基百科另载 1987 年 12 月进行过舰载改装首飞）；配搜索雷达、吊放声呐和鱼雷，广泛装备驱逐舰、护卫舰。",
+      "sourceIds": ["f2", "f9", "f10"]
+    },
+    {
+      "id": "z-9e",
+      "designation": "直-9E / 直-9EA",
+      "designationEn": "Harbin Z-9E",
+      "year": "1999",
+      "status": "in-service",
+      "summary": "1999 年基于直-9A 研制的出口型多用途/武装直升机，首笔出口为马里（1999 年签约、2000 年 2 月交付 2 架）；此后出口毛里塔尼亚、老挝、柬埔寨等国，并发展出直-9WE、直-9EC、直-9EH 等出口型。至 2015 年中国已向十余个国家和地区出口约 60 架各型直-9。",
+      "sourceIds": ["f5", "f6", "f9"]
+    },
+    {
+      "id": "z-9wz",
+      "designation": "直-9WZ",
+      "designationEn": "Harbin Z-9WZ",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "直-9 武装型的最新侦察改进型。直-9 武装型自 1988 年首飞后发展出直-9W、直-9WA 和直-9WZ；直-9WZ 被中国网称为解放军装备的第一种武装侦察直升机，2004 年首飞（据日媒引述），加装光电转塔、头盔瞄准具和高速数据链，后逐步由直-19 接替。",
+      "sourceIds": ["f4", "f7", "f8", "f9"]
+    },
+    {
+      "id": "z-9d",
+      "designation": "直-9D",
+      "designationEn": "Harbin Z-9D",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "在直-9C 基础上发展的舰载型，配对海搜索雷达并可挂载 4 枚鹰击-9 轻型反舰导弹，具备中继制导和反舰攻击能力；2008 年正式公开亮相，具体首飞年份未公布。",
+      "sourceIds": ["f1", "f9"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Harbin Z-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "直-9",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "1992年多用途直升机直9首飞",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com/c/2026-04-08/642417.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "从直5到直20 国产直升机凤凰涅槃振翅舞",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com.cn/mobile/c/2021-04-19/511867.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "飞向世界",
+      "publisher": "中国航空新闻网（中国航空报）",
+      "url": "https://ep.cannews.com.cn/index.php?c=PhonePaper&m=showWen&id=195717&paperid=7&banmianid=4721",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Remarks by Chinese Ambassador to Ghana H.E. Mdm. Sun Baohong at the Commissioning of Z-9EH Helicopters",
+      "publisher": "中国驻加纳大使馆",
+      "url": "https://gh.china-embassy.gov.cn/eng/sgxw/201509/t20150925_6142159.htm",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "百名中外记者零距离观摩直9武装直升机",
+      "publisher": "中国网（工人日报）",
+      "url": "https://www.workercn.cn/30572/201605/15/160515170528474_2.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "台媒称大陆直9空战能力强 台军须认真应对",
+      "publisher": "凤凰网",
+      "url": "https://news.ifeng.com/mil/special/dayuebing60/news/200910/1003_7989_1377500.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f9",
+      "title": "直-9首飞29年“波澜壮阔” 解放军全能直升机最新型号还在升级突进",
+      "publisher": "东方网（搜狐转载）",
+      "url": "https://m.sohu.com/a/444936518_120823584/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f10",
+      "title": "航母的“第五道阻拦索”，来自这里",
+      "publisher": "中国航空工业集团（航空工业微信公众号）",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTgzNzY5Mg==&mid=2651897921&idx=2&sn=00971f8785e3f90f183498b475d97f2f",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "tu-104-family",
+  "name": {
+    "zh": "图-104 家族：苏联第一代喷气客机",
+    "en": "Tupolev Tu-104 family"
+  },
+  "aliases": [
+    "图-104系列",
+    "Tu-104 family",
+    "Camel"
+  ],
+  "summary": "由图-16 轰炸机改型而来的苏联第一代喷气客机家族，以图-104 为基础发展出增程增载的图-104A、加长型的图-104B、专机/教练型和图-110 四发型，并直接催生了较小的图-124，是苏联喷气民航的起点。",
+  "timeline": [
+    {
+      "id": "tu-104",
+      "designation": "图-104",
+      "designationEn": "Tupolev Tu-104 (Camel)",
+      "year": "1956",
+      "status": "retired",
+      "aircraftId": "tu-104",
+      "summary": "首种批产型，1955 年 6 月 17 日首飞，1956 年 9 月 15 日起投入莫斯科—鄂木斯克—伊尔库茨克航线；装 2 台 AM-3 涡喷发动机，载客 50 人，共生产 29 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-104a",
+      "designation": "图-104A",
+      "designationEn": "Tupolev Tu-104A",
+      "year": "1957",
+      "status": "retired",
+      "summary": "1957 年出现的增载型，换装推力更大的 AM-3M 发动机，载客 70 人，共生产 80 架，其中 6 架出口捷克斯洛伐克航空；被捷航用于布拉格—莫斯科全喷气航线。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-104b",
+      "designation": "图-104B",
+      "designationEn": "Tupolev Tu-104B",
+      "year": "1959",
+      "status": "retired",
+      "summary": "加长 1.2 m 的后期型，换装 AM-3M-500 发动机，载客 100 人，1959 年 4 月 15 日投入航线；共生产 95 架，多数后来改装为 115 座图-104B-115。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-104d",
+      "designation": "图-104D / D-85",
+      "designationEn": "Tupolev Tu-104D",
+      "status": "retired",
+      "summary": "要员专机改型，前舱设两个卧铺间、后舱 39 座；D-85 则由图-104A 机体改装为 85 座。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-104e",
+      "designation": "图-104E",
+      "designationEn": "Tupolev Tu-104E",
+      "status": "cancelled",
+      "summary": "试验型，2 架图-104B 改装 Zubets RD-16-15 发动机以改善油耗和推力，项目于 1960 年代中期让位于图-154 而取消。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-104ak",
+      "designation": "图-104AK / TS",
+      "designationEn": "Tupolev Tu-104AK",
+      "status": "retired",
+      "summary": "由图-104A 改装的失重训练型（AK）和部队运输/伤员后送型（TS），曾用于航天员训练和军队运输。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-110",
+      "designation": "图-110",
+      "designationEn": "Tupolev Tu-110",
+      "status": "cancelled",
+      "summary": "四发出口型，装 4 台 AM-3 发动机，制造了若干原型/预生产型后取消，未量产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-124",
+      "designation": "图-124",
+      "designationEn": "Tupolev Tu-124",
+      "status": "retired",
+      "summary": "由图-104 缩小发展而来的独立支线客机，换装 D-20P 涡扇发动机，改进增升装置和轮胎以适应短跑道，是图-134 的前身；作为相关发展型号列此备查。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-104",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-104",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-104",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-104",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

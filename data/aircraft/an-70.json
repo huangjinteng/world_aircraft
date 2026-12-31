@@ -1,0 +1,312 @@
+{
+  "id": "an-70",
+  "familyId": "an-70-family",
+  "name": {
+    "zh": "安-70",
+    "en": "Antonov An-70",
+    "aliases": [
+      "An-70",
+      "安-70",
+      "An-70T"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "su",
+    "ru",
+    "ua"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "苏联时期由安东诺夫设计局启动研制；1991年后成为俄罗斯和乌克兰联合项目。"
+    },
+    {
+      "id": "kazan-aircraft-plant",
+      "role": "partner",
+      "note": "2012年俄乌分工方案中，喀山工厂计划承担机身制造和总装，但项目未进入批产。"
+    }
+  ],
+  "status": "prototype",
+  "firstFlight": "1994-12-16",
+  "summary": "安-70是安东诺夫设计局研制的四发桨扇中程军用运输机，1980年代末启动，1994年12月16日首飞，是世界上第一种完全由桨扇发动机驱动的飞机。苏联解体后成为俄乌合作项目，仅建造两架原型机；2014年完成国家试验，但俄罗斯2015年退出采购，项目未投产。",
+  "overview": [
+    {
+      "text": "安-70的论证可追溯到1970年代中期，苏联空军希望用一种比 An-12 更大、能在短小土跑道起降的运输机替换 An-12 并补充 Il-76。1989年签订研制合同，首架原型机1991年在基辅开工，1994年12月16日首飞；苏联解体后，俄罗斯和乌克兰于1993年同意联合研制，俄罗斯承担大部分经费。第一架原型机1995年2月与伴飞的 An-72 相撞坠毁，第二架1997年4月24日首飞，2001年在鄂木斯克测试中严重受损，修复后于2012年恢复试飞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "An-70采用高置机翼、四台 Progress D-27 桨扇发动机和14叶对转螺旋桨，机体大量使用钛合金和碳纤维复合材料；货舱宽4米、高4.1米，含坡道长22.4米，可载47,000千克货物、300名士兵或206副担架。飞机强调未铺装跑道和短距起降能力，在600米土跑道上可载25吨货物起飞。原型机采用三通道数字加六通道模拟的混合电传飞控，驾驶舱有六块大尺寸 CRT 显示器。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "安-70于2009年恢复俄乌合作，2012年完成航电和发动机改进后恢复试飞，2014年4月通过乌克兰国家试验，累计飞行735架次、930小时。2012年俄罗斯实际退出项目，2015年宣布不将其列入国家采购，并要求返还已投入资金；此后仅剩两架原型机，项目没有进入批产，安-70至今未服役。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "军用运输机",
+    "桨扇发动机",
+    "An-70",
+    "安-70",
+    "安东诺夫",
+    "短距起降",
+    "propfan",
+    "prototype"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 4,
+      "note": "两名飞行员、飞行工程师和可选领航员；另有装载员和货物管理员"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "军用运输机，人员运输能力计入 troops；可载300名士兵或206副担架"
+    },
+    "troops": {
+      "typical": 300,
+      "max": 300,
+      "note": "300名士兵，或206副担架"
+    },
+    "notes": "货舱可由隔板分为两层；必要时可运载 T-80U 主战坦克等重型装备。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 40.73,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 44.06,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 16.38,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 204,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "英文规格未列翼面积；俄文资料列204 m²。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 66230,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列约73,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 145000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列最大起飞重量135,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "原型机与设计目标之间的重量数据存在差异，不同资料口径不一。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 47000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大商载47,000 kg；货舱含坡道长22.4 m，宽4 m，高4.1 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "最大商载时航程约1,350–1,500 km；载20–30吨时航程可显著增加。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 780,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 750,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "9,100–11,000 m 高度；俄文资料列700–750 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1350,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载47,000 kg、从1,800 m 跑道起飞；不同载重下可达3,800–8,000 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 24.9,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "性能为设计/试飞数据；实际航程随载重和跑道条件变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Progress D-27",
+      "type": "桨扇发动机",
+      "power": {
+        "value": 10350,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约10,350 kW（约13,800 shp），可增至16,000 shp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "驱动 Aerosila SV-27 对转桨扇，直径约4.5 m，前8叶、后6叶；2010–2012年改装中引入 FADEC。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（原型机为三通道数字与六通道模拟混合）",
+    "features": [
+      "三通道数字与六通道模拟混合飞控（原型机）",
+      "量产型计划采用四通道数字电传飞控",
+      "六块大尺寸多功能 CRT 显示器",
+      "发动机控制引入 FADEC（2010–2012年升级）"
+    ],
+    "notes": "采用电传飞控和大屏幕玻璃座舱，是苏联/乌克兰运输机中较先进的设计。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "设计强调未铺装跑道和短距起降能力；600米土跑道可载25吨货物起飞。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-70/hero.jpg",
+      "width": 2178,
+      "height": 1427,
+      "alt": "安-70四发桨扇运输机在拉缅斯科耶机场上空飞行，机翼下四台 D-27 发动机和大型对转螺旋桨清晰可见",
+      "caption": "安-70原型机在莫斯科近郊拉缅斯科耶机场上空飞行（2013年8月）；可见四台 D-27 桨扇发动机。",
+      "author": "Vitaly V. Kuzmin",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-70_Ramenskoye_Airport_2013_(cropped).jpg",
+      "sourceTitle": "File:Antonov An-70 Ramenskoye Airport 2013 (cropped).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/an-70/flight.jpg",
+      "width": 1500,
+      "height": 1125,
+      "alt": "安-70原型机在戈斯托梅利机场试飞，四台桨扇发动机的高置机翼布局清晰",
+      "caption": "改进后的安-70原型机在戈斯托梅利机场进行试飞（2013年1月）。",
+      "author": "Oleg V. Belyakov - AirTeamImages",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-70%2C_Antonov_Design_Bureau_AN2232181.jpg",
+      "sourceTitle": "File:Antonov An-70, Antonov Design Bureau AN2232181.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-70",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-70",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1390380392"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-70",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-70",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

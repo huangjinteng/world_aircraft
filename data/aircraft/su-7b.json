@@ -1,0 +1,342 @@
+{
+  "id": "su-7b",
+  "familyId": "su-7-family",
+  "name": {
+    "zh": "苏-7B",
+    "en": "Sukhoi Su-7B",
+    "aliases": [
+      "Su-7B",
+      "苏-7B",
+      "S-22",
+      "Fitter-A",
+      "装配工"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；1960–1962 年批量生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1959-03",
+  "introduced": "1961",
+  "summary": "苏-7B 是苏霍伊在苏-7 截击机基础上发展的单座单发战斗轰炸机，1959 年首飞、1961 年服役，是 1960 年代苏军的主力对地攻击机。该机装 2 门 NR-30 机炮，6 个挂点可带 2,000 kg 武器，以结构简单、维护方便著称，但航程短、着陆速度高。苏-7B 后来衍生出 Su-7BM、Su-7BKL 等型，共生产 431 架，并出口多个国家，现已全部退役。",
+  "overview": [
+    {
+      "text": "苏-7 最初是苏霍伊设计的后掠翼超音速前线战斗机，1955 年 9 月 7 日首飞的 S-1 原型打开了这一系列，量产的 Su-7A 则因苏联转而优先发展 MiG-21 而只服役到 1965 年。1958 年苏联决定以苏-7 为基础研制对地攻击型，苏霍伊据此推出 S-22 原型；S-22 于 1959 年 3 月首飞，1961 年以 Su-7B 的编号进入前线航空兵，成为 1960 年代苏军最主要的战斗轰炸机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏-7B 沿用单台 AL-7F-1 加力涡喷、60° 大后掠翼和全动平尾，装 2 门 NR-30 机炮，4 个翼下挂点和 2 个机腹挂点可带 2,000 kg 的 S-5 火箭弹、FAB-250/FAB-500 炸弹或副油箱。该机结构简单、维护方便，速度和低空性能在当时相当突出，但大后掠翼使着陆速度高达约 340–360 km/h，发动机耗油率偏高，航程和载弹量都受到限制。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏-7B 之后发展了改进发动机和燃油系统的 Su-7BM、可在简易跑道起降的 Su-7BKL，以及出口简化的 Su-7BMK 和双座教练型 Su-7U。苏-7B 在 1960–1962 年共生产 431 架，整个苏-7 系列总产量 1,847 架、出口 691 架，曾装备埃及、叙利亚、印度、伊拉克、波兰、捷克斯洛伐克和阿富汗等国空军；苏军剩余的苏-7 在 1977–1986 年间由 Su-17 和 MiG-27 取代。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗轰炸机",
+    "苏-7",
+    "Su-7B",
+    "Fitter-A",
+    "后掠翼",
+    "苏联空军",
+    "fighter-bomber"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗轰炸机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 16.607,
+      "unit": "m",
+      "basis": "reported",
+      "note": "苏-7B 全长；英文维基百科 Su-7BKL 规格列 16.8 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 9.31,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 4.157,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基百科 Su-7BKL 规格列 4.99 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 34,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "以上尺寸采用俄文维基百科 Su-7B 数据；英文维基百科规格节对应后期的 Su-7BKL。"
+  },
+  "weights": {
+    "empty": {
+      "value": 8370,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 13043,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 11,983 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2120,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空；Su-7BKL 资料列约 2,150 km/h。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 786,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 1130,
+      "unit": "km",
+      "basis": "reported",
+      "note": "不带副油箱。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 160,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "俄文维基百科列 9,600 m/min。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "notes": "最大速度、航程和升限采用俄文维基百科 Su-7B 数据；英文维基百科规格节为 Su-7BKL，二者数值略有差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Lyulka AL-7F-1",
+      "type": "加力涡喷发动机",
+      "thrustDry": {
+        "value": 66.7,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "6,800 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 94.1,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "9,600 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "不可逆液压助力机械操纵",
+    "features": [
+      "不可逆液压助力",
+      "硬式/钢索机械传动",
+      "全动式平尾",
+      "自动加载机构（ARZ-1）"
+    ],
+    "notes": "未采用电传飞控；操纵面由液压助力器驱动，杆力由弹簧加载机构模拟。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；大后掠翼导致着陆速度约 340–360 km/h，对跑道和天气条件要求较高。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "hardpoints": 6,
+    "gun": "2× 30 mm Nudelman-Rikhter NR-30 机炮（每门 70 发）",
+    "weapons": [
+      {
+        "weaponId": "s-5",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-5 57 mm 无制导火箭弹，通常由 UB-16 火箭巢携带。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-250 250 kg 级通用炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-500 500 kg 级通用炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "notes": "6 个挂点（4 个翼下、2 个机腹），最大载弹量 2,000 kg；还可挂 S-3K、S-24 火箭弹和 RDS-4 炸弹，这些型号未收入当前武器目录。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-7b/hero.jpg",
+      "width": 3163,
+      "height": 2109,
+      "alt": "俄罗斯空军博物馆展出的苏-7B 战斗轰炸机（25 红）",
+      "caption": "2012 年 8 月 13 日在莫尼诺俄罗斯空军博物馆展出的苏-7B 战斗轰炸机（25 红，c/n 1707）。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-7B_Fitter_25_red_(9967905033).jpg",
+      "sourceTitle": "File:Sukhoi Su-7B Fitter 25 red (9967905033).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/su-7b/photo-2.jpg",
+      "width": 2304,
+      "height": 1536,
+      "alt": "霍登卡机场静态展示的苏-7B 战斗轰炸机（12 红）",
+      "caption": "2012 年 8 月 11 日在莫斯科霍登卡机场静态展示的苏-7B 战斗轰炸机（12 红）。",
+      "author": "Aeroprints.com",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:12_Red_Sukhoi_Su-7B_Russian_Air_Force_(8019096655).jpg",
+      "sourceTitle": "File:12 Red Sukhoi Su-7B Russian Air Force (8019096655).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-7",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

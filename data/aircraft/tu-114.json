@@ -1,0 +1,274 @@
+{
+  "id": "tu-114",
+  "familyId": "tu-114-family",
+  "name": {
+    "zh": "图-114“俄罗斯”",
+    "en": "Tupolev Tu-114 Rossiya",
+    "aliases": [
+      "Tu-114",
+      "图-114",
+      "Tu-114 Rossiya",
+      "Cleat",
+      "Россия"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局在图-95 轰炸机基础上研制；由古比雪夫第 18 厂批产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1957-11-15",
+  "introduced": "1961-04-24",
+  "retired": "1977",
+  "summary": "图-114“俄罗斯”（北约代号 Cleat）是苏联图波列夫设计局在图-95 战略轰炸机基础上研制的四发涡桨远程客机，1957 年首飞，1961 年投入莫斯科—哈巴罗夫斯克航线。它装 4 台 NK-12MV 发动机，正常载客 170 人、最多 224 人，是当时航程最远、速度最快的大型客机之一，共生产 32 架，1970 年代被伊尔-62 取代。",
+  "overview": [
+    {
+      "text": "1955 年 8 月，苏联部长会议责成图波列夫在 8,000 公里航程指标下研制远程客机。设计局沿用图-95 的机翼、尾翼、起落架和 4 台 NK-12 涡桨发动机，配以全新的大直径增压机身，原型于 1957 年 11 月 15 日首飞，1961 年 4 月 24 日投入莫斯科—哈巴罗夫斯克航线。飞机由古比雪夫第 18 厂生产，1961—1965 年间共建成 32 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-114 采用 35° 后掠翼、4 台带八叶 AV-60N 对转螺旋桨的 NK-12MV 涡桨发动机，单台功率 11,033 千瓦；由于机翼位置低、螺旋桨直径大，起落架很长，客舱门离地高度在当时许多机场没有登机梯可对接。客舱平时按 170 人布置，设有卧铺间和餐室，高密度布局可达 224 人（规格表另列 220 人），1970 年代拆除卧铺后多改为 200 座。1960 年，图-114 以 871 km/h 的 1,000 公里航线速度等成绩创下多项涡桨飞机世界纪录。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-114 曾执行莫斯科至哈瓦那、蒙特利尔、巴黎、东京等国际航线，并与日本航空合作执飞 1967—1969 年的莫斯科—东京航线；为哈瓦那航线还改装了减少客座、增加油箱的图-114D。苏联民航在 1976 年基本停飞图-114，1977 年前后大部分飞机被拆解，少数军用至 1991 年；相关发展型还包括政府专机图-116 和以图-114 为基础的图-126 预警机。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "涡桨客机",
+    "远程客机",
+    "图波列夫",
+    "Tu-114",
+    "Cleat",
+    "NK-12"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 6,
+      "note": "飞行机组 5–6 人，另有最多 10 名乘务员。"
+    },
+    "passengers": {
+      "typical": 170,
+      "max": 224,
+      "note": "典型远程布局 170 人（含卧铺与餐室）；最大 224 人，规格表另列 220 人；1970 年代拆除卧铺后多为 200 座。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 54.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 51.1,
+      "unit": "m",
+      "basis": "reported",
+      "note": "部分资料给出 51.4 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 15.44,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 311.1,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 91000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 171000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 164,000 kg；图-114D 的最大起飞重量提高到 182,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "在 8,000 m 高度，约 Mach 0.78。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 770,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "在 9,000 m 高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 8950,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大燃油、15,000 kg 商载时 8,950 km；最大商载并保留 60 分钟余油时 6,200 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 532,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Kuznetsov NK-12MV",
+      "type": "涡桨发动机（对转螺旋桨）",
+      "power": {
+        "value": 11033,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台功率约 14,795 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "驱动八叶 AV-60N 对转、可逆桨距螺旋桨，直径 5.6 m；是当时功率最大的服役涡桨发动机之一。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（非电传）",
+    "features": [
+      "常规机械式主操纵",
+      "四发涡桨与对转螺旋桨",
+      "35° 后掠翼"
+    ],
+    "note": "图-114 沿用图-95 的常规机械操纵布局，未采用电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；因机翼位置低、螺旋桨直径大，起落架很高，前起落架高度约 3 m，主起落架沿用图-95 布局。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-114/hero.jpg",
+      "width": 2604,
+      "height": 2516,
+      "alt": "荷兰史基浦机场的图-114 涡桨客机",
+      "caption": "苏联民航图-114 在阿姆斯特丹史基浦机场（1964 年 5 月摄）。",
+      "author": "Hugo van Gelderen / Anefo",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Toepoelew_114_s_werelds_grooste_vliegtuig_op_Schiphol%2C_Bestanddeelnr_916-4888.jpg",
+      "sourceTitle": "File:De Toepoelew 114 s werelds grooste vliegtuig op Schiphol, Bestanddeelnr 916-4888.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-114/flight.jpg",
+      "width": 1032,
+      "height": 600,
+      "alt": "1961 年巴黎航空展上的图-114",
+      "caption": "1961 年巴黎航空展上的图-114（黑白照片）。",
+      "author": "HZ",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tu-114_Pary%C5%BC~1961.jpg",
+      "sourceTitle": "File:Tu-114 Paryż~1961.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-114",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-114",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-114",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-114",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

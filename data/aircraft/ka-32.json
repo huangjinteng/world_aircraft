@@ -1,0 +1,282 @@
+{
+  "id": "ka-32",
+  "familyId": "ka-27-family",
+  "name": {
+    "zh": "卡莫夫 Ka-32",
+    "en": "Kamov Ka-32",
+    "aliases": [
+      "Ka-32",
+      "卡-32",
+      "Helix-C",
+      "Ka-32T",
+      "Ka-32S",
+      "Ka-32A11BC"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "kamov",
+      "role": "designer",
+      "note": "卡莫夫设计局在 Ka-27PS 基础上发展；1985 年起由库梅尔陶航空生产厂（KumAPP）批产。"
+    },
+    {
+      "id": "russian-helicopters",
+      "role": "manufacturer",
+      "note": "现由俄罗斯直升机控股旗下的库梅尔陶航空生产厂生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1973-12-24",
+  "summary": "Ka-32（北约代号 Helix-C）是苏联/俄罗斯卡莫夫设计局在 Ka-27PS 搜救型基础上发展的民用/通用共轴双旋翼直升机，1973 年 12 月首飞、1980 年批产型首飞。它取消了军用电子设备，改用于消防、吊装、海上钻井平台补给、搜救和货运，出口 30 多个国家，至今仍是俄罗斯直升机公司的重要民用产品。",
+  "overview": [
+    {
+      "text": "Ka-32 的研制始于 1969 年，与 Ka-27 同步。最初设想用于北极冰情侦察，后来扩展为全天候多用途平台。首架试验机于 1973 年 12 月 24 日首飞，1980 年批产型首飞，1985 年起由库梅尔陶航空生产厂批量生产。到 2006 年已生产约 160 架，2019 年超过 240 架，出口 30 多个国家。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Ka-32 沿用 Ka-27 的共轴反转三叶旋翼和两台 TV3-117VMA 涡轴发动机，没有尾桨，机身紧凑、悬停精度高。它采用固定四点式轮式起落架，座舱可坐 13 名乘客，货舱可载 3,700 kg，外挂吊载 5,000 kg；最大起飞重量 11,000 kg，带外挂时最大飞行重量 12,700 kg。机上装有导航雷达、自动驾驶与防冰系统。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Ka-32 的主要型别包括 Ka-32T 运输型、Ka-32S 海上搜救型、Ka-32A 民用型、Ka-32A1 消防型、Ka-32A11BC 国际认证型、Ka-32A12 瑞士型和 Ka-32K 吊装型等。它在加拿大、欧洲、中国、韩国、土耳其等国广泛用于森林消防和重物吊装，韩国海岸警卫队、俄罗斯海军航空兵等也使用该型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "通用直升机",
+    "民用直升机",
+    "共轴双旋翼",
+    "Ka-32",
+    "Helix-C",
+    "卡-32",
+    "消防吊装"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 13,
+      "max": 13,
+      "note": "客运构型可载 13 人"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.3,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身长；旋翼折叠后全长约 12.217 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 15.9,
+      "unit": "m",
+      "basis": "reported",
+      "note": "两副三叶共轴反转旋翼，每副直径 15.9 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 5.4,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文资料列 5.5 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "notes": "机身宽约 3.8 m；旋翼直径大于机身长度，整体尺寸紧凑。"
+  },
+  "weights": {
+    "empty": {
+      "value": 6000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 11000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 11,000 kg；带外挂最大飞行重量 12,700 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 3700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "货舱最大 3,700 kg（Ka-32A 及以后）；外挂 5,000 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 260,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 240,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 800,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 6000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列动态升限 6,000 m、静升限 3,500 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV3-117VMA",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 1640,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 2,200 hp（约 1,640 kW）。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械液压式共轴旋翼操纵，配自动驾驶与飞行导航系统",
+    "features": [
+      "共轴反转三叶旋翼，无尾桨",
+      "机身紧凑，适合舰上及狭窄场地作业",
+      "固定四点式轮式起落架",
+      "可加装消防水箱、吊挂与救援绞车"
+    ],
+    "notes": "机上装有带机载计算机的飞行导航系统、导航雷达和防冰系统。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "other",
+    "retractable": false,
+    "wheelConfig": "固定四点式轮式起落架：前二后二",
+    "notes": "不可收放；起落架带有液压顶升机构，便于维护机腹设备。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ka-32/hero.jpg",
+      "width": 1308,
+      "height": 981,
+      "alt": "俄罗斯一架卡-32S 多用途直升机执行吊装作业",
+      "caption": "一架 Ka-32S 多用途直升机在莫斯科州克利莫夫斯克附近执行吊装作业。",
+      "author": "Timofeich",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-32S.jpg",
+      "sourceTitle": "File:Kamov Ka-32S.jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ka-32/photo-2.jpg",
+      "width": 2980,
+      "height": 1990,
+      "alt": "韩国海洋警察厅的两架卡-32 直升机在浦项机场",
+      "caption": "韩国海洋警察厅的 Ka-32 直升机在浦项机场参加联合训练（1996 年）。",
+      "author": "LCPL Grenda, USMC",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Kamov_Ka-32.JPEG",
+      "sourceTitle": "File:Two Kamov Ka-32.JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kamov Ka-32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-32",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ка-32",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-32",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

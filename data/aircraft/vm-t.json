@@ -1,0 +1,294 @@
+{
+  "id": "vm-t",
+  "familyId": "m-4-family",
+  "name": {
+    "zh": "米亚西舍夫 VM-T 阿特兰特",
+    "en": "Myasishchev VM-T Atlant",
+    "aliases": [
+      "VM-T",
+      "3M-T",
+      "VM-T Atlant",
+      "Атлант",
+      "阿特兰特",
+      "亚特兰大"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "myasishchev",
+      "role": "prime",
+      "note": "米亚西舍夫实验机器制造厂（EMZ）在 3M/3MN-2 基础上改装。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1981-04-29",
+  "introduced": "1982-01",
+  "retired": "1989",
+  "summary": "米亚西舍夫 VM-T“阿特兰特”是苏联为“能源—暴风雪”航天计划改装的超大型货物运输机，由 3M/3MN-2 战略轰炸机发展而来。该机在机背加装大型货舱、把垂尾改为平尾两端的矩形端板，1981 年首飞，1982 年起承担航天部件运输，1989 年被安-225取代。",
+  "overview": [
+    {
+      "text": "1978 年，米亚西舍夫设计局受命解决“能源”火箭和“暴风雪”航天飞机大型部件从生产厂运往拜科努尔的问题。方案选用 3M 战略轰炸机作为平台，对其机体和尾翼进行改装。飞机保留了 3M 的后掠翼、四台 VD-7MD 涡喷发动机和自行车式起落架，但尾翼改为带较大上反角的平尾，并在两端加装矩形垂直端板，以抵消机背大型货物造成的乱流；机身背部通过支架安装流线型货舱，同时新设计了飞行控制系统以补偿载荷变化。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "VM-T 于 1981 年 4 月 29 日首飞，1982 年 1 月首次带载飞行。它可运输多种构型：0GT 为去掉尾翼和设备的“暴风雪”号轨道器（约 45,300 kg），1GT 为“能源”氢气贮箱（约 31,500 kg，长 44.46 m、直径 7.78 m），2GT 为芯级发动机段、仪器段和液氧贮箱（约 30,000 kg），3GT 为货运整流罩（约 15,000 kg）。乘员 6 人（俄文资料记 8 人），英文资料给出的翼展 53.14 m、翼面积 351.78 m²、机长 51.23 m、空重 81,200 kg、无货舱最大起飞重量 139,200 kg、带 0GT 货舱最大起飞重量 187,000 kg；俄文资料则给出 320 m² 翼面积、74,500 kg 空重和 210,000 kg 最大起飞重量等不同数据。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "VM-T 共改装两架（俄文资料称三架，其中一架交中央空气流体动力学研究所用于试验），在 1980 年代完成了 150 余次运输飞行，将“能源”和“暴风雪”的所有大型部件运抵拜科努尔。1989 年安-225“梦幻”投入使用后，VM-T 退出运输任务。现存两架分别保存在茹科夫斯基和梁赞州佳吉列沃，曾多次在莫斯科航展（MAKS）静态展出。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "航天运输",
+    "超限货物",
+    "喷气式",
+    "四发",
+    "米亚西舍夫",
+    "VM-T",
+    "阿特兰特"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 6,
+      "max": 6,
+      "note": "英文资料记 6 人；俄文资料记 8 人。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 51.23,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 53.14,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 14,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料数据；英文维基未列出机高。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 351.78,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "俄文资料记 320.0 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料给出机长 58.70 m、翼展 53.14 m，与英文资料差异较大。"
+  },
+  "weights": {
+    "empty": {
+      "value": 81200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "无货舱构型；俄文资料记 74,500 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 187000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "带 0GT（暴风雪号）货舱；无货舱 139,200 kg，带 1GT/2GT/3GT 分别为 170,500/169,000/152,200 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 45300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "0GT 构型；1GT 31,500 kg、2GT 30,000 kg、3GT 15,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "货运尺寸受机背货舱与支架限制，最大载荷直径约 7.8 m。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 925,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料数据；英文维基给出不可超过速度 970 km/h。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 580,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3565,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文资料数据；俄文资料记最大航程 13,600 km、活动半径 9,400 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10200,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文资料数据；俄文资料记 12,000 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文与俄文资料在航程、升限和载重上差异较大，本条目优先采用英文维基的 Jane's 数据，最大速度采用俄文数据。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "RKBM/Kolesov–Dobrynin VD-7MD",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 105.45,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 23,710 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "四台发动机由 3M 的 VD-7 系列发展而来。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（液压助力）",
+    "features": [
+      "为背负大型货物重新设计的飞行控制系统",
+      "双套驾驶操纵",
+      "液压助力"
+    ],
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "notes": "沿用 3M 的自行车式纵列主起落架和翼尖辅助轮，可在佳吉列沃等基地的地面设施配合下装载大件货物。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/vm-t/hero.jpg",
+      "width": 1500,
+      "height": 1000,
+      "alt": "2005 年莫斯科航展上携带 3GT 货舱的米亚西舍夫 VM-T 阿特兰特",
+      "caption": "2005 年莫斯科航展（MAKS）上携带 3GT 货舱的 VM-T“阿特兰特”超大型货物运输机。",
+      "author": "Dmitry Pichugin",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VM-T_Atlant_at_MAKS_2005.jpg",
+      "sourceTitle": "File:VM-T Atlant at MAKS 2005.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/vm-t/flight.jpg",
+      "width": 800,
+      "height": 600,
+      "alt": "携带 3GT 货舱参展的米亚西舍夫 VM-T 阿特兰特",
+      "caption": "在 MAKS 2005 航展上静态展出的 VM-T“阿特兰特”，机背驮载 3GT 货舱。",
+      "author": "Rebrov Aleksandr",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VM-T_Atlant_at_MAKS_2005_airshow.jpg",
+      "sourceTitle": "File:VM-T Atlant at MAKS 2005 airshow.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Myasishchev VM-T",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myasishchev_VM-T",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "ВМ-Т",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%9C-%D0%A2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Molot M-4 / Mya-4 / 3M, Myasishchev 'Bison'",
+      "publisher": "Federation of American Scientists (nuke.fas.org)",
+      "url": "https://nuke.fas.org/guide/russia/bomber/m-4.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

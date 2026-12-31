@@ -1,0 +1,83 @@
+{
+  "id": "su-47-family",
+  "name": {
+    "zh": "苏-47家族：金雕",
+    "en": "Su-47 family (Berkut)"
+  },
+  "aliases": [
+    "苏-47系列",
+    "Su-47 family",
+    "Su-47",
+    "S-37",
+    "Berkut",
+    "金雕",
+    "Firkin",
+    "Су-47"
+  ],
+  "summary": "苏霍伊以 1980 年代前掠翼舰载战斗机研究为基础发展的单座双发技术验证机家族，1997 年 S-37 首飞，2002 年改称 Su-47“金雕”；仅制造一架，用于验证前掠翼、复合材料、电传操纵和内部弹舱技术，未进入量产。",
+  "timeline": [
+    {
+      "id": "su-27km",
+      "designation": "Su-27KM（前掠翼舰载战斗机方案）",
+      "designationEn": "Sukhoi Su-27KM project",
+      "year": "1988",
+      "status": "cancelled",
+      "summary": "苏联海军的前掠翼舰载战斗机研究项目，1988 年决定在选定气动布局基础上全尺寸研制，后因苏联解体失去政府资助；苏霍伊自筹资金继续，发展为 S-37/Su-47。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "su-47",
+      "designation": "Su-47（S-37“金雕”）",
+      "designationEn": "Sukhoi Su-47 Berkut (S-37)",
+      "year": "1997",
+      "status": "cancelled",
+      "aircraftId": "su-47",
+      "summary": "1997 年 9 月 25 日首飞，最初称 S-37，2002 年改称 Su-47；单座双发前掠翼技术验证机，采用前掠翼、鸭翼和大量复合材料，仅制造一架，未进入量产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-47-production",
+      "designation": "Su-47 量产型（计划）",
+      "designationEn": "Su-47 production version (planned)",
+      "status": "cancelled",
+      "summary": "计划换装 R-179-300 发动机并进入批产的版本，未获批准，仅存在于方案阶段；现存验证机使用 D-30F6 发动机。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "t-50-bay-testbed",
+      "designation": "Su-47 武器舱试验平台",
+      "designationEn": "Su-47 weapons-bay testbed",
+      "year": "2006",
+      "status": "prototype",
+      "summary": "2006–2007 年，苏霍伊将 Su-47 的弹舱区域改装为内部弹舱，用于 T-50（后来的 Su-57）弹舱舱门和内部设备的飞行试验。",
+      "sourceIds": [
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-47",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-47",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Су-47",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-47",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

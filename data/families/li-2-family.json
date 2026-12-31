@@ -1,0 +1,117 @@
+{
+  "id": "li-2-family",
+  "name": {
+    "zh": "里-2 / Li-2 家族",
+    "en": "Lisunov Li-2 family"
+  },
+  "aliases": [
+    "Li-2",
+    "PS-84",
+    "里-2",
+    "Cab",
+    "DC-3"
+  ],
+  "summary": "从 PS-84 客机、Li-2 运输/轰炸型到 Li-2P/T 等战后改型，里苏诺夫许可生产的 DC-3 家族构成了苏联和东欧的轻型运输主力。",
+  "timeline": [
+    {
+      "id": "ps-84",
+      "designation": "PS-84",
+      "designationEn": "PS-84",
+      "year": "1939",
+      "status": "retired",
+      "summary": "苏联按道格拉斯 DC-3 许可生产的初始客机型，1939年在希姆基第84厂投产；客舱可布置14–28座，翼展略小于 DC-3，装 Shvetsov M-62 发动机，客货门位置与美制型不同。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "li-2",
+      "designation": "Li-2",
+      "designationEn": "Lisunov Li-2",
+      "year": "1942",
+      "status": "retired",
+      "aircraftId": "li-2",
+      "summary": "1941年战争爆发后大量 PS-84 被征用，1942年起改称 Li-2。该型承担运输、轰炸、侦察和医疗后送任务，生产持续到1950年代初，总产量约4,937–6,157架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "li-2vv",
+      "designation": "Li-2VV",
+      "designationEn": "Li-2VV",
+      "year": "1942",
+      "status": "retired",
+      "summary": "运输/轰炸型，重新设计机头，增设自卫机枪，可在机身中线挂架携带最多4枚250千克炸弹；部分飞机可把小型炸弹从货舱门投出。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "li-2d",
+      "designation": "Li-2D",
+      "designationEn": "Li-2D",
+      "year": "1942",
+      "status": "retired",
+      "summary": "伞兵运输型，加强地板和系留点，在机身左侧设置货舱门，可执行伞降和空投任务。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "li-2nb",
+      "designation": "Li-2NB",
+      "designationEn": "Li-2NB",
+      "year": "1944",
+      "status": "retired",
+      "summary": "夜间轰炸型，领航/轰炸员位置移至左座飞行员后方，安装夜间瞄准具，备用舱门改为凸面玻璃以改善观察。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "li-2p",
+      "designation": "Li-2P",
+      "designationEn": "Li-2P",
+      "year": "1945",
+      "status": "retired",
+      "summary": "战后基本客机型，典型24座，装 Shvetsov M-62 系列发动机，广泛用于苏联民航及东欧航空公司。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "li-2t",
+      "designation": "Li-2T",
+      "designationEn": "Li-2T",
+      "year": "1945",
+      "status": "retired",
+      "summary": "战后运输型，机组5–6人，可载约20名伞兵；波兰还使用过名为 Li-2T 的轰炸教练型。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lisunov Li-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lisunov_Li-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393222075"
+    },
+    {
+      "id": "f2",
+      "title": "Ли-2",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

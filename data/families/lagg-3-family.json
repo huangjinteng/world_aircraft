@@ -1,0 +1,131 @@
+{
+  "id": "lagg-3-family",
+  "name": {
+    "zh": "拉格-3家族：拉沃契金-戈尔布诺夫-古德科夫活塞战斗机",
+    "en": "LaGG-3 family (Lavochkin-Gorbunov-Gudkov piston fighters)"
+  },
+  "aliases": [
+    "LaGG-3 family",
+    "LaGG-1/LaGG-3",
+    "拉格-3系列",
+    "ЛаГГ-3"
+  ],
+  "summary": "拉格-3家族是苏联拉沃契金-戈尔布诺夫-古德科夫设计组从I-301原型发展的全木质活塞战斗机系列，自1940年首飞、1941年批产，历经多个批次改进，1944年停产；其机体换装星形发动机后衍生出拉-5和拉-7。",
+  "timeline": [
+    {
+      "id": "i-301",
+      "designation": "I-301",
+      "designationEn": "Lavochkin-Gorbunov-Gudkov I-301",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "拉格-3的直系原型，1939年立项，1940年3月首飞；装M-105P液冷发动机和“三角洲木材”机体，最初方案装1门23 mm MP-6（PTB-23）机炮与2挺12.7 mm UBS机枪。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lagg-3",
+      "designation": "拉格-3",
+      "designationEn": "LaGG-3",
+      "year": "1941",
+      "status": "retired",
+      "aircraftId": "lagg-3",
+      "summary": "主要批产型，1941—1944年共生产6,528架；装M-105P/PA/PF液冷发动机，早期批次可靠性不足，后期批次逐步减重、加强武装并增加火箭/炸弹挂载。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lagg-3-series-11",
+      "designation": "拉格-3第11批次",
+      "designationEn": "LaGG-3 11th Series",
+      "year": "1941",
+      "status": "retired",
+      "summary": "对地攻击改装批次：增设2个D3-40炸弹挂架和6条RO-82火箭导轨，可挂RS-82/RS-132火箭与2枚50 kg炸弹。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lagg-3-series-29",
+      "designation": "拉格-3第29批次",
+      "designationEn": "LaGG-3 29th Series",
+      "year": "1942",
+      "status": "retired",
+      "summary": "换装M-105PF发动机，最大速度提高到约565 km/h；恢复翼尖油箱并改进无线电。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lagg-3-series-34",
+      "designation": "拉格-3第34批次",
+      "designationEn": "LaGG-3 34th Series",
+      "year": "1942",
+      "status": "retired",
+      "summary": "反坦克试验批次：以37 mm NS-37机炮替换ShVAK，约40架被派往斯大林格勒进行战斗试用，因重量和後坐力问题未获成功。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lagg-3-series-66",
+      "designation": "拉格-3第66批次",
+      "designationEn": "LaGG-3 66th Series",
+      "year": "1943",
+      "status": "retired",
+      "summary": "最后一个批产批次，1943年春至1944年7月在第比利斯第31厂生产；减重约175 kg，最大速度约591 km/h，是拉格-3各批次中性能最好的。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "gu-82",
+      "designation": "古德科夫Gu-82",
+      "designationEn": "Gudkov Gu-82",
+      "year": "1941",
+      "status": "prototype",
+      "summary": "在拉格-3机体上换装1,150 kW（1,540 hp）ASh-82星形发动机的单机试验型；未获量产，但为拉-5的研制提供了直接经验。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "gorbunov-105",
+      "designation": "戈尔布诺夫105",
+      "designationEn": "Gorbunov 105",
+      "year": "1943",
+      "status": "prototype",
+      "summary": "戈尔布诺夫在拉格-3基础上改进的轻量化原型：改善气动、降低后机身、换装新座舱盖，装M-105PF时估计速度约618 km/h；未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lavochkin-Gorbunov-Gudkov LaGG-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavochkin-Gorbunov-Gudkov_LaGG-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1360022133"
+    },
+    {
+      "id": "f2",
+      "title": "ЛаГГ-3",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%93%D0%93-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "yak-40-family",
+  "name": {
+    "zh": "雅克-40 家族：Codling",
+    "en": "Yak-40 family (Codling)"
+  },
+  "aliases": [
+    "Yak-40 family",
+    "Yak-40",
+    "Codling",
+    "雅克-40系列",
+    "Як-40"
+  ],
+  "summary": "苏联雅科夫列夫设计局研制的三发支线客机家族，从1960年代取代活塞客机的雅克-40基本型，派生出出口型、货运型、增程/加长方案和21世纪的发动机换装研究机，是苏联地方航线喷气化的代表机型。",
+  "timeline": [
+    {
+      "id": "yak-40",
+      "designation": "雅克-40",
+      "designationEn": "Yakovlev Yak-40",
+      "year": "1968",
+      "status": "in-service",
+      "aircraftId": "yak-40",
+      "summary": "1966年10月21日首飞、1968年9月30日由苏联民航投入航线；直线翼三发支线客机，1967—1981年生产1,011架，曾出口多国，目前仅少量仍在服役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-40ec",
+      "designation": "雅克-40EC",
+      "designationEn": "Yakovlev Yak-40EC",
+      "year": "1970",
+      "status": "retired",
+      "summary": "出口型；雅科夫列夫在1970年开始推出出口型号，另有换装 AI-25T 发动机的雅克-40V 出口型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-40t",
+      "designation": "雅克-40T",
+      "designationEn": "Yakovlev Yak-40T",
+      "year": "1970",
+      "status": "prototype",
+      "summary": "1970年试验的34座旅游构型，增加一排座椅、缩短行李舱和衣帽间；因舒适性未投入运营，仅改装1架。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-40k",
+      "designation": "雅克-40K",
+      "designationEn": "Yakovlev Yak-40K",
+      "year": "1975",
+      "status": "retired",
+      "summary": "货运/客货混装型，1975—1981年生产，带大型货舱门，货运商载约3,200 kg。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-40ms",
+      "designation": "雅克-40MS",
+      "designationEn": "Yakovlev Yak-40MS",
+      "year": "2016",
+      "status": "testing",
+      "summary": "西伯利亚航空研究所（SibNIA）改装的现代化研究机，以两台 TFE731 替换三台 AI-25 中的两台，2016年11月首飞，后续还试验复合材料机翼。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-40m",
+      "designation": "雅克-40M（方案）",
+      "designationEn": "Yakovlev Yak-40M (proposed)",
+      "status": "planned",
+      "summary": "拟议的40座加长客运型，未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-40l-tl",
+      "designation": "雅克-40L / 雅克-40TL（方案）",
+      "designationEn": "Yakovlev Yak-40L / Yak-40TL (proposed)",
+      "status": "planned",
+      "summary": "以两台（L）或三台（TL）Lycoming LF507 涡扇换发的改进方案，均未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-40",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-40",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391181350"
+    },
+    {
+      "id": "f2",
+      "title": "Як-40",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-40",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

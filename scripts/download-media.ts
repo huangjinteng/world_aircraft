@@ -91,9 +91,19 @@ async function downloadOne(aircraftId: string, media: Media): Promise<"downloade
   // carries an additional .png suffix.
   const thumbnailName =
     ["svg", "tif", "tiff"].includes(sourceExtension) ? `${normalized}.png` : normalized;
-  const thumbnailTarget = `thumb.wikimedia.org/wikipedia/commons/thumb/${hash[0]}/${hash.slice(0, 2)}/${encodeURIComponent(normalized)}/1600px-${encodeURIComponent(thumbnailName)}`;
+  // Wikimedia only renders a fixed set of thumbnail widths. 1600px is not one
+  // of them and returns 400/404 for files that are not already cached, so use
+  // the next standard size up (1920px) and let the proxy resize it to 1600.
+  const thumbnailTarget = `thumb.wikimedia.org/wikipedia/commons/thumb/${hash[0]}/${hash.slice(0, 2)}/${encodeURIComponent(normalized)}/1920px-${encodeURIComponent(thumbnailName)}`;
   candidates.push(
     `https://images.weserv.nl/?url=${encodeURIComponent(thumbnailTarget)}&w=1600&output=${output}&q=82`,
+  );
+  // The upload origin serves the canonical file path. Asking the image proxy
+  // to fetch that path can succeed when Special:FilePath and the thumbnail
+  // origin are rate-limited.
+  const uploadTarget = `upload.wikimedia.org/wikipedia/commons/${hash[0]}/${hash.slice(0, 2)}/${encodeURIComponent(normalized)}`;
+  candidates.push(
+    `https://images.weserv.nl/?url=${encodeURIComponent(uploadTarget)}&w=1600&output=${output}&q=82`,
   );
 
   // Some Commons files are rejected by the image proxy (for example when the
@@ -109,35 +119,38 @@ async function downloadOne(aircraftId: string, media: Media): Promise<"downloade
     );
   }
 
-  for (const url of candidates) {
-    try {
-      const response = await fetch(url, {
-        headers: {
-          "User-Agent": "WorldAircraftAtlas/0.2 (local educational project)",
-          Accept: "image/webp,image/png,image/jpeg,image/*;q=0.8",
-        },
-      });
-      if (!response.ok) {
-        console.log(`  ! ${aircraftId}/${media.id}: HTTP ${response.status} (${title})`);
-        continue;
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    for (const url of candidates) {
+      try {
+        const response = await fetch(url, {
+          headers: {
+            "User-Agent": "WorldAircraftAtlas/0.6 (local educational project)",
+            Accept: "image/webp,image/png,image/jpeg,image/*;q=0.8",
+          },
+        });
+        if (!response.ok) {
+          console.log(`  ! ${aircraftId}/${media.id}: HTTP ${response.status} (${title})`);
+          continue;
+        }
+        const contentType = response.headers.get("content-type") ?? "";
+        if (!contentType.startsWith("image/")) {
+          console.log(`  ! ${aircraftId}/${media.id}: 返回内容不是图片（${contentType}）`);
+          continue;
+        }
+        const bytes = Buffer.from(await response.arrayBuffer());
+        if (bytes.length < 2_000) {
+          console.log(`  ! ${aircraftId}/${media.id}: 下载文件过小（${bytes.length} bytes）`);
+          continue;
+        }
+        mkdirSync(path.dirname(outputPath), { recursive: true });
+        writeFileSync(outputPath, bytes);
+        console.log(`  ✓ ${aircraftId}/${media.id}: ${(bytes.length / 1024).toFixed(0)} KB`);
+        return "downloaded";
+      } catch (error) {
+        console.log(`  ! ${aircraftId}/${media.id}: ${String(error)}`);
       }
-      const contentType = response.headers.get("content-type") ?? "";
-      if (!contentType.startsWith("image/")) {
-        console.log(`  ! ${aircraftId}/${media.id}: 返回内容不是图片（${contentType}）`);
-        continue;
-      }
-      const bytes = Buffer.from(await response.arrayBuffer());
-      if (bytes.length < 2_000) {
-        console.log(`  ! ${aircraftId}/${media.id}: 下载文件过小（${bytes.length} bytes）`);
-        continue;
-      }
-      mkdirSync(path.dirname(outputPath), { recursive: true });
-      writeFileSync(outputPath, bytes);
-      console.log(`  ✓ ${aircraftId}/${media.id}: ${(bytes.length / 1024).toFixed(0)} KB`);
-      return "downloaded";
-    } catch (error) {
-      console.log(`  ! ${aircraftId}/${media.id}: ${String(error)}`);
     }
+    if (attempt === 0) await sleep(1_500);
   }
   return "failed";
 }

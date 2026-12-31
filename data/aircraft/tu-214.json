@@ -1,0 +1,315 @@
+{
+  "id": "tu-214",
+  "familyId": "tu-204-family",
+  "name": {
+    "zh": "图-214",
+    "en": "Tupolev Tu-214",
+    "aliases": [
+      "Tu-214",
+      "图-214",
+      "Tu-204-200",
+      "Tu-204/214"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局在图-204 基础上发展。"
+    },
+    {
+      "id": "kazan-aircraft-plant",
+      "role": "manufacturer",
+      "note": "喀山航空生产联合体（KAPO/KAZ）批量生产图-214。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1996-03-21",
+  "introduced": "2001-01",
+  "summary": "图-214 是图波列夫图-204 系列的俄罗斯研制型，最初称图-204-200，由喀山航空工厂生产，1996 年首飞、2001 年开始运营。它在图-204 基础上提高起飞重量、增加燃油并改进航电，可载 210 人；2022 年后俄罗斯重启批产，并以其平台发展出图-214ON、图-214R、图-214PU 等特种任务机。",
+  "overview": [
+    {
+      "text": "图-214 是图-204 的增重远程型，最初由乌里扬诺夫斯克的“航空之星”以图-204-200 名义试制，后转由喀山航空生产联合体生产并改称图-214。首架于 1996 年 3 月 21 日首飞，2001 年 1 月 10 日取得适航证，2001 年 5 月由达拉维亚航空投入商业运营。与图-204 相比，图-214 的最大起飞重量提高到 110.75 吨，最大商载 25.2 吨，最大燃油约 35.7 吨，机身左侧增加一扇全尺寸主舱门，并保留三人制驾驶舱。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-214 装 2 台 Aviadvigatel PS-90A 高涵道比涡扇发动机，沿用图-204 的电传飞控、玻璃座舱、超临界翼和翼梢小翼。客运型单级可载 210 人，两舱布局约 175–180 人；最大巡航速度约 850 km/h，使用升限 12,100 米。由于起飞重量和增长潜力较大，俄罗斯政府选择图-214作为特种任务平台，发展出空中指挥所图-214PU、通信中继机图-214SR、通信节点机图-214SUS、电子/信号情报机图-214R、“开放天空”观察机图-214ON 和飞行试验室图-214LMK。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "2022 年以后，在西方对俄制裁背景下，俄罗斯决定恢复图-214批产以替代波音、空客客机，联合航空制造集团提出到 2030 年生产 70 架的目标；但受产能和供应链影响，交付进度多次推迟。2024 年 11 月起对采用国产替代部件的图-214进行试验，2025 年 12 月俄罗斯航空署批准其航电、气象雷达、近地警告和防撞系统等更改，2026 年起据公开报道开始交付。至 2026 年 9 月，约有 14 架图-204/214 系列飞机在商业运营，另有政府和军方用户。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "干线客机",
+    "窄体客机",
+    "图-214",
+    "Tu-214",
+    "PS-90A",
+    "俄罗斯航空工业"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "现役图-214为机长、副驾驶、随机工程师三人制；减为两人制是后续改进方向。"
+    },
+    "passengers": {
+      "typical": 180,
+      "max": 210,
+      "note": "单级布局 210 人；两舱布局约 175 人（俄文 Wikipedia），英文 Wikipedia 规格表列 180–210 座。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 46.14,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文 Wikipedia 给出 46.2 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 41.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 13.9,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文 Wikipedia 给出 13.8 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 184.2,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 65265,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文 Wikipedia 给出的运营空重（OEW），并非纯空重。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 110750,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxLanding": {
+      "value": 93000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 25200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大商载 25.2 t。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 900,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文 Wikipedia 规格表；部分俄文资料将 850 km/h 列为最大速度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "巡航速度 810–850 km/h；俄文 Wikipedia 列 850 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 5200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文 Wikipedia：最大商载航程约 5,200 km，最大航程约 6,710 km；英文 Wikipedia 规格表列最大商载航程 4,340 km（历史数据）。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12100,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Aviadvigatel PS-90A",
+      "type": "高涵道比涡轮风扇发动机",
+      "thrustDry": {
+        "value": 158.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台推力；英文 Wikipedia 规格表图-214栏列 158.2 kN（约 35,582 lbf）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "现有生产型装 PS-90A；图-204SM 曾计划换装 PS-90A2。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控，玻璃座舱",
+    "features": [
+      "电传飞控",
+      "玻璃座舱",
+      "超临界翼与翼梢小翼",
+      "三人制驾驶舱（现役构型）"
+    ],
+    "note": "图-204 系列采用电传飞控和玻璃座舱；现役图-214仍保留随机工程师，改型计划将机组减至两人。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；最大起飞重量下起飞滑跑距离约 2,030 m。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-214/hero.jpg",
+      "width": 5007,
+      "height": 3338,
+      "alt": "Red Wings 航空的图-214（RA-64518）",
+      "caption": "Red Wings 航空恢复运营的图-214（RA-64518，2024 年 2 月摄）。",
+      "author": "Sijokun",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KHA_8379-Enhanced-NR.jpg",
+      "sourceTitle": "File:KHA 8379-Enhanced-NR.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-214/flight.jpg",
+      "width": 2048,
+      "height": 1360,
+      "alt": "达拉维亚航空的图-214（RA-64512）在莫斯科多莫杰多沃机场",
+      "caption": "达拉维亚航空的图-214（RA-64512）在莫斯科多莫杰多沃机场（2012 年摄）。",
+      "author": "Aeroprints.com",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RA-64512_Tupolev_Tu.214_Dalavia_(7392711354).jpg",
+      "sourceTitle": "File:RA-64512 Tupolev Tu.214 Dalavia (7392711354).jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/tu-214/cockpit.jpg",
+      "width": 1099,
+      "height": 731,
+      "alt": "图-214 驾驶舱",
+      "caption": "图-214 驾驶舱（未显示随机工程师位置，2007 年摄）。",
+      "author": "Alex Pereslavtsev",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-214_cockpit.jpg",
+      "sourceTitle": "File:Tupolev Tu-214 cockpit.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-204",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-204",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-214",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-214",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

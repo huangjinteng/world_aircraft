@@ -1,0 +1,352 @@
+{
+  "id": "i-153",
+  "familyId": "i-15-family",
+  "name": {
+    "zh": "波利卡尔波夫伊-153",
+    "en": "Polikarpov I-153",
+    "aliases": [
+      "I-153",
+      "I-15ter",
+      "Chaika",
+      "Чайка",
+      "伊-153",
+      "海鸥"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "polikarpov",
+      "role": "prime",
+      "note": "波利卡尔波夫设计局研制，A. Ya. 谢尔巴科夫团队主持；第1厂等生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1938",
+  "introduced": "1939",
+  "summary": "伊-153（I-153，绰号“海鸥”）是波利卡尔波夫设计局1938年首飞的最后一种苏联双翼战斗机，在伊-15bis基础上恢复海鸥式上翼并采用可收放起落架，1939年起量产。它装M-62星形发动机和4挺ShKAS机枪，后期可挂8枚RS-82火箭，共生产3,437架，曾参加1939年哈拉哈河战役和苏德战争初期作战，1940年代初退出一线后被用于训练和二线任务。",
+  "overview": [
+    {
+      "text": "I-153（设计局编号I-15ter）由A. Ya. 谢尔巴科夫团队在I-15bis基础上研制，A. I. 米高扬和M. I. 古列维奇也参与；1938年首飞，1939年投入批量生产，1941年停产。它保留I-15的半翼机布局并恢复海鸥式上翼，改用可收放起落架（主轮由飞行员手摇绞盘经钢索向后收放并旋转90°），装M-25V或M-62星形发动机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "公开规格（M-62型）：机长6.17 m（俄文6.275 m），翼展10.0 m，翼面积22.14 m²，空重1,452 kg（俄文1,348 kg），正常起飞重量1,960 kg（俄文1,765 kg）；最大速度444 km/h（4,600 m），实用升限10,700 m（俄文11,000 m），航程470 km（俄文740 km）。四挺7.62 mm ShKAS机枪（约2,500–2,600发）；约400架后期生产型在下翼加装金属板和导轨，可挂8枚RS-82火箭。俄文维基列最大炸弹载荷200 kg，但未给出弹型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "I-153于1939年首批交付，同年参加哈拉哈河战役；苏芬战争中有少量被芬兰缴获并使用。1941年苏德战争初期它仍作为战斗机和轻型强击机使用，但速度已明显落后，1941年停产后逐步转入二线和训练。总产量3,437架；目前有4架完整机体存世，其中3架可飞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "二战",
+    "双翼战斗机",
+    "伊-153",
+    "I-153",
+    "海鸥",
+    "可收放起落架",
+    "苏联空军",
+    "半翼机"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 6.17,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基6.17 m；俄文维基6.275 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 10,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.8,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基2.8 m；俄文维基3.425 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 22.14,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "公开规格对应M-62动力的I-153；早期M-25V型性能较低。"
+  },
+  "weights": {
+    "empty": {
+      "value": 1452,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基1,452 kg；俄文维基1,348 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 2110,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基最大起飞重量；正常起飞重量1,960 kg。俄文维基列空重1,348 kg、正常1,765 kg、最大1,859 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "英文与俄文来源的整组重量差异较大，本档案以英文维基规格为主并保留俄文数据。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 444,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "4,600 m高度；俄文维基列海平面366 km/h、高度上限426 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 297,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "2,000 m高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 470,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基470 km；俄文维基列740 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10700,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基10,700 m；俄文维基11,000 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 15,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 84,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "notes": "数据对应M-62动力的I-153；M-25V早期型速度更低，各来源性能差异可能与重量、动力状态有关。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov M-62",
+      "type": "9缸风冷星形活塞发动机，带双速机械增压器",
+      "power": {
+        "value": 597,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "英文维基列801 hp（597 kW）；俄文维基列最大1,000 hp、地面额定610 kW，口径不一。M-25V型为750 hp。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "notes": "两叶变距螺旋桨；I-153TK试验型装双涡轮增压器，I-153DM试验型加装翼下冲压发动机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（拉杆/钢索），无液压助力",
+    "features": [
+      "机械式副翼、升降舵和方向舵操纵",
+      "主起落架由飞行员手摇绞盘经钢索向后收放并旋转90°",
+      "半翼机布局，上翼海鸥式折线",
+      "无自动增稳或电传飞控"
+    ],
+    "notes": "低速盘旋性能好，但进入尾旋后改出困难，部分部队一度禁止有意尾旋。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主轮向后并旋转90°平放入翼根，尾轮固定但随方向舵偏转",
+    "notes": "主起落架为手动收放；冬季可换装雪橇。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文维基列最大炸弹载荷200 kg，但未列弹型；英文维基规格未列炸弹，仅列8枚RS-82。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "gun": "4×7.62 mm ShKAS机枪（约2,500–2,600发）",
+    "weapons": [
+      {
+        "weaponId": "rs-82",
+        "roles": [
+          "air-to-ground",
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "约400架后期生产型在下翼加装金属板和导轨，可挂8枚RS-82；1939年哈拉哈河战役中已用于实战。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "目录无FAB-50/50 kg级炸弹，且公开资料对I-153炸弹挂架数量与弹型说法不一，故炸弹未列入weapons；仅保留可确认的RS-82火箭条目。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/i-153/hero.jpg",
+      "width": 2585,
+      "height": 2221,
+      "alt": "巴黎布尔歇航空博物馆展出的波利卡尔波夫伊-153半翼机",
+      "caption": "巴黎布尔歇航空航天博物馆展出的伊-153“海鸥”式半翼机（Pline摄）。",
+      "author": "Pline",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poliakarpov_I-153_Musee_du_Bourget_P1010993.JPG",
+      "sourceTitle": "File:Poliakarpov I-153 Musee du Bourget P1010993.JPG"
+    },
+    {
+      "id": "captured",
+      "type": "photo",
+      "src": "/media/aircraft/i-153/captured.jpg",
+      "width": 4898,
+      "height": 3349,
+      "alt": "1941年6月迫降后被芬兰军队缴获的伊-153战斗机",
+      "caption": "1941年6月在凯里迈基迫降后被芬兰军队缴获的伊-153；芬兰国防军摄影师Ruponen摄（SA-kuva 20616）。",
+      "author": "Ruponen",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polikarpov_I-153_SA-kuva_20616.jpg",
+      "sourceTitle": "File:Polikarpov I-153 SA-kuva 20616.jpg"
+    },
+    {
+      "id": "flying",
+      "type": "photo",
+      "src": "/media/aircraft/i-153/flying.jpg",
+      "width": 1200,
+      "height": 798,
+      "alt": "俄罗斯注册RA-1562G的可飞行伊-153战斗机，发动机整流罩已拆下",
+      "caption": "俄罗斯注册号RA-1562G的可飞行伊-153，发动机整流罩已拆下（Aleksandr Markin摄）。",
+      "author": "Aleksandr Markin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I-153_RA-1562G_(6066213064).jpg",
+      "sourceTitle": "File:I-153 RA-1562G (6066213064).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Polikarpov I-153",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polikarpov_I-153",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1388840413"
+    },
+    {
+      "id": "s2",
+      "title": "И-153",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98-153",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

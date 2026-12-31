@@ -1,0 +1,272 @@
+{
+  "id": "il-38",
+  "familyId": "il-38-family",
+  "name": {
+    "zh": "伊尔-38",
+    "en": "Ilyushin Il-38",
+    "aliases": [
+      "Il-38",
+      "Il-38N",
+      "Il-38SD",
+      "May",
+      "Dolphin",
+      "Ил-38",
+      "伊尔-38"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局（OKB-240）以 Il-18 客机为基础研制，由莫斯科第30厂生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1961-09-28",
+  "introduced": "1967",
+  "summary": "伊尔-38（北约代号 May）是苏联在 Il-18 涡桨客机基础上研制的远程海上巡逻/反潜机，1961年9月28日首飞、1967年起服役，1967–1972年生产。机翼前移、机身仅前段增压，机头下装搜索雷达、尾部装磁异探测仪，机身内设声呐浮标舱和武器舱；俄罗斯海军航空兵经 Il-38N 升级后仍在使用，印度海军曾使用至2023年。",
+  "overview": [
+    {
+      "text": "1960年6月18日，苏共中央和苏联部长会议要求研制用于对抗美国弹道导弹核潜艇的远程反潜巡逻机。伊留申设计局以 Il-18 客机为基础发展 Il-38，机身、机翼、尾翼、发动机短舱和驾驶舱基本沿用，但机翼前移约3米、仅前机身增压，以便布置搜索雷达、磁异探测仪、声呐浮标和武器舱。气动原型1961年9月28日首飞，首批生产型1967年9月首飞，由莫斯科第30厂生产至1972年。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "伊尔-38装4台 AI-20M 涡桨发动机（单台约3,151千瓦），最大起飞重量66,000千克，最大速度645千米/小时，转场航程7,500千米，续航约13小时，使用升限11,000米。机头下方凸出的“Berkut”（北约称 Wet Eye）搜索雷达罩、机尾的磁异探测仪和两个内部弹舱是其识别特征；机组7–8人，后弹舱可携带鱼雷、深水炸弹、水雷等反潜武器，前弹舱装声呐浮标。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Il-38 自1960年代末起装备苏联海军北方、太平洋和波罗的海舰队，并曾在埃及、南也门、埃塞俄比亚、利比亚和叙利亚等地轮驻。苏联解体后俄罗斯海军保留该型，部分升级为 Il-38N（装 Novella-P-38 搜索跟踪系统，可跟踪空中、水面和水下目标，公开资料称对空探测约90千米、对海跟踪半径约320千米、可同时跟踪32个目标）；印度海军自1977年起共使用7架，其中3架升级为 Il-38SD，2023年10月31日全部退役。西方资料多称总产量58架，俄罗斯海军方面则称接收35架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "反潜机",
+    "海上巡逻机",
+    "涡桨飞机",
+    "伊尔-38",
+    "Il-38",
+    "May",
+    "special",
+    "反潜"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 7,
+      "max": 8,
+      "note": "任务机组7–8人（含飞行员、领航员、雷达/声呐操作员等）。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "反潜巡逻机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 40.185,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 37.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 10.17,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 140,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "机翼相对 Il-18 前移约3米；机身仅前段增压。"
+  },
+  "weights": {
+    "empty": {
+      "value": 35500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 66000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "机体和动力装置沿用 Il-18，结构重量因任务设备和武器舱略有增加。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 645,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 7500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "转场航程；作战半径未在公开规格中列出。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 5.33,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "续航时间约13小时（公开资料）。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、转场航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Ivchenko/Progress AI-20M",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 3151,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约4,225轴马力；与 Il-18 后期型动力相同。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "四叶 AV-68 系列螺旋桨；四台发动机布置在机翼短舱内。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式主操纵（沿用 Il-18 平台）",
+    "features": [
+      "常规机械式主操纵，沿用 Il-18 客机的飞行甲板和操纵系统",
+      "四发涡桨下单翼布局，机翼前移约3米",
+      "前机身增压、后机身非增压，以容纳任务设备和武器舱",
+      "机头下方搜索雷达罩、尾部磁异探测仪"
+    ],
+    "notes": "英文维基称其机身、机翼、尾翼、发动机短舱、动力装置和飞行甲板均与 Il-18 相同。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "沿用 Il-18 的可收放前三点式起落架，主起落架为四轮小车；机尾装磁异探测仪。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-38/hero.jpg",
+      "width": 3000,
+      "height": 2346,
+      "alt": "苏联海军伊尔-38 反潜机从美国海军中途岛号航母飞行甲板上方低空掠过，机翼下四个涡桨发动机短舱清晰可见",
+      "caption": "1979年5月18日，一架苏联海军伊尔-38 低空掠过美国海军中途岛号航母（CV-41）飞行甲板。",
+      "author": "US Navy Employee",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_Il-38_May_passing_low_over_USS_Midway_(CV-41).jpg",
+      "sourceTitle": "File:Soviet Il-38 May passing low over USS Midway (CV-41).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/il-38/flight.jpg",
+      "width": 1500,
+      "height": 1000,
+      "alt": "两架俄罗斯海军伊尔-38 反潜机并排停在机场停机坪上，前景飞机的机头雷达罩、四台涡桨和机翼下挂架清晰可见",
+      "caption": "俄罗斯海军的伊尔-38 反潜机停放在机场，2015年摄。",
+      "author": "Dmitry Ryazanov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pair_of_Russian_Navy_Ilyushin_Il-38.jpg",
+      "sourceTitle": "File:A pair of Russian Navy Ilyushin Il-38.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-38",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-38",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

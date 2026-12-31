@@ -1,0 +1,317 @@
+{
+  "id": "be-200",
+  "familyId": "be-200-family",
+  "name": {
+    "zh": "别里耶夫 Be-200 牵牛星",
+    "en": "Beriev Be-200 Altair",
+    "aliases": [
+      "Be-200",
+      "别-200",
+      "Altair",
+      "Альтаир",
+      "牵牛星",
+      "Be-200ES",
+      "Be-200ChS"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "beriev",
+      "role": "prime",
+      "note": "负责总体设计、试验、取证与批产支持，生产最终转回塔甘罗格。"
+    },
+    {
+      "id": "irkut",
+      "role": "manufacturer",
+      "note": "参与研制并承担原型与生产型制造，2010 年后生产转回塔甘罗格。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1998-09-24",
+  "introduced": "2003-07-31",
+  "summary": "别里耶夫 Be-200“牵牛星”是俄罗斯研制的双发喷气式两栖多用途飞机，可用于航空消防、搜救、海上巡逻、货运和客运。该机以 A-40“信天翁”的布局为基础缩小设计，1998 年首飞，2003 年交付俄紧急情况部；消防构型可装 12 吨水，客运构型最多 72 座，目前由俄罗斯、阿塞拜疆和阿尔及利亚等用户使用。",
+  "overview": [
+    {
+      "text": "Be-200 项目于 1989 年启动，1990 年 12 月获俄罗斯政府批准，由别里耶夫设计局与伊尔库茨克航空生产联合体合作研制：前者负责设计、试验和取证，后者负责工装、原型及批产。首架原型 1998 年 9 月 24 日在伊尔库茨克完成陆上首飞，1999 年 9 月 10 日在塔甘罗格完成水上首飞。首架生产型于 2003 年 7 月 31 日交付俄罗斯紧急情况部，2010 年后总装逐步转回塔甘罗格，首架塔甘罗格生产的飞机于 2017 年交付。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Be-200 采用 T 形尾翼、高置机翼和单断阶船身，机体以铝合金为主并局部使用钛合金与复合材料；两台 D-436TP 涡扇发动机安装在机身两侧、机翼根部上方的短舱内，以减小溅水影响。前三点式起落架全部向后收放，每个支柱为双轮，水面操纵依靠水舵。客舱增压后可按任务布置为 44 座（Be-200ES）或最多 72 座（Be-210 方案）客运型，也可载 7,500 kg 货物或安排 30 张担架；灭火型在客舱地板下装 8 个水箱，通过 4 个收放式汲水斗在约 14 秒内汲满 12,000 升水，并可按单次或最多 8 次连续投放。座舱采用数字电传飞控和 6 块液晶显示器构成的 ARIA 200-M 综合航电。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Be-200 从 2004 年起在意大利、葡萄牙、希腊、印度尼西亚、以色列、土耳其等地参与消防租赁与演示，2008 年阿塞拜疆成为首个国外用户；阿尔及利亚订购的 Be-200ES 于 2023 年交付。俄罗斯紧急情况部、俄海军航空兵和别里耶夫公司均有使用，海军型包括 Be-200ChS 和 Be-200PS 搜救型。2021 年土耳其一架租赁的 Be-200 在阿达纳附近坠毁；2022 年该机欧洲型号认证被撤销。为降低对乌克兰 D-436TP 发动机的依赖，俄方曾推进 SaM146 改型，2026 年 6 月 PD-8 发动机获得俄联邦航空运输署型号合格证，并计划用于包括 Be-200 在内的机型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "两栖飞机",
+    "消防灭火",
+    "多用途",
+    "喷气式",
+    "别里耶夫",
+    "Be-200",
+    "牵牛星"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 5
+    },
+    "passengers": {
+      "typical": 44,
+      "max": 72,
+      "note": "Be-200ES 典型 44 座，客运型 Be-210 最多 72 座；货运构型最大商载 7,500 kg，救护构型可载 30 名担架伤员。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 32,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 32.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 8.9,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 117.4,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 27600,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 41000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "陆上最大起飞重量 41,000 kg；水上最大起飞重量 37,900 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 7500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "货运构型最大商载；消防构型可装 12,000 L（约 12 t）水或阻燃剂。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "灭火型另装 6 个总量 1.2 m³ 的阻燃剂辅助箱。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 700,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 560,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "经济巡航约 550 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2100,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 1 小时余油。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 13,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "海平面、最大起飞重量、襟翼 20°；光洁构型约 17 m/s。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Progress D-436TP",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 73.55,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "D-436 的防腐“海上型”，安装在机身两侧、翼根上方短舱内。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控",
+    "features": [
+      "电传飞控",
+      "ARIA 200-M 综合航电（6 块液晶显示器）",
+      "自动驾驶仪、飞行管理系统和卫星导航"
+    ],
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "两栖：前三点式双轮起落架全部向后收放；水面起降时使用水舵和 4 个汲水斗，翼下设有稳定浮筒。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/be-200/hero.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "2017 年迪拜航展上的别里耶夫 Be-200 两栖飞机",
+      "caption": "2017 年迪拜航展静态展示的 Be-200，可见 T 形尾翼和高置发动机短舱。",
+      "author": "Mztourist",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Be-200_at_Dubai_Airshow_2017.jpg",
+      "sourceTitle": "File:Be-200 at Dubai Airshow 2017.jpg"
+    },
+    {
+      "id": "waterdrop",
+      "type": "photo",
+      "src": "/media/aircraft/be-200/waterdrop.jpg",
+      "width": 1724,
+      "height": 1344,
+      "alt": "别里耶夫 Be-200 在水面上空投放灭火用水",
+      "caption": "Be-200 在法国比斯卡罗斯水上飞机集会期间进行投水演示。",
+      "author": "Falcon® Photography",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BE-200_drop_(42698118371).jpg",
+      "sourceTitle": "File:BE-200 drop (42698118371).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/be-200/flight.jpg",
+      "width": 1187,
+      "height": 798,
+      "alt": "2018 年格连吉克水运航空展上的别里耶夫 Be-200",
+      "caption": "2018 年格连吉克“水运航空展”期间在滑水中的 Be-200（塔甘罗格别里耶夫航空科技综合体）。",
+      "author": "Юлия Силина",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BE-200-Gelendzhik-2018.jpg",
+      "sourceTitle": "File:BE-200-Gelendzhik-2018.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Beriev Be-200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_Be-200",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Бе-200",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5-200",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,280 @@
+{
+  "id": "yak-42",
+  "familyId": "yak-42-family",
+  "name": {
+    "zh": "雅克-42",
+    "en": "Yakovlev Yak-42",
+    "aliases": [
+      "Yak-42",
+      "Як-42",
+      "Clobber",
+      "雅克-42",
+      "雅克42"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "yakovlev",
+      "role": "prime",
+      "note": "雅科夫列夫设计局（OKB-115）研制。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1975-03-07",
+  "introduced": "1980-12-22",
+  "summary": "雅克-42（北约代号 Clobber）是雅科夫列夫为取代图-134等机型研制的中程三发窄体客机，采用三台 D-36 高涵道比涡扇、后掠翼和T形尾翼，是苏联首款使用现代高涵道比涡扇的客机。1975年3月首飞，1980年12月投入定期航线，1977—2003年共生产约187架，目前仅少量在役。",
+  "overview": [
+    {
+      "text": "1972年，雅科夫列夫开始研制100—120座级的短程/中程客机，用以替换 Tu-134、Il-18、An-24/26；要求可在较小机场起降，但不必像雅克-40那样适应草皮跑道。最初考虑两台 D-30 的直线翼方案，后改为三台 D-36 高涵道比涡扇和后掠翼布局。首架原型（SSSR-1974，11°后掠翼）于1975年3月7日首飞，第二架改为23°后掠翼并成为生产标准。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "雅克-42为全金属下单翼、圆形截面增压机身，可载120名旅客（六座一排；后期典型104座）。后机身两侧短舱各装一台发动机，第三台在机身内由S形进气道供气；尾翼为T形。主起落架每侧四轮，机尾有内置登机梯，客舱前左另有舱门。早期生产型没有前缘缝翼，后期加装前缘缝翼和开缝襟翼。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "雅克-42于1980年12月22日开始苏联民航莫斯科—克拉斯诺达尔定期航线（英文维基信息框另作1977年，与正文及其他资料不一致）。1982年因水平尾翼作动螺杆故障坠机而停飞，1984年10月复飞。此后推出雅克-42D增程型、雅克-142西方航电型等；到1995年1月共生产185架，其中105架为雅克-42D，生产持续到2003年。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "客机",
+    "三发",
+    "苏联民航",
+    "雅克-42",
+    "Yak-42",
+    "Clobber",
+    "narrow-body",
+    "airliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3,
+      "note": "两名飞行员；早期/标准构型可配随机飞行机械师，后期型常为两人制。"
+    },
+    "passengers": {
+      "typical": 104,
+      "max": 120,
+      "note": "最初为120座六座一排；后改为头等舱2+2、经济舱96座，共104座。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 36.38,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 34.88,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 9.83,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 150,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 33000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基规格栏为雅克-42D；俄文维基表列33,500 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 54000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基载“Original production version. Max. takeoff weight 54,000 kg”；雅克-42D为57,500 kg（英文维基规格栏与俄文维基表）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 810,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 740,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基；俄文维基表列700 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 2790,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文维基表列雅克-42基本型；雅克-42D为4,000 km。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9600,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基规格栏为雅克-42D；俄文维基表列使用高度9,100—10,100 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "Lotarev D-36",
+      "type": "三转子高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 63.75,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "两台发动机置于后机身两侧短舱，第三台装于机身内，由背部S形进气道供气；尾段装有APU。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（带液压助力）",
+    "features": [
+      "后掠翼、T形尾翼",
+      "三发后置，中央发动机S形进气道",
+      "前三点式可收放起落架",
+      "机尾内置登机梯"
+    ],
+    "notes": "早期型无前缘缝翼，后期加装前缘缝翼和开缝襟翼。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点可收放；生产型每侧主起落架四轮（原型为两轮）；机尾有内置登机梯。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-42/hero.jpg",
+      "width": 1600,
+      "height": 1099,
+      "alt": "1981年巴黎航展上的苏联民航早期型雅克-42（CCCP-42306）",
+      "caption": "1981年巴黎航展上的苏联民航早期型雅克-42（CCCP-42306，1978年制造）。",
+      "author": "Michel Gilliand",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Yakovlev_Yak-42_Gilliand.jpg",
+      "sourceTitle": "File:Aeroflot Yakovlev Yak-42 Gilliand.jpg"
+    },
+    {
+      "id": "tail",
+      "type": "photo",
+      "src": "/media/aircraft/yak-42/tail.jpg",
+      "width": 2592,
+      "height": 1944,
+      "alt": "雅克-42尾部，可见三台发动机喷口和放下的后机身登机梯",
+      "caption": "伏尔加航空雅克-42（RA-42549）尾部，可见三台发动机喷口和放下的后机身登机梯。",
+      "author": "Cryonic07",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volga-Aviaexpress_Yak-42_tail.jpg",
+      "sourceTitle": "File:Volga-Aviaexpress Yak-42 tail.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-42",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-42",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1378273416"
+    },
+    {
+      "id": "s2",
+      "title": "Як-42",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-42",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

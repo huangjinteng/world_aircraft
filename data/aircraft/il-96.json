@@ -1,0 +1,308 @@
+{
+  "id": "il-96",
+  "familyId": "il-96-family",
+  "name": {
+    "zh": "伊尔-96",
+    "en": "Ilyushin Il-96",
+    "aliases": [
+      "Il-96",
+      "Il-96-300",
+      "Il-96-300PU",
+      "Il-96-400",
+      "Ил-96",
+      "伊尔-96",
+      "伊尔-96-300"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局研制，沃罗涅日飞机制造厂生产；俄罗斯联合航空制造集团（UAC）旗下。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1988-09-28",
+  "introduced": "1993",
+  "summary": "伊尔-96是苏联/俄罗斯伊留申设计局研制的四发宽体远程客机，1988年9月28日首飞，1992年取证、1993年投入民航。它在 Il-86 基础上缩短机身、换装 PS-90A 大涵道比涡扇，采用超临界翼、翼梢小翼、玻璃座舱和电传操纵；标准型 Il-96-300 是俄罗斯总统专机机队的主力，也是目前仍在少量使用的俄制宽体客机。",
+  "overview": [
+    {
+      "text": "20世纪70年代末，伊留申在 Il-86 基础上提出远程型 Il-86D，后发展为 Il-96。新机换装四台 PS-90A 涡扇，采用超临界翼、翼梢小翼、全玻璃座舱和电传操纵，机身较 Il-86 缩短，航程显著提高。原型机于1988年9月28日首飞（英文维基正文另有9月20日一说），1992年取得适航证，1993年投入民航；俄文资料把1993年7月14日记为开始运营日。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Il-96-300 两级布局载客262人、三级237人、单级最多300人，最大起飞重量250吨、最大商载40吨；装4台 PS-90A（单台约156.9千牛），巡航速度850–870千米/小时，使用升限13,100米，载30吨商载时航程约10,000千米。宽体货舱可装18个 LD-3 集装箱；驾驶舱配6块多功能彩色液晶显示器，可两人制运行。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Il-96-300 于1992–1994年向俄罗斯民航交付7架，此后主要作为总统和政府专机使用；古巴航空是目前唯一仍在客运使用该机的航空公司，Sky Gates 使用2架 Il-96-400T 货机。Il-96M/T 曾计划改用西方发动机和航电，因融资受阻未投产；Il-96-400/400T 改用 PS-90A1。2023年11月1日 Il-96-400M 原型机首飞，2025年起被纳入俄罗斯国产民机量产准备计划。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "宽体客机",
+    "远程客机",
+    "四发喷气客机",
+    "伊尔-96",
+    "Il-96",
+    "PS-90A",
+    "airliner",
+    "总统专机"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3,
+      "note": "Il-96-300 标准驾驶舱3人（含飞行工程师），现代化航电可两人制运行；Il-96M/400 为2人。"
+    },
+    "passengers": {
+      "typical": 262,
+      "max": 300,
+      "note": "Il-96-300：两级262座、三级237座、单级最多300座；Il-96M/400 最多约420/436座。"
+    },
+    "notes": "宽体机身，货舱可装18个 LD-3 集装箱。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 55.35,
+      "unit": "m",
+      "basis": "reported",
+      "note": "Il-96-300；俄文资料列55.345米。Il-96M/T 长64.69米，Il-96-400 长63.93米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 60.12,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基四种型号均列60.12米；俄文资料对 Il-96-300 列57.66米，存在明显分歧。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 17.55,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 350,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "Il-96-300；Il-96M/T 和 Il-96-400 的翼面积约391.6平方米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基 Specifications 表数据；机身直径6.08米、客舱宽5.70米。"
+  },
+  "weights": {
+    "empty": {
+      "value": 120400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基表列 Il-96-300 使用空重约120.4吨；Il-96M 约132.4吨，Il-96-400 约122.3吨。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 250000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-96-300；Il-96M/T 为270吨，Il-96-400 为265吨。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "最大商载约40吨（Il-96-300）；燃油容量约152,620升。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 40000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-96-300 最大商载；货舱容量约25吨，可装18个LD-3集装箱。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 910,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文维基列 Il-96-300 最大速度910千米/小时；英文维基只列巡航速度0.78–0.84马赫。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基列850–870千米/小时（0.78–0.84马赫）；俄文资料列巡航870千米/小时。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 10000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载30吨商载；俄文资料列最大商载时约9,000千米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13100,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基表列13,100米；俄文资料列使用升限12,000米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "数值为 Il-96-300 公开数据，不同来源的升限、航程和翼展有分歧。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Aviadvigatel PS-90A",
+      "type": "大涵道比双转子涡扇发动机",
+      "thrustDry": {
+        "value": 156.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约35,242磅力；Il-96M 装 PW2037（约170.1千牛），Il-96-400 装 PS-90A1（约170.7千牛）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "四台发动机吊挂在机翼下方；Il-96-300 的 PS-90A 可升级为 PS-90A2。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传操纵（fly-by-wire）",
+    "features": [
+      "电传操纵",
+      "玻璃座舱，配6块多功能彩色液晶显示器",
+      "超临界翼与翼梢小翼",
+      "惯性/卫星导航、TCAS，满足 RNP-1 和 ICAO CAT IIIA 要求",
+      "可两人制运行"
+    ],
+    "notes": "英文维基设计部分明确称 Il-96 采用电传操纵和玻璃座舱；具体余度与作动器架构未在公开资料中详列。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "常规可收放前三点式起落架，主起落架为多轮小车。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-96/hero.jpg",
+      "width": 1199,
+      "height": 797,
+      "alt": "俄罗斯航空涂装的伊尔-96-300 宽体客机，四台发动机吊挂在机翼下，机头带有俄罗斯国旗色腰线",
+      "caption": "俄罗斯航空（Aeroflot）的伊尔-96-300，2011年2月摄。",
+      "author": "Dmitry Petrov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Ilyushin_Il-96-300_Petrov.jpg",
+      "sourceTitle": "File:Aeroflot Ilyushin Il-96-300 Petrov.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/il-96/flight.jpg",
+      "width": 4253,
+      "height": 2692,
+      "alt": "古巴航空涂装的伊尔-96-300 放下起落架在空中飞行，白色机身配蓝色尾翼和彩色腰线",
+      "caption": "古巴航空的伊尔-96-300（CU-T1250）在北京首都国际机场，2018年11月7日摄。",
+      "author": "N509FZ",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CU-T1250%40PEK_(20181107114529).jpg",
+      "sourceTitle": "File:CU-T1250@PEK (20181107114529).jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/il-96/cockpit.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "伊尔-96-300 玻璃座舱内部，正副驾驶前方布置多块彩色液晶显示器",
+      "caption": "俄罗斯航空伊尔-96-300（RA-96010）驾驶舱，可见多功能液晶显示器，2010年2月摄。",
+      "author": "Dmitry Petrov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Il-96-300_cockpit_Petrov.jpg",
+      "sourceTitle": "File:Aeroflot Il-96-300 cockpit Petrov.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-96",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-96",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-96",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-96",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

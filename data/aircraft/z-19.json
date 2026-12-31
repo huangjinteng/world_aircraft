@@ -1,0 +1,324 @@
+{
+  "id": "z-19",
+  "familyId": "z-19-family",
+  "name": {
+    "zh": "直-19“黑旋风”",
+    "en": "Harbin Z-19",
+    "aliases": ["Z-19", "直-19", "武直-19", "WZ-19", "黑旋风", "Black Whirlwind"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "harbin-aircraft",
+      "role": "prime",
+      "note": "哈尔滨飞机工业集团研制生产；直-19 是在直-9/直-9W 平台基础上发展的专用武装侦察/攻击直升机"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-07",
+  "introduced": "2011",
+  "summary": "直-19 是哈尔滨飞机工业集团在直-9W 基础上研制的双座轻型侦察/攻击直升机，采用串列座舱、涵道尾桨和后三点固定起落架，配桅顶毫米波雷达与光电转塔，与直-10 形成轻重搭配。",
+  "overview": [
+    {
+      "text": "直-19 是直-9W 的双座升级型，沿用直-9/AS 365 系列的动力与传动部件，改为串列双座、窄机身和专用武装直升机布局。原型机于 2010 年 7 月首飞，2011 年起陆续装备陆军航空兵；2012 年 11 月珠海航展上，航空工业正式公布其名称为“黑旋风”。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "该机采用四叶复合材料主旋翼、涵道尾桨和后三点不可收放式起落架，发动机排气经过红外抑制处理；与多数武装直升机不同，直-19 没有机头机炮，主要依靠短翼挂载导弹和火箭。机上配装甲、抗坠毁座椅、机头光电转塔（前视红外、电视、激光测距）和头盔瞄准具，公开报道称部分批次装有桅顶毫米波火控雷达。",
+      "sourceIds": ["s1", "s2", "s4", "s6"]
+    },
+    {
+      "text": "直-19 的空重约 2,350 kg，最大起飞重量 4,250 kg，装两台涡轴-8C 发动机（单台约 700 kW），最大速度 280 km/h、巡航速度 245 km/h、航程约 700 km、实用升限约 6,000 m、爬升率约 9 m/s，乘员 2 人。上述数据为公开资料，官方未发布完整性能包线。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "直-19 主要承担战场侦察、目标指示和近距火力支援任务，可与直-10 协同作战。2017 年起，加装桅顶毫米波雷达和导弹逼近告警系统的改进型先后在公开报道中出现；出口型直-19E 于 2017 年 5 月 18 日首飞，2018 年 10 月通过整机鉴定审查，但截至 2026 年尚未见公开确认的出口用户。",
+      "sourceIds": ["s5", "s6", "s7", "s8"]
+    }
+  ],
+  "tags": ["武装直升机", "侦察直升机", "直-19", "Z-19", "黑旋风", "串列双座", "涵道尾桨", "attack helicopter"],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "串列双座：前座飞行员、后座武器系统操作员/观察员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "专用武装侦察直升机，无旅客或兵员座位。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12,
+      "unit": "m",
+      "basis": "reported",
+      "note": "公开数据；不含旋翼。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "rotorDiameter": {
+      "value": 11.93,
+      "unit": "m",
+      "basis": "reported",
+      "note": "四叶主旋翼。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "height": {
+      "value": 4.01,
+      "unit": "m",
+      "basis": "reported",
+      "note": "公开数据。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "直-19E 的机体尺寸与基本型相近，任务设备因客户需求而异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2350,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开数据。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "maxTakeoff": {
+      "value": 4250,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-19E 首飞报道与 2018 年整机鉴定审查报道均列为 4,250 kg；部分资料给出约 4.5 吨的说法。",
+      "sourceIds": ["s1", "s2", "s4", "s6"]
+    },
+    "notes": "不同资料来源对最大起飞重量有 4,250 kg 与约 4.5 吨两种口径，本档案采用航空工业公开鉴审数据。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 280,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开数据；未注明高度与挂载条件。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "cruiseSpeed": {
+      "value": 245,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开数据。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "range": {
+      "value": 700,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开数据；续航时间约 4 小时。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "serviceCeiling": {
+      "value": 6000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "公开数据。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "rateOfClimb": {
+      "value": 9,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "公开数据，约 1,800 ft/min。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "以上为直-19 基本型公开规格；直-19E 与改进型的任务载荷和性能数据未完整公布。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "WZ-8C（涡轴-8C）",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 700,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约 700 kW（约 940 shp）；直-19E 沿用基本型动力，部分公开资料称其功率有所提升但未获官方确认。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "综合飞控与火控系统，配头盔瞄准具（具体飞控体制与余度未公开）",
+    "features": [
+      "桅顶毫米波火控雷达（公开报道）",
+      "机头光电转塔（前视红外/电视/激光测距）",
+      "头盔瞄准具与夜视设备",
+      "涵道尾桨与发动机红外抑制排气"
+    ],
+    "note": "飞控余度、数据链与电子战设备的详细配置未公开；桅顶雷达和导弹逼近告警系统等配置随批次及改进型不同。",
+    "sourceIds": ["s1", "s2", "s7", "s8"]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "notes": "后三点不可收放式起落架：主起落架位于机身两侧短翼下方，尾轮位于尾梁后端；直-19E 首飞和整机鉴定报道均明确采用后三点不可收放式布局。",
+    "sourceIds": ["s1", "s4", "s6"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开报道多称最大载弹量约 1 吨；按 4 个外挂点和常见反坦克/空空导弹挂载组合推算，官方未公布精确数值。",
+      "sourceIds": ["s1", "s2", "s9"]
+    },
+    "hardpoints": 4,
+    "gun": "无固定机炮（与直-10 不同，直-19 未装机头机炮或自动机关炮）",
+    "weapons": [
+      {
+        "weaponId": "akd-10",
+        "roles": ["air-to-ground", "close-air-support"],
+        "integration": "integrated",
+        "note": "公开资料将红箭-10（AKD-10）列为直-19 的主要反坦克导弹；部分报道和影像称常见挂载为 AKD-9，当前武器目录未收录 AKD-9。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "ty-90",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "note": "中文公开资料称直-19 可挂载最多 8 枚天燕-90 直升机空空导弹。",
+        "sourceIds": ["s1", "s2"]
+      }
+    ],
+    "notes": "短翼共 4 个外挂点，可挂反坦克导弹、空空导弹、火箭巢、机枪/航炮吊舱等；直-19 没有固定机炮，这一点与直-10 的机炮配置不同。",
+    "sourceIds": ["s1", "s2", "s8"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/z-19/hero.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "黑色涂装的直-19 侦察/攻击直升机地面静态展示，机头下方装有光电转塔",
+      "caption": "2013 年中国直升机博览会上静态展示的直-19 侦察/攻击直升机。",
+      "author": "YU Ming",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbin_Z-19.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/z-19/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "直-19 直升机在珠海航展上进行低空通场飞行",
+      "caption": "2012 年珠海航展上进行低空通场飞行的直-19 侦察/攻击直升机。",
+      "author": "Alert5",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbin_Z-19_helicopter.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/z-19/photo-3.jpg",
+      "width": 1280,
+      "height": 790,
+      "alt": "两架直-19 侦察/攻击直升机在“东方-2018”演习中编队飞行",
+      "caption": "2018 年 9 月 13 日，在俄罗斯“东方-2018”战略演习中飞行的两架直-19 直升机。",
+      "author": "俄罗斯总统新闻局（Kremlin.ru）",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok-2018_military_manoeuvres_%282018-09-13%29_40.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Harbin Z-19",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-19",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "直-19",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-19",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "陆军“明星装备”亮相直博会，看点来啦！",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/2019zt/2017-09/15/content_9623589_2.htm",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "直19E出口型武装直升机首飞成功",
+      "publisher": "央广网",
+      "url": "http://china.cnr.cn/NewsFeeds/20170518/t20170518_523762358.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "发布|直19E出口型武装直升机首飞成功",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/jwsj/2017-05/18/content_7607819.htm",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "直19E型武装直升机通过整机鉴定审查",
+      "publisher": "国务院国资委（来源：中国航空工业集团）",
+      "url": "http://www.sasac.gov.cn/n2588025/n2588124/c9669397/content.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "我直19改进版增加导弹逼近告警系统 成未来主力武直",
+      "publisher": "新浪军事（环球时报）",
+      "url": "https://mil.sina.cn/zgjq/2018-10-04/detail-ifxeuwws0814411.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "直19装上长弓雷达倍增的不止是战斗力 技术领先美军",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/sd/2017-09-21/detail-ifymesii4649510.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s9",
+      "title": "美媒：中国武直10量产让人意外 已配备5个航空旅",
+      "publisher": "中国新闻网（环球网）",
+      "url": "https://www.chinanews.com.cn/mil/2013/01-08/4467814.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

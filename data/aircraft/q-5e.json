@@ -1,0 +1,347 @@
+{
+  "id": "q-5e",
+  "familyId": "q-5-family",
+  "name": {
+    "zh": "强-5E",
+    "en": "Nanchang Q-5E",
+    "aliases": ["Q-5E", "强-5E", "Fantan"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "nanchang-aircraft",
+      "role": "prime",
+      "note": "南昌飞机公司（研制时称洪都机械厂，今洪都航空工业集团）研制生产；陆孝彭任强-5总设计师。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1999-03",
+  "retired": "2017",
+  "summary": "强-5E 是在强-5D 基础上改装的激光制导炸弹投放型，1999 年 3 月首飞，外挂点减至 7 个，靠近翼尖的挂架可挂 2 枚 LS-500J 激光制导炸弹并改进航电；按本库分类，强击机/攻击机统一归入 fighter，中国空军的强-5 系列已于 2017 年退役，Q-5E 的实际列装范围公开资料说法不一。",
+  "overview": [
+    {
+      "text": "强-5 是南昌飞机厂（洪都机械厂）自行设计的第一型超声速强击机，1965 年 6 月 4 日首飞，1969 年投产、1970 年起装备部队，长期承担低空/超低空突防、近距空中支援和对地攻击任务。按本库分类口径，强击机/攻击机统一归入 fighter 类别，本档案据此填写 categoryId。",
+      "sourceIds": ["s4", "s9", "s1", "s3"]
+    },
+    {
+      "text": "强-5E 是以强-5D 为基础的激光制导炸弹投放型。1996 年空军在强-5D 上分别改装挂激光制导炸弹的强-5E 和挂激光照射吊舱的强-5F，两型分别于 1999 年 3 月和 2000 年 8 月首飞。中文资料称强-5E 的外挂点减至 7 个，靠近翼尖的 2 个挂架可各挂 1 枚国产 LS-500J 激光制导炸弹，并换装新计算机、惯导/GPS、电子战与武器外挂管理系统；由于一次只能挂 2 枚 500 kg 级激光制导炸弹，其精确打击火力有限。新华网刊文称早期 E/F 在验证可行性后未装备部队；中国经济网则称精确打击型强-5 于 2004 年后开始小批量生产；GlobalSecurity 将其列为 1999 年才公开的未确认改型。本档案按强-5 系列 2017 年退役记为 retired，但 Q-5E 的实际列装范围仍需以更权威资料核实。",
+      "sourceIds": ["s3", "s7", "s8", "s1", "s5"]
+    },
+    {
+      "text": "强-5E 沿用强-5D 的双发、两侧进气、后掠中单翼和全动平尾布局，装 2 台涡喷-6A 加力涡轮喷气发动机，翼根装 2 门 23 mm 机炮。为容纳增大的机腹油箱和激光制导设备，Q-5E 取消了机腹 4 个外挂架，外挂点由 10 个减至 7 个；除 2 枚 500 kg 级激光制导炸弹外，外翼挂架改为挂 400 L 副油箱，其余挂点用于武器或副油箱。机腹油箱增大使机内载油量提高约 20%，航程与作战半径相应提高约 15%。",
+      "sourceIds": ["s7", "s6", "s1"]
+    },
+    {
+      "text": "强-5 系列于 2017 年从中国空军退役。出口型 A-5/A-5C 曾交付巴基斯坦、缅甸、苏丹、孟加拉国、朝鲜等国；截至 2025—2026 年公开资料，缅甸空军仍保有约 20 架 A-5C、苏丹空军约 20 架 A-5C，中国自用型 Q-5E 未见出口记录。因此本档案 status 记为 retired，退役范围为中国人民解放军；出口用户在役的是 A-5/A-5C，而非 Q-5E。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["强击机", "攻击机", "超音速", "双发", "激光制导炸弹", "强-5E", "Q-5E", "Fantan"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座强击机，无旅客座位。" },
+    "notes": "单座；Q-5J/JQ-5J 双座型不属于本档案。",
+    "sourceIds": ["s1", "s9"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 15.65,
+      "unit": "m",
+      "basis": "reported",
+      "note": "强-5D 规格；带空速管 16.73 m（俄文资料）。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "wingspan": {
+      "value": 9.68,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1", "s6"]
+    },
+    "height": {
+      "value": 4.33,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s1", "s6"]
+    },
+    "wingArea": {
+      "value": 27.95,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1", "s6"]
+    },
+    "notes": "Q-5E 未见独立公布的尺寸数据，表列沿用公开的强-5D/E 系列规格。"
+  },
+  "weights": {
+    "empty": {
+      "value": 6375,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": ["s1", "s6"]
+    },
+    "maxTakeoff": {
+      "value": 11830,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基百科与俄文资料所列最大（过载）起飞重量；正常起飞重量 9,486 kg。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "notes": "取自强-5D 规格；Q-5E 增加了机腹油箱并减少挂点，具体重量数据未见独立公布。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1190,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "11,000 m 高度；海平面最大 1,210 km/h（俄文资料）；英文维基百科记约 Mach 1.12。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "range": {
+      "value": 2000,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": ["s1", "s6"]
+    },
+    "combatRadius": {
+      "value": 600,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空出航、低空攻击、高空返航（hi-lo-hi）；英文维基百科另列最大载荷低—低—低剖面 400 km，俄文资料记 400 km。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "serviceCeiling": {
+      "value": 16500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基百科记 16,500 m；俄文资料记 15,850 m；中文维基百科对强-5基型记 15,400 m。",
+      "sourceIds": ["s1", "s6", "s2"]
+    },
+    "rateOfClimb": {
+      "value": 103,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "wingLoading": {
+      "value": 423.3,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "thrustToWeight": {
+      "value": 0.588,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "notes": "性能数据主要采用公开的强-5D 规格，Q-5E 的具体性能未见独立公布；不同来源差异已在字段备注标注。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供 Q-5E 的完整数值化飞行包线；此处仅依据最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s2", "s6"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "涡喷-6A（WP-6A）",
+      "type": "带加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 29.42,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "英文维基百科强-5D 规格；中文维基百科对强-5基型记单台最大推力 25.5 kN。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "thrustAfterburner": {
+        "value": 36.78,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "英文维基百科强-5D 规格；中文维基百科对强-5基型记单台加力推力 31.87 kN。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "notes": "强-5 使用与歼-6 同源的涡喷-6 系列发动机，各改型与资料对推力取值差异较大。",
+      "sourceIds": ["s1", "s2", "s6"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵系统，副翼与全动平尾采用液压助力",
+    "features": ["副翼由液压助力器驱动", "全动式水平尾翼", "方向舵为无助力机械操纵"],
+    "notes": "强-5 采用两侧进气、后掠中单翼和全动平尾布局；公开资料未提及电传飞控，Q-5E 沿用强-5D 的操纵系统。",
+    "sourceIds": ["s6", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式，前轮和主轮均装有盘式刹车。",
+    "sourceIds": ["s2", "s6"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "强-5E 外挂点减至 7 个，机腹 4 个挂架取消；公开资料称其一次可挂 2 枚 500 kg 级激光制导炸弹，并在“同样携带 1 吨弹药”条件下比较作战能力。确切最大外挂量未见独立公布，此处按典型 1 吨载荷估计，不应视为官方最大载弹量。",
+      "sourceIds": ["s7", "s8"]
+    },
+    "hardpoints": 7,
+    "gun": "2× 23 mm 23-2K 型机炮（每门 100 发）",
+    "weapons": [
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "250 kg 级航空炸弹；强-5 系列通用挂载，Q-5E 保留的翼下挂点可继续使用常规对地弹药；本库以 FAB-250 对应。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "500 kg 级航空炸弹；Q-5E 的 500 kg 级标志性武器为 LS-500J 激光制导炸弹（本库未收录），普通 500 kg 级航弹属同一重量级别。本库以 FAB-500 对应苏式/国产 500 kg 级航弹，具体 Q-5E 普通炸弹挂载表未见公开。",
+        "sourceIds": ["s1", "s7"]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": ["air-to-ground"],
+        "integration": "unconfirmed",
+        "notes": "强-5 系列可挂 50—500 kg 级航弹，但 Q-5E 的 100 kg 级航弹具体挂载记录未见公开；本库以 OFAB-100 条目近似对应 100 kg 级，整合状态标为未证实。",
+        "sourceIds": ["s1", "s2"]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "57 mm 航空火箭弹；强-5 系列可挂 57/90/130 mm 火箭发射巢，Q-5E 保留的挂点可使用常规火箭弹。",
+        "sourceIds": ["s1", "s6"]
+      }
+    ],
+    "notes": "Q-5E 的专用精确制导弹药是 LS-500J 激光制导炸弹（本库目录未收录）；LS-6 为卫星/惯性制导滑翔炸弹，与 LS-500J 并非同一种弹药，未见 Q-5E 整合 LS-6 的可靠公开资料，故未列入。Q-5E 的早期验证机是否正式列装，公开资料说法不一。",
+    "sourceIds": ["s3", "s7", "s8"]
+  },
+  "media": [
+    {
+      "id": "ref-q5-museum",
+      "type": "photo",
+      "src": "/media/aircraft/q-5e/q5-reference-museum.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "参考图，不是该改型本体：中国人民革命军事博物馆展出的强-5（Q-5，机号 11162）",
+      "caption": "参考图，不是该改型本体：中国人民革命军事博物馆展出的强-5（Q-5，机号 11162）。Q-5E 是在 Q-5D 基础上改装激光制导炸弹投放能力的改型，本图仅作强-5 家族外观参考。",
+      "author": "Tyg728",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Q-5_in_Military_Museum_of_the_Chinese_People%27s_Revolution_20170919.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "ref-q5-minsk",
+      "type": "photo",
+      "src": "/media/aircraft/q-5e/q5-reference-minsk.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "参考图，不是该改型本体：深圳明斯克号航母甲板上并列展示的 3 架强-5（Q-5）",
+      "caption": "参考图，不是该改型本体：深圳明斯克号航母世界甲板上展示的强-5（Q-5）机群，仅作强-5 家族外观参考。",
+      "author": "BrokenSphere",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:3_Nanchang_Q-5s_on_Minsk_flight_deck.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "ref-a5-museum",
+      "type": "photo",
+      "src": "/media/aircraft/q-5e/a5-reference-museum.jpg",
+      "width": 1280,
+      "height": 427,
+      "alt": "参考图，不是该改型本体：中国人民革命军事博物馆室外展出的南昌 A-5（强-5 出口型，机号 33027）侧面全貌",
+      "caption": "参考图，不是该改型本体：中国人民革命军事博物馆室外展出的南昌 A-5（强-5 出口型，机号 33027），仅作强-5 家族气动布局参考。",
+      "author": "Morio",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanchang_A-5_left1_2016_Military_Museum_Beijing.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Nanchang Q-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanchang_Q-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "強-5",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/強-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "自强不息的“不死小强”：中国强5强击机发展史",
+      "publisher": "新华网（来源：新浪军事）",
+      "url": "http://www.xinhuanet.com//mil/2015-01/15/c_127387787_23.htm",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "峥嵘75 | 1965年强5强击机首飞",
+      "publisher": "中国航空新闻网",
+      "url": "https://www.cannews.com.cn/guanzhu/2026/03-18/K18mX06r.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Nanchang Q-5 Ground Attack Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/nanchanggroundattack/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "Q-5 FANTAN: ПОЛВЕКА В СТРОЮ",
+      "publisher": "Моделист-Конструктор",
+      "url": "https://modelist-konstruktor.com/aviacziya/q-5-fantan-polveka-v-stroyu",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s7",
+      "title": "强-5E",
+      "publisher": "中国经济网（来源：新旅游报）",
+      "url": "http://www.ce.cn/aero/aircraft/avic/qiang_5/model/201203/07/t20120307_549778.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s8",
+      "title": "FANTAN Variants - Q-5E / Q-5F - Laser Guided Bomb",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/china/q-5-variants-f.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s9",
+      "title": "展品赏析 ▏首批国产战机有哪些?",
+      "publisher": "上海航宇科普中心",
+      "url": "https://shapcshicdc.cn/knowledge/16521.html",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

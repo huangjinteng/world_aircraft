@@ -1,0 +1,321 @@
+{
+  "id": "an-10",
+  "familyId": "an-10-family",
+  "name": {
+    "zh": "安-10",
+    "en": "Antonov An-10 Ukraina",
+    "aliases": [
+      "An-10",
+      "安-10",
+      "Ukraina",
+      "Ukraine",
+      "Cat"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，沃罗涅日第64厂批产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1957-03-07",
+  "introduced": "1959",
+  "retired": "1974",
+  "summary": "安-10是安东诺夫设计局在安-8基础上发展的四发涡轮螺旋桨客机，1957年3月7日首飞、1959年投入航线，共建造104架。它采用大直径增压客舱和高置机翼，可载100人以上，但受方向稳定性、结冰和结构疲劳问题困扰，1972年停运并于1974年前后退役。",
+  "overview": [
+    {
+      "text": "1955年底苏联启动500–2,000千米航线用的四发客机研究，安东诺夫以安-8的客机方案为基础提出“产品U”（Izdeliye U）；原型于1957年3月7日首飞。飞机在沃罗涅日第64厂生产，最初几架因 AI-20 发动机供应不足而使用 NK-4；1959年7月22日由苏联民航投入莫斯科—辛菲罗波尔航线，至停产共建造104架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "安-10采用高置机翼、四台 AI-20 系列涡桨发动机和圆形截面增压机身，客舱宽大，早期布置85座。后期 An-10A 换装 AI-20K、减重并提高商载，座位增至89–100座，部分高密度布局可达117–118座甚至132座。飞机后期用腹鳍代替翼尖辅助翼面，以改善方向稳定性和高速俯冲特性。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "安-10主要服务苏联民航，也有45架 An-10TS 军用运输/救护型交付空军。由于结冰条件下的操纵问题和1972年的致命事故，调查发现机翼中央段桁条存在疲劳裂纹，苏联民航于1972年8月停止使用安-10；部分飞机转交空军，1974年前后全部退役，最后一次飞行在1983年。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "客机",
+    "涡轮螺旋桨",
+    "四发",
+    "An-10",
+    "安-10",
+    "安东诺夫",
+    "Cat",
+    "airliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 5,
+      "note": "英文规格列4名飞行机组，另有客舱乘务员；俄文资料列5人（含无线电员）"
+    },
+    "passengers": {
+      "typical": 100,
+      "max": 130,
+      "note": "An-10A 早期89–100座，高密度布局117–118座，1962年单机改装达132座"
+    },
+    "notes": "机内容积利用率较低，客舱地板下和行李舱的可用容积有限。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 34,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 38,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列38.014 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 9.83,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 120,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "俄文资料列121.73 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 32500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格未列空重；俄文资料列32,500 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 55100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格列55,100 kg；俄文资料列54,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "不同资料对最大起飞重量统计有约1,100 kg 差异。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 14500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大商载约14.5吨。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "An-10A 的机舱容积约222 m³，机身下货舱约32 m³。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 715,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列高度675 km/h、海平面520 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 680,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "10,000 m 高度最大巡航速度；经济巡航约630 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大商载并带60分钟余油；俄文资料列正常航程2,000 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 4075,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大燃油、8,440 kg 商载、无余油；俄文资料列转场航程4,000 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10200,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列10,000 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "性能为 An-10A 数据；实际航程随商载和燃油量变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Ivchenko AI-20K",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 2983,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "英文规格列每台4,000 hp（约2,983 kW，等效功率）；俄文资料列AI-20A/АИ-20 4,000 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "配四叶 AV-68 可逆桨距恒速螺旋桨，直径约4.5 m；最初3架使用 Kuznetsov NK-4。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": [
+      "机械传动主操纵",
+      "配平调整片可调",
+      "未采用电传飞控"
+    ],
+    "notes": "采用 20 世纪 50 年代典型的钢索/拉杆操纵布局，增升装置和起落架由液压系统作动。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "起落架可在未铺装跑道起降；主起落架采用多轮布局。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-10/hero.jpg",
+      "width": 1280,
+      "height": 820,
+      "alt": "苏联民航安-10（CCCP-11205）的历史照片，可见四台涡桨发动机、高置机翼和客舱舷窗",
+      "caption": "苏联民航（Aeroflot）安-10（CCCP-11205）的历史照片。",
+      "author": "Konstantin Y. Kosminkov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%A1%D0%A1%D0%A0-11205_%D0%90%D0%BD-10.jpg",
+      "sourceTitle": "File:СССР-11205 Ан-10.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/an-10/museum.jpg",
+      "width": 1200,
+      "height": 802,
+      "alt": "莫斯科中央空军博物馆展出的安-10（CCCP-11213），四台涡桨发动机和机头玻璃舱清晰可见",
+      "caption": "莫斯科中央空军博物馆展出的安-10（CCCP-11213），2007年。",
+      "author": "Aleksandr Markin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An-10_CCCP-11213_(14237037554).jpg",
+      "sourceTitle": "File:An-10 CCCP-11213 (14237037554).jpg"
+    },
+    {
+      "id": "aeroflot",
+      "type": "photo",
+      "src": "/media/aircraft/an-10/aeroflot.jpg",
+      "width": 1202,
+      "height": 624,
+      "alt": "苏联民航安-10（CCCP-11185）停放在机场的历史照片",
+      "caption": "苏联民航安-10（CCCP-11185）停放状态历史照片。",
+      "author": "Konstantin Y. Kosminkov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%A1%D0%A1%D0%A0-11185_%D0%90%D0%BD-10.jpg",
+      "sourceTitle": "File:СССР-11185 Ан-10.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-10",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1368039192"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-10",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-10",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

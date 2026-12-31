@@ -1,0 +1,125 @@
+{
+  "id": "su-15-family",
+  "name": {
+    "zh": "苏-15家族：细颈瓶",
+    "en": "Su-15 family (Flagon)"
+  },
+  "aliases": [
+    "苏-15系列",
+    "Su-15 family",
+    "Su-15",
+    "Flagon",
+    "细颈瓶",
+    "Су-15"
+  ],
+  "summary": "苏霍伊在 Su-9/Su-11 基础上发展的双发超音速截击机家族，1962 年 T-58 首飞、1965 年服役，经历 Su-15、Su-15UT、Su-15T/TM 和 Su-15UM 等型，长期是苏联国土防空军的主力高空截击机，1990 年代退役。",
+  "timeline": [
+    {
+      "id": "t-58",
+      "designation": "T-58（Su-15 原型）",
+      "designationEn": "Sukhoi T-58",
+      "year": "1962",
+      "status": "prototype",
+      "summary": "Su-15 的首架原型，1962 年 5 月 30 日首飞；在 Su-11/T-49 基础上采用两侧进气道和双发 R-11 发动机，机头留出空间装 RP-22 雷达。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-15",
+      "designation": "Su-15（Flagon-A）",
+      "designationEn": "Sukhoi Su-15 (Flagon-A)",
+      "year": "1965",
+      "status": "retired",
+      "summary": "首批生产型，1965 年正式服役、1967 年进入国土防空军；采用纯三角翼，1969 年起换装加大翼展的双三角翼（Flagon-D）。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-15ut",
+      "designation": "Su-15UT（Flagon-C）",
+      "designationEn": "Sukhoi Su-15UT",
+      "year": "1970",
+      "status": "retired",
+      "summary": "无雷达和作战能力的双座教练型，1970 年进入服役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-15tm",
+      "designation": "Su-15TM（Flagon-F）",
+      "designationEn": "Sukhoi Su-15TM",
+      "year": "1971",
+      "status": "retired",
+      "aircraftId": "su-15",
+      "summary": "最重要的后期型，1971 年底开始试飞，换装 Taifun-M 雷达和尖拱形雷达罩，可挂 R-8/R-98 与 R-60 导弹；1971–1975 年生产约 450 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-15um",
+      "designation": "Su-15UM（Flagon-G）",
+      "designationEn": "Sukhoi Su-15UM",
+      "year": "1976",
+      "status": "retired",
+      "summary": "Su-15TM 的双座教练型，保留部分作战能力，1976–1979 年生产，是最后生产的 Su-15。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "t-58vd",
+      "designation": "T-58VD（Flagon-B）",
+      "designationEn": "Sukhoi T-58VD",
+      "status": "prototype",
+      "summary": "在机身中部装 3 台科列索夫升力发动机的短距起降验证机，仅建造一架，未量产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-15bis",
+      "designation": "Su-15bis",
+      "designationEn": "Sukhoi Su-15bis",
+      "status": "cancelled",
+      "summary": "计划换装 R-25-300 发动机的改进型，虽获准批产，但因发动机短缺未能建造。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-19",
+      "designation": "Su-19（T-58PS）",
+      "designationEn": "Sukhoi Su-19 / T-58PS",
+      "status": "cancelled",
+      "summary": "拟议中的深度改进型，计划采用 R-67-300 三转子涡扇、新型下视下射雷达和更多挂点，未建造；苏联最终选择了 MiG-23。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Су-15",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "id": "li-2",
+  "familyId": "li-2-family",
+  "name": {
+    "zh": "里-2",
+    "en": "Lisunov Li-2",
+    "aliases": [
+      "Li-2",
+      "里-2",
+      "PS-84",
+      "ПС-84",
+      "Cab"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "lisunov",
+      "role": "prime",
+      "note": "里苏诺夫（B. P. Lisunov）主持在道格拉斯许可下国产化；第84厂（希姆基）、第33厂（塔什干）、第126厂（共青城）等生产。"
+    },
+    {
+      "id": "douglas-aircraft",
+      "role": "designer",
+      "note": "Li-2 的原型为道格拉斯 DC-3；苏联于1936年取得生产许可。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1939",
+  "introduced": "1940",
+  "retired": "1986",
+  "summary": "里-2是苏联按道格拉斯 DC-3 许可生产的双发活塞运输机，初期称 PS-84，1939年首飞，1940年起投入使用，1941年后改称 Li-2。它广泛用于民航、军用运输、空降、医疗后送和夜间轰炸，共生产约4,937至6,157架（口径不一），是苏联及盟国使用最广的轻型运输机之一。",
+  "overview": [
+    {
+      "text": "1936年苏联取得 DC-3 生产许可，里苏诺夫赴道格拉斯公司学习并带回图纸；希姆基第84厂将美制尺寸换算为公制并完成大量工艺修改，最初命名为 PS-84。1939年首批 PS-84 出厂，1941年战争爆发后生产线撤往塔什干，随后在共青城、喀山等地继续生产，1950年代初停产。不同资料对总产量有4,937架和6,157架两种统计。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Li-2 保留 DC-3 的高单翼、双发星形活塞发动机和后三点起落架，装 Shvetsov M-62 系列发动机；客舱最多可载24名乘客，军用型可装20名伞兵。苏联标准要求发动机加装全罩、结构适当加强，并可在起落架上换装滑橇。客货门位置和舱门布局与美制 DC-3 不同。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Li-2 在苏联民航和空军中大量使用，承担航线客运、货运、支线运输、空降和医疗后送，还发展出 Li-2D 伞兵型、Li-2VV 运输/轰炸型、Li-2NB 夜间轰炸型和 Li-2V 高空气象型等。战后 Li-2 继续在苏联及东欧、中国、朝鲜、越南等国使用，中国最后一批于1986年退役；匈牙利 Goldtimer 基金会保有的 HA-LIX 是少数仍可飞行的例子。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "运输机",
+    "许可生产",
+    "DC-3",
+    "Li-2",
+    "里-2",
+    "PS-84",
+    "活塞运输机",
+    "Cab"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 6,
+      "note": "Li-2P 约4人；Li-2T 运输型5–6人"
+    },
+    "passengers": {
+      "typical": 24,
+      "max": 28,
+      "note": "Li-2P 典型24座；早期 PS-84 客舱可布置14–28座"
+    },
+    "troops": {
+      "typical": 20,
+      "max": 20,
+      "note": "Li-2T 可载约20名伞兵或士兵"
+    },
+    "notes": "军用型还可承担货物空投、医疗后送和夜間轰炸任务。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 19.65,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列19.64 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 28.81,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 5.16,
+      "unit": "m",
+      "basis": "reported",
+      "note": "尾翼高度；英文规格未列高度。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 91.33,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "俄文资料列91.7 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "尺寸为 Li-2P 客机型数据，不同改型略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 7700,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 11280,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列最大起飞重量10,700 kg，另列起飞重量7,675 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "载客、载货和燃油配置不同，重量差异较大。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 280,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列320 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 245,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列290 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2500,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5600,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "性能为 Li-2P 客机型数据；军用运输型和不同发动机改型的数据略有差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shvetsov M-62 / M-62IR",
+      "type": "9缸星形气冷活塞发动机",
+      "power": {
+        "value": 671,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "英文规格给900 hp（约671 kW）；俄文资料给 M-62IR 1,000 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "三叶变距螺旋桨；ASh-62IR 是 Wright R-1820 Cyclone 9 的苏联发展型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": [
+      "副翼、升降舵和方向舵由钢索/拉杆机械传动",
+      "配平调整片可调",
+      "未采用电传飞控"
+    ],
+    "notes": "采用双套机械操纵布局，结构简单，适合在简易机场和维护条件有限地区使用。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主轮向后收入发动机短舱，尾轮不可收",
+    "notes": "可在主起落架上换装滑橇，用于极地、雪地和偏远地区起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/li-2/hero.jpg",
+      "width": 2800,
+      "height": 1575,
+      "alt": "匈牙利金时基金会的里-2T（HA-LIX）在草地机场降落，机身保留 MALÉV 复古涂装",
+      "caption": "匈牙利 Goldtimer 基金会保有的可飞 Li-2T（HA-LIX）在2011年霍恩海德古董机展上降落，保留 MALÉV 复古涂装。",
+      "author": "Julian Herzog",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisunov_Li-2T_HA-LIX_Hahnweide_2011_02.jpg",
+      "sourceTitle": "File:Lisunov Li-2T HA-LIX Hahnweide 2011 02.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/li-2/museum.jpg",
+      "width": 5383,
+      "height": 3589,
+      "alt": "莫斯科卫国战争博物馆展出的里-2T（17黄），机身黑色，机背加装了假炮塔用于展示",
+      "caption": "莫斯科卫国战争博物馆展出的 Li-2T（17黄，原 CCCP-48986）；展机加装假炮塔以代表武装型，实为运输型。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisunov_Li-2T_%E2%80%9917_yellow%E2%80%99_(CCCP-48986)_(38763557362).jpg",
+      "sourceTitle": "File:Lisunov Li-2T ’17 yellow’ (CCCP-48986) (38763557362).jpg"
+    },
+    {
+      "id": "side-profile",
+      "type": "photo",
+      "src": "/media/aircraft/li-2/side-profile.jpg",
+      "width": 1282,
+      "height": 521,
+      "alt": "里-2（HA-LIX）在布达厄尔什机场停机坪的侧面照，可见高单翼和双发星形发动机",
+      "caption": "里-2（HA-LIX）在匈牙利布达厄尔什机场停机坪（2008年6月）。",
+      "author": "VargaA",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li-2_HA-LIX_01.jpg",
+      "sourceTitle": "File:Li-2 HA-LIX 01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lisunov Li-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lisunov_Li-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393222075"
+    },
+    {
+      "id": "s2",
+      "title": "Ли-2",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

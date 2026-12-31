@@ -1,0 +1,97 @@
+{
+  "id": "an-14-family",
+  "name": {
+    "zh": "安-14 家族",
+    "en": "Antonov An-14 family"
+  },
+  "aliases": [
+    "An-14",
+    "安-14",
+    "Pchelka",
+    "Bdzhilka",
+    "Clod"
+  ],
+  "summary": "安-14及其 An-14B/An-14M/An-14Sh 等改型代表了安东诺夫轻型短距起降运输机的探索，An-14M 进一步发展为安-28。",
+  "timeline": [
+    {
+      "id": "an-14-prototype",
+      "designation": "An-14 原型",
+      "designationEn": "Antonov An-14 prototype",
+      "year": "1958",
+      "status": "prototype",
+      "summary": "1958年3月15日首飞的双发轻型短距起降运输机原型，装两台 AI-14 星形活塞发动机，采用高置机翼和固定前三点起落架。俄文资料把首飞日期记为1958年3月14日。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-14",
+      "designation": "An-14A",
+      "designationEn": "Antonov An-14A",
+      "year": "1965",
+      "status": "retired",
+      "aircraftId": "an-14",
+      "summary": "1965年起在阿尔谢尼耶夫第166厂生产的批产型，机翼改为梯形、机头加长并采用三叶螺旋桨。可载6–8人或720千克货物，共建造约332架，未能取代 An-2。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-14b",
+      "designation": "An-14B",
+      "designationEn": "Antonov An-14B",
+      "year": "1963",
+      "status": "planned",
+      "summary": "1963年提出的改进方案：取消机翼斜撑、采用 V 形尾翼和可收放起落架，客舱可载9–11名乘客及行李；还有换装法国 Astazou 涡桨的规划，但均未投产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-14m",
+      "designation": "An-14M",
+      "designationEn": "Antonov An-14M",
+      "year": "1969",
+      "status": "prototype",
+      "summary": "涡桨动力验证/预生产型，采用 TVD-850 涡桨、加长机身、新机翼和半收放起落架，只制造1架。英文资料将首飞记为1969年（可能指预生产型），俄文资料记原型首飞为1968年4月30日；该型后来发展为 An-28。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-14sh",
+      "designation": "An-14Sh",
+      "designationEn": "Antonov An-14Sh",
+      "year": "1983",
+      "status": "prototype",
+      "summary": "由1架批产 An-14A 于1980年改装的气垫起落架飞行试验台，1983年初首飞；试验虽成功，但气垫装置增加阻力、显著降低有效载荷。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-14",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1353019718"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-14",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

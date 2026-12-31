@@ -1,0 +1,94 @@
+{
+  "id": "yak-141-family",
+  "name": {
+    "zh": "雅克-141 家族：Yak-41 / Freestyle",
+    "en": "Yak-141 family (Yak-41 / Freestyle)"
+  },
+  "aliases": [
+    "Yak-141 family",
+    "Yak-41",
+    "Yak-41M",
+    "Yak-43",
+    "Freestyle",
+    "雅克-141系列",
+    "Як-141"
+  ],
+  "summary": "苏联雅科夫列夫设计局研制的超音速垂直/短距起降战斗机家族，以1973年启动的 Yak-41 项目为起点，经历 Yak-41M/Yak-141 的更名、Yak-41UT 教练型、Yak-43 陆基改型和 Yak-201 后续方案；仅建造4架 Yak-141 原型，1991年后因资金问题取消。",
+  "timeline": [
+    {
+      "id": "yak-41",
+      "designation": "Yak-41（изделие 48）",
+      "designationEn": "Yakovlev Yak-41",
+      "year": "1973",
+      "status": "prototype",
+      "summary": "Yak-41（изделие 48）计划于1973年启动，作为雅克-38的后继；首架飞行原型于1987年3月9日首飞，共建造4架原型（含静力试验机和地面试验机）。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-141",
+      "designation": "雅克-141",
+      "designationEn": "Yakovlev Yak-141",
+      "year": "1987",
+      "status": "cancelled",
+      "aircraftId": "yak-141",
+      "summary": "1988年因进度延误改称 Yak-41M/Yak-141（изделие 48M），对外以雅克-141编号；1991年完成舰上起降试验后因资金中断而取消，未量产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-41ut",
+      "designation": "Yak-41UT（изделие 48У，方案）",
+      "designationEn": "Yakovlev Yak-41UT (proposed)",
+      "status": "planned",
+      "summary": "计划中的双座教练型，加长机身、串列座椅；1990年代初因资金中断而取消。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-43",
+      "designation": "Yak-43（изделие 201）",
+      "designationEn": "Yakovlev Yak-43",
+      "status": "cancelled",
+      "summary": "拟议的陆基短距起降改型，增大机翼面积并换装 NK-32/NK-321 级涡扇（英文维基称 NK-321，俄文维基称 NK-32）；1990年代初取消。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-201",
+      "designation": "Yak-201（方案）",
+      "designationEn": "Yakovlev Yak-201 (proposed)",
+      "status": "planned",
+      "summary": "1990年代中期雅科夫列夫自筹资金的第五代垂直起降战斗机方案，采用鸭式布局与隐身技术，未获军方采用。",
+      "sourceIds": [
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-141",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-141",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1394177206"
+    },
+    {
+      "id": "f2",
+      "title": "Як-141",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-141",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

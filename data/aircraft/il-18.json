@@ -1,0 +1,318 @@
+{
+  "id": "il-18",
+  "familyId": "il-18-family",
+  "name": {
+    "zh": "伊尔-18",
+    "en": "Ilyushin Il-18",
+    "aliases": [
+      "Il-18",
+      "Il-18D",
+      "Il-18V",
+      "Il-18B",
+      "Il-18A",
+      "Coot",
+      "Ил-18",
+      "伊尔-18"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局研制；由莫斯科第30厂（Знамя труда）批量生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1957-07-04",
+  "introduced": "1959-04-20",
+  "summary": "伊尔-18是苏联第一种大批使用的四发涡桨中远程客机，1957年7月4日首飞、1959年4月20日投入莫斯科—阿德勒等航线。它采用下单翼、圆形增压机身和四台 AI-20 涡桨发动机，客座从早期约75–89人增至 Il-18D 的120人左右，曾出口17国，并派生出 Il-20/22 侦察指挥机和 Il-38 反潜机。民用定期航线如今仅剩极少量用户，俄罗斯军方和政府部门仍在使用。",
+  "overview": [
+    {
+      "text": "1955年底苏联决定研制新一代涡轮螺旋桨客机，伊留申设计局在1954年已开始方案研究，1956年完成草图设计并开始制造原型。原型机1957年6月出厂，7月4日从莫斯科霍迪恩卡首飞；最初采用库兹涅佐夫 NK-4 发动机，因可靠性问题，1958年7月起决定自当年11月起改产伊夫琴科 AI-20 并回改早期飞机。1958年9月30日装 AI-20 的 Il-18B 首飞，1959年4月20日 Il-18 开始执行莫斯科—阿德勒和莫斯科—阿拉木图客运航班。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "伊尔-18采用低置梯形翼、圆形截面增压机身和常规尾翼，四台 AI-20 涡桨各驱动一副四叶 AV-68 螺旋桨。以英文维基所列 Il-18D 数据为例：机长35.9米、翼展37.4米、最大起飞重量64,000千克、空重35,000千克；装四台 AI-20M（单台约3,170千瓦），最大速度675千米/小时、巡航625千米/小时、使用升限11,800米，载6,500千克商载时航程约6,500千米。驾驶舱5人，Il-18D 最多载客约120人。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "伊尔-18在1958–1960年间创造了多项世界纪录，成为苏联远程国际航线的主力，直到 Il-62 投入使用；1958–1978年共生产719架（另有资料称超过850架），其中564架为客机，17家外国航空公司购买了约125架。该平台还衍生出 Il-18T/Gr 货机、Il-20 侦察机、Il-22 空中指挥机和 Il-38 反潜机。随着 Tu-154、Il-62 等喷气机普及，Aeroflot 的 Il-18 在20世纪70–80年代陆续退役；2018年7月仍有7架在用客机，朝鲜高丽航空是仅存的客运用户，俄罗斯空天军和海军仍保留 Il-18D/20/22 等特种型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "涡桨客机",
+    "中远程客机",
+    "伊尔-18",
+    "Il-18",
+    "Coot",
+    "伊留申",
+    "苏联民航",
+    "airliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 9,
+      "note": "驾驶舱5人：正副驾驶、领航员、报务员、随机机械师；英文维基 Il-18D 数据为9人（含乘务员）。"
+    },
+    "passengers": {
+      "typical": 100,
+      "max": 120,
+      "note": "Il-18D 65–120人；Il-18V 90–100人；俄文资料称部分布局可达122人。"
+    },
+    "notes": "早期 Il-18A 可载89人，原型为75座；Il-18B 约84人，Il-18V 90–100人。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 35.9,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 37.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 10.165,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 140,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基 Specifications 为 Il-18D 数据；俄文资料列机长35.90米、翼展37.42米、机高10.17米、翼面积140平方米。"
+  },
+  "weights": {
+    "empty": {
+      "value": 35000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-18D；俄文资料列基础型空重31,330千克（不含座椅）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 64000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-18D；俄文资料列 Il-18B/V 约61,200千克、Il-18E 约61,400千克。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxLanding": {
+      "value": 52600,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "Il-18D 最大无油重量48,800千克、最大滑行重量64,500千克；燃油容量约30,000升。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 13500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-18D 最大商载；此时航程约3,700千米，载6,500千克时航程约6,500千米。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 675,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约0.65马赫；俄文资料列不超过686千米/小时，最大速度679千米/小时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 625,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "8,000米高度；俄文资料列625–650千米/小时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 6500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载6,500千克商载、最大燃油并保留1小时余油；俄文资料列实用航程2,500千米、转场航程5,000千米（早期型）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11800,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基 Il-18D 数据；俄文资料列实用升限8,000米（早期型），另有13,513米世界纪录。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "性能数据随型号和载重变化较大，此处以英文维基 Il-18D 数据为主。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Ivchenko AI-20M",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 3170,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约4,250轴马力；Il-18V 使用 AI-20K，早期型使用 AI-20/AI-20A，Il-18A 曾用库兹涅佐夫 NK-4。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "驱动四叶 AV-68 恒速顺桨螺旋桨，直径4.5米；Il-18D 配 TG-16M 辅助动力装置。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式无助力操纵，配电动自动驾驶仪",
+    "features": [
+      "机械式主操纵（拉杆与钢索），无液压助力",
+      "AP-6E 电动自动驾驶仪，可稳定姿态和气压高度",
+      "襟翼为电驱动双缝式，可调水平尾翼配平",
+      "后期装 BSU-3P 自动飞行控制系统和 AT-2 自动配平"
+    ],
+    "notes": "俄文资料详细描述了其机械操纵和加载弹簧；英文维基称该机是苏联第一种装自动进近系统的客机。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式：前起落架双轮，主起落架为四轮小车（2×2），全部收放。",
+    "notes": "主起落架向后收入发动机短舱后部，前起落架向前收入；起落架由液压收放，可在1,800–2,000米跑道起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-18/hero.jpg",
+      "width": 1199,
+      "height": 816,
+      "alt": "俄罗斯航空涂装的伊尔-18 四发涡桨客机飞行中，机翼上四个发动机短舱与螺旋桨清晰可见",
+      "caption": "俄罗斯航空（Rossiya）的伊尔-18 在飞行中，2006年7月摄。",
+      "author": "Sergey Riabsev（Russian AviaPhoto Team）",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rossiya_Ilyushin_Il-18.jpg",
+      "sourceTitle": "File:Rossiya Ilyushin Il-18.jpg"
+    },
+    {
+      "id": "aeroflot",
+      "type": "photo",
+      "src": "/media/aircraft/il-18/aeroflot.jpg",
+      "width": 1013,
+      "height": 599,
+      "alt": "苏联民航涂装的伊尔-18V 客机停在普雷斯威克机场停机坪，机身为白色配蓝色腰线",
+      "caption": "苏联民航（Aeroflot）的伊尔-18V 停放在英国普雷斯威克机场，摄于20世纪60年代末。",
+      "author": "Alan McKnight",
+      "license": {
+        "name": "GFDL",
+        "url": "http://www.gnu.org/copyleft/fdl.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Ilyushin_Il-18_McKnight.jpg",
+      "sourceTitle": "File:Aeroflot Ilyushin Il-18 McKnight.jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/il-18/cockpit.jpg",
+      "width": 3264,
+      "height": 2448,
+      "alt": "伊尔-18 驾驶舱内部，可见正副驾驶的操纵盘、密集的模拟仪表和中央控制台",
+      "caption": "布达佩斯费里海吉航空纪念公园展出的匈牙利航空 Il-18（HA-MOA）驾驶舱，2008年摄。",
+      "author": "Kristóf Csemniczky",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il-18_cockpit_-_Malev_Hungarian_Airlines.JPG",
+      "sourceTitle": "File:Il-18 cockpit - Malev Hungarian Airlines.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-18",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-18",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-18",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

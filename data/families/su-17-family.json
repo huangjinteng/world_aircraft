@@ -1,0 +1,155 @@
+{
+  "id": "su-17-family",
+  "name": {
+    "zh": "苏-17家族：装配工",
+    "en": "Su-17 family (Fitter)"
+  },
+  "aliases": [
+    "苏-17系列",
+    "Su-17 family",
+    "Su-17/Su-20/Su-22",
+    "Fitter",
+    "装配工",
+    "Су-17"
+  ],
+  "summary": "苏霍伊由 Su-7 发展出的变后掠翼战斗轰炸机家族，1966 年 Su-7IG 验证可变后掠翼，1969 年 Su-17 投产；此后经 Su-17M/M2/M3/M4 不断改进，并衍生出出口型 Su-20、Su-22 及 Su-22M4，是 1970–1990 年代华约和多个出口用户的主力对地攻击机。",
+  "timeline": [
+    {
+      "id": "su-7ig",
+      "designation": "Su-7IG（S-22I）",
+      "designationEn": "Sukhoi Su-7IG / S-22I",
+      "year": "1966",
+      "status": "prototype",
+      "summary": "由 Su-7BM 改装的可变后掠翼技术验证机，1966 年 8 月 2 日首飞，1967 年公开；其成果直接发展为 Su-17。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-17",
+      "designation": "Su-17（S-32）",
+      "designationEn": "Sukhoi Su-17 (Fitter-C)",
+      "year": "1969",
+      "status": "retired",
+      "summary": "首批生产型，1969 年 7 月 1 日首飞，装 AL-7F-1 发动机；1969–1973 年生产 224 架，1970 年起进入苏联前线航空兵，是苏联首种服役的变后掠翼作战飞机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-17m",
+      "designation": "Su-17M（S-32M）",
+      "designationEn": "Sukhoi Su-17M (Fitter-C)",
+      "year": "1972",
+      "status": "retired",
+      "summary": "换装 AL-21F-3 发动机，1971 年 12 月 28 日首飞；挂点增至 8 个、载弹量 4 吨，可使用 Kh-28 反辐射导弹，1972–1975 年生产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-20",
+      "designation": "Su-20（S-32MK）",
+      "designationEn": "Sukhoi Su-20",
+      "year": "1972",
+      "status": "retired",
+      "summary": "Su-17M 的出口型，1972 年 12 月 15 日首飞，简化了航电和武器选项，出口埃及、波兰和叙利亚等国。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-17m2",
+      "designation": "Su-17M2（S-32M2）",
+      "designationEn": "Sukhoi Su-17M2 (Fitter-D)",
+      "year": "1973",
+      "status": "retired",
+      "summary": "1973 年 12 月 20 日首飞，机头加长 38 cm 并装 Fon-1400 激光测距/目标指示器和 ASP-17 瞄准系统，可挂 Kh-25 空地导弹；1974–1977 年生产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-17m3",
+      "designation": "Su-17M3（S-52）",
+      "designationEn": "Sukhoi Su-17M3 (Fitter-H)",
+      "year": "1976",
+      "status": "retired",
+      "summary": "1976 年 6 月 30 日首飞，是产量最大的苏-17改型（含出口型近千架）；装 Klyon-PS 激光测距/照射装置，翼下可挂 R-60/K-13 自卫导弹，机身下增加 Kh-25/Kh-29 挂点；出口型为 Su-22M/M3。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-22",
+      "designation": "Su-22（S-32M2K）",
+      "designationEn": "Sukhoi Su-22 (Fitter-F)",
+      "year": "1977",
+      "status": "retired",
+      "summary": "Su-17M2 改用 R-29BS-300 发动机的出口型，1975 年 1 月 31 日首飞、1977–1978 年生产；因发动机耗油率较高，推力优势有限，主要供出口。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-17um3",
+      "designation": "Su-17UM3（S-52UM3）",
+      "designationEn": "Sukhoi Su-17UM3 (Fitter-G)",
+      "year": "1978",
+      "status": "retired",
+      "summary": "1978 年 9 月 21 日首飞的双座战斗教练型，航电与 Su-17M3 统一；出口型为 Su-22UM3/UM3K，1978–1982 年生产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-17m4",
+      "designation": "Su-17M4（S-54）",
+      "designationEn": "Sukhoi Su-17M4 (Fitter-K)",
+      "year": "1980",
+      "status": "retired",
+      "aircraftId": "su-17m4",
+      "summary": "最后一种量产型，1980 年 6 月 19 日首飞，1981–1988 年生产；换装 PrNK-54 导航攻击系统、Klyon-54 激光测距/照射装置，最大速度限制在 Mach 1.75。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-22m4",
+      "designation": "Su-22M4（S-54K）",
+      "designationEn": "Sukhoi Su-22M4 (Fitter-K)",
+      "year": "1983",
+      "status": "in-service",
+      "summary": "Su-17M4 的出口型，1983–1990 年生产；曾出口安哥拉、保加利亚、捷克斯洛伐克、东德、匈牙利、伊拉克、波兰、叙利亚、越南、也门等国，目前仍有少量在安哥拉、伊朗、利比亚、越南等国服役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Су-17",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-17",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

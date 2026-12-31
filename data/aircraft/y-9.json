@@ -1,0 +1,179 @@
+{
+  "id": "y-9",
+  "familyId": "y-9-family",
+  "name": {
+    "zh": "运-9",
+    "en": "Shaanxi Y-9",
+    "aliases": ["Y-9", "运-9", "Y-9 运输机"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "shaanxi-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-11",
+  "introduced": "2012",
+  "summary": "运-9是陕飞在运-8III类平台基础上发展的20吨级四发涡桨中型运输机，2010年11月首飞、2012年服役，2017年形成完全作战能力。换装涡桨-6C与六叶复合材料螺旋桨，最大起飞重量65吨、载重20吨，并衍生出运-9E出口型和多型电子战、预警、反潜特种机。",
+  "overview": [
+    {
+      "text": "运-9由陕飞在运-8III类平台基础上发展，2002年前后以Y-8X名义启动、与安东诺夫合作改进机头、后机身和尾翼，2010年11月首飞，2012年进入解放军空军服役，2017年12月宣布形成完全作战能力。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "与运-8相比，运-9换装4台涡桨-6C（单台5,100轴马力）和六叶JL-4复合材料螺旋桨，最大起飞重量由61吨提高到65吨，载重由15吨提高到20吨，载油量由14吨提高到23吨；货舱加长至16.2 m、容积约155 m³，驾驶舱改为玻璃化综合航电、机组减至3—4人。中文资料称最大航程提高到约5,000 km；简氏按载重15吨给出2,200 km，另有最大燃油转场5,700 km，口径不同。",
+      "sourceIds": ["s1", "s2", "s4"]
+    },
+    {
+      "text": "运-9是解放军空军、海军航空兵和陆军航空兵的中型运输平台，衍生Y-9E出口型、Y-9JZ（高新8号）电子侦察机、Y-9XZ（高新9号）心理战机、KJ-500（高新10号）预警机、Y-9G（高新11号）电子战机、KQ-200（Y-9Q/高新6号）反潜机等。2026年11月27日，人民空军一架运-9降落珠海参加第十六届中国航展，显示该型仍在一线服役。出口型Y-9E已交付缅甸、纳米比亚、哈萨克斯坦等用户。",
+      "sourceIds": ["s1", "s2", "s3", "s5"]
+    },
+    {
+      "text": "运-9货舱设滚轮和系留环，尾部跳板兼作货桥；可载106名重装兵、132名伞兵或9个空投货盘，航电与座舱环境较运-8明显改善。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["军用运输机", "中型运输机", "运-9", "Y-9", "四发涡桨", "运-9E", "airlift"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 4, "note": "简氏列4人；换装玻璃化座舱后中文资料称机组减少至3—4人。" },
+    "passengers": { "typical": 0, "max": 0, "note": "军用运输机构型，不设固定旅客座位。" },
+    "troops": { "typical": 106, "max": 132, "note": "中文资料称106名重装士兵或132名伞兵；简氏列106名伞兵，另有9个空投货盘的说法。" },
+    "notes": "货舱容积约155 m³；尾部跳板兼作货桥。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 36.065, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 38, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 11.3, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 121.9, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "简氏数据；中文资料称货舱长16.2 m、宽3.2 m、高2.6 m。"
+  },
+  "weights": {
+    "maxTakeoff": { "value": 65000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "中文资料称最大起飞重量由运-8的61吨提高到65吨；简氏同值。"
+  },
+  "cargo": {
+    "maxPayload": { "value": 20000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s4"] },
+    "volume": { "value": 155, "unit": "m³", "basis": "reported", "sourceIds": ["s1"] },
+    "notes": "可载106名重装兵或132名伞兵、9个空投货盘；货舱长16.2 m、宽3.2 m、高2.6 m，尾部跳板兼作货桥。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 660, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 560, "unit": "km/h", "basis": "reported", "sourceIds": ["s1"] },
+    "range": { "value": 2200, "unit": "km", "basis": "reported", "note": "载重15吨时；中文资料称航程由运-8的约3,100 km提高到约5,000 km，口径不同。", "sourceIds": ["s1", "s2"] },
+    "ferryRange": { "value": 5700, "unit": "km", "basis": "reported", "note": "最大燃油转场航程。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 10400, "unit": "m", "basis": "reported", "note": "简氏给出的绝对升限；最大使用高度为8,000 m。", "sourceIds": ["s1"] },
+    "notes": "载重、气温和跑道条件会显著影响航程、升限与起降性能；中文公开资料的最大航程与简氏按载重给出的数值口径不同。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "涡桨-6C（WJ-6C）",
+      "type": "涡轮螺旋桨发动机",
+      "power": { "value": 5100, "unit": "hp", "basis": "reported", "note": "单台5,100轴马力，较运-8的涡桨-6提高功率。", "sourceIds": ["s1", "s2"] },
+      "notes": "配六叶JL-4复合材料恒速全顺桨可逆桨距螺旋桨；出口型Y-9E公开资料称换装普惠加拿大PW150B（简氏）。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": ["副翼、升降舵和方向舵采用常规机械传动", "未采用电传飞控（据公开资料）", "四发涡桨配六叶复合材料可逆桨距螺旋桨"],
+    "notes": "公开资料未披露电传飞控；本档案按常规机械操纵记录。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；主起落架收入机身两侧鼓包，配低压轮胎，可在简易和未铺装跑道起降。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/y-9/hero.jpg",
+      "width": 1280,
+      "height": 854,
+      "alt": "放下起落架进近的解放军空军运-9 运输机（机号 10156），浅蓝色机身配四发涡桨和六叶螺旋桨",
+      "caption": "2016 年 10 月，解放军空军一架运-9（机号 10156）在珠海金湾机场降落，准备参加中国航展。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-9.jpg",
+      "sourceTitle": "File:Y-9.jpg"
+    },
+    {
+      "id": "ground",
+      "type": "photo",
+      "src": "/media/aircraft/y-9/ground.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "停放在珠海航展静态展示区的解放军空军运-9（机号 10057），尾部货桥跳板放下，机翼下可见四台涡桨发动机",
+      "caption": "2014 年珠海航展静态展示的解放军空军运-9（机号 10057），尾部货桥跳板已放下，可观察运-9 的货舱装卸构型。",
+      "author": "Danny Yu",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaanxi_Y-9_at_2014_Zhuhai_Air_Show.jpg",
+      "sourceTitle": "File:Shaanxi Y-9 at 2014 Zhuhai Air Show.jpg"
+    },
+    {
+      "id": "aviadarts-2021",
+      "type": "photo",
+      "src": "/media/aircraft/y-9/aviadarts-2021.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "停放在俄罗斯机场的解放军空军运-9（机号 10657），浅蓝色涂装、六叶螺旋桨和翼下起落架整流罩清晰可见",
+      "caption": "2021 年 8 月，赴俄罗斯参加“航空飞镖-2021”比赛的解放军空军运-9（机号 10657）。",
+      "author": "俄罗斯联邦国防部（Ministry of Defence of the Russian Federation）",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Y-9_-_%D0%90%D0%B2%D0%B8%D0%B0%D0%B4%D0%B0%D1%80%D1%82%D1%81-2021.jpg",
+      "sourceTitle": "File:Y-9 - Авиадартс-2021.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shaanxi Y-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "运-9",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Y-9E",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://enm.avic.com/mobile/c/2021-06-24/525885.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "新中国成立70周年航空工业影视录——运输机",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com/mobile/c/2019-08-19/520657.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "人民空军首架运9落地珠海",
+      "publisher": "中国航空工业集团有限公司（中国航空新闻网）",
+      "url": "https://www.avic.com/c/2026-12-01/650029.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

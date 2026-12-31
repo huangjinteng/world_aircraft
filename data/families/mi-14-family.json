@@ -1,0 +1,106 @@
+{
+  "id": "mi-14-family",
+  "name": {
+    "zh": "Mi-14 系列",
+    "en": "Mil Mi-14 family"
+  },
+  "aliases": [
+    "Mi-14",
+    "Haze",
+    "米-14",
+    "V-14"
+  ],
+  "summary": "以 Mi-8 为基础发展的岸基两栖反潜直升机家族，采用船形机身和可收放起落架，衍生出反潜型 Mi-14PL、扫雷型 Mi-14BT、搜救型 Mi-14PS 及民用和消防改装型，是苏联海军岸基反潜航空的重要型号。",
+  "timeline": [
+    {
+      "id": "v-14",
+      "designation": "V-14（原型）",
+      "designationEn": "Mil V-14 prototype",
+      "year": "1967",
+      "status": "prototype",
+      "summary": "Mi-14 原型，在 Mi-8 基础上改用船形机身和可收放四点起落架，1967 年 8 月 1 日首飞，最初装 TV2-117 发动机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-14",
+      "designation": "Mi-14PL",
+      "designationEn": "Mil Mi-14PL Haze-A",
+      "year": "1976",
+      "status": "in-service",
+      "aircraftId": "mi-14",
+      "summary": "反潜型，1973 年在喀山投产、1976 年 5 月进入苏联海军；装搜索雷达、吊放声呐和磁探仪，可携鱼雷、深水炸弹或核深弹。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-14bt",
+      "designation": "Mi-14BT",
+      "designationEn": "Mi-14BT Haze-B",
+      "status": "retired",
+      "summary": "扫雷型，拆除反潜设备，改为拖曳扫雷具，生产 25–30 架并出口东德和保加利亚。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-14ps",
+      "designation": "Mi-14PS",
+      "designationEn": "Mi-14PS Haze-C",
+      "status": "in-service",
+      "summary": "搜救型，装探照灯、滑动舱门和救援绞车，可载 10 艘 20 人救生艇；乌克兰、格鲁吉亚等国仍有使用。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-14plm",
+      "designation": "Mi-14PLM",
+      "status": "retired",
+      "summary": "改进反潜型，采用“章鱼”反潜系统、新搜索雷达、吊放声呐和数字计算机，仅少量使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-14pzh",
+      "designation": "Mi-14PZh",
+      "status": "retired",
+      "summary": "以 Mi-14BT 为基础改装的灭火型，可执行水面汲水灭火。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-14gp",
+      "designation": "Mi-14GP",
+      "status": "prototype",
+      "summary": "把 Mi-14PL 改为 24–26 座民用客运型的改装方案。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-14",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ми-14",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

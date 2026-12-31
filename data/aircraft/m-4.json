@@ -1,0 +1,341 @@
+{
+  "id": "m-4",
+  "familyId": "m-4-family",
+  "name": {
+    "zh": "米亚西舍夫 M-4",
+    "en": "Myasishchev M-4 Molot",
+    "aliases": [
+      "M-4",
+      "M-4 Molot",
+      "Молот",
+      "Bison",
+      "Bison-A",
+      "Type 37",
+      "锤子"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "myasishchev",
+      "role": "prime",
+      "note": "弗拉基米尔·米亚西舍夫领导的 OKB-23 研制，莫斯科第 23 厂批产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1953-01-20",
+  "introduced": "1955",
+  "retired": "1994",
+  "summary": "米亚西舍夫 M-4“锤子”（北约代号 Bison-A）是苏联第一种四发喷气式战略轰炸机，1953 年首飞、1955 年服役。该机采用后掠翼和自行车式起落架，可携带核炸弹与常规炸弹，但发动机耗油率高，航程未达到打击北美并返航的要求。多数飞机后来被改装为空中加油机，最后一架 M-4-2 加油机于 1994 年退役。",
+  "overview": [
+    {
+      "text": "1951 年 3 月，苏联决定成立由弗拉基米尔·米亚西舍夫主持的 OKB-23，研制航程 11,000–12,000 km、可携带核弹的战略轰炸机，以弥补图-4 活塞式轰炸机航程与生存力的不足。首架 M-4 原型于 1953 年 1 月 20 日首飞，1954 年 5 月 1 日红场阅兵公开亮相，1955 年进入远程航空兵服役。M-4 是苏联首种四发喷气式战略轰炸机，但 AM-3A 发动机油耗高，实用航程约 5,600 km，远低于最初指标。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "M-4 采用后掠 35° 的中单翼，四台 AM-3A 涡喷发动机埋置在翼根，机身内 18 个软油箱共装约 123,600 升燃油；起落架为沿机身中线纵列布置的自行车式主起落架，翼尖有辅助支撑轮，机头支柱在起飞时伸长以建立迎角。防御武器为背、腹、尾炮塔内的 23 毫米机炮；内部可载约 12 吨炸弹，最大载弹量约 24 吨，可挂 FAB-500、FAB-250、FAB-100 等常规炸弹或核炸弹。由于航程不足，M-4 的批产规模有限，公开资料称约 32 架生产型加两架原型。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "M-4 及其改进型主要用作远程海上侦察与打击平台，大多数飞机后来拆除防御武器、加装软管加油装置，改装为 M-4-2 等空中加油机，部分还承担照相侦察和电子对抗任务。1954 年阅兵中 18 架 M-4 的编队飞行一度被西方误判为苏联已大量生产喷气轰炸机，引发所谓“轰炸机差距”。该机没有出口，也未参加实战；1994 年最后一架 M-4-2 加油机退出现役，少量机体保存于莫尼诺、佳吉列沃、乌克兰卡和恩格斯等地的博物馆。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "战略轰炸机",
+    "喷气式",
+    "四发",
+    "米亚西舍夫",
+    "M-4",
+    "Bison",
+    "冷战"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 8,
+      "max": 8
+    },
+    "notes": "8 人：机头领航/投弹员，驾驶舱正副驾驶，后舱雷达领航员、飞行工程师/炮手、无线电员/炮手、背炮塔炮手及尾炮手。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 47.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 50.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 14.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 326.35,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料给出机长 47.665 m（不含受油探管）。"
+  },
+  "weights": {
+    "empty": {
+      "value": 79700,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 181500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量约 138,500 kg；FAS 给出不同的最大起飞重量 165,900 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 947,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "FAS 给出 930 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 5600,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 8100,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "FAS 给出升限 12,500 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 425,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.25,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "FAS 另给出最大航程约 8,100 km、升限 12,500 m 和最大起飞重量 165,900 kg 等不同数据。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Mikulin AM-3A",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 85.75,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "后期部分飞机换装 RD-3M-500 系列。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机埋在机翼根部。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（液压助力）",
+    "features": [
+      "双套驾驶操纵",
+      "液压助力",
+      "自动驾驶仪"
+    ],
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "notes": "自行车式主起落架沿机身中线纵列布置，翼尖有辅助支撑轮，机头起落架支柱在起飞时伸长以设定迎角。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 24000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大载弹量约 24,000 kg，典型内部挂载约 12,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "gun": "6 × 23 mm AM-23 机炮（背、腹、尾炮塔；另有 9 × NR-23 一说）",
+    "weapons": [
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "可挂 28 枚 FAB-500（500 kg 级）常规炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "可挂 52 枚 FAB-250（250 kg 级）或 FAB-100（100 kg 级）常规炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "可挂 52 枚 FAB-100（100 kg 级）常规炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "武器目录未收录 FAB-5000/FAB-9000 等大型炸弹，故以 FAB-500/FAB-250/FAB-100 代表其常规炸弹挂载；另有资料提到可外挂最多 4 枚巡航导弹，但未给出具体型号。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/m-4/hero.jpg",
+      "width": 1280,
+      "height": 960,
+      "alt": "停放在乌克兰卡空军基地的米亚西舍夫 M-4 战略轰炸机（63 红）",
+      "caption": "停放在阿穆尔州乌克兰卡空军基地的 M-4 战略轰炸机（63 红，c/n 5301518）。",
+      "author": "Boris Vasiljev",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bv_m4_02.jpg",
+      "sourceTitle": "File:Bv m4 02.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/m-4/flight.jpg",
+      "width": 2834,
+      "height": 1943,
+      "alt": "1982 年从下方拍摄的苏联 Bison 轰炸机飞行照片",
+      "caption": "1982 年从下方拍摄的苏联 M-4/3M 系列 Bison 轰炸机；美方资料对该机型的标注为“M-4/3M”。",
+      "author": "U.S. Department of Defense (unknown photographer)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_M-4_Bison_bomber_from_below_1982.JPEG",
+      "sourceTitle": "File:Soviet M-4 Bison bomber from below 1982.JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Myasishchev M-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myasishchev_M-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "М-4 (самолёт)",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C-4_(%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Molot M-4 / Mya-4 / 3M, Myasishchev 'Bison'",
+      "publisher": "Federation of American Scientists (nuke.fas.org)",
+      "url": "https://nuke.fas.org/guide/russia/bomber/m-4.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

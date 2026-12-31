@@ -1,0 +1,211 @@
+{
+  "id": "ag600m",
+  "familyId": "ag600-family",
+  "name": {
+    "zh": "AG600M“鲲龙”",
+    "en": "AG600M Kunlong",
+    "aliases": ["AG600", "鲲龙", "AG600M 灭火型"]
+  },
+  "categoryId": "special",
+  "countryIds": ["cn"],
+  "organizations": [
+    { "id": "avic-general-aircraft", "role": "prime" }
+  ],
+  "status": "in-service",
+  "firstFlight": "2022-05-31",
+  "introduced": "2026",
+  "summary": "AG600M是AG600“鲲龙”系列的全状态新构型灭火机，2022年5月31日首飞、8月29日完成水上首飞，最大起飞重量60吨、最大载水量12吨。2025年获中国民航局型号合格证和生产许可证，批产前三架完成生产交付；2026年首次投入运营并开展领先试用，整体仍处于小批量、初期运营阶段。",
+  "overview": [
+    {
+      "text": "AG600是为森林灭火和水上救援研制的大型水陆两栖飞机，2009年立项；技术验证机2017年12月24日陆上首飞、2018年10月20日水上首飞、2020年7月26日海上首飞。2023年6月具备执行灭火任务能力，2024年7月获得首个型号检查核准书，2025年2月完成审定试飞，4月20日获颁中国民航局型号合格证。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "AG600M是全状态新构型灭火机，2022年5月31日陆上首飞、8月29日水上首飞；第二至第四架分别于2022年9月10日、12月9日和2023年2月25日首飞，研制批四架全面进入适航取证试飞。与验证机相比，AG600M设增压舱、采用电传飞控和综合航电，最大起飞重量提高到60吨、最大载水量12吨、巡航高度提高到7,600 m。",
+      "sourceIds": ["s2", "s4"]
+    },
+    {
+      "text": "AG600M机长38.9 m、翼展38.8 m、机高11.7 m，最大实用航程4,500 km，低空巡航速度480 km/h，最小平飞速度220 km/h；船体机身配两侧浮筒，具备水陆两栖起降能力。灭火系统可在约20秒内从水面汲取12吨水，并在数秒内投放，覆盖约3,000—4,000 m²区域。",
+      "sourceIds": ["s1", "s6", "s7"]
+    },
+    {
+      "text": "2025年6月11日AG600取得生产许可证，正式进入批量生产；截至2026年初的公开报道，批产前三架（1101—1103）完成生产交付。2026年AG600首次投入运营并开展领先试用，1102、1103两架赴广东梅州、韶关靠前驻防，并参加加格达奇北疆驻防。整体仍属小批量、初期运营阶段，交付与常态化运营规模有限。",
+      "sourceIds": ["s5", "s8", "s9", "s10"]
+    },
+    {
+      "text": "按本库分类归入special：AG600M的首要任务是森林消防和水上救援，而非定期客货运输。其水陆两栖运输潜力体现在可一次搭载/救助约50人、从水面起降并适用于岛礁和海上运输；当前灭火构型不按固定货物或客运飞机使用，12,000 kg最大载水量是消防任务载荷，不能计入固定货物商载。",
+      "sourceIds": ["s1", "s6"]
+    }
+  ],
+  "tags": ["水陆两栖", "灭火机", "AG600M", "鲲龙", "应急救援", "森林消防", "search-and-rescue"],
+  "occupancy": {
+    "crew": { "min": 4, "max": 4, "note": "公开首飞机组由机长、副驾驶、空中机械师和机上观察员4人组成；灭火/救援任务构型的机组配置未公开。" },
+    "passengers": { "typical": 0, "max": 50, "note": "AG600M灭火构型不设固定旅客座位；AG600平台公开资料称一次最多可搭载/救助50人，体现其水陆两栖运输与搜救潜力。" },
+    "notes": "最大载水量12,000 kg为消防任务载荷（水体），不是固定货物或商载；AG600M由航空工业通飞华南总装交付，2026年处于小批量领先试用。",
+    "sourceIds": ["s2", "s4", "s6", "s9"]
+  },
+  "dimensions": {
+    "length": { "value": 38.9, "unit": "m", "basis": "reported", "sourceIds": ["s6"] },
+    "wingspan": { "value": 38.8, "unit": "m", "basis": "reported", "sourceIds": ["s6"] },
+    "height": { "value": 11.7, "unit": "m", "basis": "reported", "sourceIds": ["s6"] },
+    "notes": "AG600M全状态新构型数据；早期AG600技术验证机公开数据为机长36.9 m、机高12.1 m。"
+  },
+  "weights": {
+    "maxTakeoff": { "value": 60000, "unit": "kg", "basis": "reported", "sourceIds": ["s2", "s6"] },
+    "notes": "早期AG600技术验证机最大起飞重量53.5吨；AG600M提高到60吨。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "AG600M灭火构型的最大载水量为12,000 kg（约12 m³水体）；属于消防任务载荷，不是固定货物或商载。",
+      "sourceIds": ["s1", "s6"]
+    },
+    "notes": "AG600M不将12吨水作为固定货物运输；平台另具水陆两栖运输和水上搜救潜力。"
+  },
+  "performance": {
+    "maxSpeed": { "value": 560, "unit": "km/h", "basis": "reported", "note": "为AG600平台最大平飞速度公开值；AG600M公开报道多给巡航速度480 km/h，未单独公布最大平飞速度。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 480, "unit": "km/h", "basis": "reported", "note": "低空巡航速度。", "sourceIds": ["s6"] },
+    "range": { "value": 4500, "unit": "km", "basis": "reported", "note": "最大实用航程；另有报道称最大航程超过4,000 km。", "sourceIds": ["s6", "s9"] },
+    "serviceCeiling": { "value": 7600, "unit": "m", "basis": "reported", "note": "AG600M设增压舱，官方称巡航高度提高到7,600 m；吉林省应急管理厅报道称其设计使用升限7,600 m。早期AG600技术验证机为6,000 m。", "sourceIds": ["s2", "s7"] },
+    "notes": "最小平飞速度220 km/h；救援半径约1,500 km；抗浪、起降滑跑距离受海况、载荷和构型影响。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；仅由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s6"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "涡桨-6（WJ-6）",
+      "type": "涡轮螺旋桨发动机",
+      "notes": "四发涡桨，配六叶螺旋桨；中国民航局称AG600装4台WJ6发动机，单台功率公开资料未统一。",
+      "sourceIds": ["s1", "s9"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控",
+    "features": ["电传飞控", "综合航电系统", "增压座舱"],
+    "notes": "AG600M在技术验证机基础上改为增压舱、电传飞控和综合航电，以提高安全性、任务能力和巡航高度。",
+    "sourceIds": ["s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，可在陆上机场起降；机身船体可在水面起降，两侧浮筒用于水面稳定。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ag600m/hero.jpg",
+      "width": 1280,
+      "height": 914,
+      "alt": "2026 年珠海航展室外静态展示的 AG600M 灭火型水陆两栖飞机（注册号 B-136H），白色机身配红蓝彩带、船体机腹和四台涡桨发动机",
+      "caption": "2026 年 12 月 13 日，第十六届中国航展（珠海）室外静态展示的 AG600M（注册号 B-136H）。机头“AG600M”标识与机尾注册号清晰可见，为该型实机照片。",
+      "author": "Dltl2010",
+      "license": { "name": "CC0 1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-136H_(13_Dec_2026).jpg",
+      "sourceTitle": "File:B-136H (13 Dec 2026).jpg"
+    },
+    {
+      "id": "reference-ag600",
+      "type": "photo",
+      "src": "/media/aircraft/ag600m/reference-ag600.jpg",
+      "width": 1280,
+      "height": 854,
+      "alt": "参考图，不是该改型本体：2016 年珠海航展上的 AG600 技术验证机（B-002A）正在滑行，深蓝白色涂装，背景为运-20",
+      "caption": "参考图，不是 AG600M 本体：2016 年珠海航展上的 AG600 技术验证机（注册号 B-002A）。该机为早期 AG600 构型，并非采用增压舱、电传飞控的 AG600M 灭火型。",
+      "author": "Alert5",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AG-600_at_Airshow_China_2016_(cropped).jpg",
+      "sourceTitle": "File:AG-600 at Airshow China 2016 (cropped).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "AVIC AG600",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AVIC_AG600",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "第四架AG600M首飞成功",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com.cn/c/2023-02-28/576363.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "我国自主研制的AG600飞机取得型号合格证",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com.cn/c/2025-04-24/611314.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "AG600M“鲲龙”全状态新构型灭火机水上首飞成功",
+      "publisher": "国务院国有资产监督管理委员会（中国航空工业集团）",
+      "url": "http://www.sasac.gov.cn/n2588025/n2588124/c25928110/content.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "鲲龙先锋 | 以可靠服务护航AG600领先试用",
+      "publisher": "中国航空新闻网",
+      "url": "https://www.cannews.com.cn/guanzhu/2026/12-24/PDEGmq81.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Update: China's amphibious AG600 aircraft greenlighted for mass production",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20250611/769392cb387b4cbbb4714c5b486ff8db/c.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "AG600飞机赴长白山执行森林消防任务",
+      "publisher": "吉林省应急管理厅",
+      "url": "https://slcyfh.mem.gov.cn/gzyw/tpxw/202506/t20250603_540359.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s8",
+      "title": "航空工业通飞：走好我们的长征路",
+      "publisher": "中国航空报（航空工业）",
+      "url": "https://www.avic.com/c/2026-11-09/649226.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s9",
+      "title": "民航中南地区管理局颁发AG600大型水陆两栖飞机生产许可证",
+      "publisher": "中国民用航空局中南地区管理局",
+      "url": "https://zn.caac.gov.cn/gdtpxw/art/2025/art_9c5638b4bed4ef790d245ab371b6cd87.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s10",
+      "title": "铸就应急救援的“生命方舟”（弘扬科学家精神）",
+      "publisher": "人民日报",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202601/22/content_30134754.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

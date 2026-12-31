@@ -1,0 +1,267 @@
+{
+  "id": "il-78",
+  "familyId": "il-78-family",
+  "name": {
+    "zh": "伊尔-78",
+    "en": "Ilyushin Il-78",
+    "aliases": [
+      "Il-78",
+      "Il-78M",
+      "Il-78MKI",
+      "Midas",
+      "Ил-78",
+      "伊尔-78"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局研制；1984–1993年在塔什干航空生产联合体生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1983-06-26",
+  "introduced": "1987-06",
+  "summary": "伊尔-78（北约代号 Midas）是苏联在 Il-76MD 战略运输机基础上研制的四发空中加油机，1983年6月26日首飞、1987年6月服役。它采用“软管—锥套”式加油方式，装3个 UPAZ 加油吊舱，可同时为战术飞机和重型飞机加油，也能兼作运输机；Il-78M 增加固定货舱油箱、最大起飞重量提高到210吨，可输送约105.7吨燃油。俄罗斯、印度、巴基斯坦、中国、阿尔及利亚等国仍在使用，Il-78M-90A 正在换装。",
+  "overview": [
+    {
+      "text": "苏联此前的空中加油机多由 Tu-16、M-4 等轰炸机改装，性能难以满足 Tu-22M、Tu-160 等新机需求。1968年启动基于 Il-76 的新型加油机研究，因基本型 Il-76 可输送燃油不足10吨，最终选用载油更多的 Il-76MD 为基础，定名 Il-78。1983年6月26日首飞，1987年6月服役；1984–1993年在塔什干生产，共制造32架 Il-78、13架 Il-78M 和1架出口利比亚的 Il-78E。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Il-78 保留 Il-76MD 的气动布局和四台 D-30KP 涡扇发动机，取消尾部炮塔，把原射手位置改为加油操作员席；机翼下和机身后部共装3个 UPAZ-1 加油吊舱，采用软管—锥套方式。基本型可输送燃油57.7吨（仅机内油箱）或85.7吨（加装两个货舱可拆卸油箱），Il-78M 改设3个固定货舱油箱、最大起飞重量210吨，可输送约105.7吨，并取消货舱门和装卸设备，只保留不工作的货桥。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Il-78/78M 是俄罗斯空天军远程航空兵加油机队的主力，公开资料称2019年约有19架 Il-78/78M 在役。苏联解体后部分飞机留在乌克兰，阿尔及利亚、中国、巴基斯坦和安哥拉等国先后获得二手或改装机；印度2003–2004年接收6架装 Cobham Mk.32B 吊舱的 Il-78MKI。俄罗斯自2018年起试飞基于 Il-76MD-90A 的 Il-78M-90A，2020年12月订购10架，2021年起批产；据2026年公开报道，该型已通过国家试验并开始交付。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "空中加油机",
+    "四发运输机",
+    "伊尔-78",
+    "Il-78",
+    "Midas",
+    "special",
+    "伊留申",
+    "加油机"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 6,
+      "max": 6,
+      "note": "Il-78M 机组6人，含飞行员、加油操作员和随机工程师。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "空中加油机，无固定旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 46.59,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 50.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 14.76,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 300,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基 Specifications 为 Il-78M 数据；机体外形与 Il-76MD 相同。"
+  },
+  "weights": {
+    "empty": {
+      "value": 72000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 210000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-78M；基本型 Il-78 的最大起飞重量低于此值。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "以上为 Il-78M 数据；Il-78M 最大燃油容量138吨，其中可输送约105.7吨。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 7300,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.23,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基列 Il-78M 性能；实际航程和可输送燃油量随加油任务剖面变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Aviadvigatel D-30KP",
+      "type": "低涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 118,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约118千牛（约27,000磅力）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "四台发动机吊挂在机翼下方的短舱内；Il-78M-90A 改用 PS-90A-76 涡扇。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式主操纵，配自动飞行控制系统",
+    "features": [
+      "常规机械式主操纵，沿用 Il-76 平台",
+      "四发涡扇下单翼、T 形尾翼布局",
+      "机翼下和机身后部共3个加油吊舱",
+      "机身尾部设加油操作员席，采用软管—锥套加油方式"
+    ],
+    "notes": "英文维基称基本型使用3个 UPAZ-1 吊舱，Il-78M 的机翼吊舱为 UPAZ-1、机身吊舱为 UPAZ-1M。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "沿用 Il-76MD 的可收放前三点式多轮起落架，可在土质和简易跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-78/hero.jpg",
+      "width": 2893,
+      "height": 1924,
+      "alt": "停放在巴克斯代尔空军基地停机坪上的伊尔-78 加油机，白色机身配俄罗斯空军涂装，机翼下可见加油吊舱",
+      "caption": "1994年8月19日，一架俄罗斯伊尔-78 加油机在美国路易斯安那州巴克斯代尔空军基地公开展示。",
+      "author": "Staff Sgt. Gerald Currington（美国空军）",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il-78_Midas.jpg",
+      "sourceTitle": "File:Il-78 Midas.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/il-78/flight.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "梁赞佳吉列沃机场雪地停机坪上停放着多架俄罗斯空军伊尔-78 加油机和同系列大型运输机",
+      "caption": "俄罗斯空军梁赞佳吉列沃机场停机坪上的伊尔-78 加油机群，2013年1月摄。",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryazan_-_Dyagilevo._Russia_Air_Force_-_Ilyushin_Il-78.jpg",
+      "sourceTitle": "File:Ryazan - Dyagilevo. Russia Air Force - Ilyushin Il-78.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-78",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-78",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-78",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-78",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

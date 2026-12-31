@@ -1,0 +1,93 @@
+{
+  "id": "an-148-family",
+  "name": {
+    "zh": "安-148 家族",
+    "en": "Antonov An-148 family"
+  },
+  "aliases": [
+    "An-148",
+    "安-148",
+    "An-158",
+    "An-178"
+  ],
+  "summary": "安-148家族以高置机翼、双发涡扇的支线喷气布局为核心，衍生出加大航程的 -100B/-100E、加长的 An-158 以及 An-168、An-178 等方案。",
+  "timeline": [
+    {
+      "id": "an-148",
+      "designation": "An-148",
+      "designationEn": "Antonov An-148",
+      "year": "2004",
+      "status": "in-service",
+      "aircraftId": "an-148",
+      "summary": "2004年12月17日首飞，2007年2月26日获得型号合格证，2009年6月2日由 Aerosvit 投入商业运营。基辅和沃罗涅日两条生产线共生产约47架，俄罗斯生产于2018年停止。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-148-100",
+      "designation": "An-148-100A/B/E",
+      "designationEn": "Antonov An-148-100",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "An-148 的主要生产型系列，按航程和最大起飞重量分为 -100A（38,550 kg）、-100B（41,550 kg）和 -100E（43,700 kg），典型载客68–85人；-100E 航程达4,400千米。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-158",
+      "designation": "An-158",
+      "designationEn": "Antonov An-158",
+      "year": "2010",
+      "status": "retired",
+      "summary": "机身加长1.7米、可载86–99人的支线客机，2010年4月28日首飞，2011年取得俄罗斯型号合格证；2018年俄罗斯和古巴先后停飞，未再大规模运营。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-168",
+      "designation": "An-168",
+      "designationEn": "Antonov An-168",
+      "year": "2009",
+      "status": "planned",
+      "summary": "在 An-148 基础上发展的公务机方案，设8–41个座位，2009年由 Sky Cruiser 方案改名而来，未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-178",
+      "designation": "An-178",
+      "designationEn": "Antonov An-178",
+      "year": "2015",
+      "status": "testing",
+      "summary": "以 An-148 为基础的军用/民用货运机，2015年首飞；用于取代 An-12、An-26 等轻型运输机，仍在试飞和市场推广阶段。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-148",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-148",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391729091"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-148",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-148",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "pe-8",
+  "familyId": "pe-8-family",
+  "name": {
+    "zh": "佩-8",
+    "en": "Petlyakov Pe-8",
+    "aliases": [
+      "Pe-8",
+      "佩-8",
+      "TB-7",
+      "ТБ-7",
+      "ANT-42",
+      "ТБ-7 (Пе-8)"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "petlyakov",
+      "role": "prime",
+      "note": "1934年由图波列夫设计局内 V. M. 彼得利亚科夫领导的团队以 ANT-42 方案开始研制，1942年后以 Pe-8 命名；喀山第124厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1936-12-27",
+  "introduced": "1940",
+  "summary": "佩-8（原名 TB-7/ANT-42）是苏联在二战前研制的四发重型轰炸机，也是苏联战时唯一的四发轰炸机，1936年首飞、1940年开始服役，共生产93架。它主要执行夜间远程轰炸、要地攻击和特种运输任务，战后部分改为政府专机与北极考察飞机，使用到1950年代末。",
+  "overview": [
+    {
+      "text": "1934年苏联空军提出替换 TB-3 的重型轰炸机要求，图波列夫设计局内由彼得利亚科夫领导的团队提出 ANT-42 方案，1936年12月27日原型首飞，最初编号 TB-7。早期原型在机身内预留一台 M-100 发动机驱动中央增压器（ATsN-2），以提高高空性能；由于发动机供应和增压装置生产困难，批产型改用 AM-35A 等发动机，最终在喀山第124厂生产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Pe-8采用四发、中单翼、全金属结构，机内弹舱可挂至多约4,000千克炸弹，翼下外部挂架还可各挂1枚 FAB-500，部分构型曾挂载5,000千克级炸弹。防御武器包括机背和尾部炮塔的20毫米 ShVAK 机炮、发动机短舱内的12.7毫米 UBT 机枪以及机头机枪。发动机先后试用 AM-34FRN、AM-35A、ASh-82 和 ACh-30B 柴油机，不同批次的性能和可靠性差异较大。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Pe-8于1941年8月首次远程空袭柏林，此后主要对德国后方机场、铁路枢纽和城市进行夜间轰炸。1942年一架 Pe-8 把苏联外交人民委员莫洛托夫送往英国和美国。由于数量少、发动机故障和战损较多，1944年后逐步退出战斗；战后部分飞机改为 VIP 运输、北极侦察和试验平台，最后一架使用到1950年代末。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "重型轰炸机",
+    "四发",
+    "Pe-8",
+    "佩-8",
+    "TB-7",
+    "ANT-42",
+    "彼得利亚科夫",
+    "heavy bomber"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 8,
+      "max": 12,
+      "note": "通常约11人；俄文资料列8–12人，视自卫炮塔和任务配置而定"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "轰炸机，无旅客座位；战后 Pe-8ON 专机可载约12人"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 23.2,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列23.59 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 39.13,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列39.01 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 6.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 188.66,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "不同资料对机长和翼展的记录有0.1–0.4 m 差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 18571,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列19,986 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 35000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；正常起飞重量约27,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料列正常起飞重量27,000 kg、最大起飞重量35,000 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 443,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,360 m 高度；海平面约347 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3700,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列3,600 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9300,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 5.9,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingLoading": {
+      "value": 143,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "性能对应 Pe-8/AM-35A 构型；换装柴油机或 ASh-82 后航程、速度和升限有所变化。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Mikulin AM-35A",
+      "type": "液冷 V12 活塞发动机",
+      "power": {
+        "value": 999,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约999 kW；俄文资料给 AM-35A 1,350 hp（约1,000 kW）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "三叶恒速螺旋桨。早期原型使用 AM-34FRN/AM-34FRNV，后期部分飞机换装 ASh-82 星形发动机（1,380 kW）或 ACh-30B 柴油机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配自动驾驶仪",
+    "features": [
+      "升降舵、方向舵和副翼由机械传动",
+      "第二架原型起配备自动驾驶仪",
+      "未采用电传飞控"
+    ],
+    "notes": "早期 Pe-8 的操纵系统采用钢索和拉杆，增大了方向舵并改进散热器布局后操纵品质有所改善。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式；主起落架可收放",
+    "notes": "可在简易机场起降；起落架和刹车系统在试飞中经过重新设计。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格称可达5,000 kg（含 FAB-5000）；俄文资料列战斗载荷4,200 kg，并可挂载5,000 kg 炸弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 2,
+    "gun": "2× 20 mm ShVAK 机炮（机背和尾部炮塔）；2× 12.7 mm UBT 机枪（发动机短舱）；2× 7.62 mm ShKAS 机枪（机头）",
+    "weapons": [
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "翼下外部挂架各挂1枚 FAB-500；机内弹舱亦可携带500 kg 级炸弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "机内弹舱最大载弹量约4,000 kg，部分构型可携带 FAB-5000 5,000 kg 级炸弹，但该型号不在本目录武器表中，故未写入 weapons。后期 ASh-82 发动机型因排气与炮塔冲突拆除了发动机短舱后部机枪，Pe-8ON 专机是否完全拆除武装，不同资料说法不一。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pe-8/hero.jpg",
+      "width": 1820,
+      "height": 1000,
+      "alt": "TB-7（Pe-8）四发重型轰炸机停放状态照片，可见发动机短舱和机头座舱",
+      "caption": "TB-7（ANT-42，即 Pe-8）重型轰炸机，1942年摄于苏格兰 Leuchars（San Diego Air & Space Museum 档案）。",
+      "author": "SDASM Archives",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_TB-7_(Ant-42%2C_Pe-8)_(14260356248).jpg",
+      "sourceTitle": "File:Tupolev TB-7 (Ant-42, Pe-8) (14260356248).jpg"
+    },
+    {
+      "id": "service",
+      "type": "photo",
+      "src": "/media/aircraft/pe-8/service.jpg",
+      "width": 1197,
+      "height": 937,
+      "alt": "1942年停放在美国博林机场的 Pe-8，机身周围有地面人员和维护设备",
+      "caption": "1942年6月，停放在美国博林机场的 Pe-8；该机曾运送苏联外交人民委员莫洛托夫代表团访美。",
+      "author": "National Archives 80-G-16120",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:80-G-16120.jpg",
+      "sourceTitle": "File:80-G-16120.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Petlyakov Pe-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Petlyakov_Pe-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1332737210"
+    },
+    {
+      "id": "s2",
+      "title": "Пе-8",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

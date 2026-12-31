@@ -1,0 +1,348 @@
+{
+  "id": "lagg-3",
+  "familyId": "lagg-3-family",
+  "name": {
+    "zh": "拉格-3",
+    "en": "Lavochkin-Gorbunov-Gudkov LaGG-3",
+    "aliases": [
+      "LaGG-3",
+      "Lagg-3",
+      "拉格-3",
+      "ЛаГГ-3"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "lavochkin",
+      "role": "prime",
+      "note": "拉沃契金、戈尔布诺夫、古德科夫联合设计组（OKB-301/21）研制；第21、23、31、153厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1940-03",
+  "introduced": "1941",
+  "retired": "1944",
+  "summary": "拉格-3是苏联拉沃契金、戈尔布诺夫、古德科夫联合设计组在1940年由I-301/拉格-1发展而来的单座活塞战斗机，采用木质硬壳机身和M-105系列液冷发动机，1941年起批量装备苏联空军。该机结构坚固、抗损性较好，但功率不足、重量偏大，操纵品质和早期批次可靠性受到飞行员批评。其机体换装ASh-82星形发动机后催生了更成功的拉-5与拉-7；各厂共生产约6,528架，1944年停产。",
+  "overview": [
+    {
+      "text": "拉格-3源于1939年苏联空军新一代战斗机竞赛，最初原型称I-301，由S. A. 拉沃契金、V. P. 戈尔布诺夫和M. I. 古德科夫主持设计。原型于1940年3月首飞（具体日期有3月28日与30日两种说法），1940年6月获准批量生产。机体大量使用桦木胶合板和浸酚醛树脂的“三角洲木材”，金属主要用于发动机架、起落架和少数承力件；这种全木质结构适应了当时苏联铝材紧缺的工业条件，却让飞机相比同类半金属战斗机明显超重。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "该机装一台克里莫夫M-105P/PA/PF液冷V-12活塞发动机，后期型M-105PF约924 kW（1,239 hp）；早期武装为1门20 mm ShVAK机炮和1挺12.7 mm Berezin UBS/BS机枪，最初批次曾装3挺UBS和2挺ShKAS。与Bf 109 F等同期对手相比，拉格-3的高空性能和加速能力不足，但结构坚固、难以引燃。第11批次增设2个D3-40炸弹挂架和6条RO-82火箭导轨，可挂6枚RS-82或RS-132火箭及2枚50 kg炸弹；第29批次换装M-105PF，第35批次增加前缘缝翼和可收放尾轮，第66批次减重后成为性能最好的批产型，第34批次则试验安装37 mm NS-37反坦克炮。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "至1944年停产，各厂共生产6,528架；生产线随后转产雅克-3。拉格-3在苏德战争初期是苏联空军数量最多的新式战斗机之一，除空战外也承担截击、侦察和对地攻击。它的机体并没有止步于活塞战斗机：古德科夫Gu-82和拉沃契金La-5都在拉格-3机体上换装ASh-82星形发动机，La-5最终发展为二战后期苏联主力战斗机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "二战",
+    "活塞战斗机",
+    "拉格-3",
+    "LaGG-3",
+    "木质结构",
+    "苏联空军",
+    "东线",
+    "WWII fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.81,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.54,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 17.4,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "公开规格对应第66批次；不同批次的翼面积与重量略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2205,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "第66批次。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3190,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大起飞重量；公开规格另列正常起飞重量2,620 kg。俄文维基列早期批次约3,160–3,280 kg、第66批次约2,990 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "重量随批次、设备与挂载变化明显；上述为公开规格中最常见的一组数据。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 589,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "第66批次，约6,000 m高度；俄文维基列海平面542 km/h、高空591 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "公开规格列1,000 km；俄文维基对后期批次列约870–900 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9700,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基列9,600 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 14.9,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约2,930 ft/min；早期超重批次在地面约为8.5 m/s。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 150,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "上述为第66批次常见公开数据；早期批次的爬升率和速度明显更低，各来源数据受发动机状态、载荷和试飞条件影响。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Klimov M-105PF",
+      "type": "V-12液冷活塞发动机，带两级机械增压器",
+      "power": {
+        "value": 924,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约1,239 hp；早期M-105P约820 kW（1,100 hp），M-105PA约890 kW（1,200 hp）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "驱动三叶恒速螺旋桨；后期批次的M-105PF更适合中低空作战。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（升降舵/副翼硬式拉杆、方向舵钢索）",
+    "features": [
+      "硬式拉杆与钢索混合传动",
+      "襟翼和主起落架由液压系统驱动",
+      "主操纵面无动力助力，无电传或自动增稳",
+      "后期批次装自动前缘缝翼"
+    ],
+    "notes": "操纵面较重、杆力偏大，尤其俯冲改出和急盘旋时对飞行员体力要求高。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主轮收入中央翼/翼根，尾轮在后期批次可收放",
+    "notes": "早期批次为固定尾橇或不可收放尾轮；冬季可换装雪橇。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2×50 kg炸弹（或2个83 L副油箱）；目录无FAB-50，炸弹未列入weapons。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 2,
+    "gun": "1×20 mm ShVAK机炮（120发）+ 1×12.7 mm Berezin BS/UBS机枪；早期批次曾装3挺12.7 mm UBS与2挺7.62 mm ShKAS",
+    "weapons": [
+      {
+        "weaponId": "rs-82",
+        "roles": [
+          "air-to-ground",
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "第11批次加装6条RO-82导轨，可挂6枚RS-82；主要用于对地攻击，也可攻击低空目标。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "rs-132",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "第11批次公开规格将RS-82与RS-132并列为可挂火箭；具体挂载数量与导轨适配各来源未细分。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "第11批次装2个D3-40炸弹挂架（2×50 kg炸弹）和6条RO-82火箭导轨；2个硬挂点不包含火箭导轨。目录内没有50 kg级FAB-50，故炸弹只写入maxPayload与说明。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/lagg-3/hero.jpg",
+      "width": 1000,
+      "height": 643,
+      "alt": "第66批次拉格-3单座战斗机历史照片，机身侧面有格鲁吉亚文题字",
+      "caption": "拉格-3第66批次的历史照片，88歼击航空团座机，机身上书格鲁吉亚文“苏维埃格鲁吉亚”（北高加索，约1943年）。",
+      "author": "Unknown author",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LaGG-3_series_66.jpg",
+      "sourceTitle": "File:LaGG-3 series 66.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/lagg-3/museum.jpg",
+      "width": 5472,
+      "height": 3648,
+      "alt": "莫斯科卫国战争博物馆展出的第29批次拉格-3复制机",
+      "caption": "莫斯科俯首山卫国战争博物馆展出的第29批次拉格-3复制机，摄于2014年6月。",
+      "author": "Mike1979 Russia",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavochkin_LaGG-3_in_the_Great_Patriotic_War_Museum_5-jun-2014.jpg",
+      "sourceTitle": "File:Lavochkin LaGG-3 in the Great Patriotic War Museum 5-jun-2014.jpg"
+    },
+    {
+      "id": "finnish-capture",
+      "type": "photo",
+      "src": "/media/aircraft/lagg-3/finnish-capture.jpg",
+      "width": 4684,
+      "height": 4868,
+      "alt": "1942年被芬兰防空火力击落、坠落在雪地林中的拉格-3战斗机",
+      "caption": "1942年被芬兰防空火力击落、坠于努尔莫伊拉林中的拉格-3；芬兰国防军摄影师K. Borg摄（SA-kuva 75636）。",
+      "author": "Vänrikki K. Borg",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavotskin_LaGG-3_(SA-kuva_75636).jpg",
+      "sourceTitle": "File:Lavotskin LaGG-3 (SA-kuva 75636).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lavochkin-Gorbunov-Gudkov LaGG-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavochkin-Gorbunov-Gudkov_LaGG-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1360022133"
+    },
+    {
+      "id": "s2",
+      "title": "ЛаГГ-3",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%93%D0%93-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

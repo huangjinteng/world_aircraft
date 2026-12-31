@@ -1,0 +1,278 @@
+{
+  "id": "ka-226",
+  "familyId": "ka-226-family",
+  "name": {
+    "zh": "卡莫夫 Ka-226",
+    "en": "Kamov Ka-226",
+    "aliases": [
+      "Ka-226",
+      "卡-226",
+      "Hoodlum",
+      "Ka-226T",
+      "Ka-226.80"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "kamov",
+      "role": "designer",
+      "note": "卡莫夫设计局在 Ka-26/Ka-126 基础上研制。"
+    },
+    {
+      "id": "russian-helicopters",
+      "role": "manufacturer",
+      "note": "由俄罗斯直升机控股旗下的库梅尔陶航空生产厂（KumAPP）和奥伦堡“箭”厂生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-09-04",
+  "introduced": "2002",
+  "summary": "Ka-226（北约代号 Hoodlum）是俄罗斯卡莫夫设计局在 Ka-26/Ka-126 基础上研制的轻型多用途共轴双旋翼直升机，1997 年 9 月首飞、2002 年服役。它采用可更换任务舱和两台涡轴发动机，主要用于俄罗斯紧急情况部、内务部、联邦安全局及军方，执行运输、救护、搜救、巡逻和吊装任务。",
+  "overview": [
+    {
+      "text": "Ka-226 是 Ka-26 的双发涡轴发展型，研制工作始于 1990 年，1996 年完成初步设计和模型评审，首架原型于 1997 年 9 月 4 日首飞。2002 年进入服役，2003 年 10 月取得俄罗斯 AP-29 运输类别认证。早期生产型 Ka-226.50/Ka-226.80 使用 Rolls-Royce/Allison 250-C20R/2 发动机，在库梅尔陶和奥伦堡生产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Ka-226 沿用 Ka-26 的共轴双旋翼、双尾撑和可更换任务舱布局，但换装两台涡轴发动机、新型复合材料桨叶、半刚性桨毂和现代化航电，机头视野也得到改善。座舱可载 1–2 名机组和 7 名乘客，或 1,050 kg 内部货物与 1,100 kg 外挂载荷，可安装救护、搜救、消防、巡逻等任务模块。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "换装 Turbomeca Arrius 2G1 发动机的 Ka-226T 于 2015 年 4 月完成俄罗斯认证，高温高原性能明显提高；印度曾计划在 HAL 联合生产 200 架，但合同于 2023 年取消。2026 年，换装 Klimov VK-650V 发动机的新版 Ka-226T 开始飞行试验，首架于 5 月 22 日完成首次完整飞行。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型直升机",
+    "多用途直升机",
+    "共轴双旋翼",
+    "Ka-226",
+    "Hoodlum",
+    "卡-226",
+    "俄罗斯"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 7,
+      "max": 7,
+      "note": "Ka-226T 客运模块可载 7 人；俄文资料称依模块不同为 4–7 人"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.1,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身长。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 13,
+      "unit": "m",
+      "basis": "reported",
+      "note": "两副三叶共轴反转旋翼，每副直径 13 m；俄文资料对 Ka-226T 列 13.24 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.15,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "共轴双旋翼、无尾桨；尾撑和垂直尾翼采用复合材料。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 3800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文资料列 Ka-226T 起飞重量 3,800 kg；俄文资料对换装 VK-650V 的新版列最大起飞重量 3,600 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 1050,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部货物 1,050 kg；外挂吊载 1,100 kg。俄文资料列总载重 1,350 kg（含外挂）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 250,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Ka-226T（Arrius 2G1）数据；俄文资料对换装 VK-650V 的新版列 220 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 220,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料对换装 VK-650V 的新版列 195 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 600,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 6200,
+      "unit": "m",
+      "basis": "reported",
+      "note": "Ka-226T（Arrius 2G1）；俄文资料对换装 VK-650V 的新版列 6,100 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Turbomeca Arrius 2G1",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 432.5,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 432.5 kW（580 hp）；Ka-226.50/.80 使用 Allison 250-C20R/2，2026 年试验的新版换装 VK-650V（478 kW）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械液压式共轴旋翼操纵，配自动控制与导航系统",
+    "features": [
+      "共轴反转三叶旋翼，无尾桨",
+      "可更换任务舱/平台",
+      "两台涡轴发动机，单发失效可继续飞行",
+      "复合材料机体与尾撑"
+    ],
+    "notes": "Ka-226T 采用带多功能显示器的综合航电和自动控制系统；共轴布局使其在狭窄场地和强风条件下操纵性较好。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "other",
+    "retractable": false,
+    "wheelConfig": "固定式四支点轮式起落架（与 Ka-26 类似）",
+    "notes": "不可收放；可选装滑橇或浮筒。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ka-226/hero.jpg",
+      "width": 1186,
+      "height": 753,
+      "alt": "俄罗斯内务部一架卡-226 轻型直升机飞行中",
+      "caption": "俄罗斯内务部一架 Ka-226 轻型直升机飞行中（2011 年）。",
+      "author": "Igor Dvurekov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-226%2C_Ministry_of_the_Interior_of_Russia_(remix).jpg",
+      "sourceTitle": "File:Kamov Ka-226, Ministry of the Interior of Russia (remix).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ka-226/photo-2.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "俄罗斯空军一架卡-226 在 MAKS-2015 航展上",
+      "caption": "俄罗斯空军一架 Ka-226（56）在 MAKS-2015 航展上。",
+      "author": "Anna Zvereva",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force%2C_56%2C_Kamov_Ka-226_(21418599386).jpg",
+      "sourceTitle": "File:Russian Air Force, 56, Kamov Ka-226 (21418599386).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kamov Ka-226",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-226",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ка-226",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-226",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

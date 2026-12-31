@@ -20,7 +20,7 @@
 2. **不编造数值**。资料不足时必须通过 `basis`（`official` / `reported` / `estimated` / `calculated`）和 `note` 说明，并给出实际来源。无法核实的字段不要填。
 3. **每个数值、每个技术段落、每个乘员数据都关联来源**。记录内的来源 ID 使用 `s1`、`s2`……；家族文件内独立使用 `f1`、`f2`……。`sourceIds` 只能引用本文件的来源。
 4. **中文撰写**。概述和摘要用自己的话归纳，不要整段翻译或复制来源文本；维基文本如被直接使用需符合 CC BY-SA 署名要求。
-5. **当前日期为 2026-12-30**。`accessedAt` 统一写 `2026-12-30`，`lastReviewed` 也写 `2026-12-30`；状态与新型号信息应尽量核对到 2025–2026 年的公开报道。
+5. **当前日期为 2026-12-31**。`accessedAt` 统一写 `2026-12-31`，`lastReviewed` 也写 `2026-12-31`；状态与新型号信息应尽量核对到 2025–2026 年的公开报道。
 6. **图片必须本地化**。所有展示图片放在 `public/media/aircraft/<id>/`，在 `media` 中登记作者、许可与 Commons 原始文件页面。可先添加 `sourceUrl` 再运行 `pnpm media:download` 下载缺失文件；不要引用站外图片地址。
 7. **只引用已存在的类别、国家、组织和武器 ID**。不确定的组织关系或武器集成状态要写明。
 8. 单位以公制为主：长度/翼展/高度 `m`，重量 `kg`，速度 `km/h`，升限 `m`，航程 `km`，挂载 `kg`。推力 `kN`，功率 `kW`。数值允许带范围时取一个主值并在 `note` 中写差异（例如“另有 2,100–2,200 km/h 说法”）。
@@ -116,11 +116,11 @@
       "title": "Lockheed Martin F-22 Raptor",
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
-      "accessedAt": "2026-12-30",
+      "accessedAt": "2026-12-31",
       "type": "wikipedia"
     }
   ],
-  "lastReviewed": "2026-12-30"
+  "lastReviewed": "2026-12-31"
 }
 ```
 
@@ -144,7 +144,7 @@
   - `maxPayload` 是最大载弹量；`hardpoints` 是外部挂点数（无则省略或 0）；`internalStations` 是内部弹舱挂点数（有则填）。
   - `weapons[].weaponId` 只能使用第 5 节的允许 ID；`roles` 填该机使用该弹的用途（`air-to-air` / `air-to-ground` / `anti-ship` / `land-attack` / `anti-radiation` / `close-air-support` / `anti-submarine` / `other`）。
   - `integration`：`integrated`（已集成/服役使用）、`tested`（已试验）、`planned`（计划中）、`unconfirmed`（未证实）。**不要把传闻写成 integrated**。
-  - 机炮写在 `gun` 字段，不要占用武器目录。没有可靠信息的武器不要硬填。
+  - 机炮写在 `gun` 字段，不要占用武器目录。没有可靠信息的武器不要硬填；若某型只装备机炮、且没有目录内可对应的导弹/炸弹/火箭，`weapons` 可以留空数组，**不要**用不相关的炸弹条目占位。
 - `media`：所有展示图片必须位于本地。至少提供主图，建议再补一张细节/座舱/飞行照片与一张三视图或图纸；每张记录作者、许可与来源。可参考已发布机型的写法。
 - `sources`：至少 2 条；Wikipedia 之外尽量有 1 条官方/权威来源。`title`、`url`、`accessedAt`、`type` 必填；维基来源可在 `revision` 中写 oldid（能拿到就写）。
 - `tags`：3–8 个中英文检索标签，用于搜索和筛选。
@@ -194,7 +194,7 @@
     }
   ],
   "sources": [
-    { "id": "f1", "title": "来源标题", "url": "https://...", "accessedAt": "2026-12-30", "type": "wikipedia" }
+    { "id": "f1", "title": "来源标题", "url": "https://...", "accessedAt": "2026-12-31", "type": "wikipedia" }
   ]
 }
 ```

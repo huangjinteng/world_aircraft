@@ -1,0 +1,358 @@
+{
+  "id": "mi-35m",
+  "familyId": "mi-24-family",
+  "name": {
+    "zh": "米尔 Mi-35M",
+    "en": "Mil Mi-35M",
+    "aliases": [
+      "Mi-35M",
+      "米-35M",
+      "Hind-E",
+      "雌鹿-E",
+      "Mi-24VM",
+      "AH-2 Sabre"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "mil",
+      "role": "designer",
+      "note": "米尔莫斯科直升机厂（现属俄罗斯直升机）设计；Mi-35M 的深度现代化方案由米尔与罗斯托尔（Rostvertol）合作完成。"
+    },
+    {
+      "id": "russian-helicopters",
+      "role": "manufacturer",
+      "note": "由罗斯托夫直升机生产厂（Rostvertol）批量生产；该厂现属俄罗斯直升机控股。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1999-03-04",
+  "summary": "Mi-35M（北约代号 Hind-E）是俄罗斯米里设计局在 Mi-24V 基础上深度现代化的出口型武装直升机，原型于 1999 年 3 月首飞。它换装 VK-2500-02 发动机、复合材料桨叶、X 型尾桨、缩短的短翼和固定式起落架，配备光电瞄准转塔与数字航电，可携带 23 mm 机炮、Vikhr/Ataka 反坦克导弹、Igla-S 空空导弹和 S-8 火箭弹，已出口伊拉克、巴西、阿塞拜疆、塞尔维亚等多国并装备俄军。",
+  "overview": [
+    {
+      "text": "Mi-35M 是 Mi-24/35 系列在 1990 年代后期开始研制的大改型。1999 年 3 月 4 日原型机首飞，随后完成联合国家试验并在罗斯托夫的 Rostvertol 投入批产。该型保留了 Mi-24 的串列双座装甲座舱和运输舱，但重新设计了动力、旋翼、尾桨、短翼和航电，出口型被称为 Mi-35M，部分俄文资料也称 Mi-24VM，巴西称之为 AH-2 Sabre。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "text": "Mi-35M 换装两台 VK-2500-02 涡轴发动机、复合材料主旋翼和 X 型四叶尾桨，主减速器与操纵系统相应改进。短翼从每侧 3 个挂点减为 2 个，共 4 个外挂点，并取消可收放起落架系统，改用固定式起落架以减轻重量并提高抗坠毁能力。座舱配备 OPS-24N 光电瞄准系统（含 GOES-324 转塔）、彩色多功能显示器和夜视设备，具备昼夜作战能力。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "text": "Mi-35M 装备一门 23 mm GSh-23L 双管机炮，可携带 8 枚 Ataka/Shturm 或 Vikhr 系列反坦克导弹，后期升级和出口构型还可使用 Igla-S 空空导弹、S-8/S-13 火箭弹、炸弹和 12.7 mm 机枪吊舱。它可运载最多 8 名士兵、1,500 kg 舱内货物或 2,400 kg 外挂载荷。除俄罗斯外，伊拉克、巴西、阿塞拜疆、哈萨克斯坦、塞尔维亚、尼日利亚、巴基斯坦等国均已采购或列装。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    }
+  ],
+  "tags": [
+    "武装直升机",
+    "Mi-35M",
+    "Hind-E",
+    "米-35M",
+    "雌鹿",
+    "反坦克",
+    "俄罗斯"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员和武器系统操作员"
+    },
+    "troops": {
+      "typical": 8,
+      "max": 8,
+      "note": "运输构型可载 8 名士兵或 2 副担架加医护"
+    },
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s5"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 17.5,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身长；含旋翼全长约 19.79 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 17.3,
+      "unit": "m",
+      "basis": "reported",
+      "note": "五叶主旋翼；X 型尾桨直径约 3.91 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 6.5,
+      "unit": "m",
+      "basis": "reported",
+      "note": "至旋翼桨毂全高；俄文资料对 Mi-35P 列 3.97 m，疑为不含旋翼全高。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "短翼翼展约 6.5 m（Mi-35M 为缩短型）；主旋翼面积约 227 m²。"
+  },
+  "weights": {
+    "empty": {
+      "value": 8500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Mi-24 系列基准；俄文资料列 Mi-35P 空重 8,620 kg，Mi-35M 因减重措施略有不同。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 11500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "官方数据；正常起飞重量约 10,900 kg。",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 305,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "官方 305 km/h；俄联邦军事技术合作局列 300 km/h，俄文维基对 Mi-35P 列 320 km/h。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "range": {
+      "value": 460,
+      "unit": "km",
+      "basis": "reported",
+      "note": "内部燃油；转场航程约 927 km。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "ferryRange": {
+      "value": 927,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s4"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5400,
+      "unit": "m",
+      "basis": "reported",
+      "note": "官方动态升限；俄文资料对 Mi-35P 列 4,500 m。",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov VK-2500-02",
+      "type": "涡轴发动机",
+      "note": "取代 Mi-24V 的 TV3-117 系列；部分出口构型使用 TV3-117VMA。",
+      "sourceIds": [
+        "s3",
+        "s5"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式主旋翼操纵，配数字自动驾驶仪和综合航电",
+    "features": [
+      "X 型四叶尾桨",
+      "缩短的短翼、每侧 2 个外挂点",
+      "固定式起落架",
+      "光电瞄准转塔与夜视兼容座舱"
+    ],
+    "notes": "该型仍采用机械/液压主操纵，通过综合航电和自动驾驶仪减轻飞行员负担，未采用全电传飞控。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s5"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定（不可收）前三点式起落架；这是 Mi-35M 相对 Mi-24V 可收放起落架的重要变化。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s5"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "外部挂载最大 2,400 kg；货舱内另有 1,500 kg 载重（官方数据）。",
+      "sourceIds": [
+        "s3",
+        "s5"
+      ]
+    },
+    "hardpoints": 4,
+    "gun": "1× 23 mm GSh-23L 双管机炮（NPPU-23 活动炮塔）",
+    "weapons": [
+      {
+        "weaponId": "9k121-vikhr",
+        "roles": [
+          "air-to-ground",
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "Vikhr/Vikhr-M 激光制导导弹用于反装甲和对空自卫；公开资料同样常列出 Ataka/Shturm，实际挂载依用户与构型而定。",
+        "sourceIds": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "weaponId": "igla-s",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "翼下挂载的 Igla-S 空空导弹；2018 年后出口/升级构型可集成，早期构型以 R-60 等为主。",
+        "sourceIds": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "4 个 B-8V20A 火箭巢，80 mm S-8 系列非制导火箭弹（每巢 20 枚）。",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "notes": "4 个翼下挂点；除上述武器外，还可挂 S-13、S-24 火箭弹、炸弹、12.7 mm 机枪吊舱和 30 mm 榴弹发射器吊舱。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-35m/hero.jpg",
+      "width": 1280,
+      "height": 817,
+      "alt": "俄罗斯空军一架编号 51 黄的米-35M 武装直升机",
+      "caption": "俄罗斯空军一架 Mi-35M（51 黄）在托尔若克基地（2012 年）。",
+      "author": "Yevgeny Volkov",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-35M_(51_yellow).jpg",
+      "sourceTitle": "File:Mil Mi-35M (51 yellow).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/mi-35m/flight.jpg",
+      "width": 3600,
+      "height": 2016,
+      "alt": "塞尔维亚空军米-35M 在 Sadejstvo 2020 演习中飞行",
+      "caption": "塞尔维亚空军一架 Mi-35M（编号 35104）在 Sadejstvo 2020 联合演习中飞行。",
+      "author": "Srđan Popović",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sadejstvo_2020_-_Mi-35M_35104_VS_04.jpg",
+      "sourceTitle": "File:Sadejstvo 2020 - Mi-35M 35104 VS 04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-24",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ми-35",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-35",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Mi-35M combat-transport helicopter",
+      "publisher": "Rosoboronexport",
+      "url": "https://roe.ru/en/production/aerospace-forces/helicopters/combat-and-combat-transport-helicopters/mi-35m/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Почему «летающие танки» Ми-35 стали популярными во многих странах",
+      "publisher": "Российская газета",
+      "url": "https://rg.ru/2026/11/06/pochemu-letaiushchie-tanki-mi-35-stali-populiarnymi-vo-mnogih-stranah.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Реинкарнация стального «Крокодила»",
+      "publisher": "Независимое военное обозрение",
+      "url": "https://nvo.ng.ru/nvo/2021-09-16/6_1158_mi35.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

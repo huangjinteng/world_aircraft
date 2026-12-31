@@ -1,0 +1,114 @@
+{
+  "id": "an-70-family",
+  "name": {
+    "zh": "安-70 家族",
+    "en": "Antonov An-70 family"
+  },
+  "aliases": [
+    "An-70",
+    "安-70",
+    "An-70T",
+    "An-7X"
+  ],
+  "summary": "安-70从苏联时代的安-12后继方案发展为俄乌合作的四发桨扇运输机，虽完成国家试验却未投产，先后衍生出 An-70T、An-7X、An-188 等多个未实现方案。",
+  "timeline": [
+    {
+      "id": "an-70",
+      "designation": "An-70",
+      "designationEn": "Antonov An-70",
+      "year": "1994",
+      "status": "prototype",
+      "aircraftId": "an-70",
+      "summary": "1989年签订研制合同，1994年12月16日首飞，是世界上第一种完全由桨扇发动机驱动的飞机。仅建造两架原型机；2014年完成国家试验，但俄罗斯2015年退出采购，项目未投产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-70-second",
+      "designation": "An-70 第二架原型机",
+      "designationEn": "An-70 second prototype",
+      "year": "1997",
+      "status": "prototype",
+      "summary": "第一架原型机1995年2月与伴飞的 An-72 相撞坠毁后，安东诺夫用静力试验机体改装出第二架原型机，1997年4月24日首飞；2001年鄂木斯克测试中严重受损，修复后2012年恢复试飞，2014年完成国家试验。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-70t",
+      "designation": "An-70T",
+      "designationEn": "Antonov An-70T",
+      "status": "planned",
+      "summary": "面向民用市场的货运型，安东诺夫曾与 Volga-Dnepr 签署5架意向；因项目未批产而未建造。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-7x",
+      "designation": "An-7X",
+      "designationEn": "Antonov An-7X",
+      "year": "1997",
+      "status": "cancelled",
+      "summary": "为竞争欧洲未来大型运输机（FLA）计划而提出的西方化改型，拟换装 FADEC、新驾驶舱和西方航电；1990年代末评估后未被采用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-77",
+      "designation": "An-77",
+      "designationEn": "Antonov An-77",
+      "year": "2017",
+      "status": "planned",
+      "summary": "2017年提出的现代化改型方案，拟填补 C-130 与 C-17 之间的运载能力空白；2018年曾讨论与土耳其方面合作，未进入制造。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-188",
+      "designation": "An-188",
+      "designationEn": "Antonov An-188",
+      "year": "2015",
+      "status": "planned",
+      "summary": "2015年巴黎航展上推出的四发喷气改型方案，采用现代化西方兼容驾驶舱、加大机翼并加装翼梢小翼；计划可选西方发动机，但未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-112kc",
+      "designation": "An-112KC",
+      "designationEn": "Antonov An-112KC",
+      "year": "2010",
+      "status": "cancelled",
+      "summary": "安东诺夫与美国 U.S. Aerospace 合作提出的加油机型，拟用两台喷气发动机参加美国空军 KC-X 竞标；2010年被排除在竞标之外，上诉后被驳回。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-70",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-70",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1390380392"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-70",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-70",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

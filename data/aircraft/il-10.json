@@ -1,0 +1,382 @@
+{
+  "id": "il-10",
+  "familyId": "il-2-family",
+  "name": {
+    "zh": "伊尔-10",
+    "en": "Ilyushin Il-10",
+    "aliases": [
+      "Il-10",
+      "Il-10M",
+      "Il-10U",
+      "UIl-10",
+      "Beast",
+      "Ил-10",
+      "伊尔-10",
+      "Avia B-33"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局研制；在古比雪夫第1、第18厂和罗斯托夫第168厂等批产，捷克斯洛伐克 Avia 按许可证生产 B-33。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1944-04-18",
+  "introduced": "1944-10",
+  "retired": "1956",
+  "summary": "伊尔-10是伊留申设计局在二战末期研制的双座装甲强击机，由 Il-1 重型战斗机方案发展而来，1944年4月18日首飞，同年10月进入部队，1945年4月开始实战。它采用全金属机体和 AM-42 液冷发动机，保留装甲座舱与强大的对地火力，战后成为苏联及华约国家的主力强击机；捷克斯洛伐克许可生产了 B-33，苏军一线使用至1956年。",
+  "overview": [
+    {
+      "text": "1943年，伊留申以 Il-1 装甲重型战斗机方案为基础研制新一代强击机，1944年初定名 Il-10，4月18日由试飞员弗拉基米尔·科基纳基首飞。与 Il-2 相比，它采用更紧凑的全金属机体和功率更大的 AM-42 液冷 V12 发动机，前机身由4–8毫米装甲板承力，风挡为64毫米防弹玻璃。1944年8月23日，国防委员会批准其批产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Il-10 正常载弹400千克、最大600千克。早期装2门 VYa-23 23毫米机炮和2挺 ShKAS 7.62毫米机枪，1947年后改为4门 NS-23 23毫米机炮；后座射手配12.7毫米 UBT 机枪或20毫米 B-20 机炮。1945年4月以后生产的飞机可在翼下挂4枚 RS-82/RS-132 火箭（俄文资料称最多8枚），弹舱可装 PTAB-2.5-1.5 反坦克子母弹或100–250千克炸弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "1944年10月起 Il-10 首先装备训练部队，1945年4月15日首次参战，战后广泛装备苏联空军和海军航空兵。苏联国内生产于1949年结束，一线使用至1956年；1945–1947年还生产了约280架双座教练型 UIl-10（Il-10U）。捷克斯洛伐克 Avia 自1951年起许可生产1200架 B-33，装备波兰、匈牙利、罗马尼亚、保加利亚等国；中国空军使用至1972年，朝鲜也曾使用。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "强击机",
+    "近距空中支援",
+    "装甲机体",
+    "二战",
+    "伊尔-10",
+    "Il-10",
+    "Beast",
+    "fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员与后座射手。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座强击机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.06,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基列11.06米，俄文资料列11.12米。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 13.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.18,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 30,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基数据取自对 Il-10 的专门研究，俄文数据略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 4680,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文资料列4,650千克。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 6535,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基另列正常起飞重量6,335千克；俄文资料列最大起飞重量6,537千克。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "各批次发动机和武器配置不同，重量有数十千克的差异。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 551,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "2,800米高度；海平面约507千米/小时，俄文资料列2,400–2,800米高度512–552千米/小时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 310,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "500米高度；俄文资料列436千米/小时，两者统计口径不同。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基列500米高度航程800千米；俄文资料列实用航程1,520千米、作战半径800千米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列实用升限7,250米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 10,
+      "unit": "m/s",
+      "basis": "calculated",
+      "note": "按爬升至3,000米需5分钟折算；俄文资料列约10.4米/秒（625米/分）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基与俄文资料在巡航速度、航程和升限上差异较大，使用时应以具体试飞条件为准。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Mikulin AM-42",
+      "type": "V12液冷活塞发动机",
+      "power": {
+        "value": 1320,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "最大连续功率约1,320千瓦（1,770马力）；起飞功率约1,500千瓦（2,000马力），俄文资料列1,750–2,000马力。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "notes": "配三叶 AV-5L-24 恒速螺旋桨，直径3.6米。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式主操纵（拉杆与钢索）",
+    "features": [
+      "常规机械式主操纵，基本沿用 Il-2 后期型",
+      "前机身装甲板承力结构，飞行员与射手串列布置",
+      "起落架和襟翼由气动系统收放",
+      "后三点式起落架，主轮可旋转并向后收入机翼"
+    ],
+    "notes": "俄文资料称其飞行操纵系统几乎完全沿用 Il-2 后期生产型。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "wheelConfig": "后三点式：主起落架向后折叠并旋转86°收入机翼，尾轮可部分收放。",
+    "notes": "起落架和襟翼由气动系统驱动，另有手摇应急放下装置；主轮带气动差动刹车。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常载弹400千克、最大600千克。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 4,
+    "gun": "早期：2×23毫米 VYa-23 机炮 + 2×7.62毫米 ShKAS 机枪（机翼），后座1×12.7毫米 UBT 机枪；1947年后：4×23毫米 NS-23 机炮（机翼）+ 后座1×20毫米 B-20 机炮。",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "弹舱可挂4枚100千克炸弹，或翼下与弹舱混挂。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "翼下可挂2枚250千克炸弹；全机最大载弹600千克。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "rs-82",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "翼下火箭发射架可挂 RS-82 无控火箭弹；英文维基列4枚，俄文资料称最多8枚。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "rs-132",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "翼下火箭发射架可挂 RS-132 无控火箭弹；挂载数量资料存在4枚与8枚两种说法。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "ptab-2-5",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "弹舱可直接装载144枚 PTAB-2.5-1.5 反坦克子母弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "四个炸弹挂点和四个火箭发射架；后座另有 DAG-10 榴弹发射器，可投放10枚 AG-2 手榴弹。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-10/hero.jpg",
+      "width": 1022,
+      "height": 665,
+      "alt": "中国航空博物馆馆藏的一架伊尔-10 强击机，单发、后三点起落架、机翼下可见挂架",
+      "caption": "中国航空博物馆展出的伊尔-10 强击机，2011年7月摄。",
+      "author": "Flavio Mucia (AMB Brescia)",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_Il-10_(China_Aviation_Museum).jpg",
+      "sourceTitle": "File:Ilyushin Il-10 (China Aviation Museum).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/il-10/flight.jpg",
+      "width": 1378,
+      "height": 792,
+      "alt": "1950年9月金浦机场一座被炸毁的机库内，一架被缴获的伊尔-10 强击机，机身和机翼被碎片包围",
+      "caption": "朝鲜战争期间被联合国军缴获的一架伊尔-10，摄于1950年9月金浦机场。",
+      "author": "National Archives（NA 80-G-420388）",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Korean_Il-10_Kimpo_September_1950.jpg",
+      "sourceTitle": "File:North Korean Il-10 Kimpo September 1950.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-10",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-10",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-10",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

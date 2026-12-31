@@ -1159,6 +1159,103 @@
       "kind": "company",
       "founded": "1923",
       "notes": "德国飞机制造商，代表型号包括 Fw 190 和 Ta 152。"
+    },
+    {
+      "id": "casc",
+      "name": {
+        "zh": "中国航天科技集团",
+        "en": "China Aerospace Science and Technology Corporation"
+      },
+      "aliases": [
+        "CASC",
+        "航天科技",
+        "中国航天科技集团公司",
+        "航天十一院",
+        "中国航天空气动力技术研究院"
+      ],
+      "countryIds": [
+        "cn"
+      ],
+      "kind": "state_entity",
+      "notes": "中国航天科技集团有限公司；彩虹-4/彩虹-5 系列无人机由所属航天空气动力技术研究院（航天十一院）等研制。"
+    },
+    {
+      "id": "avic-general-aircraft",
+      "name": {
+        "zh": "中航通用飞机",
+        "en": "AVIC General Aircraft"
+      },
+      "aliases": [
+        "中航通飞",
+        "AVIC General Aircraft Co., Ltd.",
+        "中航通用飞机有限责任公司"
+      ],
+      "countryIds": [
+        "cn"
+      ],
+      "kind": "company",
+      "parentId": "avic",
+      "notes": "中国航空工业集团所属通用航空企业，AG600“鲲龙”水陆两栖飞机由中航通飞研制。"
+    },
+    {
+      "id": "beriev",
+      "name": {
+        "zh": "别里耶夫",
+        "en": "Beriev Aircraft Company"
+      },
+      "aliases": [
+        "Beriev",
+        "别里耶夫设计局",
+        "Beriev Design Bureau",
+        "塔甘罗格别里耶夫",
+        "OKB-49"
+      ],
+      "countryIds": [
+        "su",
+        "ru"
+      ],
+      "kind": "design_bureau",
+      "parentId": "united-aircraft-corporation",
+      "notes": "1934 年成立于塔甘罗格，以水上飞机和两栖飞机闻名；现为联合航空制造集团下属别里耶夫航空科技综合体。"
+    },
+    {
+      "id": "myasishchev",
+      "name": {
+        "zh": "米亚西舍夫",
+        "en": "Myasishchev Design Bureau"
+      },
+      "aliases": [
+        "Myasishchev",
+        "米亚西舍夫设计局",
+        "OKB-23",
+        "VM Myasishchev",
+        "米亚西谢夫"
+      ],
+      "countryIds": [
+        "su",
+        "ru"
+      ],
+      "kind": "design_bureau",
+      "parentId": "united-aircraft-corporation",
+      "notes": "前身为 OKB-23，1950 年代研制 M-4/3M 战略轰炸机，后转入高空侦察机、航天运输方案与轻型飞机；现为联合航空制造集团下属机构。"
+    },
+    {
+      "id": "lisunov",
+      "name": {
+        "zh": "里苏诺夫",
+        "en": "Lisunov"
+      },
+      "aliases": [
+        "Lisunov",
+        "里苏诺夫设计局",
+        "Lisunov OKB",
+        "OKB-22"
+      ],
+      "countryIds": [
+        "su"
+      ],
+      "kind": "design_bureau",
+      "notes": "苏联里苏诺夫设计局（OKB-22），以获得道格拉斯 DC-3 许可生产的 Li-2 运输机闻名。"
     }
   ]
 }

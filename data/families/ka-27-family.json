@@ -66,7 +66,18 @@
       "year": "1987",
       "status": "in-service",
       "summary": "舰载预警直升机（Ka-29RLD），1987年首飞、1995年服役。机腹装可旋转雷达天线，为舰队提供远程雷达警戒和目标指示，出口中国、印度等国。",
-      "sourceIds": ["f1", "f5"]
+      "sourceIds": ["f1", "f5"],
+      "aircraftId": "ka-31"
+    },
+    {
+      "id": "ka-32",
+      "designation": "Ka-32",
+      "designationEn": "Kamov Ka-32 (Helix-C)",
+      "year": "1973",
+      "status": "in-service",
+      "aircraftId": "ka-32",
+      "summary": "民用/通用型，1973年12月24日首飞、1980年批产。取消军用任务设备，改用于消防、吊装、海上补给和搜救，衍生出Ka-32T、Ka-32S、Ka-32A11BC等型别，出口30多个国家。",
+      "sourceIds": ["f7", "f8"]
     },
     {
       "id": "ka-27m",
@@ -128,6 +139,22 @@
       "url": "https://mail.rgantd.ru/news/pamyatnye-daty/ka-25-pervyy-sovetskiy-boevoy-vertolet/",
       "accessedAt": "2026-12-30",
       "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "Kamov Ka-32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-32",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f8",
+      "title": "Ка-32",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-32",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
     }
   ]
 }

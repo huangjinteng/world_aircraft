@@ -1,0 +1,103 @@
+{
+  "id": "il-4-family",
+  "name": {
+    "zh": "伊尔-4 远程轰炸机系列",
+    "en": "Ilyushin Il-4 family (Bob)"
+  },
+  "aliases": [
+    "Il-4 family",
+    "Il-4",
+    "DB-3F",
+    "ДБ-3Ф",
+    "Ил-4",
+    "Bob"
+  ],
+  "summary": "苏联伊留申设计局在 DB-3 基础上发展的远程轰炸/鱼雷轰炸机家族，1939年 DB-3F 原型首飞，1940年批产，1942年改称伊尔-4；包括基本轰炸型、海军鱼雷型 Il-4T、高空侦察型 Il-4TK 和战后照相侦察型等，是苏德战争时期苏联远程航空兵与海军航空兵的重要装备，1950年代初退役。",
+  "timeline": [
+    {
+      "id": "db-3f-prototype",
+      "designation": "DB-3F 原型（TsKB-30F）",
+      "designationEn": "Ilyushin DB-3F prototype",
+      "year": "1939",
+      "status": "prototype",
+      "summary": "1939年5月21日由弗拉基米尔·科基纳基首飞，装 M-88 发动机；通过国家试验后于1940年1月投产，1942年3月改称伊尔-4。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "il-4",
+      "designation": "伊尔-4（DB-3F）",
+      "designationEn": "Ilyushin Il-4",
+      "year": "1940",
+      "status": "retired",
+      "aircraftId": "il-4",
+      "summary": "1940年3月起交付部队的批产型，是苏联远程航空兵和海军航空兵的双发轰炸/鱼雷机主力；采用重新设计的机翼和加长机头，后期换装 M-88B 并加强自卫火力，总产量超过5,200架，1950年代初退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "il-4t",
+      "designation": "伊尔-4T（DB-3FT）",
+      "designationEn": "Ilyushin Il-4T / DB-3FT",
+      "status": "retired",
+      "summary": "海军航空兵的鱼雷型，可在机腹鱼雷架挂1枚45-36AN/AVA鱼雷或MAV-1水雷，拆下鱼雷架后仍可作普通轰炸机；1942年后由 DB-3T 改称 Il-4T。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "il-4tk",
+      "designation": "伊尔-4TK 高空侦察型",
+      "designationEn": "Ilyushin Il-4TK",
+      "year": "1942",
+      "status": "cancelled",
+      "summary": "1942年11月起以 Il-4 为基础改装的高空侦察型，采用两人增压座舱和带涡轮增压器的 M-88B 发动机；制造2架原型后因结果不理想、前线需求不足，于1943年11月终止。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "il-6",
+      "designation": "伊尔-6（Il-4 改进型）",
+      "designationEn": "Ilyushin Il-6",
+      "status": "cancelled",
+      "summary": "以柴油发动机和更重武器提升 Il-4 性能的改型，因发动机不可靠未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-4-aerophoto",
+      "designation": "伊尔-4 照相侦察型",
+      "designationEn": "Il-4 photo-reconnaissance",
+      "year": "1946",
+      "status": "retired",
+      "summary": "战后改装的照相侦察型，用于偏远地区航空摄影和测绘；部分 Il-4 还被改为运输和飞行试验平台。",
+      "sourceIds": [
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ил-4",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

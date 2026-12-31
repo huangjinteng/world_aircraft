@@ -1,0 +1,111 @@
+{
+  "id": "j-5-family",
+  "name": { "zh": "歼-5 系列", "en": "Shenyang J-5 family" },
+  "aliases": ["J-5", "歼-5", "歼-5 系列", "Fresco", "F-5"],
+  "summary": "中国在米格-17 基础上仿制发展的歼击机家族，以昼间型歼-5为基型，衍生出全天候型歼-5甲、双座教练型歼教-5以及鱼雷、侦察等改型；1956 年首飞，至 1959 年基型生产 767 架，曾长期担任国土防空主力，20 世纪末全部退役。",
+  "timeline": [
+    {
+      "id": "j-5",
+      "designation": "J-5",
+      "designationEn": "Shenyang J-5",
+      "year": "1956",
+      "status": "retired",
+      "aircraftId": "j-5",
+      "summary": "基型昼间歼击机，1956 年 7 月 19 日首飞、同年 9 月 27 日首批交付；至 1959 年 5 月共生产 767 架，装 1 门 37 mm 和 2 门 23 mm 机炮，翼下 2 个挂点可挂 100—250 kg 级炸弹，已退役。",
+      "sourceIds": ["f1", "f2", "f3", "f5", "f7"]
+    },
+    {
+      "id": "j-5a",
+      "designation": "J-5A（歼-5甲）",
+      "designationEn": "Shenyang J-5A",
+      "year": "1964",
+      "status": "retired",
+      "summary": "全天候/夜间截击型，成都飞机厂测绘仿制米格-17PF，1964 年 11 月 11 日首飞、同月定型；加粗前机身并加装截击雷达，武器改为 3 门 23 mm 机炮，1967 年停产；产量有 124 架与 300 余架两种说法。",
+      "sourceIds": ["f2", "f3", "f4"]
+    },
+    {
+      "id": "jj-5",
+      "designation": "JJ-5（歼教-5）",
+      "designationEn": "Chengdu JJ-5",
+      "year": "1966",
+      "status": "retired",
+      "summary": "在歼-5甲基础上发展的双座全天候喷气教练机，1966 年首飞，用于歼击机、强击机飞行员训练；至 1980 年代中期停产，中文资料称生产上千架，出口编号 FT-5。",
+      "sourceIds": ["f2", "f3", "f4"]
+    },
+    {
+      "id": "j-5-torpedo",
+      "designation": "J-5 鱼雷型",
+      "designationEn": "Shenyang J-5 torpedo bomber",
+      "status": "prototype",
+      "summary": "单机改装的鱼雷攻击试验型，拆除机炮、在机腹中线挂载一枚鱼雷并减少部分载油；试飞显示性能下降过大，未继续发展。",
+      "sourceIds": ["f2"]
+    },
+    {
+      "id": "jz-5",
+      "designation": "JZ-5（歼侦-5）",
+      "designationEn": "JZ-5 reconnaissance aircraft",
+      "year": "1972",
+      "status": "retired",
+      "summary": "在歼教-5 基础上改装的炮兵侦察校射机，1972 年 7 月开始改装，用于航空侦察、观察和校正弹着点；公开资料称 1975 年前后改装了 16 架。",
+      "sourceIds": ["f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "70年前，这架国产战机入列！",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/yaowen/2026/09-27/vrd0wGvr.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f2",
+      "title": "Shenyang J-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "歼-5",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f4",
+      "title": "歼5",
+      "publisher": "航空工业成飞",
+      "url": "https://cac.avic.com/c/2015-12-30/524171.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "中国国产歼击机发展之路",
+      "publisher": "中国军网·中国军事图片中心（来源：中新网）",
+      "url": "http://photo.81.cn/bqtk/2012-07/16/content_5573570_2.htm",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "歼侦-5",
+      "publisher": "百度百科",
+      "url": "https://baike.baidu.com/item/%E6%AD%BC%E4%BE%A6-5/18832530",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f7",
+      "title": "展品赏析 ▏首批国产战机有哪些?",
+      "publisher": "上海航宇科普中心",
+      "url": "https://shapcshicdc.cn/knowledge/16521.html",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

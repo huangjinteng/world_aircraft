@@ -1,0 +1,320 @@
+{
+  "id": "yak-15",
+  "familyId": "yak-15-family",
+  "name": {
+    "zh": "雅克-15",
+    "en": "Yakovlev Yak-15",
+    "aliases": [
+      "Yak-15",
+      "Як-15",
+      "Yak-Jumo",
+      "Yak-3-Jumo",
+      "Feather",
+      "雅克-15",
+      "雅克15"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "yakovlev",
+      "role": "prime",
+      "note": "雅科夫列夫设计局（OKB-115）研制。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1946-04-24",
+  "introduced": "1947",
+  "summary": "雅克-15是雅科夫列夫在雅克-3活塞战斗机机体上改装的苏联第一代单座喷气战斗机，1946年4月首飞、1947年服役，装一台 RD-10（Jumo 004 的苏联仿制型）涡喷发动机。由于速度、航程和可靠性限制，它主要用作飞行员喷气改装训练，1946—1947年生产280架，1950年代初退役。",
+  "overview": [
+    {
+      "text": "1945年4月，苏联决定由雅科夫列夫设计局研制单发喷气战斗机。为节省时间，设计局直接采用雅克-3的机体，拆除活塞发动机后在机头下方安装 Jumo 004（后改用苏制 RD-10）；发动机尾喷口位于座舱下方，因此保留了后三点起落架，并在机腹加装隔热屏，这一构型称为 Yak-Jumo 或 Yak-3-Jumo。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "1946年4月24日，Yak-Jumo 首飞；同年换装 RD-10 的雅克-15在图西诺航展亮相，并为1947年阅兵开始批产。早期“阅兵批次”取消武装、加装全容量机身油箱；正式生产型装2门23毫米 NS-23 机炮（每门60发），但厚机翼、短航程和发动机工作环境限制了飞行性能。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "雅克-15共生产280架，主要作为飞行员从活塞战斗机改装喷气机的过渡教练机使用，1947年5月有50架参加红场阅兵。它的双座教练改型 Yak-21 仅制成1架原型，改进的前三点起落架型 Yak-15U 则成为 Yak-17 的基础。1950年代初，雅克-15从苏联空军退役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气式战斗机",
+    "第一代喷气机",
+    "教练机",
+    "雅克-15",
+    "Yak-15",
+    "Feather",
+    "fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座喷气战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 9.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 2.27,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基数据。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 14.85,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 1852,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 2638,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基；俄文维基列正常起飞重量2,742 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 786,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高度上最大速度；俄文维基另列地面700 km/h、巡航689 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 689,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文维基数据。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 510,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基列作战航程，俄文维基列实用航程510 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基；俄文维基为13,350 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 21.6,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "英文维基数据。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 197,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "英文维基；俄文维基为184 kg/m²。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Klimov RD-10",
+      "type": "涡轮喷气发动机",
+      "thrustDry": {
+        "value": 8.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台；俄文维基列约900 kgf。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "notes": "RD-10 是德国 Junkers Jumo 004 的苏联仿制型；发动机安装在机头下方，喷口位于座舱下方。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式杆索操纵",
+    "features": [
+      "继承自雅克-3的机体与尾翼",
+      "后三点式起落架",
+      "发动机布置在座舱下方",
+      "无电传/增稳系统"
+    ],
+    "notes": "为容纳发动机，前机身重新设计，主翼前梁改为倒U形让位；尾翼和操纵布局沿用雅克-3。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "沿用雅克-3的主起落架；尾轮加装钢板弹簧减震，后期原型改用实心钢尾轮。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开资料未列外挂武器，按无对地挂载计为0。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "gun": "2× 23 mm NS-23 机炮（各60发）；早期阅兵批次无武装或仅装1门",
+    "weapons": [],
+    "notes": "该机以喷气改装训练为主；早期批次因机炮和无线电设备未定型而减装或取消武装。 标准型为纯机炮武装，无目录内可对应的导弹/炸弹/火箭，故武器列表留空；机炮见 gun 字段。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-15/hero.jpg",
+      "width": 2216,
+      "height": 1477,
+      "alt": "扎多罗日内技术博物馆展出的雅克-15喷气战斗机（37号）",
+      "caption": "2012年在扎多罗日内技术博物馆展出的雅克-15（37号），是已知唯一存世的雅克-15。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakolev_Yak-15_37_yellow_(8454539446).jpg",
+      "sourceTitle": "File:Yakolev Yak-15 37 yellow (8454539446).jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/yak-15/museum.jpg",
+      "width": 1000,
+      "height": 652,
+      "alt": "1993年莫斯科雅科夫列夫设计局博物馆内的雅克-15战斗机",
+      "caption": "1993年9月在莫斯科雅科夫列夫设计局博物馆拍摄的雅克-15；图片来自圣迭戈航空与太空博物馆档案。",
+      "author": "San Diego Air & Space Museum Archives",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Kak-15_Yakovlev_Yak-15_Yakovlev_Museum_Moscow_Sep93_1_(16963334888).jpg",
+      "sourceTitle": "File:Yakovlev Kak-15 Yakovlev Yak-15 Yakovlev Museum Moscow Sep93 1 (16963334888).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385519879"
+    },
+    {
+      "id": "s2",
+      "title": "Як-15",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

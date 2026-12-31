@@ -1,0 +1,300 @@
+{
+  "id": "il-114",
+  "familyId": "il-114-family",
+  "name": {
+    "zh": "伊尔-114",
+    "en": "Ilyushin Il-114",
+    "aliases": [
+      "Il-114",
+      "Il-114-100",
+      "Il-114-300",
+      "Il-114T",
+      "Ил-114",
+      "伊尔-114"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "ilyushin",
+      "role": "prime",
+      "note": "伊留申设计局研制；1992–2012年在塔什干航空生产联合体生产，Il-114-300 由俄罗斯卢霍维齐飞机厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1990-03-29",
+  "introduced": "1998-08-27",
+  "retired": "2018",
+  "summary": "伊尔-114是伊留申设计局研制的双发涡桨支线客机，用于替代 An-24，1990年3月29日首飞、1997年4月取得俄罗斯适航证，1998年8月27日由乌兹别克斯坦航空投入商业运营。它采用下单翼、可收放前三点起落架和两人制驾驶舱，标准载客64人，可在较短、设备较简单的跑道起降；受苏联解体、资金和可靠性问题影响仅生产约20架，2018年后退出定期客运。国产化改进型 Il-114-300 于2026年6月取得型号合格证，计划年底交付首批。",
+  "overview": [
+    {
+      "text": "1986年6月苏联航空工业部启动 An-24 后继机计划，伊留申提出的 Il-114 要求载客约60人、航程约1,000千米、速度约500千米/小时，并能在设备简单的机场起降。原型机1990年3月29日在茹科夫斯基首飞，第二架1991年12月首飞，但于1993年7月坠毁，项目一度失去国家资助；飞机1997年4月26日取得适航证，1992–2012年在塔什干生产，2012年因工厂破产停产。英文维基正文称共生产20架，信息框列22架；俄文资料也列20架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Il-114 为全金属下单翼布局，机翼、尾翼和翼根整流罩部分采用复合材料，装两台 TV7-117S 涡桨发动机（单台1,839千瓦）和六叶螺旋桨；驾驶舱两人制，配电子飞行仪表，客舱按2–2布局，标准载客64人。最大起飞重量23,500千克、最大商载6,500千克、最大速度500千米/小时、使用升限8,000米，最大燃油航程4,800千米、最大商载航程1,000千米。主操纵为机械式，起落架为可收放前三点式，配双缝襟翼。俄文资料指出，虽然该机面向设备较简单的地区设计，其型号合格证并不允许在土跑道起降。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Il-114 的主要用户为乌兹别克斯坦航空（6架，2018年5月前是该型唯一运营商）和俄罗斯维堡航空（2架，2010年停运），另有货运型 Il-114T 和换装 PW127H 涡桨的 Il-114-100。原生产型此后退出定期客运，仅剩伊留申设计局用于试验的少量机体。2014年后俄罗斯启动国产化改进型 Il-114-300：2020年12月16日由改装原型机首飞，2026年6月5日获俄罗斯联邦航空运输署型号合格证，计划2026年底交付首批、2027年投入商业运行。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "涡桨客机",
+    "伊尔-114",
+    "Il-114",
+    "伊留申",
+    "苏联民航",
+    "airliner",
+    "区域航空"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "两人制驾驶舱；客舱乘务员人数视构型而定。"
+    },
+    "passengers": {
+      "typical": 64,
+      "max": 64,
+      "note": "标准单级64座，2–2布局；Il-114-300 计划载客68人。"
+    },
+    "notes": "早期生产型部分采用外国内饰；客舱前后设行李舱，行李不放在客舱地板下。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 26.88,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 30,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 9.19,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 81.9,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基 Specifications 为基础型数据；Il-114-300 机长26.9米、翼展29.87米、机高9.05米。"
+  },
+  "weights": {
+    "empty": {
+      "value": 15000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Il-114 和 Il-114-100；Il-114-300 约13,700千克。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 23500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "最大商载6,500千克（Il-114-300 为6,800千克）；最大燃油容量8,360升。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大商载；此时航程约1,000千米。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 500,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 470,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "最大燃油；最大商载时约1,000千米。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基 Specifications 为基础型数据；俄文资料称巡航500千米/小时、实用航程1,000千米、升限6,000–7,200米。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Klimov TV7-117S",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 1839,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台1,839千瓦；Il-114-100 换装普惠加拿大 PW127H（同功率级），Il-114-300 装 TV7-117ST-01（约2,160千瓦）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "配六叶螺旋桨；Il-114-300 使用 Aerosila AV-112-114 螺旋桨和 TA-14-114 辅助动力装置。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式主操纵，配电子飞行仪表",
+    "features": [
+      "机械式主飞行操纵，由驾驶盘和脚蹬控制",
+      "两人制驾驶舱，配阴极射线管电子飞行仪表",
+      "双发涡桨、下单翼布局，带双缝襟翼",
+      "Il-114-300 换装 TsPNK-114M2 数字航电，可满足 ICAO II 类运行"
+    ],
+    "notes": "英文维基 Design 部分称主飞行操纵为机械式；Il-114-300 增加5块液晶显示器。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式起落架；机翼采用双缝襟翼，可在较短跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/il-114/hero.jpg",
+      "width": 2553,
+      "height": 1006,
+      "alt": "MAKS-2009 航展静态展示区的一架伊尔-114 双发涡桨客机，白色机身配蓝色腰线，机翼下发动机短舱和六叶螺旋桨清晰可见",
+      "caption": "2009年8月23日莫斯科 MAKS 航展上的伊尔-114 支线客机。",
+      "author": "Нирваньчик（Wikimedia Commons）",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_Il_114_at_the_MAKS-2009_(01).jpg",
+      "sourceTitle": "File:Ilyushin Il 114 at the MAKS-2009 (01).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/il-114/flight.jpg",
+      "width": 1199,
+      "height": 818,
+      "alt": "维堡航空新涂装的伊尔-114 停在机场，白色机身带红色和蓝色条纹，双发涡桨和下单翼布局清晰可见",
+      "caption": "俄罗斯维堡航空的伊尔-114（新涂装），2007年6月摄。",
+      "author": "Sergey Riabsev（Russian AviaPhoto Team）",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vyborg_Ilyushin_ll-114_new_livery.jpg",
+      "sourceTitle": "File:Vyborg Ilyushin ll-114 new livery.jpg"
+    },
+    {
+      "id": "siberia",
+      "type": "photo",
+      "src": "/media/aircraft/il-114/siberia.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "一架伊尔-114 双发涡桨客机放下起落架在空中飞行，机身带红白蓝涂装，机翼下两台涡桨发动机清晰可见",
+      "caption": "俄罗斯哈巴罗夫斯克新机场附近飞行中的伊尔-114，2010年6月摄。",
+      "author": "Vladimir Galkin",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BB%D1%8C%D1%8E%D1%88%D0%B8%D0%BD_%D0%98%D0%BB-114_2053800109%2C_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_-_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_RP22506.jpg",
+      "sourceTitle": "File:Ильюшин Ил-114 2053800109, Хабаровск - Новый RP22506.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ilyushin Il-114",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-114",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ил-114",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-114",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "mi-4-family",
+  "name": {
+    "zh": "Mi-4 系列",
+    "en": "Mil Mi-4 family"
+  },
+  "aliases": [
+    "Mi-4",
+    "Hound",
+    "米-4",
+    "Harbin Z-5",
+    "直-5"
+  ],
+  "summary": "苏联第一种大规模装备的运输直升机家族，以单发活塞动力的 Mi-4 基本型为核心，衍生出突击运输、武装、反潜、扫雷、民航和特种任务型，并被授权生产为中国的 Z-5。",
+  "timeline": [
+    {
+      "id": "mi-4",
+      "designation": "Mi-4",
+      "designationEn": "Mil Mi-4 Hound-A",
+      "year": "1952",
+      "status": "in-service",
+      "aircraftId": "mi-4",
+      "summary": "基本运输型，1952 年 6 月 3 日首飞、1953 年进入苏军服役；装一台 ASh-82V 活塞发动机，可载 16 名士兵或 1,600 kg 货物。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-4a",
+      "designation": "Mi-4A",
+      "status": "retired",
+      "summary": "突击运输型，是军用型中产量较大的型别；俄文资料所列的 Mi-4 性能数据多以 Mi-4A 为基准。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-4av",
+      "designation": "Mi-4AV",
+      "year": "1967",
+      "status": "retired",
+      "summary": "1967 年改装的武装型，装 K-4V 武器系统，含 4 枚 9M17M“方阵”反坦克导弹和 6 个 UB-16-57U 火箭巢，共改装 185 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-4m",
+      "designation": "Mi-4M",
+      "designationEn": "Mi-4M Hound-C",
+      "status": "retired",
+      "summary": "反潜型，装“库尔斯-M”搜索雷达、“巴库”水声站和搜救艇；后期 Mi-4MR 换装“红宝石-V”雷达。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-4p",
+      "designation": "Mi-4P",
+      "status": "retired",
+      "summary": "民航客运型，可载 8–11 名乘客或 8 副担架，采用方形客舱窗；另有 VIP 型 Mi-4S“Salon”。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-4bt",
+      "designation": "Mi-4BT",
+      "status": "retired",
+      "summary": "带浮筒的扫雷型，可拖曳扫雷具。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "harbin-z-5",
+      "designation": "哈尔滨 Z-5",
+      "designationEn": "Harbin Z-5",
+      "status": "retired",
+      "summary": "中国授权生产的 Mi-4 仿制型，累计生产 500 余架，曾广泛装备解放军空军、海军和陆军航空兵。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ми-4",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

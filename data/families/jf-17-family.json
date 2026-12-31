@@ -1,0 +1,131 @@
+{
+  "id": "jf-17-family",
+  "name": { "zh": "JF-17“枭龙”系列", "en": "PAC/CAC JF-17 Thunder family" },
+  "aliases": ["JF-17", "枭龙", "Thunder", "FC-1", "Xiaolong", "Super-7"],
+  "summary": "中巴联合研制的单发轻型多用途战斗机家族，由FC-1/“超级七”项目发展而来，历经Block 1、Block 2、双座JF-17B到配装有源相控阵雷达的Block 3，并正在推进JF-17 PFX改进计划。",
+  "timeline": [
+    {
+      "id": "super-7",
+      "designation": "Super-7",
+      "designationEn": "Chengdu/Grumman Super-7",
+      "year": "1988",
+      "status": "cancelled",
+      "summary": "1988年中美合作的F-7改进研究，由格鲁曼与成都飞机工业集团开展初步设计；1989年后因制裁中止，其工作转入1991年启动的FC-1（JF-17）项目。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "fc-1",
+      "designation": "FC-1 / JF-17 原型机",
+      "designationEn": "FC-1 / JF-17 prototype",
+      "year": "2003",
+      "status": "prototype",
+      "summary": "中巴联合研制的FC-1/JF-17于2003年8月25日首飞，PT-01原型机同年5月31日出厂；此后完成多轮改进，2007年开始小批量交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jf-17-block-1",
+      "designation": "JF-17 Block 1",
+      "designationEn": "JF-17 Block 1 Thunder",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "2007年3月首批小批量飞机交付巴基斯坦空军，2010年首个作战中队（第26“黑蜘蛛”中队）成军；PAC累计生产50架Block 1，配KLJ-7机械扫描雷达。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "jf-17-block-2",
+      "designation": "JF-17 Block 2",
+      "designationEn": "JF-17 Block 2 Thunder",
+      "year": "2013",
+      "status": "in-service",
+      "summary": "2013年12月开始生产，2015年2月首飞；增加空中受油能力，改进雷达、航电、数据链和电子战，PAC共生产62架Block 2（含26架双座JF-17B）。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "jf-17b",
+      "designation": "JF-17B",
+      "designationEn": "JF-17B two-seat Thunder",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "双座型，2017年4月27日在成都首飞，2018至2020年共生产26架（成都4架、卡姆拉22架），用于改装训练、战斗入门训练、对地攻击和侦察。",
+      "sourceIds": ["f1", "f3"]
+    },
+    {
+      "id": "jf-17-block-3",
+      "designation": "JF-17 Block 3",
+      "designationEn": "JF-17 Block 3 / JF-17C Thunder",
+      "year": "2019",
+      "status": "in-service",
+      "aircraftId": "jf-17-block-3",
+      "summary": "2019年12月15日首飞，2020年12月30日在卡姆拉开始批产，2023年3月首批入役第16“黑豹”中队；配KLJ-7A有源相控阵雷达、RD-93MA发动机和全权限数字电传，增加机颌挂点，整合PL-10E、PL-15E等武器。阿塞拜疆2024年签署采购协议并接收首批飞机，2025年公开亮相，成为第四个用户。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f5", "f7"]
+    },
+    {
+      "id": "jf-17-pfx",
+      "designation": "JF-17 PFX（Block 4）",
+      "designationEn": "JF-17 PFX (Pakistan Fighter Experimental)",
+      "year": "2024",
+      "status": "planned",
+      "summary": "2024年11月IDEAS展首次公开模型，巴基斯坦空军称其为4.5+代，计划在本十年末完成研制；拟换装新雷达、远程空空导弹和更强的电子战系统。",
+      "sourceIds": ["f6"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "CAC/PAC JF-17 Thunder",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1394152158"
+    },
+    {
+      "id": "f2",
+      "title": "Pakistan’s JF-17 Block III Fighter Jet Makes Maiden Flight",
+      "publisher": "The Diplomat",
+      "url": "https://thediplomat.com/2020/01/pakistans-jf-17-block-iii-fighter-jet-makes-maiden-flight/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f3",
+      "title": "Block III Thunder Makes International Debut",
+      "publisher": "Aviation International News (AIN)",
+      "url": "https://www.ainonline.com/aviation-news/defense/2023-11-13/block-iii-thunder-makes-international-debut",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "Update: Pakistan shows JF-17 Block III fitted with PL-15 missiles for first time",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/update-pakistan-shows-jf-17-block-iii-fitted-with-pl-15-missiles-for-first-time",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Azerbaijan confirms JF-17 fighter acceptance with Baku flypast",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/2025/11/azerbaijan-confirms-jf-17-fighter-acceptance-with-baku-flypast/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "Pakistan unveils JF-17 PFX fighter",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/pakistan-unveils-jf-17-pfx-fighter",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "ADEX 2024: Azerbaijani JF-17 delivery announced",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/adex-2024-azerbaijani-jf-17-delivery-announced",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

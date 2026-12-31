@@ -1,0 +1,123 @@
+{
+  "id": "z-19-family",
+  "name": {
+    "zh": "直-19 系列",
+    "en": "Harbin Z-19 family"
+  },
+  "aliases": ["Z-19 系列", "武直-19 系列", "Black Whirlwind family"],
+  "summary": "直-19 是哈飞在直-9W 基础上发展的双座轻型侦察/攻击直升机，采用串列座舱、涵道尾桨和桅顶毫米波雷达，与直-10 形成轻重搭配；后续发展出装毫米波雷达和导弹逼近告警系统的改进型，以及出口型直-19E。",
+  "timeline": [
+    {
+      "id": "z-19-prototype",
+      "designation": "直-19 原型机",
+      "designationEn": "Harbin Z-19 prototype",
+      "year": "2010",
+      "status": "prototype",
+      "summary": "直-19 原型机于 2010 年 7 月首飞；该机在直-9W 基础上改为串列双座、窄机身和专用武装直升机布局，保留四叶主旋翼与涵道尾桨。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "z-19",
+      "designation": "直-19“黑旋风”",
+      "designationEn": "Harbin Z-19",
+      "year": "2011",
+      "status": "in-service",
+      "aircraftId": "z-19",
+      "summary": "生产/服役型，2011 年起陆续装备陆军航空兵；2012 年 11 月珠海航展上被航空工业正式命名为“黑旋风”。不装机炮，依靠 4 个短翼挂点携带反坦克导弹、空空导弹和火箭。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "z-19e",
+      "designation": "直-19E",
+      "designationEn": "Harbin Z-19E",
+      "year": "2017",
+      "status": "testing",
+      "summary": "出口型，2017 年 5 月 18 日在哈尔滨首飞，2018 年 10 月通过整机鉴定审查；采用后三点不可收放式起落架，最大起飞重量 4,250 kg，任务设备可按客户需求调整。截至 2026 年未见公开确认的出口用户。",
+      "sourceIds": ["f4", "f5", "f6"]
+    },
+    {
+      "id": "z-19-radar",
+      "designation": "直-19 毫米波雷达改进型",
+      "designationEn": "Harbin Z-19 with mast-mounted radar",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "公开报道称部分直-19 在旋翼顶部加装毫米波火控雷达（“长弓版”），可提供目标搜索、跟踪与态势信息并引导武器；该配置的官方型号编号未公布。",
+      "sourceIds": ["f1", "f8"]
+    },
+    {
+      "id": "z-19-maws",
+      "designation": "直-19 告警升级型",
+      "designationEn": "Harbin Z-19 with missile approach warning",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "2018 年央视公开画面显示，部分直-19 加装导弹逼近告警系统（MAWS），以提高威胁告警与对抗能力；该改型的批次、数量与正式编号均未公开。",
+      "sourceIds": ["f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Harbin Z-19",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-19",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "直-19",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-19",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "陆军“明星装备”亮相直博会，看点来啦！",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/2019zt/2017-09/15/content_9623589_2.htm",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "直19E出口型武装直升机首飞成功",
+      "publisher": "央广网",
+      "url": "http://china.cnr.cn/NewsFeeds/20170518/t20170518_523762358.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "发布|直19E出口型武装直升机首飞成功",
+      "publisher": "中国军网",
+      "url": "http://www.81.cn/jwsj/2017-05/18/content_7607819.htm",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f6",
+      "title": "直19E型武装直升机通过整机鉴定审查",
+      "publisher": "国务院国资委（来源：中国航空工业集团）",
+      "url": "http://www.sasac.gov.cn/n2588025/n2588124/c9669397/content.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f7",
+      "title": "我直19改进版增加导弹逼近告警系统 成未来主力武直",
+      "publisher": "新浪军事（环球时报）",
+      "url": "https://mil.sina.cn/zgjq/2018-10-04/detail-ifxeuwws0814411.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "直19装上长弓雷达倍增的不止是战斗力 技术领先美军",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/sd/2017-09-21/detail-ifymesii4649510.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

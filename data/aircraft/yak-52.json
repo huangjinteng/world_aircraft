@@ -1,0 +1,279 @@
+{
+  "id": "yak-52",
+  "familyId": "yak-52-family",
+  "name": {
+    "zh": "雅克-52",
+    "en": "Yakovlev Yak-52",
+    "aliases": [
+      "Yak-52",
+      "Як-52",
+      "Iak-52",
+      "雅克-52",
+      "雅克52"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "yakovlev",
+      "role": "prime",
+      "note": "雅科夫列夫设计局（OKB-115）研制；罗马尼亚 Aerostar 按许可证生产 Iak-52 系列（未单独建档）。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1976",
+  "introduced": "1979",
+  "summary": "雅克-52是雅科夫列夫在雅克-50基础上发展的串列双座初级/特技教练机，装一台 M-14P 星形活塞发动机，1976年首飞、1979年服役。它采用全金属结构、可收放前三点起落架和+7/−5 g过载设计，主要在苏联 DOSAAF 使用，并由罗马尼亚 Aerostar 按许可证生产，至今仍有大量民间和军方用户。",
+  "overview": [
+    {
+      "text": "雅克-52由单座特技机雅克-50发展而来，1976年首飞，1979年开始用于苏联 DOSAAF 的军民飞行训练。飞机采用串列双座、全金属结构和 M-14P 九缸星形活塞发动机（360 hp），座舱、起落架和操纵布局借鉴了战后早期喷气教练机的设计。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "机身采用半硬壳与钢管混合结构；起落架为可收放前三点式，收起后仍部分外露，以增加阻力并保护机腹迫降。发动机驱动两叶可变距木/玻璃钢桨；燃油和滑油系统允许倒飞约2分钟，全机过载限制+7/−5 g，滚转率可超过180°/s，能完成 Aresti 目录中的全部特技动作。起落架、襟翼、刹车和发动机起动均由气动系统驱动。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "雅克-52除苏联/俄罗斯和乌克兰军队外，也出口多国用于初级训练和特技飞行；罗马尼亚 Aerostar 按许可证生产 Iak-52 及西方化改型（Iak-52W/TW），生产持续至1998年。2003年起俄罗斯推出雅克-52M改进型，换装 M-14Kh 发动机、三叶桨和 SKZ-94MYA 应急离机系统；标准雅克-52不带武装。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "教练机",
+    "特技飞行",
+    "初级教练机",
+    "雅克-52",
+    "Yak-52",
+    "DOSAAF",
+    "trainer"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "串列双座，学员和教员各一。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "教练机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 7.745,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 15,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 1015,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 1305,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 285,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面；俄文维基列1,000米高度270 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 190,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "1,000米高度经济巡航。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 550,
+      "unit": "km",
+      "basis": "reported",
+      "note": "500米高度；俄文维基列465 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 4000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 5,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "英文维基985 ft/min，折算约5.0 m/s；俄文维基列地面7.5 m/s。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Vedeneyev M-14P",
+      "type": "九缸星形气冷活塞发动机",
+      "power": {
+        "value": 268,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "360 hp；驱动两叶可变距木/玻璃钢螺旋桨。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式杆索操纵（串列双座，前后舱重复操纵）",
+    "features": [
+      "串列双座，前后舱均可操纵",
+      "可收放前三点式起落架",
+      "气动起落架/襟翼/刹车/发动机起动",
+      "特技飞行过载限制+7/−5 g"
+    ],
+    "notes": "操纵杆和脚蹬为机械传动，后座教员可接管；倒飞燃油/滑油系统可持续约2分钟。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点可收放，收上后主轮仍部分外露；部分出口改型 Iak-52TW 改为后三点式。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-52/hero.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "雅克-52教练机（RA-3085K）",
+      "caption": "雅克-52（RA-3085K，2007年摄）。",
+      "author": "Erik Coekelberghs",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakkes_Yak-52_RA-3085K.jpg",
+      "sourceTitle": "File:Yakkes Yak-52 RA-3085K.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/yak-52/museum.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "库宾卡展出的雅克-52教练机",
+      "caption": "2008年在库宾卡展出的雅克-52教练机。",
+      "author": "Dmitry A. Mottl",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-52.jpg",
+      "sourceTitle": "File:Yakovlev Yak-52.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-52",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-52",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1376032020"
+    },
+    {
+      "id": "s2",
+      "title": "Як-52",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-52",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

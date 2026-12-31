@@ -1,0 +1,277 @@
+{
+  "id": "tu-134",
+  "familyId": "tu-134-family",
+  "name": {
+    "zh": "图-134",
+    "en": "Tupolev Tu-134",
+    "aliases": [
+      "Tu-134",
+      "图-134",
+      "Tu-124A",
+      "Crusty"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局在图-124 基础上发展；由哈尔科夫航空生产联合体批产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1963-07-29",
+  "introduced": "1967-09-09",
+  "summary": "图-134（北约代号 Crusty）是苏联图波列夫设计局在图-124 基础上发展的双发窄体短程客机，1963 年首飞、1967 年投入定期航线，共生产 854 架。它采用尾置发动机和 T 形尾翼，早期型保留领航员玻璃机头，广泛出口华约国家；俄罗斯民航于 2019 年终止客运，目前仅高丽航空的 2 架图-134B-3 和少数军用飞机还在有限使用。",
+  "overview": [
+    {
+      "text": "图-134 不是全新设计，而是对图-124 的深度改进：1960 年 8 月 1 日苏联部长会议批准“图-124A”方案，设计局将机身加长、发动机移到机身尾部、尾翼改为 T 形，1963 年制造两架原型机，同年 7 月 29 日首飞，1965—1966 年间获得图-134 的正式编号；1966 年起在哈尔科夫航空生产联合体批产，最初计划 56 座，后改为 64–72 座。生产持续到 1984 年（个别改装机到 1989 年），共制造 854 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-134 采用两台尾置 D-30 涡扇发动机、T 形尾翼和 35° 后掠翼，机身直径 2.9 米，主起落架为四轮小车并收入机翼短舱。早期型保留供领航员使用的玻璃机头；图-134A 换装带反推的 D-30 第二系列、机身加长到 37.1 米、载客增至 76 人；1980 年的图-134B 改用“Groza-134”雷达机头、取消领航员，载客 80 人，机组降至 3 人。该机以能在未铺装跑道起降著称，共在 42 个国家使用过。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏联民航于 1967 年 9 月 9 日首次将图-134投入定期航线，1968 年起出口东德、波兰和匈牙利，它也是苏联第一种获得国际民航组织认证、可执飞国际航线的客机。2002 年国际民航组织提高噪声标准后，图-134被多数西欧机场拒之门外；俄罗斯民航 2019 年 5 月完成最后一次客运飞行。除客运型外，还发展出要员专机图-134AK、航天员训练机、教练型图-134UBL/Sh 和侦察/农业型等；目前仅朝鲜高丽航空的图-134B-3 等极少量飞机仍在飞行。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "窄体客机",
+    "图波列夫",
+    "Tu-134",
+    "Crusty",
+    "苏联民航"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 5,
+      "note": "规格表列飞行机组 3–5 人，另有 3–4 名乘务员；图-134B 减至 3 人。"
+    },
+    "passengers": {
+      "typical": 76,
+      "max": 84,
+      "note": "初始型 64→72 座；图-134A 为 76 座（出口/后期布置 84 座）；图-134B 为 80 座。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 37.1,
+      "unit": "m",
+      "basis": "reported",
+      "note": "技术数据采用图-134A；初始图-134 机长 35 m，图-134A 加长至 37.1 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 29.01,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 9.02,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 127.3,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 27960,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 47600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "图-134A 最大起飞重量 47,600 kg；英文 Wikipedia 规格表另列 Gross weight 47,000 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 950,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 850,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文 Wikipedia 规格表列 1,900–3,000 km（取决于商载）；俄文 Wikipedia 称图-134A 最大商载航程约 2,100 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3200,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文 Wikipedia 规格表；俄文 Wikipedia 给图-134A 转场航程约 2,770 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12100,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Soloviev D-30-II",
+      "type": "双转子涡轮风扇发动机",
+      "thrustDry": {
+        "value": 66.68,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台推力；图-134 早期型用 D-30 第一系列（约 61.8 kN）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "D-30-II 带反推装置；后期图-134A-3/B-3 使用 D-30 第三系列（约 67.9 kN）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（方向舵液压助力）",
+    "features": [
+      "升降舵与副翼无助力机械操纵",
+      "方向舵装 ГУ-108Д 液压助力器",
+      "两余度偏航阻尼器 ДР-134М",
+      "可调水平安定面"
+    ],
+    "note": "图-134 是苏联第一种在方向舵上采用硬式连杆加液压助力、取消钢索传动的喷气客机；升降舵和副翼仍为无助力机械操纵。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；主起落架为四轮小车，收入机翼下方的专用短舱，前起落架收入机身；可适应土跑道。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-134/hero.jpg",
+      "width": 1200,
+      "height": 835,
+      "alt": "图-134B-3 客机",
+      "caption": "一架图-134B-3 客机（2011 年摄）。",
+      "author": "Dmitry Terekhov",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tu-134B-3_(5406784565).jpg",
+      "sourceTitle": "File:Tu-134B-3 (5406784565).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-134/flight.jpg",
+      "width": 3264,
+      "height": 2448,
+      "alt": "摩尔多瓦基希讷乌机场前的图-134 纪念机",
+      "caption": "摩尔多瓦基希讷乌机场前的图-134 纪念机（2018 年摄）。",
+      "author": "Labunskyi",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%A3-134_%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D0%B5%D0%B2.jpg",
+      "sourceTitle": "File:ТУ-134 Кишинев.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-134",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-134",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-134",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-134",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

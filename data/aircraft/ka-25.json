@@ -1,0 +1,254 @@
+{
+  "id": "ka-25",
+  "familyId": "ka-25-family",
+  "name": {
+    "zh": "卡莫夫 Ka-25",
+    "en": "Kamov Ka-25",
+    "aliases": [
+      "Ka-25",
+      "卡-25",
+      "Hormone",
+      "激素",
+      "Ka-25BSh",
+      "Ka-20"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "kamov",
+      "role": "designer",
+      "note": "卡莫夫设计局研制；批产由库梅尔陶航空生产厂承担（该厂未在组织目录中单列）。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1961",
+  "summary": "Ka-25（北约代号 Hormone）是苏联卡莫夫设计局为苏联海军研制的舰载共轴双旋翼直升机，1961 年首飞，是苏联第一代专用舰载反潜直升机。它采用紧凑的共轴反转旋翼和可折叠桨叶，发展出反潜型 Ka-25BSh、导弹中继制导型 Ka-25Ts 和搜救型 Ka-25PS，1970 年代后逐步被 Ka-27 系列取代。",
+  "overview": [
+    {
+      "text": "1950 年代末，苏联海军新服役的直升机舰艇急需专用的反潜直升机。卡莫夫设计局于 1958 年获得生产任务，先以 Ka-20 验证机试验座舱和共轴旋翼布局，Ka-20 于 1961 年图希诺航展首次公开。定型后的 Ka-25 增加了任务设备、防腐处理和舰载设备，1961 年实现首飞，成为苏联海军第一种批量装备的舰载反潜直升机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Ka-25 采用两副三叶共轴反转旋翼，没有尾桨，装两台 GTD-3F 涡轴发动机；四叶主旋翼可自动折叠，机轮配有应急充气浮筒，前轮可向后收起以减少对机头雷达的遮挡。反潜型配雷达、吊放声呐和拖曳磁探仪，可携带鱼雷、核/常规深水炸弹；紧凑的机身使其能放入舰上有顶机库。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Ka-25 的主要型别包括 Ka-25BSh 反潜型、Ka-25Ts 超视距目标指示型、Ka-25PS 搜救型和 Ka-25K 民用起重型，另有扫雷型 Ka-25BShZ 等。它长期装备苏联海军，并出口印度、叙利亚、越南、保加利亚等国。1980 年代起，Ka-27 系列逐步取代了 Ka-25，目前各用户已基本退役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "舰载直升机",
+    "反潜直升机",
+    "共轴双旋翼",
+    "Ka-25",
+    "Hormone",
+    "卡-25",
+    "苏联海军"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 4
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 9.75,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机身长；不含旋翼与尾部。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 15.74,
+      "unit": "m",
+      "basis": "reported",
+      "note": "两副三叶共轴反转旋翼，每副直径 15.74 m；主旋翼总面积 389.2 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5.37,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "共轴双旋翼、无尾桨；桨叶可自动折叠以适应舰上机库。"
+  },
+  "weights": {
+    "empty": {
+      "value": 4765,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 7500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文资料列为正常起飞重量 7,500 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 209,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 193,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 400,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 3350,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Glushenkov GTD-3F",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 671,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 671 kW（900 hp）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力机械式共轴旋翼操纵",
+    "features": [
+      "共轴反转三叶旋翼，无尾桨",
+      "桨叶可自动折叠，适合舰上有顶机库",
+      "自动总距混合器，偏航时保持总升力",
+      "舰载防腐设计与机轮浮筒"
+    ],
+    "notes": "总距差动实现偏航，自动混合器补偿扭转与升力变化。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "四轮前三点式：两个前轮、两个主轮",
+    "notes": "前轮向后收起以减少对机头雷达的干扰；机轮配应急充气浮筒。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ka-25/hero.jpg",
+      "width": 3888,
+      "height": 2592,
+      "alt": "莫尼诺中央空军博物馆展出的苏联海军卡-25 反潜直升机",
+      "caption": "莫尼诺中央空军博物馆展出的苏联海军 Ka-25（2006 年）。",
+      "author": "Bernhard Gröhl",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-25_Hormon.JPG",
+      "sourceTitle": "File:Kamov Ka-25 Hormon.JPG"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/ka-25/photo-2.jpg",
+      "width": 4134,
+      "height": 2700,
+      "alt": "基辅乌克兰国家航空博物馆展出的卡-25PL 反潜直升机",
+      "caption": "基辅乌克兰国家航空博物馆展出的 Ka-25PL 反潜直升机（2017 年）。",
+      "author": "Mosbatho",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamov_Ka-25_at_Ukraine_State_Aviation_Museum.jpg",
+      "sourceTitle": "File:Kamov Ka-25 at Ukraine State Aviation Museum.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kamov Ka-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-25",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ка-25",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-25",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

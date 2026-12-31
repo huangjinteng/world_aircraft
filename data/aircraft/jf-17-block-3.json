@@ -1,0 +1,325 @@
+{
+  "id": "jf-17-block-3",
+  "familyId": "jf-17-family",
+  "name": {
+    "zh": "JF-17 Block 3“枭龙”",
+    "en": "JF-17 Block 3 Thunder",
+    "aliases": ["JF-17", "JF-17 Block III", "JF-17C", "FC-1", "枭龙", "Thunder"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["pk", "cn"],
+  "organizations": [
+    {
+      "id": "pakistan-aeronautical-complex",
+      "role": "prime",
+      "note": "巴基斯坦航空综合企业（PAC）卡姆拉工厂负责总装和约58%的机体结构，是该项目巴方主承包商。"
+    },
+    {
+      "id": "chengdu-aircraft",
+      "role": "partner",
+      "note": "成都飞机工业集团（CAC）负责中方研制、约42%的机体结构（含中后机身）及供应链；Block 3原型机在成都首飞。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2019-12-15",
+  "introduced": "2023-03",
+  "summary": "JF-17 Block 3（JF-17C）是中巴联合研制的单发轻型多用途战斗机最新量产型，2019年12月15日首飞，2023年3月起在巴基斯坦空军服役。该型换装KLJ-7A有源相控阵雷达和RD-93MA发动机，增加机颌挂点，可挂PL-10E、PL-15E、PL-12/SD-10等武器。",
+  "overview": [
+    {
+      "text": "JF-17由巴基斯坦航空综合企业（PAC）与中国成都飞机工业集团（CAC）联合研制，源于1990年代的FC-1计划，前身为中美合作的超-7（Super-7）研究。Block 1于2007年开始交付，Block 2于2013年投产并增加空中受油能力；Block 3原型机于2019年12月15日在成都首飞，2020年12月30日在卡姆拉开始批产，2023年3月首批入役巴基斯坦空军第16“黑豹”中队。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "Block 3为单座单发、翼根前缘边条加中等后掠三角翼布局，装一台克里莫夫RD-93MA加力涡扇发动机（加力推力约91.2 kN，早期Block 1/2使用约84.4 kN的RD-93）。该型换装KLJ-7A液冷有源相控阵雷达、宽角全息平显、头盔显示/瞄准系统和红外搜索跟踪装置，采用全权限三轴数字电传飞控；挂点由7个增至8个，最大外挂3,400 kg，机炮为1门23 mm GSh-23双管炮。",
+      "sourceIds": ["s1", "s3"]
+    },
+    {
+      "text": "Block 3可挂PL-10E近距红外成像导弹、PL-15E远程雷达制导空空导弹和PL-12/SD-10A中距弹，并能使用C-802AK反舰导弹（YJ-83K的外贸型）、LS-6制导滑翔炸弹等对面武器。2025年5月，巴基斯坦空军首次公开Block 3挂载4枚PL-15导弹的影像，翼尖同时挂有PL-10近距弹。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "生产方面，PAC已生产50架Block 1和62架Block 2（含26架双座JF-17B），随后转入Block 3批产；巴基斯坦空军对Block 3的订购规模公开报道为50架。据2026年公开报道，JF-17系列累计产量已超过200架。2026年公开状态为：Block 3在巴基斯坦空军继续服役，并已开始出口。阿塞拜疆于2024年签署Block 3采购协议，同年9月宣布接收首批飞机，2025年11月阅兵中至少5架公开亮相，成为JF-17系列继巴基斯坦、缅甸、尼日利亚之后的第四个用户。巴基斯坦空军还在推进定位4.5+代的JF-17 PFX（Block 4）计划，2024年11月首次公开模型，预计本十年末完成研制。",
+      "sourceIds": ["s1", "s3", "s5", "s6", "s7"]
+    }
+  ],
+  "tags": ["轻型多用途战斗机", "单发", "有源相控阵雷达", "中巴合作", "枭龙", "JF-17", "multirole", "AESA"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.33,
+      "unit": "m",
+      "basis": "reported",
+      "note": "采用英文维基JF-17 Block 3规格表数据；部分公开资料另列14.93 m。",
+      "sourceIds": ["s1"]
+    },
+    "wingspan": {
+      "value": 9.44,
+      "unit": "m",
+      "basis": "reported",
+      "note": "另有9.45 m的常见公开值。",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 4.57,
+      "unit": "m",
+      "basis": "reported",
+      "note": "另有4.72 m的常见公开值。",
+      "sourceIds": ["s1"]
+    },
+    "wingArea": {
+      "value": 24.43,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "notes": "不同来源对JF-17的机长、机高和空重存在差异，可能对应不同批次或构型；此处采用英文维基Block 3规格表数据并标注常见替代值。"
+  },
+  "weights": {
+    "empty": {
+      "value": 7965,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基Block 3规格表值（引PAC资料）；早期公开资料多列约6,500 kg，可能对应早期批次或不同构型，差异较大。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 13500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "PAC公布值；英文维基早期条目及部分资料列12,700 kg，可能对应早期批次或不同构型。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "Block 3内部燃油公开值约2,449 kg（3,000 L），可挂3个副油箱；不同来源的载荷与燃油数据不完全一致。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1910,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "采用Block 3规格表的Mach 1.8（1,910 km/h）；公开资料另有Mach 1.6等较低数值，可能对应不同构型或高度。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 3482,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱转场航程；机内燃油转场航程约1,800 km。",
+      "sourceIds": ["s1"]
+    },
+    "combatRadius": {
+      "value": 900,
+      "unit": "km",
+      "basis": "reported",
+      "note": "机内燃油作战半径公开值；带副油箱可达约1,741 km。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 16916,
+      "unit": "m",
+      "basis": "reported",
+      "note": "约55,500 ft，英文维基引PAC数据。",
+      "sourceIds": ["s1"]
+    },
+    "rateOfClimb": {
+      "value": 300,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": ["s1"]
+    },
+    "thrustToWeight": {
+      "value": 1.07,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "英文维基所引PAC数据；该值与空重、燃油和推力取值有关，早期资料另有约0.95等数值。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；图示仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "克里莫夫 RD-93MA",
+      "type": "带加力涡扇发动机（配备FADEC）",
+      "thrustAfterburner": {
+        "value": 91.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "英文维基Block 3规格表所列加力推力；早期Block 1/2的RD-93约84.4 kN。",
+        "sourceIds": ["s1"]
+      },
+      "notes": "Block 3使用RD-93MA；另有报道称后续可能换装中国WS-13“泰山”发动机，但尚未见量产确认。",
+      "sourceIds": ["s1", "s5"]
+    }
+  ],
+  "flightControl": {
+    "system": "全权限三轴四余度数字电传飞控",
+    "features": ["全权限三轴数字电传操纵", "翼根前缘边条（LERX）与中等后掠三角翼", "前缘缝翼/襟翼自动调节以改善机动性"],
+    "notes": "公开资料称Block 3采用全权限三轴四余度数字电传；早期型被认为采用俯仰四余度、滚转/偏航二余度体制，具体构型以PAC公布资料为准。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，前轮可转向，液压刹车带防滑系统；陆基型，无舰载拦阻钩。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Block 3公开最大外挂载荷；包含武器、吊舱和副油箱。",
+      "sourceIds": ["s1"]
+    },
+    "hardpoints": 8,
+    "gun": "1× 23 mm GSh-23 双管机炮",
+    "weapons": [
+      {
+        "weaponId": "pl-10",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "PL-10E成像红外近距空空导弹，配合头盔显示/瞄准系统使用；Block 3整合该弹的公开报道可追溯至2021年。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "pl-15",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "PL-15/PL-15E主动雷达制导远程空空导弹；2025年5月巴基斯坦空军首次公开Block 3挂载4枚PL-15的影像。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "pl-12",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "PL-12/SD-10A主动雷达制导中距空空导弹。",
+        "sourceIds": ["s1"]
+      },
+      {
+        "weaponId": "yj-83k",
+        "roles": ["anti-ship"],
+        "integration": "integrated",
+        "notes": "YJ-83K系列空射反舰导弹；巴基斯坦空军使用其外贸型C-802AK，2023年迪拜航展静态展示中可见。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "ls-6",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "LS-6系列卫星制导滑翔炸弹（如LS-6/500）。",
+        "sourceIds": ["s1"]
+      }
+    ],
+    "notes": "Block 3共8个挂点（2个翼尖、4个翼下、1个机腹、1个机颌），最大外挂3,400 kg；另可挂副油箱、瞄准/电子战吊舱以及CM-400AKG、Ra'ad、LD-10、GBU-12等武器，部分未在taxonomy白名单中单列。",
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "media": [
+    {
+      "id": "jf-17-block-3-paf",
+      "type": "photo",
+      "src": "/media/aircraft/jf-17-block-3/jf-17-block-3-paf.jpg",
+      "width": 1280,
+      "height": 731,
+      "alt": "巴基斯坦空军 JF-17 Block III 战斗机（机号 323）地面展示，翼下挂有副油箱",
+      "caption": "巴基斯坦空军 JF-17 Block III（机号 323）地面静态展示；该型换装 KLJ-7A 有源相控阵雷达与宽角平显。",
+      "author": "TunaFish Spotting",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakistan_Air_Force_JF-17_Thunder_Block_III.jpg",
+      "sourceTitle": "File:Pakistan Air Force JF-17 Thunder Block III.jpg"
+    },
+    {
+      "id": "jf-17c-azerbaijan-front",
+      "type": "photo",
+      "src": "/media/aircraft/jf-17-block-3/jf-17c-azerbaijan-front.jpg",
+      "width": 1280,
+      "height": 811,
+      "alt": "阿塞拜疆空军 JF-17C（JF-17 Block 3）正面静态展示，机前地面陈列多型机载武器",
+      "caption": "阿塞拜疆空军接收的 JF-17C（JF-17 Block 3 出口型）正面展示，机身前方陈列多型机载武器（2024 年 9 月 25 日）。",
+      "author": "Press Service of the President of the Republic of Azerbaijan",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JF-17C_in_the_Azerbaijani_service_03.jpg",
+      "sourceTitle": "File:JF-17C in the Azerbaijani service 03.jpg"
+    },
+    {
+      "id": "jf-17c-azerbaijan-cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/jf-17-block-3/jf-17c-azerbaijan-cockpit.jpg",
+      "width": 1280,
+      "height": 860,
+      "alt": "JF-17C（JF-17 Block 3）座舱盖打开，一名飞行员坐在座舱内，阿塞拜疆官员与地勤人员在机旁查看",
+      "caption": "JF-17C（JF-17 Block 3）座舱盖打开、飞行员就座的画面；阿塞拜疆方面在 2024 年 9 月的接收展示活动中查看座舱。",
+      "author": "Press Service of the President of the Republic of Azerbaijan",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JF-17C_in_the_Azerbaijani_service_01.jpg",
+      "sourceTitle": "File:JF-17C in the Azerbaijani service 01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CAC/PAC JF-17 Thunder",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1394152158"
+    },
+    {
+      "id": "s2",
+      "title": "Pakistan’s JF-17 Block III Fighter Jet Makes Maiden Flight",
+      "publisher": "The Diplomat",
+      "url": "https://thediplomat.com/2020/01/pakistans-jf-17-block-iii-fighter-jet-makes-maiden-flight/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s3",
+      "title": "Block III Thunder Makes International Debut",
+      "publisher": "Aviation International News (AIN)",
+      "url": "https://www.ainonline.com/aviation-news/defense/2023-11-13/block-iii-thunder-makes-international-debut",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Update: Pakistan shows JF-17 Block III fitted with PL-15 missiles for first time",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/update-pakistan-shows-jf-17-block-iii-fitted-with-pl-15-missiles-for-first-time",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Azerbaijan confirms JF-17 fighter acceptance with Baku flypast",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/2025/11/azerbaijan-confirms-jf-17-fighter-acceptance-with-baku-flypast/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Pakistan unveils JF-17 PFX fighter",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/pakistan-unveils-jf-17-pfx-fighter",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "ADEX 2024: Azerbaijani JF-17 delivery announced",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/adex-2024-azerbaijani-jf-17-delivery-announced",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "tu-204-family",
+  "name": {
+    "zh": "图-204/214 家族：俄罗斯双发窄体客机",
+    "en": "Tupolev Tu-204 / Tu-214 family"
+  },
+  "aliases": [
+    "图-204系列",
+    "图-214系列",
+    "Tu-204 family",
+    "Tu-214 family",
+    "Tu-204/214"
+  ],
+  "summary": "苏联解体前后由图波列夫研制的双发窄体干线客机家族，图-204 在乌里扬诺夫斯克生产，图-214 则在喀山生产；两者共享机翼、航电和 PS-90A/RB211 动力，发展出货运型、增程型、缩短型图-204-300、图-204SM 以及以图-214 为平台的多种政府/特种任务改型。",
+  "timeline": [
+    {
+      "id": "tu-204",
+      "designation": "图-204",
+      "designationEn": "Tupolev Tu-204",
+      "year": "1989",
+      "status": "in-service",
+      "summary": "基本型，1989 年 1 月 2 日首飞，1995/1996 年投入商业运营；装 2 台 PS-90A 涡扇发动机，单级 210 座，采用电传飞控和玻璃座舱；由乌里扬诺夫斯克“航空之星”生产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-204-100",
+      "designation": "图-204-100",
+      "designationEn": "Tupolev Tu-204-100",
+      "year": "1995",
+      "status": "in-service",
+      "summary": "初始批产型，1995 年 1 月取证，装 PS-90A 发动机和俄制航电，最大商载 21 吨；并发展出图-204-100C 货机型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-204-120",
+      "designation": "图-204-120 / -220",
+      "designationEn": "Tupolev Tu-204-120",
+      "year": "1998",
+      "status": "retired",
+      "summary": "改用两台 Rolls-Royce RB211-535E4 发动机和西方航电的出口型，1998 年 11 月由埃及开罗航空首次接收；含增重型 -220 及相应货机型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-204-300",
+      "designation": "图-204-300（图-234）",
+      "designationEn": "Tupolev Tu-204-300",
+      "status": "in-service",
+      "summary": "缩短约 6 m 的增程型，可装 PS-90A2 发动机；最大起飞重量 107.5 t 的重型版本载 166 人时航程约 9,300 km，另有 89 t 的短程版本，由罗斯亚特种飞行队、朝鲜高丽航空等使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-204sm",
+      "designation": "图-204SM",
+      "designationEn": "Tupolev Tu-204SM",
+      "year": "2010",
+      "status": "cancelled",
+      "summary": "两员制驾驶舱、PS-90A2 发动机和升级客舱的改进型，2010 年 12 月 29 日首飞；至 2019 年未交付用户，项目实际冻结。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-214",
+      "designation": "图-214",
+      "designationEn": "Tupolev Tu-214",
+      "year": "1996",
+      "status": "in-service",
+      "aircraftId": "tu-214",
+      "summary": "图-204 的增重远程型（原图-204-200），由喀山航空生产联合体生产，1996 年 3 月 21 日首飞，2001 年投入运营；最大起飞重量 110.75 吨，载客 180–210 人，并发展出大量特种任务改型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-214on",
+      "designation": "图-214ON",
+      "designationEn": "Tupolev Tu-214ON",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "开放天空/战略观察型，装数字航摄系统、侧视合成孔径雷达、红外和电视设备；首架 2011 年首飞，2013/2014 年交付俄国防部，2021 年后继续用于军事观察飞行。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-214r",
+      "designation": "图-214R",
+      "designationEn": "Tupolev Tu-214R",
+      "year": "2013",
+      "status": "in-service",
+      "summary": "特种电子侦察/信号情报型，装 MRC-411 多情报载荷，2013 年 MAKS 首次公开，2015 年两架进行试飞，2016 年后部署叙利亚并据报道形成作战能力。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-204",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-204",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-214",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-214",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "an-140-family",
+  "name": {
+    "zh": "安-140 家族",
+    "en": "Antonov An-140 family"
+  },
+  "aliases": [
+    "An-140",
+    "安-140",
+    "An-140-100",
+    "IrAn-140"
+  ],
+  "summary": "安-140家族从乌克兰研制的52座涡桨支线客机出发，发展出 An-140-100、伊朗 IrAn-140 和军用运输/海上巡逻方案，生产横跨乌克兰、俄罗斯和伊朗。",
+  "timeline": [
+    {
+      "id": "an-140",
+      "designation": "An-140",
+      "designationEn": "Antonov An-140",
+      "year": "1997",
+      "status": "in-service",
+      "aircraftId": "an-140",
+      "summary": "1997年9月17日首飞的52座涡桨支线客机，用于取代 An-24；在哈尔科夫、萨马拉和伊斯法罕生产或组装，2016年停产。共建造33架，截至2022年只有9架活跃。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-140-100",
+      "designation": "An-140-100",
+      "designationEn": "Antonov An-140-100",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "2004年起取代基本型投产的改进型，翼展加长约1米，增大燃油并在航电、内饰和系统上作了200多项修改；最大起飞重量提高到21,500千克，可作客运、军用和特殊任务平台。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-140t",
+      "designation": "An-140T / An-140S",
+      "designationEn": "Antonov An-140T / An-140S",
+      "year": "2013",
+      "status": "cancelled",
+      "summary": "在 An-140-100 基础上发展的军用运输型，带尾部装卸坡道；2013年计划交付俄国防部，2014年因俄乌关系恶化被俄罗斯放弃，改推 Il-112。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-140mp",
+      "designation": "An-140MP",
+      "designationEn": "Antonov An-140MP",
+      "year": "2004",
+      "status": "planned",
+      "summary": "2004年提出的海上巡逻型方案，拟装搜索雷达、光电转塔、机炮和火箭弹发射装置，但未投产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "iran-140",
+      "designation": "IrAn-140 Faraz",
+      "designationEn": "HESA IrAn-140 Faraz",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "伊朗 HESA 按许可组装的 An-140，2000年起在伊斯法罕生产，使用乌克兰和伊朗部件；2014年事故后伊朗曾停飞，后经伊朗民航组织认证恢复。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "hesa-simourgh",
+      "designation": "HESA Simourgh",
+      "designationEn": "HESA Simourgh",
+      "year": "2022",
+      "status": "prototype",
+      "summary": "2022年5月伊朗公开展示的运输机，基于 IrAn-140 改进，尾部、机翼和机身有改动并增加货舱坡道，可载6吨货物或兵员。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-140",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-140",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1386903770"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-140",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-140",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

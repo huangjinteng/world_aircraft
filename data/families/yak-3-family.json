@@ -1,0 +1,125 @@
+{
+  "id": "yak-3-family",
+  "name": {
+    "zh": "雅克-3 家族",
+    "en": "Yak-3 family"
+  },
+  "aliases": [
+    "Yak-3 family",
+    "Yak-3 series",
+    "雅克-3系列",
+    "Як-3"
+  ],
+  "summary": "苏联雅科夫列夫设计局在雅克-1基础上发展的轻型活塞式战斗机家族，以1943年雅克-1M原型为起点，经历雅克-3批产型及 VK-107A、雅克-3P、雅克-3U、雅克-3RD 等改型，是二战后期苏联最轻巧灵活的格斗战斗机之一。",
+  "timeline": [
+    {
+      "id": "yak-3",
+      "designation": "雅克-3",
+      "designationEn": "Yakovlev Yak-3",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "yak-3",
+      "summary": "1943年2月28日由雅克-1M原型首飞，1944年6月进入服役；装 VK-105PF2、1门 ShVAK 和2挺 UBS，1944年3月至1946年8月共生产4,848架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-3-vk107a",
+      "designation": "雅克-3（VK-107A）",
+      "designationEn": "Yakovlev Yak-3 (VK-107A)",
+      "year": "1945",
+      "status": "retired",
+      "summary": "换装1,230 kW VK-107A 和2门 B-20 机炮，1945—1946年生产48架全金属飞机；性能优异，但发动机过热问题限制了使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-3p",
+      "designation": "雅克-3P",
+      "designationEn": "Yakovlev Yak-3P",
+      "year": "1945",
+      "status": "retired",
+      "summary": "1945年4月起生产的3门 B-20 机炮型，至1946年中生产596架，未参加二战。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-3t",
+      "designation": "雅克-3T",
+      "designationEn": "Yakovlev Yak-3T",
+      "year": "1945",
+      "status": "prototype",
+      "summary": "装1门37毫米 N-37 和2门20毫米 B-20S 的“坦克克星”试验型；为容纳重炮座舱后移0.4米，发动机过热问题未解决，未离原型阶段。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-3rd",
+      "designation": "雅克-3RD（雅克-3D）",
+      "designationEn": "Yakovlev Yak-3RD",
+      "year": "1945",
+      "status": "prototype",
+      "summary": "尾部加装2.9 kN 液体火箭发动机的混合动力试验机，1945年5月11日达到782 km/h（7,800米）；同年8月16日试飞失事，项目随后放弃。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-3pd",
+      "designation": "雅克-3PD",
+      "designationEn": "Yakovlev Yak-3PD",
+      "year": "1944",
+      "status": "prototype",
+      "summary": "装 VK-105PD 发动机和1门23毫米 NS-23 机炮的高空截击型，试飞中达到13,300米；因发动机不可靠未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-3u",
+      "designation": "雅克-3U",
+      "designationEn": "Yakovlev Yak-3U",
+      "year": "1945",
+      "status": "prototype",
+      "summary": "换装1,380 kW ASh-82FN 星形发动机的改型，翼展增加20 cm、机翼前移22 cm、座舱抬高8 cm；原型达到682 km/h（6,000米），因战后才完成而未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-3uti",
+      "designation": "雅克-3UTI",
+      "designationEn": "Yakovlev Yak-3UTI",
+      "year": "1946",
+      "status": "prototype",
+      "summary": "基于雅克-3U、换装 ASh-21 星形发动机的双座教练型，后来成为雅克-11教练机的原型。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385253998"
+    },
+    {
+      "id": "f2",
+      "title": "Як-3",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

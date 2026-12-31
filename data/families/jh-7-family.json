@@ -1,0 +1,132 @@
+{
+  "id": "jh-7-family",
+  "name": { "zh": "歼轰-7“飞豹”系列", "en": "Xian JH-7 family" },
+  "aliases": ["JH-7", "歼轰-7", "飞豹", "Flying Leopard", "Flounder", "FBC-1"],
+  "summary": "西安飞机工业集团研制的双座双发超音速歼击轰炸机家族，自1988年“飞豹”首飞后发展出JH-7A、JH-7AII/A2等改型，并衍生FBC-1系列外贸编号；JH-7A/A2至今仍在中国空军和海军航空兵服役。",
+  "timeline": [
+    {
+      "id": "h-7",
+      "designation": "H-7",
+      "designationEn": "Xian H-7",
+      "year": "1977",
+      "status": "cancelled",
+      "summary": "1970年代西安飞机设计研究所为空军论证的战术轰炸型，与海军型JH-7并行推进；1982年后JH-7成为研制重点，H-7计划最终取消。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jh-7",
+      "designation": "JH-7",
+      "designationEn": "Xian JH-7 Flying Leopard",
+      "year": "1988",
+      "status": "retired",
+      "aircraftId": "jh-7",
+      "summary": "1988年12月14日首飞，1994年进入海军航空兵服役；基本型采用7个挂点、最大外挂约6,500 kg，已退出一线。JH-7系列累计生产约270架，生产线约在2017年结束。",
+      "sourceIds": ["f1", "f2", "f3", "f4", "f7"]
+    },
+    {
+      "id": "fbc-1",
+      "designation": "FBC-1 Flying Leopard",
+      "designationEn": "FBC-1 Flying Leopard",
+      "year": "1998",
+      "status": "unknown",
+      "summary": "JH-7的出口编号，1998年珠海航展首次以实机公开；Flight International称FBC-1仅指出口型，未获确认的出口订单。",
+      "sourceIds": ["f1", "f4"]
+    },
+    {
+      "id": "jh-7a",
+      "designation": "JH-7A",
+      "designationEn": "Xian JH-7A Flying Leopard II",
+      "year": "2002",
+      "status": "in-service",
+      "aircraftId": "jh-7a",
+      "summary": "2002年7月1日首飞，2004年起进入海军航空兵和空军；换装JL-10A雷达、全数字电传和综合航电，挂点增至9个、最大载弹9,000 kg，是JH-7系列现役主力。",
+      "sourceIds": ["f1", "f2", "f3", "f5"]
+    },
+    {
+      "id": "fbc-1a",
+      "designation": "FBC-1A / FBC-1M Flying Leopard II",
+      "designationEn": "FBC-1A / FBC-1M Flying Leopard II",
+      "status": "unknown",
+      "summary": "JH-7A的外贸编号，英文资料多写作FBC-1M“飞豹II”；公开资料未见确认的出口客户。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "jh-7a2",
+      "designation": "JH-7A2（JH-7AII）",
+      "designationEn": "JH-7A2 / JH-7AII",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "2019年8月随空军参加“航空飞镖”竞赛首次出现型号名称，2021年珠海航展以展板形式公开；基于JH-7A升级任务计算机和武器接口，可挂防区外空面导弹、激光制导炸弹和布撒器。",
+      "sourceIds": ["f5", "f6", "f7"]
+    },
+    {
+      "id": "jh-7b",
+      "designation": "JH-7B",
+      "designationEn": "JH-7B",
+      "year": "2012",
+      "status": "cancelled",
+      "summary": "2012年首飞的深度改进型，据公开报道加强机翼和飞控系统以挂载重型超音速反舰导弹；因成本上升、气动性能无明显改善及歼-16量产等因素未进入量产，项目取消。",
+      "sourceIds": ["f3", "f7"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Xi'an JH-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_JH-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385764062"
+    },
+    {
+      "id": "f2",
+      "title": "1988年“飞豹”歼击轰炸机首飞成功",
+      "publisher": "中国航空工业集团有限公司（AVIC）",
+      "url": "https://www.avic.com/c/2026-04-08/642415.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "殲轟-7",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AE%B2%E8%BD%9F-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "96155746"
+    },
+    {
+      "id": "f4",
+      "title": "China reveals 'secret' 20-year-old fighter bomber",
+      "publisher": "FlightGlobal（Flight International）",
+      "url": "https://www.flightglobal.com/archive/1998/11/china-reveals-secret-20-year-old-fighter-bomber/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f5",
+      "title": "Upgraded JH-7 fighter-bomber in service with PLAAF",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/upgraded-jh-7-fighter-bomber-in-service-with-plaaf",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "PLA introduces JH-7A2 fighter bomber at Airshow China; updated version carries extra surface attack weapons",
+      "publisher": "People's Daily（Global Times）",
+      "url": "https://peoplesdaily.pdnews.cn/china/er/30001185586",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "国际军事赛 陆改良歼轰-7AⅡ上阵",
+      "publisher": "旺报 / 中时新闻网",
+      "url": "https://www.chinatimes.com/cn/newspapers/20190819000073-260301?chdtv",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

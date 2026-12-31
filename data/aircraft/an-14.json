@@ -1,0 +1,317 @@
+{
+  "id": "an-14",
+  "familyId": "an-14-family",
+  "name": {
+    "zh": "安-14",
+    "en": "Antonov An-14 Pchelka",
+    "aliases": [
+      "An-14",
+      "安-14",
+      "Pchelka",
+      "Bdzhilka",
+      "Little Bee",
+      "Clod"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；1965年起在阿尔谢尼耶夫第166厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1958-03-15",
+  "introduced": "1966",
+  "summary": "安-14“小蜜蜂”是安东诺夫设计局研制的双发轻型短距起降多用途运输机，1958年3月15日首飞，1965年起在阿尔谢尼耶夫批量生产，共建造约332架，1966年开始交付。它可作支线客机、货运、农业、救护和军用联络机，但未能取代安-2；大部分已退役，仅少量私人或收藏机仍可飞行。",
+  "overview": [
+    {
+      "text": "1950年代安东诺夫设计局着手研制一种能在短小土跑道起降、易于驾驶的轻型通用飞机。An-14 原型于1958年3月15日首飞；由于 An-10 项目占用设计力量和原型自身问题，投产延后，1965年改由阿尔谢尼耶夫第166厂生产，1966年开始交付。生产持续到1970年代初，共约332架，未能替代更成功的 An-2。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "An-14采用带斜撑的高置机翼、两台 AI-14RF 星形活塞发动机和固定前三点起落架，机翼前缘缝翼可自动伸出，尾翼两端装有双垂直安定面。客舱可载6–8人或720千克货物，后部货门便于装卸；农业型可装1,000升药箱和喷杆，救护型可放6副担架。飞机还可换装滑橇，适合偏远地区使用。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "安东诺夫还试制了可收放起落架的 An-14B、涡桨动力的 An-14M 和装气垫起落架的 An-14Sh 等改型，其中 An-14M 后来发展为 An-28。An-14 曾出口东德、保加利亚、阿富汗、蒙古等国，苏联民航和空军也有使用；由于载重和速度有限，逐步被 An-28 等机型取代，只有少量飞机还在私人或博物馆手中。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型运输机",
+    "短距起降",
+    "An-14",
+    "安-14",
+    "Pchelka",
+    "Clod",
+    "安东诺夫",
+    "STOL"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2,
+      "note": "英文规格列2人；俄文资料列1人，右座可作为教员或第二飞行员"
+    },
+    "passengers": {
+      "typical": 6,
+      "max": 8,
+      "note": "典型6–8名乘客；俄文资料列7–9人"
+    },
+    "notes": "客舱可快速改为货运、农业喷洒或医疗救护布局。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.36,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 21.99,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列22 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.63,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文资料列4.36 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 39.72,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2600,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；正常起飞重量3,450 kg，俄文资料列最大起飞重量3,630 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "不同改型和任务配置下重量有差异。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 720,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "基本型可用商载720 kg；俄文资料列600 kg，720 kg需相应增加滑跑距离。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "农业型可用1,000升药箱和喷杆；救护型可放6副担架。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 210,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料列200–210 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 180,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料列170–180 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 650,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列680 km（7名乘客或600 kg货物）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 5.3,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "notes": "短距起降性能对载重、风速和跑道条件敏感；起飞滑跑约100–110 m，着陆滑跑约110 m。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ivchenko AI-14RF",
+      "type": "9缸星形气冷活塞发动机",
+      "power": {
+        "value": 220,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台300 hp（约220 kW）；俄文资料同值。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "三叶变距螺旋桨；早期原型使用240 hp 的 AI-14。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": [
+      "自动前缘缝翼",
+      "分裂式襟翼",
+      "未采用电传飞控"
+    ],
+    "notes": "机翼前缘缝翼和分裂式襟翼由飞行状态自动或机械控制，使飞机在低速下保持较好的操纵性。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "wheelConfig": "固定前三点式；可换装滑橇",
+    "notes": "量产型起落架不可收；An-14B 改型试验过可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-14/hero.jpg",
+      "width": 2304,
+      "height": 1536,
+      "alt": "莫尼诺中央空军博物馆保存的安-14A（01红），可见高置机翼、双发星形发动机和双垂直尾翼",
+      "caption": "莫尼诺中央空军博物馆保存的安-14A（01红），2012年。",
+      "author": "Aeroprints.com",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_Red_Antonov_An.14A_Russian_Air_Force_(7985634953).jpg",
+      "sourceTitle": "File:01 Red Antonov An.14A Russian Air Force (7985634953).jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/an-14/museum.jpg",
+      "width": 4416,
+      "height": 3312,
+      "alt": "保加利亚布尔加斯航空博物馆展出的安-14（LZ-7001），机身为原始巴尔干航空涂装",
+      "caption": "保加利亚布尔加斯航空博物馆展出的安-14（LZ-7001，原巴尔干航空涂装）。",
+      "author": "Komtelec1",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_14_plane_registration_LZ-7001.jpg",
+      "sourceTitle": "File:An 14 plane registration LZ-7001.jpg"
+    },
+    {
+      "id": "historic",
+      "type": "photo",
+      "src": "/media/aircraft/an-14/historic.jpg",
+      "width": 800,
+      "height": 533,
+      "alt": "安-14（CCCP-81550）在乌克兰机场的历史照片，机身白色、机翼带红星",
+      "caption": "安-14（CCCP-81550）的历史照片，摄于乌克兰（San Diego Air & Space Museum 档案）。",
+      "author": "San Diego Air & Space Museum",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An-14_(%D0%A1%D0%A1%D0%A1%D0%A0-81550).jpg",
+      "sourceTitle": "File:An-14 (СССР-81550).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-14",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1353019718"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-14",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-14",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

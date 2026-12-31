@@ -1,0 +1,268 @@
+{
+  "id": "be-6",
+  "familyId": "be-6-family",
+  "name": {
+    "zh": "别里耶夫 Be-6",
+    "en": "Beriev Be-6",
+    "aliases": [
+      "Be-6",
+      "别-6",
+      "Madge",
+      "Type 34",
+      "LL-143",
+      "Qing-6",
+      "青-6"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "beriev",
+      "role": "prime",
+      "note": "别里耶夫设计局（OKB-49，后为塔甘罗格别里耶夫航空科技综合体）研制。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1949",
+  "summary": "别里耶夫 Be-6（北约代号 Madge）是苏联在 1940 年代末研制的双发活塞式水上飞行艇，采用海鸥翼、双垂尾和船式机身，承担远程海上侦察、巡逻、反潜、布雷与运输等任务。1949 年首飞并在塔甘罗格批产，共约 123 架，1960 年代末陆续退役；中国曾接收该机，后来换装涡桨发动机并改称 Qing-6。",
+  "overview": [
+    {
+      "text": "二战期间苏联海军依靠租借的PBY“卡塔琳娜”等水上飞机执行远程巡逻，战后需要国产的同级装备。别里耶夫设计局先以 LL-143 原型验证方案，1945 年 3 月首飞；定型后的 Be-6 换装 ASH-73TK 星形活塞发动机。英文维基记录首飞为 1949 年、1949–1957 年生产 123 架，俄文维基则记 1951 年通过国家试验、1952–1957 年批产，首飞与批产年份的说法存在差异。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Be-6 为全金属结构，方向舵和副翼仍用蒙布；海鸥翼上装两台星形活塞发动机，翼下浮筒各分四个水密隔舱，船身也由水密隔板分为八个舱室，双椭圆垂尾分别装在平尾两端。机头、背部及尾部炮塔共装 5 门 23 毫米 NR-23 机炮；翼下和机身挂架可携带常规炸弹、水雷，或两枚鱼雷，俄文资料给出的最大炸弹/水雷挂载约 4,400 kg。机内还可载约 40 名人员或 4 吨货物，雷达与轰炸瞄准设备使其具备夜间和复杂气象条件下的搜索、攻击能力。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Be-6 主要装备苏联海军航空兵，先后衍生出搜索救护的 Be-6SS、反潜的 Be-6PLO 以及用于极地运输的无武装型。苏联海军的使用延续到 1960 年代末；1959–1960 年前后约 20 架转交中国海军，1970 年代因原发动机备件不足而换装国产涡桨发动机，改称 Qing-6。现存机体可在基辅、俄罗斯北莫尔斯克以及北京、青岛等地的博物馆或纪念地见到。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "水上飞行艇",
+    "反潜巡逻",
+    "活塞发动机",
+    "别里耶夫",
+    "Be-6",
+    "Madge"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 8,
+      "max": 8
+    },
+    "troops": {
+      "max": 40,
+      "note": "可载约 40 名全副武装人员，或改作 4 吨货物运输。"
+    },
+    "notes": "机组 8 人：正副驾驶、领航员、机械师、无线电员、雷达操作员及两名炮手。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 23.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 33,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 7.64,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 120,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "俄文资料给出机长 23.565 m，与英文维基的 23.5 m 略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 18827,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 29000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文资料给出的正常起飞重量约 23,460 kg、最大起飞重量 28,300–28,850 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 414,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "1,800 m 高度；海平面为 377 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 280,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "2,000 m 高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4800,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 6100,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "爬升至 5,000 m 约需 20 分钟；俄文资料记最大航程可达 5,000 km。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shvetsov ASh-73TK",
+      "type": "18 缸气冷星形活塞发动机",
+      "power": {
+        "value": 1800,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约 2,400 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "四叶 V-3BA-5 恒速螺旋桨；发动机安装在机翼弯折处。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（钢索与拉杆）",
+    "features": [
+      "双套驾驶操纵",
+      "机械式主操纵",
+      "AP-5 自动驾驶仪"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "float",
+    "retractable": false,
+    "notes": "船身水上起降，无常规机轮起落架；在陆地转运时使用可拆卸的轮式拖车。翼下装有不可收放的支撑浮筒。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/be-6/hero.jpg",
+      "width": 1600,
+      "height": 1066,
+      "alt": "停放在顿努兹拉夫（叶夫帕托里亚）的别里耶夫 Be-6 水上飞行艇",
+      "caption": "停放在克里米亚顿努兹拉夫的 Be-6 水上飞行艇，2006 年摄。",
+      "author": "Vyacheslav Stepanyuchenko",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Be-6-2006Donuzlav.jpg",
+      "sourceTitle": "File:Be-6-2006Donuzlav.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/be-6/flight.jpg",
+      "width": 550,
+      "height": 414,
+      "alt": "美国海军 A-4B 天鹰攻击机在日空域附近拦截苏联海军 Be-6 水上飞行艇",
+      "caption": "1964 年美国海军 A-4B 天鹰攻击机在日军以北空域拦截苏联海军 Be-6，照片中 Be-6 位于画面下方。",
+      "author": "USN",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-4B_VA-93_intercepts_Be-6_off_Japan_1964.jpg",
+      "sourceTitle": "File:A-4B VA-93 intercepts Be-6 off Japan 1964.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Beriev Be-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_Be-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Бе-6",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

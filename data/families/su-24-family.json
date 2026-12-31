@@ -1,0 +1,132 @@
+{
+  "id": "su-24-family",
+  "name": {
+    "zh": "苏-24家族：击剑者",
+    "en": "Su-24 family (Fencer)"
+  },
+  "aliases": [
+    "苏-24系列",
+    "Su-24 family",
+    "Su-24",
+    "Fencer",
+    "击剑者",
+    "Су-24"
+  ],
+  "summary": "苏霍伊研制的全天候超音速战术轰炸机家族，从 1967 年首飞的 T-6 起步，1970 年改出变后掠翼布局，1975 年 Su-24 服役；主要型别有 Su-24M、Su-24M2、出口型 Su-24MK，以及 Su-24MR 侦察型和 Su-24MP 电子战型，至今仍在多国服役。",
+  "timeline": [
+    {
+      "id": "t-6-1",
+      "designation": "T-6-1（Su-24 首架原型）",
+      "designationEn": "Sukhoi T-6-1",
+      "year": "1967",
+      "status": "prototype",
+      "summary": "1967 年 7 月 2 日首飞，采用三角翼、两台 R-27 发动机和 4 台 RD-36-35 升力发动机；当年 10 月换装 AL-21F 并取消升力发动机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "t-6-2i",
+      "designation": "T-6-2I（变后掠翼原型）",
+      "designationEn": "Sukhoi T-6-2I",
+      "year": "1970",
+      "status": "prototype",
+      "summary": "改用变后掠翼的首架原型，1970 年 1 月 17 日首飞；此后国家试验持续到 1974 年，形成 Su-24 的最终布局。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-24",
+      "designation": "Su-24（T-6）",
+      "designationEn": "Sukhoi Su-24 (Fencer-A/B/C)",
+      "year": "1975",
+      "status": "retired",
+      "summary": "首种生产型，1971 年 12 月 31 日首架生产型首飞，1975 年 2 月 4 日正式服役，1971–1983 年生产约 500 架；苏联／俄罗斯自用型于 2016 年 8 月 31 日全部退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-24m",
+      "designation": "Su-24M（T-6M）",
+      "designationEn": "Sukhoi Su-24M (Fencer-D)",
+      "year": "1979",
+      "status": "in-service",
+      "aircraftId": "su-24m",
+      "summary": "主要改进型，1979 年 6 月 20 日首架生产型首飞，1983 年服役，1981–1993 年生产约 770 架；加装空中受油探头、PNS-24M 导航攻击系统和 Kaira-24 激光/电视瞄准系统。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-24mr",
+      "designation": "Su-24MR（T-6MR）",
+      "designationEn": "Sukhoi Su-24MR (Fencer-E)",
+      "year": "1980",
+      "status": "in-service",
+      "summary": "专用战术侦察型，1980 年 7 月 25 日以 T-6MR-26 首飞、1983 年 4 月 13 日以 Su-24MR 首飞；保留地形跟踪雷达，取消攻击雷达、激光/电视系统和机炮，改裝照相、侧视雷达和红外侦察设备，1983–1993 年生产 130 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-24mp",
+      "designation": "Su-24MP（T-6MP）",
+      "designationEn": "Sukhoi Su-24MP (Fencer-F)",
+      "year": "1980",
+      "status": "unknown",
+      "summary": "专用电子侦察/干扰型，1980 年 3 月 14 日以 T-6MP-25 首飞、1983 年 4 月 7 日以 Su-24MP 首飞；保留机炮和 R-60 自卫导弹能力，仅生产 10 架，现役状态未见公开明确说明。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-24mk",
+      "designation": "Su-24MK",
+      "designationEn": "Sukhoi Su-24MK (Fencer-D)",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "出口型，1987 年 5 月 30 日以 T-6MK 首飞、1988 年 5 月 17 日以 Su-24MK 首飞，1988–1992 年生产；出口阿尔及利亚、伊拉克、利比亚、叙利亚，伊拉克部分飞机后来飞往伊朗。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-24m2",
+      "designation": "Su-24M2",
+      "designationEn": "Sukhoi Su-24M2",
+      "year": "2001",
+      "status": "in-service",
+      "summary": "Su-24M 的中期现代化升级，2001 年首飞；换装 SVP-24 瞄准/导航系统、新型火控和多功能显示器，扩展 Kh-31A/P、Kh-59MK、KAB-500S 等武器使用能力，2007 年起交付俄军。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Су-24",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-24",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

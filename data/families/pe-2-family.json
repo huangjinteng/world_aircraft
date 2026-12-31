@@ -29,6 +29,7 @@
       "designationEn": "Petlyakov Pe-3",
       "year": "1941",
       "status": "retired",
+      "aircraftId": "pe-3",
       "summary": "由Pe-2发展的双座远程/夜间战斗机，1941年莫斯科防空作战期间生产约200架；装2门20 mm ShVAK和2挺12.7 mm BK机枪，拆除俯冲减速板并增加燃油。其改进型Pe-3bis和Pe-3M继续服役到战后初期。",
       "sourceIds": ["f2"]
     },

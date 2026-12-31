@@ -1,0 +1,330 @@
+{
+  "id": "tu-4",
+  "familyId": "tu-4-family",
+  "name": {
+    "zh": "图-4",
+    "en": "Tupolev Tu-4",
+    "aliases": [
+      "Tu-4",
+      "图-4",
+      "B-4",
+      "Bull",
+      "公牛"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局在缴获的 B-29 基础上逆向测绘；由第 22、18、23 等工厂批产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1947-05-19",
+  "introduced": "1949",
+  "summary": "图-4（北约代号 Bull）是苏联图波列夫设计局以迫降的 B-29“超级空中堡垒”为蓝本逆向仿制的四发活塞式战略轰炸机，1947 年首飞、1949 年起服役。它把苏联远程航空兵带入可携核航弹的重型轰炸机时代，共生产 847 架，1960 年代初被喷气式图-16 和图-95 取代。",
+  "overview": [
+    {
+      "text": "二战末期，苏联远程航空兵的主力仍是伊尔-4 与佩-8，缺乏可对等执行战略轰炸的重型平台。1944 年数架在远东迫降的 B-29 被苏方扣留，斯大林据此下令图波列夫停止自研的 ANT-64/图-10 方案，集中力量在最短时间内复制 B-29；苏联动员 900 余家工厂和研究所，完成约 10.5 万张图纸。1947 年 5 月 19 日由试飞员 N. 雷布科首飞，俄文 Wikipedia 则将首飞日记为 5 月 9 日。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-4 基本沿用 B-29 的气动布局、增压座舱和遥控炮塔，主要改动是用国产 ASh-73TK 星形发动机替换 R-3350，并把 12.7 毫米机枪换成 10 门 23 毫米 NS-23（后为 NR-23）机炮；由于苏联没有对应英制厚度的铝板，工程师按强度重新换算蒙皮，整机仅比 B-29 重约 340 千克。飞机装 4 台 1,790 千瓦发动机，最大起飞重量约 63.6 吨，可在内弹舱携带常规炸弹或核航弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-4 于 1949 年开始进入远程航空兵，1950 年代承担核威慑任务，并发展出图-4A 核航弹载机、图-4K 反舰导弹载机、图-4D 运输型、图-4R 侦察型和图-4LL 发动机试验机等改型。1950 年代后期它被图-16、图-95 取代，1960 年代初基本退出苏联一线；部分飞机援助中国，中国空军使用至 1988 年，并以图-4 机体研制了 KJ-1 预警机原型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战略轰炸机",
+    "四发",
+    "活塞发动机",
+    "B-29仿制",
+    "Tu-4",
+    "Bull",
+    "冷战"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 11,
+      "max": 11
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "轰炸机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 30.18,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 43.05,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 8.46,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 161.7,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 36850,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 63600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文 Wikipedia 规格表给出 55,600–63,600 kg 的范围，上限定为 63,600 kg；正常起飞重量 47,850 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 558,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "在 10,250 m 高度；部分资料给出 563 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 5400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "在 3,000 m 高度、起飞重量 63,600 kg、载 3,000 kg 炸弹并保留 10% 燃油余量时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11200,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 4.6,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "在海平面 1,000 m 高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 400,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Shvetsov ASh-73TK",
+      "type": "18 缸双排气冷星形活塞发动机",
+      "power": {
+        "value": 1790,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约 2,400 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "配四叶 V3-A3 或 V3B-A5 螺旋桨，直径 5.06 m；ASh-73 是 Wright R-1820 的苏联发展型，并非 B-29 的 R-3350 仿制品。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "三通道可逆式机械操纵，配 AP-5 自动驾驶仪",
+    "features": [
+      "三通道可逆式机械操纵（副翼、升降舵、方向舵）",
+      "伺服补偿片与配平片",
+      "AP-5 自动驾驶仪"
+    ],
+    "notes": "操纵系统沿用 B-29 的三通道布局，并在各操纵面上使用伺服补偿片和配平片以降低杆力。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；苏联版沿用 B-29 的起落架布局，并根据国产材料与结构换算进行了局部修改。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文 Wikipedia：早期批次在 8×1,500 kg 或 4×3,000 kg 构型下可达到 12,000 kg；英文 Wikipedia 规格表列 6×1,000 kg（6,000 kg）并称图-4A 可挂核航弹。常规载弹量约 3,000 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "gun": "10× 23 mm NS-23 / NR-23 机炮（4 座遥控炮塔各 2 门 + 尾炮塔 2 门）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "小型通用炸弹，可多枚挂载。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "250 kg 级通用炸弹；俄文资料提到 FAB-250M46 的挂载受限问题。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "500 kg 级通用炸弹，为图-4 常规载弹的主要弹种。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "图-4A 可携带 RDS-1、RDS-3、RDS-5 核航弹（核武器不在本武器目录中）；图-4K 翼下可挂 2 枚 KS-1“彗星”反舰导弹（KS-1 不在本目录，故未列入 weapons）。图-4 使用的 FAB-3000 等大型炸弹也超出本目录范围。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-4/hero.jpg",
+      "width": 2048,
+      "height": 1536,
+      "alt": "中国航空博物馆陈列的图-4 轰炸机",
+      "caption": "中国航空博物馆的图-4（2002 年摄）。",
+      "author": "Triple-green",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolew_Tu-4_(36902206882).jpg",
+      "sourceTitle": "File:Tupolew Tu-4 (36902206882).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-4/flight.jpg",
+      "width": 3648,
+      "height": 2048,
+      "alt": "中国航空博物馆陈列的图-4 轰炸机",
+      "caption": "中国航空博物馆的图-4（2019 年摄），机体保留了 B-29 的总体布局。",
+      "author": "Ronidong",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tu-4_.jpg",
+      "sourceTitle": "File:Tu-4 .jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-4",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "mi-2-family",
+  "name": {
+    "zh": "Mi-2 系列",
+    "en": "Mil Mi-2 family"
+  },
+  "aliases": [
+    "Mi-2",
+    "PZL Mi-2",
+    "米-2",
+    "Hoplite"
+  ],
+  "summary": "米尔设计局研制的双发轻型多用途直升机家族，由 V-2 原型发展而来，在波兰 WSK PZL-Świdnik 独家生产并派生客运、农业、救护、训练和多种武装型，累计产量约 5,500 架，至今仍是多国轻型航空的主力。",
+  "timeline": [
+    {
+      "id": "v-2",
+      "designation": "V-2",
+      "designationEn": "Mil V-2",
+      "year": "1961",
+      "status": "prototype",
+      "summary": "Mi-2 的研制代号，采用两台 GTD-350 涡轴发动机，1961 年完成首飞；随后生产许可转让波兰。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-2",
+      "designation": "Mi-2",
+      "designationEn": "Mil Mi-2 Hoplite",
+      "year": "1965",
+      "status": "in-service",
+      "aircraftId": "mi-2",
+      "summary": "基本型，1965 年起在波兰 WSK PZL-Świdnik 批产并交付苏联空军；1–2 名机组、8 名乘客，可执行运输、农业、救护等任务，产量约 5,500 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-2us",
+      "designation": "Mi-2US",
+      "year": "1972",
+      "status": "retired",
+      "summary": "波兰为陆军研制的武装型，装固定 23 mm NS-23 机炮和 4 个 7.62 mm PKT 机枪吊舱，1972–1973 年生产 30 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-2urn",
+      "designation": "Mi-2URN“Żmija”",
+      "designationEn": "Mi-2URN Żmija",
+      "year": "1973",
+      "status": "retired",
+      "summary": "波兰武装型，装 23 mm 机炮和两个 16 联装 S-5 57 mm 火箭巢，1973 年生产 7 架，另有 18 架由 Mi-2US 改装。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-2urp",
+      "designation": "Mi-2URP“Salamandra”",
+      "designationEn": "Mi-2URP Salamandra",
+      "year": "1975",
+      "status": "retired",
+      "summary": "波兰反坦克型，可挂 4 枚 9M14“玛柳特卡”反坦克导弹，1975–1984 年生产 44 架并改装 2 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-2platan",
+      "designation": "Mi-2 Platan",
+      "year": "1989",
+      "status": "retired",
+      "summary": "波兰航空布雷型，外部挂架和舱门共装 20 具布雷发射管，1989 年起改装 18 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-2m",
+      "designation": "Mi-2M",
+      "status": "prototype",
+      "summary": "PZL-Świdnik 研制的宽机身验证型，客座增至 10 人，未进入大批量生产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-2msb",
+      "designation": "Mi-2MSB / MSB-2",
+      "designationEn": "Mi-2MSB Nadia",
+      "status": "in-service",
+      "summary": "乌克兰 Motor Sich 的现代化改装，换装 AI-450M 发动机、新航电和自卫设备；民用客运型称 MSB-2“Nadia”。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ми-2",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

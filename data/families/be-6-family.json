@@ -1,0 +1,91 @@
+{
+  "id": "be-6-family",
+  "name": {
+    "zh": "别里耶夫 Be-6 家族：Madge",
+    "en": "Beriev Be-6 family (Madge)"
+  },
+  "aliases": [
+    "Be-6 family",
+    "别-6 系列",
+    "LL-143",
+    "Qing-6",
+    "青-6"
+  ],
+  "summary": "苏联别里耶夫设计局研制的双发活塞式水上飞行艇家族，从 LL-143 原型、Be-6 生产型发展到反潜型 Be-6PLO、搜救型 Be-6SS，并经中国改装为涡桨的 Qing-6，是苏联海军远程海上巡逻与反潜航空的重要装备。",
+  "timeline": [
+    {
+      "id": "ll-143",
+      "designation": "LL-143",
+      "designationEn": "Beriev LL-143",
+      "year": "1945",
+      "status": "prototype",
+      "summary": "Be-6 的原型，装 ASH-72 活塞发动机，1945 年 3 月首飞；机头、机背、机腹和机尾共设 6 门 12.7 mm UBT 机枪。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "be-6",
+      "designation": "Be-6",
+      "designationEn": "Beriev Be-6 (Madge)",
+      "year": "1949",
+      "status": "retired",
+      "aircraftId": "be-6",
+      "summary": "标准生产型，换装 ASH-73TK 星形活塞发动机；1949 年首飞，1949–1957 年在塔甘罗格生产约 123 架，1960 年代末陆续退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "be-6plo",
+      "designation": "Be-6PLO",
+      "designationEn": "Beriev Be-6PLO",
+      "year": "1953",
+      "status": "retired",
+      "summary": "反潜型，拆除尾炮塔并安装 APM-56 磁异探测器和“巴库”声呐浮标系统；1953 年由一架 Be-6 改装试验，1950 年代末约 40 架完成改装。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "be-6ss",
+      "designation": "Be-6SS",
+      "designationEn": "Beriev Be-6SS",
+      "status": "retired",
+      "summary": "搜索救护型，拆除机炮、照相设备和伞兵座椅，增设搜索电台及救护设备，可搭载 15 人，机组增加一名军医。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "qing-6",
+      "designation": "Qing-6（青-6）",
+      "designationEn": "Qing-6",
+      "year": "1970",
+      "status": "retired",
+      "summary": "中国海军接收的 Be-6 于 1970 年代换装国产涡桨发动机并重新设计发动机短舱，以延长服役寿命。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Beriev Be-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_Be-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Бе-6",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

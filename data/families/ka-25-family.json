@@ -1,0 +1,106 @@
+{
+  "id": "ka-25-family",
+  "name": {
+    "zh": "Ka-25 系列",
+    "en": "Kamov Ka-25 family"
+  },
+  "aliases": [
+    "Ka-25",
+    "Hormone",
+    "卡-25",
+    "Ka-20"
+  ],
+  "summary": "苏联海军第一种专用舰载反潜直升机家族，采用卡莫夫标志性的共轴双旋翼和可折叠桨叶，由 Ka-20 验证机发展而来，包括反潜型 Ka-25BSh、目标指示型 Ka-25Ts、搜救型 Ka-25PS 和起重型 Ka-25K。",
+  "timeline": [
+    {
+      "id": "ka-20",
+      "designation": "Ka-20",
+      "year": "1961",
+      "status": "prototype",
+      "summary": "Ka-25 的技术验证机，用于验证座舱与共轴旋翼系统，未装任务设备，1961 年图希诺航展首次公开。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-25",
+      "designation": "Ka-25",
+      "designationEn": "Kamov Ka-25 Hormone",
+      "year": "1961",
+      "status": "retired",
+      "aircraftId": "ka-25",
+      "summary": "舰载反潜直升机基本型，1961 年首飞并投产；装两台 GTD-3F 涡轴发动机，采用可折叠共轴旋翼，1970 年代后逐步由 Ka-27 取代。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "ka-25bsh",
+      "designation": "Ka-25BSh",
+      "designationEn": "Ka-25BSh Hormone-A",
+      "status": "retired",
+      "summary": "反潜型，配雷达、吊放声呐和拖曳磁探仪，可携带鱼雷及核/常规深水炸弹。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-25ts",
+      "designation": "Ka-25Ts",
+      "designationEn": "Ka-25Ts Hormone-B",
+      "status": "retired",
+      "summary": "超视距目标指示型，拆除反潜武器和电子支援设备，加装大型雷达反射面，为舰艇和潜艇发射的反舰导弹提供中继制导。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-25ps",
+      "designation": "Ka-25PS",
+      "designationEn": "Ka-25PS Hormone-C",
+      "status": "retired",
+      "summary": "搜救/运输型，取消武器舱，可载 12 人，通常采用红白涂装。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-25k",
+      "designation": "Ka-25K",
+      "year": "1966",
+      "status": "prototype",
+      "summary": "民用起重型，加长机头并设观察员吊舱，可吊运 2,000 kg 货物，1966 年首飞的唯一原型机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-25bshz",
+      "designation": "Ka-25BShZ",
+      "status": "retired",
+      "summary": "扫雷型，共生产 8 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Kamov Ka-25",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-25",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ка-25",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-25",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

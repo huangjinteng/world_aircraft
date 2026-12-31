@@ -2436,8 +2436,7 @@
           "type": "wikipedia"
         }
       ]
-    }
-    ,
+    },
     {
       "id": "r-3",
       "name": {
@@ -2872,6 +2871,109 @@
           "publisher": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/WE.177",
           "accessedAt": "2026-12-30",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-4",
+      "name": {
+        "zh": "R-4 远程空空导弹",
+        "en": "R-4 (AA-5 Ash)"
+      },
+      "aliases": [
+        "R-4",
+        "R-4R",
+        "R-4T",
+        "R-4MR",
+        "K-80",
+        "AA-5 Ash",
+        "灰烬"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "R-4 是苏联早期远程空空导弹，主要作为图-128 截击机的唯一武器，配合 RP-S“龙卷风”雷达使用；有半主动雷达制导与红外制导型别。",
+      "guidance": "R-4R 为半主动雷达制导，R-4T 为红外制导；后期改进型提高了射程与抗干扰能力。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R-4 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R-4_(missile)",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-8",
+      "name": {
+        "zh": "R-8 / K-8 中程空空导弹",
+        "en": "R-8 / K-8 (AA-3 Anab)"
+      },
+      "aliases": [
+        "R-8",
+        "K-8",
+        "R-8M",
+        "R-8R",
+        "R-8T",
+        "R-98",
+        "AA-3 Anab",
+        "阿纳布"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "K-8（服役编号 R-8，北约代号 AA-3“阿纳布”）是苏联 1950 年代研制的中程空空导弹，装备苏-11、苏-15、雅克-28P 等截击机，有雷达制导和红外制导型别，后期发展为 R-98 系列。",
+      "guidance": "R-8R 为半主动雷达制导，R-8T 为红外制导；改进型 R-98 系列提升了射程和抗干扰能力。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "K-8 (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/K-8_(missile)",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "fab-50",
+      "name": {
+        "zh": "FAB-50 航空炸弹",
+        "en": "FAB-50"
+      },
+      "aliases": [
+        "FAB-50",
+        "ФАБ-50",
+        "FAB-50 M2",
+        "50 kg bomb"
+      ],
+      "kind": "unguided-bomb",
+      "roles": [
+        "land-attack"
+      ],
+      "originCountryIds": [
+        "su"
+      ],
+      "summary": "FAB-50 是苏联在二战前和二战期间研制的 50 kg 级无制导通用航空炸弹，广泛装备苏联空军，常用于 Po-2、I-15/I-153、LaGG-3 等轻型飞机与战斗机的对地挂载。",
+      "guidance": "无制导自由落体。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "FAB-50",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/FAB-50",
+          "accessedAt": "2026-12-31",
           "type": "wikipedia"
         }
       ]

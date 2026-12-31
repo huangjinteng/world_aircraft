@@ -1,0 +1,138 @@
+{
+  "id": "y-8-family",
+  "name": { "zh": "运-8系列", "en": "Shaanxi Y-8 family" },
+  "aliases": ["运-8", "Y-8", "运8", "Y-8 系列"],
+  "summary": "中国以安-12为基础测绘仿制、由陕飞持续改进的四发涡桨中型运输机家族：从1974年基本型到全气密舱的Y-8C、出口型Y-8D、民用Y-8F-200，以及反潜型Y-8Q等特种改型，并进一步发展出运-9。",
+  "timeline": [
+    {
+      "id": "y-8-baseline",
+      "designation": "运-8 基本型",
+      "designationEn": "Y-8 baseline",
+      "year": "1974",
+      "status": "in-service",
+      "summary": "1974年12月25日在西安首飞，1980年设计定型、1981年转入批生产；尾段气密并设尾炮，可载20吨散装货物或16吨集装货物、82名伞兵，是后续改型的基础。",
+      "sourceIds": ["f1", "f2", "f3"]
+    },
+    {
+      "id": "y-8a",
+      "designation": "运-8A",
+      "designationEn": "Y-8A helicopter carrier",
+      "year": "1985",
+      "status": "retired",
+      "summary": "1985年改为“黑鹰”直升机载机，12月20日完成装载首飞、27日通过国家鉴定；拆除尾部龙门吊并加装液压平台，仅少量改装，现无公开在役记录。",
+      "sourceIds": ["f2", "f6"]
+    },
+    {
+      "id": "y-8b",
+      "designation": "运-8B",
+      "designationEn": "Y-8B civil freighter",
+      "year": "1986",
+      "status": "retired",
+      "summary": "1985年按北京腾龙货运航空的订货要求改为民用货运型，1986年开始交付；取消尾炮等军用设备，空重减少1,720 kg，数量有限，现无公开在役记录。",
+      "sourceIds": ["f2", "f5"]
+    },
+    {
+      "id": "y-8d",
+      "designation": "运-8D",
+      "designationEn": "Y-8D export variant",
+      "year": "1987",
+      "status": "in-service",
+      "summary": "出口型，换装西方航电；1987年8月完成改装与斯里兰卡人员培训，11月18日首架交付、15天后第二架交付。公开资料对其军用/民用出口定位表述不一。",
+      "sourceIds": ["f1", "f2", "f3", "f6"]
+    },
+    {
+      "id": "y-8c",
+      "designation": "运-8C",
+      "designationEn": "Y-8C",
+      "year": "1990",
+      "status": "in-service",
+      "aircraftId": "y-8c",
+      "summary": "全气密舱军用运输型。1990年12月17日首飞，1992年12月设计定型（另有1993年定型并交付的表述）；可载16吨集中货物或20吨散装货物，后成为空警-200等特种机平台，并出口委内瑞拉、缅甸、哈萨克斯坦。",
+      "sourceIds": ["f2", "f3", "f4", "f6"]
+    },
+    {
+      "id": "y-8f-200",
+      "designation": "运-8F-200",
+      "designationEn": "Y-8F-200 civil freighter",
+      "year": "1997",
+      "status": "in-service",
+      "summary": "在Y-8C基础上研制的全气密民用货机；1997年7月取得型号合格证和生产许可证（中文维基称10月取证），可载4个标准货盘，最大商载航程约3,000 km。",
+      "sourceIds": ["f2", "f7"]
+    },
+    {
+      "id": "y-8q",
+      "designation": "运-8Q（高新6号）",
+      "designationEn": "Y-8Q ASW patrol aircraft",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "海军反潜巡逻机，2011年底首次公开、2015年加入北海舰队；机尾装磁异探测器、机首有球形雷达罩、机身设武器舱。",
+      "sourceIds": ["f1", "f2", "f8"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Shaanxi Y-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "运-8",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BF%90-8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "军用运输机（运-8系列）",
+      "publisher": "中国航空工业集团有限公司",
+      "url": "https://m.avic.com/sycd/ywly/jyysj/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "实现跨越的航迹——写在运8C气密型飞机首飞30周年之际",
+      "publisher": "中国航空报",
+      "url": "https://ep.cannews.com.cn/index.php?banmianid=2343&c=PhonePaper&id=87975&m=showWen&paperid=7",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f5",
+      "title": "【中国飞机图鉴】这是一张运8系列民机的名片",
+      "publisher": "看航空（中国航空报）",
+      "url": "https://www.163.com/dy/article/I4SKG3PL05148ALS.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "运八飞机已经发展到20余种机型",
+      "publisher": "人民网（新浪军事转载）",
+      "url": "http://mil.news.sina.com.cn/2005-12-08/0801336361.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f7",
+      "title": "运八F系列飞机的改进型很多",
+      "publisher": "人民网（新浪军事转载）",
+      "url": "http://mil.news.sina.com.cn/2005-12-08/0801336362.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f8",
+      "title": "简氏称中国配新型反潜机已开始执行任务",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/zgjq/2015-06-30/detail-ifxemzew8128423.d.html?from=wap",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "la-5-family",
+  "name": {
+    "zh": "拉-5家族：拉沃契金星形发动机战斗机",
+    "en": "Lavochkin La-5 family"
+  },
+  "aliases": [
+    "La-5 family",
+    "LaG-5/La-5",
+    "拉-5系列",
+    "Ла-5"
+  ],
+  "summary": "拉-5家族是拉沃契金设计局在拉格-3机体上换装ASh-82星形发动机发展的单座活塞战斗机系列，1942年首飞并投产，经La-5F、La-5FN、La-5UTI等改型成为二战中后期苏联空军主力，并直接发展出拉-7。",
+  "timeline": [
+    {
+      "id": "la-5-prototype",
+      "designation": "LaG-5（拉-5原型）",
+      "designationEn": "LaG-5 / La-5 prototype",
+      "year": "1942",
+      "status": "prototype",
+      "summary": "在拉格-3机体上换装M-82星形发动机，1942年3月21日首飞；最初称LaG-5，1942年9月8日改名La-5。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "la-5",
+      "designation": "拉-5",
+      "designationEn": "La-5",
+      "year": "1942",
+      "status": "retired",
+      "aircraftId": "la-5",
+      "summary": "基本批产型，1942年7月开始下线；装M-82A发动机和2门20 mm ShVAK机炮，1942年8月首次参战，共生产约9,920架（含各改型与教练型）。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "la-5f",
+      "designation": "拉-5F",
+      "designationEn": "La-5F",
+      "year": "1943",
+      "status": "retired",
+      "summary": "换装M-82F发动机，采用降低的后机身和视野更好的座舱盖；1943年2月开始交付前线。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "la-5fn",
+      "designation": "拉-5FN",
+      "designationEn": "La-5FN",
+      "year": "1943",
+      "status": "retired",
+      "summary": "装带直接燃油喷射的M-82FN发动机（1,850 hp），1943年3月起交付；是拉-5系列性能最好、产量最大的改型，部分晚期飞机改2门B-20机炮。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "la-5uti",
+      "designation": "拉-5UTI",
+      "designationEn": "La-5UTI",
+      "year": "1943",
+      "status": "retired",
+      "summary": "双座教练型，1943年夏由拉-5F改装发展而来，设双套操纵；长期作为拉-5/拉-7飞行员的改装教练机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "la-5-m71",
+      "designation": "拉-5 M-71",
+      "designationEn": "La-5 M-71",
+      "year": "1943",
+      "status": "prototype",
+      "summary": "换装M-71F两排星形发动机（2,200 hp）的试验型，1943年4月28日首飞；因发动机可靠性问题未投产。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "la-5-206",
+      "designation": "拉-5“206”",
+      "designationEn": "La-5 '206'",
+      "year": "1943",
+      "status": "prototype",
+      "summary": "以工厂号39210206的La-5进行气动改进的试验机，1943年末—1944年初试飞；其减阻成果被用于拉-7的研制。",
+      "sourceIds": [
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lavochkin La-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavochkin_La-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385447218"
+    },
+    {
+      "id": "f2",
+      "title": "Ла-5",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

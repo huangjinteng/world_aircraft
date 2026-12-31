@@ -1,0 +1,120 @@
+{
+  "id": "tu-114-family",
+  "name": {
+    "zh": "图-114 家族：涡桨远程客机“俄罗斯”",
+    "en": "Tupolev Tu-114 family (Rossiya)"
+  },
+  "aliases": [
+    "图-114系列",
+    "Tu-114 family",
+    "Cleat",
+    "Россия"
+  ],
+  "summary": "由图-95 战略轰炸机发展而来的大型涡桨远程客机家族，图-114 以前所未有的航程、速度和载客量成为 1950–60 年代苏联远程民航的旗舰，并衍生出远程型、货运/军用计划和图-116 政府专机等；其机体技术还用于图-126 预警机。",
+  "timeline": [
+    {
+      "id": "tu-114",
+      "designation": "图-114“俄罗斯”",
+      "designationEn": "Tupolev Tu-114 Rossiya (Cleat)",
+      "year": "1961",
+      "status": "retired",
+      "aircraftId": "tu-114",
+      "summary": "1957 年 11 月 15 日首飞，1961 年 4 月 24 日投入莫斯科—哈巴罗夫斯克航线；装 4 台 NK-12MV 涡桨发动机，正常 170 座（含卧铺和餐室）、最大 224 座，共生产 32 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-114d",
+      "designation": "图-114D",
+      "designationEn": "Tupolev Tu-114D",
+      "year": "1962",
+      "status": "retired",
+      "summary": "为莫斯科—哈瓦那超远程航线改装的远程型，载客减至 60 人，增加 15 个油箱，最大起飞重量提高到 182 吨，仅改造 3 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-114-200",
+      "designation": "图-114-200",
+      "designationEn": "Tupolev Tu-114-200",
+      "year": "1970",
+      "status": "retired",
+      "summary": "1970 年代拆除卧铺和餐室、改为 200 座高密度布局的改装标准，绝大多数图-114 都按此标准改造。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-114a",
+      "designation": "图-114A",
+      "designationEn": "Tupolev Tu-114A",
+      "year": "1962",
+      "status": "cancelled",
+      "summary": "1962–1963 年设计的改进型，面向 98–102 座的远程航线，未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-114t",
+      "designation": "图-114T",
+      "designationEn": "Tupolev Tu-114T",
+      "status": "cancelled",
+      "summary": "计划中的货运型，采用可上掀的尾部货舱门以便装载大件货物，未制造。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-114plo",
+      "designation": "图-114PLO",
+      "designationEn": "Tupolev Tu-114PLO",
+      "status": "cancelled",
+      "summary": "计划中的核动力海上打击型，拟装反舰导弹和海军雷达，停留在方案阶段。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-115",
+      "designation": "图-115",
+      "designationEn": "Tupolev Tu-115",
+      "status": "cancelled",
+      "summary": "军用运输方案，设尾部装卸跳板和后炮塔，可载约 300 名空降兵或 40 吨货物，因安-22 项目而取消。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-116",
+      "designation": "图-116",
+      "designationEn": "Tupolev Tu-116",
+      "status": "retired",
+      "summary": "以图-95 轰炸机改装的两架政府专机，在弹舱内布置两个独立增压客舱，与图-114 的客机方案并行发展。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-114",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-114",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-114",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-114",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

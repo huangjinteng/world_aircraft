@@ -29,6 +29,7 @@
       "designationEn": "Sukhoi Su-27UB (Flanker-C)",
       "year": "1985",
       "status": "in-service",
+      "aircraftId": "su-27ub",
       "summary": "串列双座战斗教练型，1985年首飞，保留苏-27 的作战能力，用于换装训练，并成为苏-30 系列的发展基础。",
       "sourceIds": ["f1"]
     },
@@ -38,6 +39,7 @@
       "designationEn": "Sukhoi Su-33 (Flanker-D)",
       "year": "1987",
       "status": "in-service",
+      "aircraftId": "su-33",
       "summary": "苏-27 的舰载型，1987年8月17日首飞，1998年8月31日正式服役；增装鸭翼、可折叠机翼、加强起落架和尾钩，采用滑跃起飞，共生产约24架，是俄罗斯海军航空兵的现役舰载战斗机。",
       "sourceIds": ["f3"]
     },
@@ -93,6 +95,7 @@
       "designationEn": "Sukhoi Su-30MKI (Flanker-H)",
       "year": "1997",
       "status": "in-service",
+      "aircraftId": "su-30mki",
       "summary": "为印度研制的多用途型，1997年7月1日首飞，2002年起交付；采用鸭翼、三维推力矢量 AL-31FP 发动机和 N011M 无源相控阵雷达，衍生出 MKM、MKA、SM 等型号。",
       "sourceIds": ["f2"]
     },

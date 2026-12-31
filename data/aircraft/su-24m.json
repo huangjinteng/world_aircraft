@@ -1,0 +1,409 @@
+{
+  "id": "su-24m",
+  "familyId": "su-24-family",
+  "name": {
+    "zh": "苏-24M",
+    "en": "Sukhoi Su-24M",
+    "aliases": [
+      "Su-24M",
+      "苏-24M",
+      "T-6M",
+      "Fencer-D",
+      "Fencer",
+      "击剑者"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；新西伯利亚和共青城航空工厂批量生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1979-06-20",
+  "introduced": "1983",
+  "summary": "Su-24M（北约代号 Fencer-D）是苏-24 全天候战术轰炸机的主要改进型，1979 年首架生产型首飞、1983 年服役。它加装空中受油探杆、PNS-24M 导航攻击系统和 Kaira-24 激光/电视瞄准系统，可携带 Kh-25、Kh-29、Kh-59 等精确制导武器，机腹装 1 门 GSh-6-23 机炮。Su-24M 及其出口型 Su-24MK 至今仍在俄罗斯、乌克兰、阿尔及利亚、伊朗等国服役。",
+  "overview": [
+    {
+      "text": "Su-24 是苏联第一种装备综合数字导航/攻击系统的全天候超音速战术轰炸机，采用变后掠翼和并列双座布局。它的研制始于 T-6 方案，1967 年首飞，1970 年改出变后掠翼原型，1974 年定型、1975 年服役，至 1983 年生产约 500 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Su-24M 是苏-24 的主要改进型，1979 年首架生产型首飞，1983 年进入服役，1981–1993 年生产约 770 架。它加长了机头设备舱，加装可收放空中受油探头，改用 PNS-24M“Tigr”导航攻击系统和 Kaira-24 激光/电视瞄准系统，从而可携带 Kh-25、Kh-29、Kh-59 等精确制导武器以及更多制导炸弹；机腹仍保留 GSh-6-23 转管机炮和 R-60 自卫导弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Su-24M 的出口型 Su-24MK 于 1980 年代末推出，出口阿尔及利亚、伊拉克、利比亚、叙利亚等国；苏联／俄罗斯自用的 Su-24M 经过 Su-24M2 升级，换装 SVP-24 瞄准/导航系统并扩展精确制导弹药。俄罗斯、乌克兰、阿尔及利亚、伊朗等国仍有 Su-24M/MK 在役，俄罗斯正用 Su-34 逐步替换。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战术轰炸机",
+    "苏-24",
+    "Su-24M",
+    "Fencer-D",
+    "变后掠翼",
+    "全天候",
+    "bomber"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员与领航/武器系统操作员并列而坐，均配弹射座椅。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座战术轰炸机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 24.594,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含空速管；英文维基百科 Su-24MK 规格列 22.53 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 17.638,
+      "unit": "m",
+      "basis": "reported",
+      "note": "后掠角 16° 时；69° 时为 10.366 m。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 6.193,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 55.16,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "后掠角 16° 时；69° 时为 51 m²。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 21200,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 39700,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 32,300 kg；英文维基百科 Su-24MK 规格列空重 22,300 kg、最大起飞重量 43,755 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1700,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空约 Mach 1.6；低空（200 m，无外挂）1,400 km/h；英文维基百科 Su-24MK 规格列 1,654/1,315 km/h。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "combatRadius": {
+      "value": 560,
+      "unit": "km",
+      "basis": "reported",
+      "note": "200 m 低空、带副油箱和正常武器载荷。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "ferryRange": {
+      "value": 3055,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Lyulka AL-21F-3",
+      "type": "加力涡喷发动机",
+      "thrustDry": {
+        "value": 76.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "7,800 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 110,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "11,200 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "不可逆液压助力机械操纵（配 SAU-6 自动飞行控制）",
+    "features": [
+      "不可逆液压助力",
+      "硬式机械传动",
+      "全动式平尾",
+      "SAU-6 自动飞行控制",
+      "地形跟随/回避雷达低空飞行"
+    ],
+    "notes": "未采用电传飞控；飞行员和领航员各有操纵与武器管理设备，自动飞行控制系统可交联“Relief”地形跟踪雷达。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架每侧双轮，前起落架双轮并可转向；配减速伞。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文维基百科 Su-24M 规格列最大 7,000 kg、8 个挂点；英文维基百科 Su-24MK 规格列 8,000 kg、9 个挂点。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "hardpoints": 8,
+    "gun": "1× 23 mm GSh-6-23 六管机炮（500 发）",
+    "weapons": [
+      {
+        "weaponId": "r-60",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-60/R-60MK 近距空空导弹，通常带 2–4 枚自卫。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "kh-25",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-25ML/MR 激光或雷达制导空地导弹，可带 4 枚。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "kh-29",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-29L/T 激光或电视制导空地导弹。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "kh-59",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-59/Kh-59M 电视制导空地导弹，可带 2–3 枚。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-5 57 mm 火箭弹（UB-32 火箭巢）。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-8 80 mm 火箭弹（B-8M 火箭巢）。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-250 250 kg 级通用炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-500 500 kg 级通用炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "OFAB-100-120 100 kg 级高爆炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "notes": "8 个挂点，最大载弹量 7,000 kg（Su-24MK 资料列 8,000 kg、9 个挂点）；Su-24M2 升级后增加 Kh-31A/P、Kh-59MK 和 KAB-500S 等武器。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-24m/hero.jpg",
+      "width": 1500,
+      "height": 1013,
+      "alt": "两架俄罗斯空天军苏-24M 轰炸机编队飞行",
+      "caption": "2015 年随俄罗斯空天军编队飞行的两架苏-24M 轰炸机（空对空摄影）。",
+      "author": "Alex Beltyukov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air-to-air_with_2_Russian_Air_Force_Sukhoi_Su-24M.jpg",
+      "sourceTitle": "File:Air-to-air with 2 Russian Air Force Sukhoi Su-24M.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/su-24m/flight.jpg",
+      "width": 1200,
+      "height": 797,
+      "alt": "俄罗斯海军航空兵苏-24M 轰炸机在机场准备飞行训练",
+      "caption": "2017 年 3 月，黑海舰队航空兵苏-24M 轰炸机在机场进行飞行训练准备（俄罗斯国防部照片）。",
+      "author": "Ministry of Defence of the Russian Federation",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BlackSeaTrainingFlights2017-01.jpg",
+      "sourceTitle": "File:BlackSeaTrainingFlights2017-01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-24",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-24",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

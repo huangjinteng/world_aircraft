@@ -1,0 +1,131 @@
+{
+  "id": "su-7-family",
+  "name": {
+    "zh": "苏-7家族：装配工",
+    "en": "Su-7 family (Fitter)"
+  },
+  "aliases": [
+    "苏-7系列",
+    "Su-7 family",
+    "Su-7",
+    "Fitter",
+    "装配工",
+    "Су-7"
+  ],
+  "summary": "苏霍伊以 S-1 原型起步的后掠翼超音速战斗机家族，从制空型 Su-7A 转向对地攻击，衍生出 Su-7B、Su-7BM、Su-7BKL、出口型 Su-7BMK 和双座教练型 Su-7U，并以 Su-7IG 变后掠翼验证机直接孕育了 Su-17。",
+  "timeline": [
+    {
+      "id": "s-1",
+      "designation": "S-1（Su-7 原型）",
+      "designationEn": "Sukhoi S-1",
+      "year": "1955",
+      "status": "prototype",
+      "summary": "苏-7 的首架原型机 S-1 于 1955 年 9 月 7 日首飞，装 AL-7 涡喷、60° 后掠翼和全动平尾；1956 年 4 月达到 2,170 km/h，为后续 Su-7 系列奠定基础。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-7a",
+      "designation": "Su-7A（Su-7）",
+      "designationEn": "Sukhoi Su-7A / Su-7",
+      "year": "1957",
+      "status": "retired",
+      "summary": "首批生产型，专职制空；1957–1960 年生产 132 架（另有 133 架说法），1959 年服役、1965 年退役。苏联随后把资源转向 MiG-21 和对地攻击型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-7b",
+      "designation": "Su-7B",
+      "designationEn": "Sukhoi Su-7B (Fitter-A)",
+      "year": "1961",
+      "status": "retired",
+      "aircraftId": "su-7b",
+      "summary": "首种对地攻击型，S-22 原型 1959 年 3 月首飞，1961 年服役，1960–1962 年生产 431 架；装 2 门 NR-30、6 个挂点、2,000 kg 载弹量，是 1960 年代苏军主力战斗轰炸机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-7bm",
+      "designation": "Su-7BM",
+      "designationEn": "Sukhoi Su-7BM",
+      "year": "1963",
+      "status": "retired",
+      "summary": "改进发动机和燃油系统，机翼增加整体油箱和可挂副油箱的“湿”挂点，并具备战术核炸弹投放能力；1963–1965 年生产 290 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-7bkl",
+      "designation": "Su-7BKL",
+      "designationEn": "Sukhoi Su-7BKL",
+      "year": "1965",
+      "status": "retired",
+      "summary": "简易跑道型，主起落架加装滑橇，可挂两枚 SPRD-110 起飞助推火箭和双减速伞；1965–1972 年生产 267 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "su-7u",
+      "designation": "Su-7U / Su-7UM / Su-7UMK",
+      "designationEn": "Sukhoi Su-7U trainers",
+      "year": "1965",
+      "status": "retired",
+      "summary": "串列双座教练型，Su-7U 于 1965 年 10 月 25 日首飞，1966–1972 年生产；含 Su-7UM、Su-7UMK 等出口型在内共生产 411 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-7ig",
+      "designation": "Su-7IG（S-22I）",
+      "designationEn": "Sukhoi Su-7IG / S-22I",
+      "year": "1966",
+      "status": "prototype",
+      "summary": "由 Su-7BM 改装的可变后掠翼技术验证机，1966 年 8 月 2 日首飞，1967 年公开；其成果直接发展为 Su-17。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "su-7bmk",
+      "designation": "Su-7BMK",
+      "designationEn": "Sukhoi Su-7BMK",
+      "year": "1967",
+      "status": "retired",
+      "summary": "Su-7BM 的简化出口型，1967–1971 年生产 441 架，出口埃及、叙利亚、印度、伊拉克、波兰、捷克斯洛伐克、阿富汗等国。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sukhoi Su-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Су-7",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

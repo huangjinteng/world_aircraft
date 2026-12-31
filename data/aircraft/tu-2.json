@@ -1,0 +1,334 @@
+{
+  "id": "tu-2",
+  "familyId": "tu-2-family",
+  "name": {
+    "zh": "图-2",
+    "en": "Tupolev Tu-2",
+    "aliases": [
+      "Tu-2",
+      "图-2",
+      "ANT-58",
+      "飞机 103",
+      "Bat",
+      "蝙蝠"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局（OKB-156）研制；战时在鄂木斯克第 166 厂、莫斯科第 23 厂等批产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1941-01-29",
+  "introduced": "1942",
+  "retired": "1950",
+  "summary": "图-2（北约代号 Bat）是苏联图波列夫设计局在第二次世界大战期间研制的双发活塞式前线轰炸机，1941 年首飞，1942 年起以 ASh-82 发动机批产，兼具速度、机动性和较大的载弹量。它是苏联战时仅次于佩-2 的重要双发轰炸机，战后继续在苏军及中国、波兰等国服役，苏联于 1950 年前后退役。",
+  "overview": [
+    {
+      "text": "图-2 的渊源可追溯到图波列夫在 1937 年被捕后于第 156 厂特种设计机构内开展的“飞机 103”（ANT-58）项目。原型装两台米库林 AM-37 液冷发动机，1941 年 1 月 29 日由试飞员 M. 纽赫季科夫首飞；因 AM-37 供应不足，后续改用 ASh-82 星形发动机，1942 年 3 月“103V”被正式命名为图-2，1943 年又以简化生产的图-2S 恢复大批量生产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-2 采用全金属蒙皮、双垂尾和可收放后三点起落架，机身中段设内弹舱，乘员 4 人（飞行员、领航员/投弹员和两名射击员）。批产型装 2 台 ASh-82 系列发动机，前射武器为 2 门 20 毫米 ShVAK 机炮，后射为 3 个机枪位；正常载弹 1,000 千克，最大计算载弹约 2,000 千克。除轰炸型外，还发展出鱼雷型图-2T、侦察型图-2R/图-6、远程型图-2D 和教练型 UTB-2 等。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-2 从 1942 年起投入苏德战场，参与了战争后期的进攻战役，战后转为侦察、训练等任务；苏联在 1950 年前后退役，中国空军则使用到 1980 年代。苏联共生产约 2,460 架（英文 Wikipedia 数据），批产持续到 1952 年；不同资料对翼展（18.86 m 与 18.52 m）和最大速度（528 与 521 km/h）有出入，本文在相应数值处注明。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "二战",
+    "双发轰炸机",
+    "活塞发动机",
+    "前线轰炸机",
+    "Tu-2",
+    "Bat",
+    "苏联空军"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 4,
+      "note": "飞行员、领航员/投弹员、两名射击员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "轰炸机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 13.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 18.86,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文 Wikipedia 给出 18.52 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.13,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 48.52,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 7601,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 11768,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 10,538 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 528,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大速度；俄文 Wikipedia 给出 521 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2020,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 8.2,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 220,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Shvetsov ASh-82 / ASh-82FN",
+      "type": "14 缸气冷星形活塞发动机",
+      "power": {
+        "value": 1380,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 1,380 kW（约 1,850 hp）；图-2S 批产型常用 ASh-82FN。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "早期原型用 AM-37 液冷发动机，1942 年批产型改用 M-82/ASh-82；配三叶可变距螺旋桨。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵",
+    "features": [
+      "常规机械式主操纵",
+      "机械传动与配平片",
+      "双发活塞动力"
+    ],
+    "note": "图-2 为常规机械操纵布局，未采用电传系统；液压系统主要用于起落架和襟翼等收放。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "后三点式可收放起落架，主起落架为双支柱布局，尾轮在飞行中收起；可在前线土跑道起降。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文 Wikipedia：正常载弹 1,000 kg、最大计算载弹约 2,000 kg、挂架容量至多 3,000 kg；英文 Wikipedia 规格表列内部 1,500 kg、外部 2,270 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "gun": "2× 20 mm ShVAK 机炮（机翼固定前射）；3× 7.62 mm ShKAS 后射机枪（后期换 12.7 mm UBT）",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "内部弹舱可挂 9 枚。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "正常构型 4 枚、过载 6 枚（FAB-250 系列）。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "正常构型 2 枚、过载 3 枚。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "notes": "正常载弹 1,000 kg，最大计算约 2,000 kg。1942 年早期批次另装 10 具 RO-132 发射轨（RS-132 火箭），后期批次资料未列为标准配置；图-2T 可挂鱼雷，图-2Sh 曾试验 57 mm 机炮等非标准武器。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-2/hero.jpg",
+      "width": 1024,
+      "height": 627,
+      "alt": "中国航空博物馆陈列的图-2 轰炸机",
+      "caption": "中国航空博物馆的图-2 轰炸机（2011 年摄）。",
+      "author": "Flavio Mucia (AMB Brescia)",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-2_(China_Aviation_Museum).jpg",
+      "sourceTitle": "File:Tupolev Tu-2 (China Aviation Museum).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-2/flight.jpg",
+      "width": 3648,
+      "height": 2048,
+      "alt": "中国航空博物馆陈列的图-2S 轰炸机",
+      "caption": "中国航空博物馆的图-2S（2019 年摄），图-2S 是二战后期的主要批产型。",
+      "author": "Ronidong",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TU-2S.jpg",
+      "sourceTitle": "File:TU-2S.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-2",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,308 @@
+{
+  "id": "an-148",
+  "familyId": "an-148-family",
+  "name": {
+    "zh": "安-148",
+    "en": "Antonov An-148",
+    "aliases": [
+      "An-148",
+      "安-148",
+      "An-148-100",
+      "An-158"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "ua",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制，基辅安东诺夫系列生产厂生产。"
+    },
+    {
+      "id": "united-aircraft-corporation",
+      "role": "partner",
+      "note": "俄罗斯方面由沃罗涅日飞机制造厂（VASO，隶属于联合航空制造集团）按许可生产，2018年停产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2004-12-17",
+  "introduced": "2009-06-02",
+  "summary": "安-148是乌克兰安东诺夫设计局研制的双发涡扇支线客机，2004年12月17日首飞，2009年6月2日投入商业运营，可载68–85名乘客。它采用高置机翼、电传飞控和乌克兰 D-436-148 发动机，除基辅外还在俄罗斯沃罗涅日按许可生产，2018年后俄罗斯生产线关闭；截至2021年仍由少数航空公司使用。",
+  "overview": [
+    {
+      "text": "安-148的研制始于1990年代，最初是在安-74基础上发展客机，2001年正式命名为 An-148；2004年12月17日首架原型机首飞，2007年2月26日获得俄罗斯和乌克兰适航当局的型号合格证，2009年6月2日由乌克兰 Aerosvit 投入商业运营。飞机在基辅 AVIANT 和俄罗斯沃罗涅日 VASO 两条生产线制造，俄方生产在2018年停止。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "An-148是高置机翼、双发尾吊式布局的支线喷气客机，装两台 Progress D-436-148 涡扇发动机；高置机翼使发动机进气口远离地面，降低异物吸入风险，并可在简易跑道起降。驾驶舱配五块15×20厘米液晶显示器，采用电传飞控和机载自动诊断系统；客舱为2+3布局，典型载客68–85人，并带内置登机梯。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "安-148的主要改型包括加大航程的 An-148-100B 和 An-148-100E，以及加长机身、可载约99人的 An-158。2018年2月 Saratov Airlines 703号航班事故后，俄罗斯停飞了全部 An-148 和 An-158，古巴也停飞了 An-158；此后只有少数航空公司继续使用 An-148。安东诺夫还以 An-148 为基础发展了 An-168 公务机和 An-178 运输机。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "喷气客机",
+    "An-148",
+    "安-148",
+    "安东诺夫",
+    "电传飞控",
+    "regional jet",
+    "airliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "两名飞行员；客舱另配乘务员"
+    },
+    "passengers": {
+      "typical": 75,
+      "max": 85,
+      "note": "An-148-100 典型68–85座；An-158 加长型可载86–99座"
+    },
+    "notes": "客舱采用2+3布局；An-148-100 在762 mm 座椅间距下最多可布置80座，864 mm 间距约70座。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 29.13,
+      "unit": "m",
+      "basis": "reported",
+      "note": "An-148-100；An-158 加长至30.83 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 28.91,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 8.19,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 87.32,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 22000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "使用空重（OEW）；An-148-100E 规格表值。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 43700,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "An-148-100A 最大起飞重量38,550 kg、-100B 为41,550 kg、-100E 为43,700 kg。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 9000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "An-148-100E 最大商载；An-158 为5,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "货舱容积约14.60 m³；An-158 无机腹货舱。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开资料列巡航速度800–870 km/h，未单列最大速度；此处取上界。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "An-148-100E 最大航程（公开资料口径）；An-158 约2,500 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12200,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "性能为 An-148-100E 数据；不同改型和商载的航程差异较大。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Progress D-436-148",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 62.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约6,400 kgf（62.8 kN）；An-158 使用推力约6,830 kgf 的 D-436 改型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机吊挂在机翼下方；An-148-100E 使用 D-436-148。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控",
+    "features": [
+      "电传飞控",
+      "五块15×20厘米液晶显示器",
+      "机载自动诊断系统",
+      "内置登机梯（无需地面设备）"
+    ],
+    "notes": "电传飞控使飞机可在高密度航路上昼夜按仪表飞行规则运行。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式；主起落架向后收入机腹，部分舱门覆盖，轮胎侧面外露",
+    "notes": "机头带内置登机梯，可在没有专用登机设备的小机场自主上下客。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-148/hero.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "朝鲜高丽航空的安-148-100B（P-671）在北京首都机场进近，机身白色带蓝色腰线",
+      "caption": "朝鲜高丽航空的安-148-100B（P-671）在北京首都机场进近（2013年4月）。",
+      "author": "wc",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Koryo_Antonov_An-148-100B.jpg",
+      "sourceTitle": "File:Air Koryo Antonov An-148-100B.jpg"
+    },
+    {
+      "id": "prototype",
+      "type": "photo",
+      "src": "/media/aircraft/an-148/prototype.jpg",
+      "width": 1500,
+      "height": 1000,
+      "alt": "安-148-100A 首架原型机在航展上起飞，机身白色带蓝色条纹，高置机翼和尾吊发动机清晰可见",
+      "caption": "安-148-100A 首架原型机在2006年 AviaSvit-XXI 航展上起飞前的瞬间。",
+      "author": "Oleg V. Belyakov - AirTeamImages",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-148-100A%2C_Antonov_Design_Bureau_AN1195930.jpg",
+      "sourceTitle": "File:Antonov An-148-100A, Antonov Design Bureau AN1195930.jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/an-148/cockpit.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "安加拉航空安-148-100E（RA-61713）驾驶舱，可见俄文标识和多块液晶仪表",
+      "caption": "安加拉航空安-148-100E（RA-61713）驾驶舱，2012年12月。",
+      "author": "Gleb Osokin - Russian AviaPhoto Team",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-148-100E%2C_Angara_Airlines_AN2207570.jpg",
+      "sourceTitle": "File:Antonov An-148-100E, Angara Airlines AN2207570.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-148",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-148",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391729091"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-148",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-148",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

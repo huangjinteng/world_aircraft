@@ -1,0 +1,313 @@
+{
+  "id": "yak-40",
+  "familyId": "yak-40-family",
+  "name": {
+    "zh": "雅克-40",
+    "en": "Yakovlev Yak-40",
+    "aliases": [
+      "Yak-40",
+      "Як-40",
+      "Codling",
+      "雅克-40",
+      "雅克40"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "yakovlev",
+      "role": "prime",
+      "note": "雅科夫列夫设计局（OKB-115）研制。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1966-10-21",
+  "introduced": "1968-09-30",
+  "summary": "雅克-40（北约代号 Codling）是苏联雅科夫列夫研制的三发支线客机，采用后置 AI-25 涡扇、直线翼和T形尾翼，可在短跑道和简易机场起降。1966年10月首飞、1968年9月由苏联民航投入航线，至1981年生产1,011架，曾出口多国，目前仅少量仍在服役。",
+  "overview": [
+    {
+      "text": "1960年代初，苏联民航的地方航线仍大量使用 Il-12、Il-14 和 Li-2 等活塞客机。雅科夫列夫受命研制一种涡轮动力替代机，要求能在长度不足700米的未铺装跑道上、恶劣天气中安全可靠运行。设计局评估了涡桨、喷气和垂直起降方案，最终选择20—25座的直线翼三发喷气布局，发动机选用乌克兰伊夫琴科设计的 AI-25 涡扇。首架原型机于1966年10月21日首飞，1967年在萨拉托夫开始批产，1968年9月30日投入苏联民航客运。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "雅克-40采用下单翼、大T形尾翼和前三点可收放起落架。客舱位于机翼前方，两台发动机置于后机身两侧短舱，第三台装在机身内并由背部S形进气道供气，尾段还装有APU以支持无地面设备的自主起动。标准客舱为三座一排的24—27座，改为四座一排可载32人；后机身下方有内置登机梯。机翼采用大尺寸开缝襟翼，无其他前缘增升装置，依赖较低翼载获得短距起降性能；它也是首款按西方适航要求设计的苏联客机。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "雅克-40的批产持续到1981年11月，萨拉托夫厂共生产1,011架（部分资料为1,013架）。1980年它在苏联民航的276条国内航线上使用，并出口到阿富汗、古巴、波兰、南斯拉夫等国共约130架，还先后取得意大利和西德的适航证。苏联解体后机队规模大幅缩小，目前仅少量仍在服役，部分机体被用于发动机和复合材料的飞行试验。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "三发",
+    "苏联民航",
+    "雅克-40",
+    "Yak-40",
+    "Codling",
+    "regional jet"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "两名飞行员和一名随机机械师（英文维基指标；部分后期构型配乘务员）。"
+    },
+    "passengers": {
+      "typical": 32,
+      "max": 40,
+      "note": "英文维基及 Jane's 列32座（四座一排）；俄文维基引飞行手册列出27、31、34、36、40座多种布局，40座为高密度构成上限。"
+    },
+    "notes": "客舱位于机翼前方，后机身下方设内置登机梯。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 20.36,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 6.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 70,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 9400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基/Jane's；俄文维基引1995年飞行手册为9,850 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 15500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基/Jane's；俄文维基引1995年飞行手册为17,200 kg（人工道面最大起飞重量）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 3240,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文维基列载客型最大商载；货运/客货型雅克-40K的最大商载约3,200 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 546,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,000米高度（俄文飞行手册）；英文维基只给马赫0.7 IAS。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 510,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "6,000米高度；英文维基列最大巡航550 km/h（7,000米）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 1800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基；俄文维基列最大商载航程820 km、转场航程2,500 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ferryRange": {
+      "value": 2500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文维基引雅科夫列夫公司数据。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基；俄文维基列载客6,000 m、转场8,000 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 7,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "海平面初始爬升率（俄文维基）。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 3,
+      "designation": "Ivchenko AI-25",
+      "type": "双转子涡扇发动机",
+      "thrustDry": {
+        "value": 14.7,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台起飞推力；俄文维基列额定1,120 kgf（约11.0 kN）。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "notes": "两台发动机置于后机身两侧短舱，第三台位于机身内，由背部S形进气道供气；发动机无喷管延长段，早期无推力反向器。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式操纵（带液压助力）",
+    "features": [
+      "直线翼、大T形尾翼",
+      "前三点式可收放起落架",
+      "三发后置，中央发动机S形进气道",
+      "尾部内置登机梯"
+    ],
+    "notes": "机翼只有大尺寸开缝襟翼，无前缘缝翼；依赖低翼载实现短距起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点可收放；可在长度不足700米的简易跑道起降；后机身下方设内置登机梯。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-40/hero.jpg",
+      "width": 1900,
+      "height": 1266,
+      "alt": "莫斯科多莫杰多沃机场的雅克-40支线客机（RA-88296，Severstal涂装）",
+      "caption": "2011年莫斯科多莫杰多沃机场的雅克-40（RA-88296），Severstal涂装。",
+      "author": "Maarten Visser",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RA-88296_Yak40_Severstal_(6679463821).jpg",
+      "sourceTitle": "File:RA-88296 Yak40 Severstal (6679463821).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/yak-40/flight.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "进近中的雅克-40支线客机",
+      "caption": "2013年摄于进近中的雅克-40（Centr Ug 涂装）。",
+      "author": "Aktug Ates",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-40%2C_Centr_Ug_JP7586206.jpg",
+      "sourceTitle": "File:Yakovlev Yak-40, Centr Ug JP7586206.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-40",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-40",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391181350"
+    },
+    {
+      "id": "s2",
+      "title": "Як-40",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-40",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

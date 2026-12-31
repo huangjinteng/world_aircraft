@@ -1,0 +1,279 @@
+{
+  "id": "jh-7",
+  "familyId": "jh-7-family",
+  "name": {
+    "zh": "歼轰-7“飞豹”",
+    "en": "Xian JH-7 Flying Leopard",
+    "aliases": ["歼轰-7", "JH-7", "FBC-1", "飞豹", "Flounder"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "xian-aircraft",
+      "role": "prime",
+      "note": "西安飞机工业集团生产；第一飞机设计研究院（原603所）设计。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1988-12-14",
+  "introduced": "1994",
+  "summary": "西安飞机工业集团研制的双座双发超音速歼击轰炸机，1988年12月14日首飞，1994年进入海军航空兵服役。基本型已退出一线，由JH-7A/A2接替；该型以反舰和对地攻击为主要任务，北约代号“比目鱼”。",
+  "overview": [
+    {
+      "text": "歼轰-7（JH-7，外贸编号FBC-1，北约代号“比目鱼”）是西安飞机工业集团为中国人民解放军海军航空兵研制的双座双发超音速歼击轰炸机，由西安飞机设计研究所（原603所）设计。1977年立项后研制历经多次调整，1988年12月14日首飞，1998年通过设计定型审查，1994年起进入海军航空兵服役，用于接替轰-5、强-5等老式平台。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "基本型采用串列双座、后掠上单翼、单垂尾常规布局，装两台涡扇-9“秦岭”加力涡扇发动机（罗尔斯·罗伊斯Spey Mk 202的国产化型），配232H型雷达，共有7个外挂点，最大外挂约6,500 kg；可挂载YJ-8K（C-801K）反舰导弹、常规炸弹、57/90 mm火箭弹和近距红外空空导弹。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "基本型之后，西安飞机工业集团发展了JH-7A及其升级型JH-7AII/A2，换装JL-10A雷达和全数字电传，挂点与载弹量提高，目前仍在役。JH-7系列累计生产约270架（2018年公开数据），生产线约在2017年结束。截至2026年公开报道，基本型已不再装备一线部队，具体退役时间未见官方公布；少量后期生产或升级机是否仍用于训练、二线任务亦无权威说明。",
+      "sourceIds": ["s1", "s5", "s6", "s7"]
+    }
+  ],
+  "tags": ["歼击轰炸机", "双座双发", "反舰", "对地攻击", "飞豹", "fighter-bomber", "strike", "anti-ship"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座歼击轰炸机，无旅客座位" },
+    "sourceIds": ["s1", "s3"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.325,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s3"]
+    },
+    "wingspan": {
+      "value": 12.705,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s3"]
+    },
+    "height": {
+      "value": 6.575,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s3"]
+    },
+    "wingArea": {
+      "value": 42.2,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": ["s3"]
+    },
+    "notes": "各公开资料尺寸略有差异：英文维基对JH-7A列翼展12.8 m、机高6.22 m；中文维基对基本型列12.705 m、6.575 m。"
+  },
+  "weights": {
+    "empty": {
+      "value": 14500,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开资料常以JH-7A的14,500 kg作为系列空重参考；基本型单独空重未见正式公布，实际值可能偏低。",
+      "sourceIds": ["s1", "s3"]
+    },
+    "maxTakeoff": {
+      "value": 28475,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Flight International 1998年对FBC-1的报道值与中文维基所列一致。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    "notes": "JH-7A公开空重14,500 kg常被用作系列参考值；基本型空重未见单独公布。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1808,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开资料约Mach 1.7–1.75；Flight International 1998年报道FBC-1最大平飞速度Mach 1.7，中文维基列1,808 km/h（Mach 1.75）。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    "range": {
+      "value": 1650,
+      "unit": "km",
+      "basis": "reported",
+      "note": "Flight International 1998年将其列为转场航程1,650 km（890 nmi）；中文维基另列转场航程3,650 km、作战半径1,600 km，数值差异较大，未获官方确认。",
+      "sourceIds": ["s3", "s4"]
+    },
+    "serviceCeiling": {
+      "value": 15200,
+      "unit": "m",
+      "basis": "reported",
+      "note": "中文维基基本型数值；英文维基对JH-7A列出16,000 m。",
+      "sourceIds": ["s1", "s3"]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；图示仅由最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "西安涡扇-9“秦岭”",
+      "type": "带加力涡扇发动机",
+      "thrustDry": {
+        "value": 54.29,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": ["s1", "s3"]
+      },
+      "thrustAfterburner": {
+        "value": 91.26,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": ["s1", "s3"]
+      },
+      "notes": "涡扇-9是罗尔斯·罗伊斯Spey Mk 202的授权生产/国产化型；早期原型机使用进口Spey发动机。",
+      "sourceIds": ["s1", "s2", "s3"]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（KF-1，具体余度构型未公开）",
+    "features": ["串列双座双套操纵装置", "全动水平尾翼", "单垂尾常规布局"],
+    "notes": "公开资料称该机采用KF-1电传飞控系统，并曾以改装歼-6进行验证；具体余度与数字/模拟体制未公开。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；陆基型，未装舰载拦阻钩。",
+    "sourceIds": ["s1", "s3"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Flight International 1998年报道FBC-1的7个挂点最大外挂6,500 kg；JH-7A增为9,000 kg。",
+      "sourceIds": ["s1", "s4"]
+    },
+    "hardpoints": 7,
+    "gun": "1× 23 mm GSh-23L 双管机炮（备弹300发）",
+    "weapons": [
+      {
+        "weaponId": "pl-5",
+        "roles": ["air-to-air"],
+        "integration": "integrated",
+        "notes": "基本型可挂红外制导近距空空导弹自卫，公开资料列PL-5/PL-8等；此处以白名单中的PL-5代表。",
+        "sourceIds": ["s1", "s4"]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "250 kg级无制导航空炸弹；taxonomy以FAB-250代表同级，实际使用中国自用250 kg级航弹。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "500 kg级无制导航空炸弹；taxonomy以FAB-500代表同级，实际使用中国自用500 kg级航弹。",
+        "sourceIds": ["s1", "s3"]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "57 mm航空火箭弹；歼轰-7使用国产HF-7C/D等火箭巢，taxonomy以S-5代表同级57 mm火箭弹。",
+        "sourceIds": ["s3"]
+      }
+    ],
+    "notes": "基本型有7个外挂点，主要对海武器为YJ-8K（C-801K）反舰导弹；该弹在taxonomy中未单列，故未列入weapons。公开资料另列57/90 mm航空火箭弹及250/500 kg级常规炸弹。",
+    "sourceIds": ["s1", "s3", "s4"]
+  },
+  "media": [
+    {
+      "id": "jh-7-bottom-view",
+      "type": "photo",
+      "src": "/media/aircraft/jh-7/jh-7-bottom-view.jpg",
+      "width": 955,
+      "height": 503,
+      "alt": "歼轰-7 基本型（机号 82169）飞行中的机腹视角，可见后掠翼、双发尾喷口与早期型绿色雷达罩",
+      "caption": "歼轰-7 基本型（机号 82169）飞行中的机腹视角；早期型绿色雷达罩、机头空速管与双发尾喷口清晰可见。",
+      "author": "Took-ranch at English Wikipedia",
+      "license": { "name": "Public domain", "url": "https://commons.wikimedia.org/wiki/Template:PD-user-w" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottom_view_JH-7.jpg",
+      "sourceTitle": "File:Bottom view JH-7.jpg"
+    },
+    {
+      "id": "jh-7a-reference-museum",
+      "type": "photo",
+      "src": "/media/aircraft/jh-7/jh-7a-reference-museum.jpg",
+      "width": 1280,
+      "height": 559,
+      "alt": "参考图，不是该改型本体：北京军事博物馆展出的歼轰-7A 歼击轰炸机，绿色雷达罩，串列双座",
+      "caption": "参考图，不是该改型本体：北京军事博物馆室内展出的歼轰-7A（2007年），为基本型的后续改进型。因基本型自由照片不足，以同家族改型照片补足。",
+      "author": "Max Smith",
+      "license": { "name": "Public domain", "url": "https://commons.wikimedia.org/wiki/Template:PD-self" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JH-7A_fighter_bomber_-_military_museum.jpg",
+      "sourceTitle": "File:JH-7A fighter bomber - military museum.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Xi'an JH-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_JH-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385764062"
+    },
+    {
+      "id": "s2",
+      "title": "1988年“飞豹”歼击轰炸机首飞成功",
+      "publisher": "中国航空工业集团有限公司（AVIC）",
+      "url": "https://www.avic.com/c/2026-04-08/642415.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "殲轟-7",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AE%B2%E8%BD%9F-7",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "96155746"
+    },
+    {
+      "id": "s4",
+      "title": "China reveals 'secret' 20-year-old fighter bomber",
+      "publisher": "FlightGlobal（Flight International）",
+      "url": "https://www.flightglobal.com/archive/1998/11/china-reveals-secret-20-year-old-fighter-bomber/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Upgraded JH-7 fighter-bomber in service with PLAAF",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/upgraded-jh-7-fighter-bomber-in-service-with-plaaf",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "PLA introduces JH-7A2 fighter bomber at Airshow China; updated version carries extra surface attack weapons",
+      "publisher": "People's Daily（Global Times）",
+      "url": "https://peoplesdaily.pdnews.cn/china/er/30001185586",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "国际军事赛 陆改良歼轰-7AⅡ上阵",
+      "publisher": "旺报 / 中时新闻网",
+      "url": "https://www.chinatimes.com/cn/newspapers/20190819000073-260301?chdtv",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

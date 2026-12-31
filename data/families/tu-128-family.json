@@ -1,0 +1,111 @@
+{
+  "id": "tu-128-family",
+  "name": {
+    "zh": "图-128 家族：国土防空远程截击机",
+    "en": "Tupolev Tu-128 family (Fiddler)"
+  },
+  "aliases": [
+    "图-128系列",
+    "Tu-128 family",
+    "Tu-28",
+    "Fiddler",
+    "Fiddler-A/B"
+  ],
+  "summary": "苏联防空军专用的远程重型截击机家族，从图-98 超音速轰炸机原型发展而来，以图-128/图-28 截击型及其图-128UT 教练型、图-128M 改进型为主，配套 R-4 系列远程空空导弹，是苏联国土防空体系在米格-31 之前的重要组成。",
+  "timeline": [
+    {
+      "id": "tu-28-prototype",
+      "designation": "图-28 原型（Fiddler-A）",
+      "designationEn": "Tupolev Tu-28 prototype",
+      "year": "1961",
+      "status": "prototype",
+      "summary": "以图-98 原型为基础改制的截击机原型，1961 年 3 月 18 日首飞，装两台 AL-7F-2 发动机和“Smerch”雷达；西方称 Fiddler-A，原型及少量初期生产型具有双腹鳍特征。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-128",
+      "designation": "图-128（Tu-28）",
+      "designationEn": "Tupolev Tu-128 (Fiddler-B)",
+      "year": "1964",
+      "status": "retired",
+      "aircraftId": "tu-128",
+      "summary": "主要截击型，1964 年（一说 1966 年）开始服役，配 RP-S“Smerch”雷达和 4 枚 R-4 导弹，全武器系统称图-128S-4；共生产 198 架（含 10 架教练型），1990 年退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tu-128ut",
+      "designation": "图-128UT（图-28UT）",
+      "designationEn": "Tupolev Tu-128UT",
+      "status": "retired",
+      "summary": "教练型，在正常座舱前方增设教员座舱、取消雷达；制造 10 架，另由标准截击机改装 4 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-128m",
+      "designation": "图-128M",
+      "designationEn": "Tupolev Tu-128M",
+      "year": "1979",
+      "status": "retired",
+      "summary": "1979 年起实施的现代化改进，换装“Smerch-M”雷达和 R-4RM/R-4TM 导弹，重点改善低空拦截能力，几乎全部现役飞机都进行了改装。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-28-projects",
+      "designation": "图-28A / 图-28-80 / 图-28-100",
+      "designationEn": "Tu-28A / Tu-28-80 / Tu-28-100",
+      "status": "cancelled",
+      "summary": "在图-28/图-128 基础上提出的几种发展方案，均停留在设计阶段后被放弃。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-138",
+      "designation": "图-138",
+      "designationEn": "Tupolev Tu-138",
+      "status": "cancelled",
+      "summary": "图波列夫提出的新一代截击机方案，未进入样机制造即被放弃。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tu-148",
+      "designation": "图-148",
+      "designationEn": "Tupolev Tu-148",
+      "status": "cancelled",
+      "summary": "采用变后掠翼的远程截击机方案，因技术路线调整而取消，未进入服役。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Tupolev Tu-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ту-128",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-128",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

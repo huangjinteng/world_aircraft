@@ -1,0 +1,285 @@
+{
+  "id": "mi-4",
+  "familyId": "mi-4-family",
+  "name": {
+    "zh": "米尔 Mi-4",
+    "en": "Mil Mi-4",
+    "aliases": [
+      "Mi-4",
+      "米-4",
+      "Hound",
+      "猎犬",
+      "Hound-A",
+      "Harbin Z-5",
+      "直-5"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "mil",
+      "role": "designer",
+      "note": "米尔设计局研制；1952 年起在萨拉托夫航空工厂批产，1953 年起由喀山直升机厂生产（生产厂未在组织目录中单列）。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1952-06-03",
+  "introduced": "1953",
+  "summary": "Mi-4（北约代号 Hound）是苏联米尔设计局在 1950 年代初研制的单发活塞动力运输直升机，1952 年 6 月首飞、1953 年开始在苏军服役。它可载 16 名士兵或 1,600 kg 货物，并发展出反潜、扫雷、救护和武装改型，出口 30 多个国家；中国还授权生产为 Harbin Z-5，到 2023 年仅有朝鲜仍有少量 Mi-4 在役。",
+  "overview": [
+    {
+      "text": "Mi-4 于 1951 年 9 月开始研制，用于填补苏联军队中型运输直升机的空白。原型于 1952 年 4 月开始系留试验，同年 6 月 3 日由试飞员 V. V. 维尼茨基完成首飞；1952 年底在萨拉托夫投产，1953 年起在喀山生产，并从 1953 年开始在苏联空军服役。它的布局与西科斯基 H-19/S-55 相似，但尺寸和载重都更大。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Mi-4 采用一台 Shvetsov ASh-82V 星形活塞发动机，四叶主旋翼和两叶尾桨，机身设有蚌壳式后货舱门和装卸跳板，这在苏联直升机中尚属首次。它可载 16 名士兵或 1,600 kg 货物；民用型可安排 8–11 名乘客，救护型可载 8 副担架和 1 名医护，机腹还可安装机枪转塔。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Mi-4 的改型包括 Mi-4A 突击运输型、Mi-4AV 武装型、Mi-4M/Mi-4PL 反潜型、Mi-4P 民航型、Mi-4BT 扫雷型和多种特种任务型；中国授权生产的 Z-5 生产了 500 多架。随着 Mi-8 的普及，Mi-4 在 1960–70 年代逐步退出苏联一线，1988 年苏联决定全面停飞。俄文资料称到 2023 年朝鲜是唯一仍有 Mi-4 在役的国家（约 48 架）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "运输直升机",
+    "活塞动力",
+    "Mi-4",
+    "Hound",
+    "米-4",
+    "Harbin Z-5",
+    "苏联空军"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2,
+      "note": "英文资料列 1 或 2 人；俄文资料对 Mi-4A 列 3 人"
+    },
+    "passengers": {
+      "typical": 11,
+      "max": 11,
+      "note": "民用 Mi-4P 可载 8–11 名乘客"
+    },
+    "troops": {
+      "typical": 16,
+      "max": 16
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 16.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 21,
+      "unit": "m",
+      "basis": "reported",
+      "note": "四叶主旋翼；尾桨直径约 3.6 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "主旋翼面积 346.4 m²；机头为发动机舱，尾梁带两片式尾桨。"
+  },
+  "weights": {
+    "empty": {
+      "value": 5100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文资料列 4,900 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 7550,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 7,150 kg；俄文资料列最大 7,600 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 1600,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部最大货物或 16 名全副武装士兵。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 185,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "俄文资料列 226 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 140,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 500,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文资料列实用航程 465 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov ASh-82V",
+      "type": "十四缸气冷星形活塞发动机",
+      "power": {
+        "value": 1250,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "1,250 kW（1,680 hp）；俄文资料列 1,700 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式主旋翼操纵，带液压助力",
+    "features": [
+      "单发星形活塞动力",
+      "四叶主旋翼、两叶尾桨",
+      "后部蚌壳式货舱门与装卸跳板",
+      "1957 年起批产型加装直升机自动驾驶仪"
+    ],
+    "notes": "首批量产型即装有内置式机枪转塔；该机未采用电传飞控。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定前三点式轮式起落架；部分改型可装浮筒或滑橇。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mi-4/hero.jpg",
+      "width": 3439,
+      "height": 2322,
+      "alt": "布拉格航空博物馆室外展出的米尔 Mi-4 运输直升机",
+      "caption": "布拉格航空博物馆室外展出的 Mi-4 运输直升机（2007 年）。",
+      "author": "Jan Hrdonka",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi-4-JH01_(remix).jpg",
+      "sourceTitle": "File:Mi-4-JH01 (remix).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/mi-4/photo-2.jpg",
+      "width": 3008,
+      "height": 2000,
+      "alt": "匈牙利索尔诺克航空博物馆展出的 Mi-4 运输直升机",
+      "caption": "匈牙利索尔诺克航空博物馆展出的 Mi-4 运输直升机（2010 年）。",
+      "author": "VargaA",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mil_Mi-4_Szolnok_2010_01.jpg",
+      "sourceTitle": "File:Mil Mi-4 Szolnok 2010 01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mil Mi-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ми-4",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

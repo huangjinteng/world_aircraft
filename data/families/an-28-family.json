@@ -1,0 +1,94 @@
+{
+  "id": "an-28-family",
+  "name": {
+    "zh": "安-28 家族",
+    "en": "Antonov An-28 family"
+  },
+  "aliases": [
+    "An-28",
+    "安-28",
+    "Cash",
+    "PZL M28 Skytruck"
+  ],
+  "summary": "从 An-14M 原型到波兰生产的 An-28、Bryza 和 M-28 Skytruck，安-28家族是苏联和东欧轻型涡桨短距运输机的重要一环。",
+  "timeline": [
+    {
+      "id": "an-14m",
+      "designation": "An-14M",
+      "designationEn": "Antonov An-14M",
+      "year": "1969",
+      "status": "prototype",
+      "summary": "由 An-14 发展的涡桨原型，1969年9月首飞；机身加长，换装两台 TVD-10 涡桨。1975年预生产型首飞，最终发展为 An-28。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-28",
+      "designation": "An-28",
+      "designationEn": "Antonov An-28",
+      "year": "1986",
+      "status": "in-service",
+      "aircraftId": "an-28",
+      "summary": "1978年投产转交波兰 PZL-Mielec，1984年首架波兰造 An-28 首飞，1986年取得苏联型号合格证。可载17名乘客或1,750千克货物，共生产191架，截至2015年仍有16架在航线服务。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-28rm-bryza",
+      "designation": "An-28RM Bryza 1RM",
+      "designationEn": "An-28RM Bryza 1RM",
+      "status": "unknown",
+      "summary": "波兰发展的搜索救援/救护型，装环形搜索雷达；An-28TD Bryza 1TD 为对应的运输/伞兵型，后续发展出 M-28 Bryza 系列。具体服役年份和现状资料不完整。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-28pt",
+      "designation": "An-28PT",
+      "designationEn": "PZL An-28PT",
+      "year": "1993",
+      "status": "prototype",
+      "summary": "波兰改型，换装两台 Pratt & Whitney Canada PT6 涡桨发动机，1993年7月22日首飞；后续发展出 M-28 Skytruck。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "m-28-skytruck",
+      "designation": "M-28 Skytruck",
+      "designationEn": "PZL M28 Skytruck",
+      "year": "1993",
+      "status": "in-service",
+      "summary": "PZL-Mielec 在 An-28 基础上发展的改进型，装两台 PT6A-65B 涡桨和五叶螺旋桨，可执行客运、货运、跳伞和海上巡逻任务。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1375126099"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-28",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

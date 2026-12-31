@@ -1,0 +1,340 @@
+{
+  "id": "j-5",
+  "familyId": "j-5-family",
+  "name": {
+    "zh": "歼-5",
+    "en": "Shenyang J-5",
+    "aliases": ["J-5", "歼-5", "米格-17 许可型", "F-5（中国）", "Fresco", "56式"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "shenyang-aircraft",
+      "role": "prime",
+      "note": "沈阳飞机厂（112厂，今沈阳飞机工业集团）仿制生产；歼-5甲全天候型由成都飞机厂研制。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1956-07-19",
+  "introduced": "1956-09-27",
+  "retired": "2000",
+  "summary": "歼-5 是中国仿制苏联米格-17Ф 的首型国产喷气式歼击机，1956 年 7 月 19 日首飞、同年 9 月首批交付，至 1959 年 5 月共生产 767 架，长期承担昼间截击与对地攻击任务，已从中国全部退役；朝鲜等出口用户的 F-5/FT-5 可能仍有少量使用。",
+  "overview": [
+    {
+      "text": "歼-5 是沈阳飞机厂（112厂）按苏联米格-17Ф 许可仿制的单座单发高亚音速歼击机。1956 年 7 月 19 日，试飞员吴克明驾驶“中0101”号原型机首飞成功；同年 9 月 27 日首批 10 架交付空 17 师，中国由此结束不能自产喷气式歼击机的历史。中国航空工业集团与上海航宇科普中心均记载，基型歼-5 至 1959 年 5 月停产共生产 767 架；英文维基百科则将歼-5/歼-5甲合计列为 767 架，并称全系列含教练型超过 1,820 架，产量统计口径不一。",
+      "sourceIds": ["s1", "s2", "s3", "s8"]
+    },
+    {
+      "text": "歼-5 采用机头进气、后掠中单翼和常规静稳定布局，装一台涡喷-5 加力离心式涡轮喷气发动机。固定火力为 1 门 37 毫米机炮和 2 门 23 毫米机炮；翼下 2 个挂点可各挂 1 枚 100—250 千克级航空炸弹，或挂载 57 毫米火箭发射巢，最大载弹量约 500 千克。飞机主要用于昼间截击和空战，也具备一定的近距离对地攻击能力。",
+      "sourceIds": ["s2", "s4", "s5", "s7", "s8"]
+    },
+    {
+      "text": "20 世纪 50—60 年代，歼-5 参加了多次国土防空作战；中国航空工业集团文章称，空军和海军航空兵驾驶歼-5 共击落敌机 24 架、击伤 25 架。歼-5 还出口至阿尔巴尼亚、巴基斯坦、朝鲜、越南等国。随着歼-6、歼-7 等机型接替，歼-5 逐步退出；中国军网 2012 年文章称到 2000 年所有歼-5 已退出现役，英文维基百科则记为 1992 年中国空军退役，两者统计口径不同。",
+      "sourceIds": ["s1", "s3", "s6"]
+    },
+    {
+      "text": "出口用户方面，FlightGlobal《World Air Forces 2021》将朝鲜空军的 F-5/FT-5 列为 106 架和 135 架，但公开报道认为其可用率不足五成；其余多数用户已退役。歼-5 的主要改型包括全天候截击型歼-5甲（J-5A）、双座教练型歼教-5（JJ-5）、鱼雷攻击试验型和歼侦-5 侦察校射机。",
+      "sourceIds": ["s1", "s9", "s2"]
+    }
+  ],
+  "tags": ["第一代战斗机", "高亚音速", "单发", "后掠翼", "歼-5", "J-5", "Fresco", "F-5"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位。" },
+    "notes": "单座单发；歼教-5 双座教练型不属于本档案。",
+    "sourceIds": ["s2", "s8"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.36,
+      "unit": "m",
+      "basis": "reported",
+      "note": "中文维基百科与上海航宇科普中心均记 11.36 m；米格-17F 规格表记 11.264 m。",
+      "sourceIds": ["s2", "s7", "s8"]
+    },
+    "wingspan": {
+      "value": 9.6,
+      "unit": "m",
+      "basis": "reported",
+      "note": "上海航宇科普中心与中文维基百科；米格-17F 规格表记 9.628 m。",
+      "sourceIds": ["s2", "s7", "s8"]
+    },
+    "height": {
+      "value": 3.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": ["s2", "s8"]
+    },
+    "wingArea": {
+      "value": 22.6,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "米格-17F 规格表；中文维基百科歼-5 条目记为 25.00 m²，数据存疑。",
+      "sourceIds": ["s7"]
+    },
+    "notes": "机长、翼展和机高采用中文歼-5 资料；翼面积采用米格-17F 规格，并保留中文资料的差异值。"
+  },
+  "weights": {
+    "empty": {
+      "value": 3919,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "米格-17F 规格表；英文维基百科歼-5甲条目记 3,939 kg。",
+      "sourceIds": ["s7"]
+    },
+    "maxTakeoff": {
+      "value": 6000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "中文资料常用值；米格-17F 规格表为 6,069 kg，正常起飞重量 5,340 kg。",
+      "sourceIds": ["s2", "s7"]
+    },
+    "notes": "表列重量为公开资料汇总，不同来源和载重状态存在差异。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1145,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "3,000 m 高度带加力；海平面最大约 1,100 km/h。",
+      "sourceIds": ["s2", "s7", "s8"]
+    },
+    "cruiseSpeed": {
+      "value": 800,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": ["s2"]
+    },
+    "range": {
+      "value": 1560,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱；机内燃油航程约 1,020 km。米格-17F 规格另记 2,020 km（12,000 m、2×400 L 副油箱），差异较大。",
+      "sourceIds": ["s2", "s7"]
+    },
+    "combatRadius": {
+      "value": 800,
+      "unit": "km",
+      "basis": "reported",
+      "note": "中国军网刊文所列，未见于其他主要规格表。",
+      "sourceIds": ["s6"]
+    },
+    "serviceCeiling": {
+      "value": 16600,
+      "unit": "m",
+      "basis": "reported",
+      "note": "上海航宇科普中心与米格-17F 规格；中文维基百科记 16,000 m，中国军网文章记 16,300 m。",
+      "sourceIds": ["s6", "s7", "s8"]
+    },
+    "rateOfClimb": {
+      "value": 75.8,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "中文维基百科；米格-17F 规格表记 65 m/s。",
+      "sourceIds": ["s2", "s7"]
+    },
+    "notes": "性能数值随高度、载重和外挂状态变化；不同来源差异较大，已在各字段备注。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供歼-5 的完整数值化飞行包线；此处仅依据最大速度、升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s2", "s7", "s8"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "涡喷-5（WP-5）",
+      "type": "带加力离心式涡轮喷气发动机",
+      "thrustDry": {
+        "value": 25.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "英文维基百科歼-5条目所列；米格-17F 规格表另有 26.5 kN 说法。",
+        "sourceIds": ["s1", "s7"]
+      },
+      "thrustAfterburner": {
+        "value": 33.1,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "中文涡喷-5资料所列约 3,380 千克力；英文维基百科歼-5条目与米格-17F 规格记为 33.8 kN。",
+        "sourceIds": ["s1", "s2", "s7"]
+      },
+      "notes": "涡喷-5 为苏联克里莫夫 VK-1F 的仿制型；不同资料对推力取值略有差异。",
+      "sourceIds": ["s1", "s2", "s7"]
+    }
+  ],
+  "flightControl": {
+    "system": "硬式机械操纵系统",
+    "features": ["硬式机械传动", "常规静稳定布局", "未采用电传飞控"],
+    "notes": "公开资料未提及歼-5 装设电传或增稳系统。",
+    "sourceIds": ["s5"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，均为单轮；主起落架收于机翼根部舱内。",
+    "sourceIds": ["s4", "s5"]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2 个翼下挂点，可挂 2×250 kg 炸弹或火箭发射巢；GlobalSecurity 米格-17资料另列 650 kg。",
+      "sourceIds": ["s4", "s7"]
+    },
+    "hardpoints": 2,
+    "gun": "1× 37 mm 机炮、2× 23 mm 机炮（备弹 200 发）",
+    "weapons": [
+      {
+        "weaponId": "fab-250",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "250 kg 级航空炸弹；歼-5 翼下可挂 2 枚 250 kg 炸弹。本库以 FAB-250 条目对应苏式/国产 250 kg 级航弹。",
+        "sourceIds": ["s2", "s4", "s8"]
+      },
+      {
+        "weaponId": "ofab-100",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "100 kg 级航空炸弹；公开资料称歼-5 翼下各可挂 100—250 kg 炸弹。本库以 OFAB-100 条目对应 100 kg 级航弹。",
+        "sourceIds": ["s4"]
+      },
+      {
+        "weaponId": "s-5",
+        "roles": ["air-to-ground"],
+        "integration": "integrated",
+        "notes": "57 mm 航空火箭弹，通常以 UB-16-57 等火箭发射巢挂载；米格-17F 规格表列 2 个 UB-16-57 挂载。",
+        "sourceIds": ["s7"]
+      }
+    ],
+    "notes": "固定机炮为 1 门 37 mm 和 2 门 23 mm；翼下 2 个挂点可挂 100—250 kg 级炸弹或火箭发射巢，也可挂副油箱。",
+    "sourceIds": ["s4", "s7", "s8"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/j-5/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "2025 年长春航空展静态展示的歼-5（机号 70561），机头进气与后掠翼清晰可见",
+      "caption": "2025 年长春航空展静态展示的歼-5（机号 70561）",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J-5_at_Changchun_Air_Show_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "museum-front-right",
+      "type": "photo",
+      "src": "/media/aircraft/j-5/museum-front-right.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "中国人民革命军事博物馆展出的歼-5（机号 30474）右前方视角，可见机头进气道、座舱与翼下副油箱",
+      "caption": "中国人民革命军事博物馆展出的歼-5（机号 30474），展牌标明“中国造歼-5型歼击机”",
+      "author": "Morio",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-5_front-right1_2016_Military_Museum_Beijing.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "museum-side",
+      "type": "photo",
+      "src": "/media/aircraft/j-5/museum-side.jpg",
+      "width": 1280,
+      "height": 559,
+      "alt": "北京航空博物馆内的歼-5（机号 中0101）侧前方照片，可见机头进气口和翼下副油箱",
+      "caption": "北京航空博物馆内的歼-5（机号 中0101）",
+      "author": "Shizhao",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shenyang_J-5.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Shenyang J-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "歼-5",
+      "publisher": "维基百科（中文）",
+      "url": "https://zh.wikipedia.org/wiki/歼-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "70年前，这架国产战机入列！",
+      "publisher": "中国航空新闻网（航空强国）",
+      "url": "https://www.cannews.com.cn/yaowen/2026/09-27/vrd0wGvr.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "中国 歼-5 战斗机",
+      "publisher": "辽宁省人民政府网站（转载环球军事）",
+      "url": "https://rfb.ln.gov.cn/rfb/rfzs/F8D0F6E959E943038D2DAEAB3227C13D/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "歼-5（中国科学院光电技术研究所科普资料）",
+      "publisher": "中国科学院光电技术研究所",
+      "url": "https://www.ioe.ac.cn/qtgn/zt/lstk/201309/t20130910_3929262.html",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s6",
+      "title": "中国国产歼击机发展之路",
+      "publisher": "中国军网·中国军事图片中心（来源：中新网）",
+      "url": "http://photo.81.cn/bqtk/2012-07/16/content_5573570_2.htm",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Mikoyan-Gurevich MiG-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s8",
+      "title": "展品赏析 ▏首批国产战机有哪些?",
+      "publisher": "上海航宇科普中心",
+      "url": "https://shapcshicdc.cn/knowledge/16521.html",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s9",
+      "title": "World Air Forces 2021",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/2020/12/world-air-forces-2021/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

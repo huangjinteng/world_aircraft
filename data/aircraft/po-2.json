@@ -1,0 +1,345 @@
+{
+  "id": "po-2",
+  "familyId": "po-2-family",
+  "name": {
+    "zh": "波利卡尔波夫波-2（乌-2）",
+    "en": "Polikarpov Po-2 (U-2)",
+    "aliases": [
+      "Po-2",
+      "U-2",
+      "Po-2VS",
+      "U-2VS",
+      "Kukuruznik",
+      "Кукурузник",
+      "Mule",
+      "波-2",
+      "乌-2"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "polikarpov",
+      "role": "prime",
+      "note": "波利卡尔波夫设计局研制；苏联第23厂等批量生产，波兰以CSS-13名义许可生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1928",
+  "introduced": "1929",
+  "summary": "波-2（1944年前称乌-2）是波利卡尔波夫设计局在1920年代末研制、1929年起批量生产的双翼多用途飞机，长期作为苏联空军和航空俱乐部的基础教练机，也在二战中承担联络、侦察、救护、运输和夜间袭扰轰炸任务。其结构简单、起降距离短，总产量约2万至3.3万架，波兰许可型CSS-13一直生产到1959年。",
+  "overview": [
+    {
+      "text": "1927年，波利卡尔波夫受命研制替代U-1的初级教练机，原型装一台M-11五缸星形发动机。关于首飞时间，英文维基信息框写1927年6月24日，而条目正文和俄文维基把1928年1月7日列为首飞；本档案采用后者的年份并在正文保留这一争议。1929年列宁格勒第23厂开始批产，1944年更名Po-2。飞机为木骨架、木/布蒙皮的双翼机，固定后三点式起落架，敞开式串列双座，教练型有教员/学员联动操纵。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "波-2的主要任务是初级飞行训练，也广泛用于农业喷粉（U-2AP）、卫生救护（U-2S）、联络、侦察、运输和宣传广播（Po-2GN）。二战中，U-2VS/LNB夜间轻轰炸型在下翼加装炸弹挂架，可带50或100 kg炸弹，后座装ShKAS机枪，最大炸弹载荷约250 kg（英文维基列350 kg）；U-2LSh强击型可带4枚RS-82火箭和120 kg炸弹。低速和木质布蒙皮带来的低雷达特征使其在夜间不易被截击，但白天生存力很低。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "波-2在苏联、波兰、南斯拉夫、中国、朝鲜、芬兰等国大量使用，朝鲜战争期间仍有夜间袭扰出动；苏联1953年停产，波兰许可生产/组装的CSS-13延续到1959年。战后该机继续作为教练、农用、救护和滑翔机牵引机使用，目前多国博物馆藏有展品或可飞行的修复机/复制机。不同来源对总产量的统计在2万到3.3万架之间，精确数字难以确定。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "教练机",
+    "多用途",
+    "双翼机",
+    "二战",
+    "夜间袭扰",
+    "波-2",
+    "Po-2",
+    "Kukuruznik"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2,
+      "note": "基本教练型为学员/教员双座；夜间轰炸型为飞行员+领航员，农用型可单座。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "非固定旅客布局；救护型可载担架或坐姿伤员，客运/联络型另设座椅。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.17,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 11.4,
+      "unit": "m",
+      "basis": "reported",
+      "note": "上翼展11.4 m，下翼展10.654 m（俄文维基）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 33.2,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "俄文维基列33.150 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 770,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 1350,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大起飞重量；公开规格另列正常起飞重量1,030 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "数据对应基本型/教练型；军用夜袭型和农用型的载荷与重量不同。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 152,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 110,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 630,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 3000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 2.78,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 41,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "数据对应M-11D动力、正常起飞的U-2；早期M-11/M-11G功率较低，性能略有差别。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov M-11D",
+      "type": "五缸风冷星形活塞发动机，两叶固定桨距螺旋桨",
+      "power": {
+        "value": 93,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约125 hp；早期M-11为100 hp（约75 kW），后期M-11系列有150 hp的改型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机结构简单、使用维护要求低；独特的排气声使波-2在夜间容易被听见。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式双套操纵（教练型）",
+    "features": [
+      "钢索/拉杆机械传动，无动力助力",
+      "学员与教员双套联动操纵，教员可切断学员操纵",
+      "两座敞开座舱之间设单向通话装置",
+      "无可收放起落架、无动力助力与自动增稳"
+    ],
+    "notes": "低速稳定性好、失速特性温和，可在很短且不平整的土质场地上起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "固定后三点式：两具主轮+尾橇",
+    "notes": "冬季可换装雪橇；少量浮筒型（U-2M/U-2P）改用浮筒。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 250,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "U-2VS/LNB夜间轰炸型；英文维基列最大350 kg，俄文维基称1942年工厂改进后增至250 kg（个别记载500 kg）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 4,
+    "gun": "U-2VS/LNB夜间轰炸型后座1×7.62 mm ShKAS机枪；纯教练型不装武器",
+    "weapons": [
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "U-2VS/LNB可挂2×FAB-100或4×FAB-50；FAB-50不在目录，本条目只列100 kg级。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "下翼最多4个炸弹挂架（4×50 kg或2×100 kg）；U-2LSh强击型另有RS-82火箭和机枪，夜间袭扰型通常只带小炸弹。武装只适用于军用改型，训练型不装武器。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/po-2/hero.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "塞尔维亚贝尔格莱德航空博物馆展出的波-2双翼机（南斯拉夫空军涂装）",
+      "caption": "塞尔维亚贝尔格莱德航空博物馆展出的波-2双翼机，采用南斯拉夫空军涂装（Marko M摄）。",
+      "author": "Marko M",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polikarpov_Po_2.jpg",
+      "sourceTitle": "File:Polikarpov Po 2.jpg"
+    },
+    {
+      "id": "night-bomber",
+      "type": "photo",
+      "src": "/media/aircraft/po-2/night-bomber.jpg",
+      "width": 1503,
+      "height": 916,
+      "alt": "克拉科夫波兰航空博物馆展出的U-2LNB夜间袭扰轰炸机",
+      "caption": "克拉科夫波兰航空博物馆展出的U-2LNB夜间袭扰轰炸机，采用波兰第2夜间轰炸航空团“克拉科夫”涂装。",
+      "author": "Michał Derela (Pibwl)",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Po-2LNB_PICT0044.jpg",
+      "sourceTitle": "File:Po-2LNB PICT0044.jpg"
+    },
+    {
+      "id": "trainer",
+      "type": "photo",
+      "src": "/media/aircraft/po-2/trainer.jpg",
+      "width": 2444,
+      "height": 1629,
+      "alt": "在英国Old Warden航展上飞行的波兰许可生产CSS-13（波-2教练/多用途型）",
+      "caption": "在英国Old Warden航展上飞行的CSS-13（波兰按许可生产的波-2，msn 0094），2011年10月摄；Commons注明其并非苏联原厂波-2。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polikarpov_Po-2_28_(G-BSSY)_(6740751017).jpg",
+      "sourceTitle": "File:Polikarpov Po-2 28 (G-BSSY) (6740751017).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Polikarpov Po-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polikarpov_Po-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393862553"
+    },
+    {
+      "id": "s2",
+      "title": "У-2",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A3-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

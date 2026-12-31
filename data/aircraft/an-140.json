@@ -1,0 +1,314 @@
+{
+  "id": "an-140",
+  "familyId": "an-140-family",
+  "name": {
+    "zh": "安-140",
+    "en": "Antonov An-140",
+    "aliases": [
+      "An-140",
+      "安-140",
+      "An-140-100",
+      "IrAn-140"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "ua",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "安东诺夫设计局研制；在哈尔科夫生产，俄罗斯Aviakor（萨马拉）和伊朗HESA也生产或组装。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-09-17",
+  "introduced": "2002",
+  "summary": "安-140是安东诺夫设计局研制的双发涡桨支线客机，用于取代安-24，1997年9月17日首飞，可载52名乘客。它在哈尔科夫、俄罗斯萨马拉和伊朗伊斯法罕分别生产或组装，2016年停产；截至2022年共建造33架，只有9架仍在活跃使用。",
+  "overview": [
+    {
+      "text": "安-140是安东诺夫在安-24基础上发展的新一代支线客机，保留上单翼和涡桨布局，但加宽客舱、提高载货能力并强调未铺装跑道起降。首架原型机1997年9月17日首飞，2002年开始商业运营；乌克兰哈尔科夫工厂生产11架后于2005年停产，俄罗斯 Aviakor 在萨马拉继续生产，伊朗 HESA 则从2000年起以 IrAn-140 名义组装，生产持续到2015年。2016年 Aviakor 完成最后一架安-140。不同资料对总产量统计为33架，其中截至2022年只有9架活跃。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "安-140采用两台 Motor-Sich AI-30 系列涡桨发动机（许可生产的 Klimov TV3-117VMA-SBM1），单台1,838千瓦，配六叶 SV-14 可逆桨距螺旋桨，也可换装 PW127A。基本型可载52人或6,000千克货物，最大起飞重量19,150千克；商载6,000千克时航程约900千米，载52人时约2,100千米，机体按简易机场起降设计。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "安-140发展了 An-140-100（加大翼展，2004年取代基本型投产）、An-140T/S 军用运输型、An-140TK 客货转换型、VIP 型和 An-140MP 海上巡逻型等，其中 An-140T/S 在2014年因俄乌关系恶化被俄罗斯放弃。伊朗的 IrAn-140 曾投入航线，2022年伊朗又公开展示了在其基础上发展的 Simourgh 运输机。安-140目前仅在有限用户中服役，生产已经结束。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "涡桨",
+    "An-140",
+    "安-140",
+    "安东诺夫",
+    "IrAn-140",
+    "regional airliner",
+    "airliner"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "两名飞行员"
+    },
+    "passengers": {
+      "typical": 52,
+      "max": 52,
+      "note": "基本型最大52座；An-140-100 亦为52座级"
+    },
+    "notes": "客舱可按48–52座布置，也可改为货运、VIP 或军用运输布局。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.605,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 24.505,
+      "unit": "m",
+      "basis": "reported",
+      "note": "An-140-100 的翼展加长约1 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 8.225,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 51,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 12810,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 19150,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文规格值；俄文资料列基本型21,000 kg、An-140-100 为21,500 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "不同资料对最大起飞重量的口径不同。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 6000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "最大商载6,000 kg；An-140T 军用运输型可载36名伞兵、50名士兵或24名伤员。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 575,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "公开资料列最大巡航速度575 km/h，未单列最大速度；经济巡航约520 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 520,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "7,200–7,500 m 高度经济巡航；最大巡航575 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2100,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载52名乘客；载6,000 kg 商载时约900 km，载33名乘客时约3,700 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 7600,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 6.83,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "性能为基本型/AI-30 发动机数据；不同发动机和商载构型差异较大。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Motor-Sich AI-30 series 1",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 1838,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台1,838 kW；AI-30 为许可生产的 Klimov TV3-117VMA-SBM1。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "配六叶 SV-14 恒速可逆桨距螺旋桨，直径约3.6 m；可选装两台 PW127A 涡桨。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": [
+      "常规机械操纵",
+      "双人制驾驶舱"
+    ],
+    "notes": "公开资料未将 An-140 列为电传飞控机型，驾驶舱按双人制设计。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "前三点式，可收放",
+    "notes": "可在未铺装跑道和简易机场起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-140/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "安-140（UR-NTP）在2008年 AviaSvit-XXI 航展上静态展示，高置机翼、两台涡桨和六叶螺旋桨清晰可见",
+      "caption": "安-140（UR-NTP）在2008年 AviaSvit-XXI 航展上静态展示。",
+      "author": "Dmitry A. Mottl",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-140_1.jpg",
+      "sourceTitle": "File:Antonov An-140 1.jpg"
+    },
+    {
+      "id": "takeoff",
+      "type": "photo",
+      "src": "/media/aircraft/an-140/takeoff.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "安-140（UR-NTP）从戈斯托梅利机场起飞，起落架仍处于放下状态",
+      "caption": "安-140（UR-NTP）从戈斯托梅利机场起飞（2008年9月）。",
+      "author": "Dmitry A. Mottl",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-140_2.jpg",
+      "sourceTitle": "File:Antonov An-140 2.jpg"
+    },
+    {
+      "id": "air-force",
+      "type": "photo",
+      "src": "/media/aircraft/an-140/air-force.jpg",
+      "width": 1500,
+      "height": 1000,
+      "alt": "俄罗斯空军的安-140（RA-41255）在契卡洛夫斯基机场进近，机身为灰绿色军用涂装",
+      "caption": "俄罗斯空军的安-140（RA-41255）在契卡洛夫斯基机场进近（2014年6月）。",
+      "author": "Alexander Usanov",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Antonov_An-140_Usanov.jpg",
+      "sourceTitle": "File:Russian Air Force Antonov An-140 Usanov.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-140",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-140",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1386903770"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-140",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-140",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

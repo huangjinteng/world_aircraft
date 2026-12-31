@@ -1,0 +1,336 @@
+{
+  "id": "tu-22",
+  "familyId": "tu-22-family",
+  "name": {
+    "zh": "图-22",
+    "en": "Tupolev Tu-22",
+    "aliases": [
+      "Tu-22",
+      "图-22",
+      "Blinder",
+      "105A",
+      "Shilo"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局 OKB-156 研制；首架批产型由喀山第 22 厂制造。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1958-06-21",
+  "introduced": "1962",
+  "summary": "图-22（北约代号 Blinder）是苏联第一种进入批产的超音速轰炸机，由 Tupolev 在 1950 年代针对远程超音速打击需求全新研制，1960 年首批战斗型下线、1962 年服役。它采用机尾两侧发动机布局和 55° 后掠翼，可挂 Kh-22 反舰导弹或 12 吨炸弹，但因航程、可靠性和操纵性不足而产量有限，1990 年代从俄乌等国退役。",
+  "overview": [
+    {
+      "text": "图-22 源于 1954 年的“105”方案。设计团队先考虑在图-16 基础上放大，最终改为全新超音速布局；1958 年 6 月 21 日原型 105 首飞，1959 年改进的 105A 首飞，1960 年喀山第 22 厂生产的第一架图-22B 轰炸机升空，1962 年进入远程航空兵和海军航空兵服役。飞机装两台加力涡喷发动机，乘员 3 人（飞行员、领航员和武器官）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-22 采用后掠角约 55° 的中单翼，两台大型涡轮喷气发动机并列安装在垂直尾翼两侧的后机身上方，主起落架收入机翼后缘的整流舱。这种布局降低了跨音速阻力，却带来很高的起降速度和较长的跑道需求，且机翼在高速下容易出现副翼反效，操纵品质长期受到批评；后期型才加装电子增稳装置和空中受油探管。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "图-22 的主要型别包括图-22B 轰炸型、图-22R 侦察型、图-22K 导弹载机、图-22P 电子战型和图-22U 教练型；其中图-22K 在弹舱内半埋挂 1 枚 Kh-22（AS-4 Kitchen）导弹，图-22R 保留轰炸能力并装侦察设备。全系列在 1969 年前停产，共生产约 311 架，侦察/电子战型服役到 1990 年代初；利比亚和伊拉克曾使用图-22，苏联解体后俄、乌逐步退役。需要强调，图-22M“逆火”是另立的变后掠翼轰炸机，并非图-22 的简单改型，两者分属不同的家族档案。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "超音速轰炸机",
+    "图-22",
+    "Blinder",
+    "Kh-22",
+    "冷战",
+    "苏联海军航空兵"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "飞行员、领航员、武器官。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "轰炸机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 41.6,
+      "unit": "m",
+      "basis": "reported",
+      "note": "技术数据取自图-22R 规格表。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 23.17,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 10.13,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 162,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 92000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 85,000 kg；规格表未列空重。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1510,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 Mach 1.42；技术数据取自图-22R。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4900,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13300,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 12.7,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 525,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.39,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Dobrynin RD-7M-2",
+      "type": "加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 107.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台不加力推力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 161.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台加力推力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "早期型使用 VD-7M（加力推力约 159 kN），后期换装 RD-7M-2（约 162 kN）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵，后期加装电子增稳辅助",
+    "features": [
+      "常规机械式主操纵",
+      "电子增稳辅助（后期加装）",
+      "约 55° 大后掠翼"
+    ],
+    "note": "大后掠翼带来高起降速度和副翼反效问题，后期通过电子增稳装置改善操纵品质。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；主起落架收入机翼后缘的整流舱，前起落架收入机身，起降需要 3,000 m 级跑道。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "图-22R 规格表：12,000 kg（24× FAB-500 或 1× FAB-9000）；图-22K 则将弹舱改为半埋挂 1 枚 Kh-22。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "gun": "1× 23 mm R-23 机炮（尾部遥控炮塔）",
+    "weapons": [
+      {
+        "weaponId": "kh-22",
+        "roles": [
+          "anti-ship"
+        ],
+        "integration": "integrated",
+        "note": "图-22K/KD 在半埋式弹舱内挂 1 枚 Kh-22（AS-4 Kitchen）反舰导弹；图-22KP/KPD 使用 Kh-22P 反辐射型。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "轰炸型弹舱最多可挂 24 枚 FAB-500；另可携带 1 枚 FAB-9000（不在本目录）。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "图-22B/R 的弹舱可携带 24 枚 FAB-500、1 枚 9,000 kg 级 FAB-9000 或核航弹；图-22K 及其改型以 Kh-22 为主要武器。核航弹与 FAB-9000 未列入本武器目录。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-22/hero.jpg",
+      "width": 2000,
+      "height": 900,
+      "alt": "恩格斯远程航空兵博物馆的图-22RDM（机身 18 号）",
+      "caption": "恩格斯远程航空兵博物馆保存的图-22RDM（18 号，2007 年摄）。",
+      "author": "Зимин Василий",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81_%D0%A2%D1%83-22%D0%A0%D0%94%D0%9C-18_%D1%84%D0%BE%D1%82%D0%BE_1.jpg",
+      "sourceTitle": "File:Энгельс Ту-22РДМ-18 фото 1.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-22/flight.jpg",
+      "width": 3888,
+      "height": 2592,
+      "alt": "莫尼诺中央空军博物馆的图-22 轰炸机",
+      "caption": "莫尼诺中央空军博物馆的图-22“Blinder”（2006 年摄）。",
+      "author": "Bernhard Gröhl",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TU-22_Blinder.JPG",
+      "sourceTitle": "File:TU-22 Blinder.JPG"
+    },
+    {
+      "id": "armament",
+      "type": "photo",
+      "src": "/media/aircraft/tu-22/armament.jpg",
+      "width": 1500,
+      "height": 1000,
+      "alt": "波尔塔瓦远程与战略航空博物馆的图-22KD 及 Kh-22 导弹",
+      "caption": "乌克兰波尔塔瓦博物馆的图-22KD，翼下可见 Kh-22 反舰导弹（2008 年摄）。",
+      "author": "Oleg V. Belyakov - AirTeamImages",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-22KD%2C_Ukraine_-_Air_Force_AN1400622.jpg",
+      "sourceTitle": "File:Tupolev Tu-22KD, Ukraine - Air Force AN1400622.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-22",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-22",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

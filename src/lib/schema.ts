@@ -263,7 +263,10 @@ export const ArmamentSchema = z.object({
   hardpoints: z.number().int().nonnegative().optional(),
   internalStations: z.number().int().nonnegative().optional(),
   gun: z.string().optional(),
-  weapons: z.array(ArmamentWeaponSchema).min(1),
+  // A gun-only fighter may legitimately have no catalogued rocket/missile/bomb.
+  // Keep `gun` as the source of truth for those aircraft instead of forcing a
+  // placeholder weapon into this list.
+  weapons: z.array(ArmamentWeaponSchema).default([]),
   notes: z.string().optional(),
   sourceIds: z.array(IdSchema).min(1),
 });

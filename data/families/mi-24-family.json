@@ -38,6 +38,7 @@
       "designationEn": "Mil Mi-35M Hind-E",
       "year": "1999",
       "status": "in-service",
+      "aircraftId": "mi-35m",
       "summary": "Mi-24V 的深度现代化出口型，原型 1999 年 3 月首飞，换装 VK-2500 发动机、短翼和固定式起落架，采用 X 型尾桨并加装光电转塔与现代化航电；多国已采购。",
       "sourceIds": ["f1", "f4"]
     }

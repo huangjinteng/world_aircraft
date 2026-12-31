@@ -1,0 +1,288 @@
+{
+  "id": "jl-9g",
+  "familyId": "jl-9-family",
+  "name": {
+    "zh": "教练-9G“山鹰”",
+    "en": "Guizhou JL-9G Shan Ying",
+    "aliases": ["JL-9G", "教练-9G", "教-9G", "海山鹰", "山鹰", "Shan Ying"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "guizhou-aircraft",
+      "role": "prime",
+      "note": "贵州飞机工业（贵飞）研制生产；教练-9 系列在歼教-7/FT-7 基础上发展"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2009",
+  "introduced": "2013",
+  "summary": "教练-9G（“海山鹰”）是贵航在教练-9“山鹰”基础上研制的海军型双座高级教练机，针对滑跃起飞和舰载机飞行员岸基模拟着舰训练进行了改进，同时承担海军航空兵飞行员培训任务。",
+  "overview": [
+    {
+      "text": "教练-9 的前身 FTC-2000“山鹰”于 2001 年在珠海航展公开，2003 年 12 月原型首飞；2005 年完成鉴定试飞，2010 年空军开始领先使用，2011 年通过设计定型并正式列装。教练-9G 是在此基础上发展的海军型，据公开资料于 2009 年原型首飞（官方未公布确切日期），2011 年首次公开，2013 年前后装备海军航空兵。",
+      "sourceIds": ["s1", "s2", "s3", "s5", "s7"]
+    },
+    {
+      "text": "教练-9G 沿用串列双座、单发、两侧进气布局，换装 DSI 无附面层隔道进气道、加大机翼面积并加强起落架，取消腹鳍，在部分原型机上装有尾钩，用于滑跃起飞和模拟着舰训练。后续试验和公开报道表明，其设计和结构不适合真正拦阻着舰，实际主要承担陆基模拟航母起降训练任务。",
+      "sourceIds": ["s1", "s2", "s6", "s7"]
+    },
+    {
+      "text": "教练-9/FTC-2000 公开规格为：机长 14.555 m、翼展 8.32 m、机高 4.105 m、机翼面积 26.15 m²，最大起飞重量 9,800 kg；装一台涡喷-13F(C) 加力涡喷发动机（干推力 43.15 kN、加力推力 63.25 kN），最大速度 1,100 km/h，实用升限 16,000 m。教练-9G 因机翼与起落架等改动，官方未单独公布完整性能数据，以上仅作为同系列参考。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "在教练-9G 基础上进一步发展的 FTC-2000G 轻型多用途战斗/教练机于 2018 年 9 月 28 日首飞，重新设计机翼和尾翼、采用 DSI 进气道并把外挂点增至 7 个，已获得缅甸出口订单；苏丹则装备了 FTC-2000S 出口型。教练-9G 与 FTC-2000G 是不同发展阶段的型号，前者主要服务于中国海军舰载机飞行员的岸基训练。",
+      "sourceIds": ["s1", "s2", "s4", "s6"]
+    }
+  ],
+  "tags": ["高级教练机", "战斗入门训练", "教练-9G", "JL-9G", "山鹰", "海山鹰", "舰载训练", "advanced jet trainer"],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "串列双座：前座学员、后座教员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "教练机，无旅客座位。"
+    },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.555,
+      "unit": "m",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开数据，不含机头空速管；教练-9G 未单独公布。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "wingspan": {
+      "value": 8.32,
+      "unit": "m",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 基本型公开数据；教练-9G 加大了机翼面积，翼展数据未单独公布。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "height": {
+      "value": 4.105,
+      "unit": "m",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开数据。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "wingArea": {
+      "value": 26.15,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开数据；教练-9G 机翼面积有所增大。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "教练-9G 的气动与结构改动使其尺寸、机翼面积与基本型不同，但官方未发布完整的单独规格。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 9800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开最大起飞重量；FTC-2000G 增至约 11,000 kg。教练-9G 的最大起飞重量未单独公布。",
+      "sourceIds": ["s1", "s2"]
+    },
+    "notes": "公开资料列出 FTC-2000 正常起飞重量约 7,800–7,900 kg，教练-9G 的具体重量数据未见官方发布。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1100,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开数据（约 Mach 0.89）；教练-9G 的具体最大速度未单独公布。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开数据。",
+      "sourceIds": ["s1"]
+    },
+    "range": {
+      "value": 863,
+      "unit": "km",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 机内燃油航程；教练-9G 未单独公布。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 2400,
+      "unit": "km",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 带最大机内与外部燃油的转场航程。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 16000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 公开实用升限；教练-9G 未单独公布。",
+      "sourceIds": ["s1"]
+    },
+    "rateOfClimb": {
+      "value": 150,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "FTC-2000/教练-9 海平面最大爬升率公开数据。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "以上为 FTC-2000/教练-9 基本型公开数据；教练-9G 因机翼、进气道和结构改动，实际性能可能不同。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、最大爬升率与升限生成参考示意，不代表真实飞行限制，也不代表教练-9G 的单独包线。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "WP-13F(C)（涡喷-13F(C)）",
+      "type": "带加力燃烧室的涡喷发动机",
+      "thrustDry": {
+        "value": 43.15,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "FTC-2000/教练-9 公开数据（约 9,700 lbf）。",
+        "sourceIds": ["s1"]
+      },
+      "thrustAfterburner": {
+        "value": 63.25,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "FTC-2000/教练-9 公开数据（约 14,220 lbf）；教练-9G 沿用涡喷-13 系列，具体型别未由官方确认。",
+        "sourceIds": ["s1"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "传统模拟式增稳与操纵系统（未采用数字电传飞控）",
+    "features": ["串列双座双套操纵机构", "玻璃化座舱（教练-9/FTC-2000）", "平视显示器与多功能显示器"],
+    "note": "公开资料指出教练-9 未采用教练-10 的数字电传飞控，而使用传统模拟式增稳/操纵系统；官方未公布详细余度。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点可收放起落架；教练-9G 加强起落架并在原型上试装尾钩，用于滑跃起飞和模拟着舰训练，但公开试验表明其不适合真正拦阻着舰。",
+    "sourceIds": ["s1", "s2", "s7"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/jl-9g/hero.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "参考图，不是该改型本体：2025 年长春航空展上静态展示的教练-9（歼教-9）高级教练机",
+      "caption": "参考图，不是该改型本体：2025 年空军航空开放活动（长春航空展）上静态展示的空军型教练-9（歼教-9）。教练-9G 是面向海军的改型，并非图中这架飞机。",
+      "author": "颐园居",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JL-9_at_China%27s_Air_Force_Aviation_Open_Activity_20250921.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/jl-9g/photo-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "参考图，不是该改型本体：教练-9 在长春航空展飞行表演中释放干扰弹",
+      "caption": "参考图，不是该改型本体：2023 年长春航空展上飞行表演并释放干扰弹的空军型教练-9。",
+      "author": "N509FZ",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JL-9_releasing_flares_at_CCAS2023_%2820230724095500%29.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/jl-9g/photo-3.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "参考图，不是该改型本体：迷彩涂装的 FTC-2000 高级教练机在珠海航展上空飞行展示",
+      "caption": "参考图，不是该改型本体：2016 年珠海航展上飞行的外贸型 FTC-2000（教练-9 的出口型）。",
+      "author": "Alert5",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FTC-2000.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Guizhou JL-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guizhou_JL-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "JL-9 (航空機)",
+      "publisher": "Wikipedia（日本語）",
+      "url": "https://ja.wikipedia.org/wiki/JL-9_(%E8%88%AA%E7%A9%BA%E6%A9%9F)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "新中国成立70周年 航空工业影像录——教练机",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com.cn/c/2019-07-22/520701.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "China's GAIC reveals first export order for FTC-2000G aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/chinas-gaic-reveals-first-export-order-for-ftc-2000g-aircraft",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "一个机型满足所有需求 FTC-2000战机成功出口",
+      "publisher": "凤凰网",
+      "url": "https://news.ifeng.com/a/20160319/47971942_0.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "中国新型FTC2000G多用途战机成功出口 比枭龙还便宜",
+      "publisher": "新浪军事",
+      "url": "https://mil.sina.cn/zgjq/2016-03-18/detail-ifxqnski7724528.d.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Chinese navy struggles to find pilots for aircraft carriers",
+      "publisher": "South China Morning Post (SCMP)",
+      "url": "https://www.scmp.com/news/china/military/article/3194213/chinese-navy-struggles-find-enough-pilots-3-aircraft-carriers",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

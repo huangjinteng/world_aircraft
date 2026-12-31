@@ -1,0 +1,105 @@
+{
+  "id": "yak-1-family",
+  "name": {
+    "zh": "雅克-1 家族：I-26 / 雅克-1 / 雅克-1B",
+    "en": "Yak-1 family (I-26 / Yak-1 / Yak-1B)"
+  },
+  "aliases": [
+    "Yak-1 family",
+    "Yak-1 series",
+    "I-26",
+    "雅克-1系列",
+    "Як-1"
+  ],
+  "summary": "苏联雅科夫列夫设计局以 I-26 原型发展出的单座活塞式战斗机家族，从早期雅克-1、1942年雅克-1B到雅克-1M试验型，构成雅克-7、雅克-9、雅克-3等后续机型的共同技术源头。",
+  "timeline": [
+    {
+      "id": "i-26",
+      "designation": "I-26",
+      "designationEn": "Yakovlev I-26",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "雅克-1的竞标原型，I-26-1于1940年1月13日首飞；因 M-106 发动机延迟改用 M-105P，1940年2月被政府下令以雅克-1名义投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-1",
+      "designation": "雅克-1",
+      "designationEn": "Yakovlev Yak-1",
+      "year": "1940",
+      "status": "retired",
+      "aircraftId": "yak-1",
+      "summary": "首种批产型，1940年开始交付，1940—1944年生产约8,700架；早期装1门20毫米 ShVAK 和2挺7.62毫米 ShKAS，部分生产型可挂6枚 RS-82 或2枚 FAB-100 炸弹。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-1b",
+      "designation": "雅克-1B",
+      "designationEn": "Yakovlev Yak-1B",
+      "year": "1942",
+      "status": "retired",
+      "summary": "1942年6月首飞的改进型，换装气泡座舱、降低后机身、M-105PF 发动机和1挺 UBS，增装装甲并改善冷却；1942年8月起生产4,188架，是战争后期的主要生产标准。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "i-28",
+      "designation": "I-28",
+      "designationEn": "Yakovlev I-28",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "高空截击原型，装 M-105PD 发动机、全金属机身/尾翼和自动前缘缝翼，1940年12月1日首飞；因发动机问题未投产，为雅克-7/9高空改型提供基础。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "i-30",
+      "designation": "I-30",
+      "designationEn": "Yakovlev I-30",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "全金属机翼、前缘缝翼的战斗机方案，两架原型中的一架装3门 ShVAK 和2挺 ShKAS；未投产，雅克-3这一名称后来用于另一种飞机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-1m",
+      "designation": "雅克-1M",
+      "designationEn": "Yakovlev Yak-1M",
+      "year": "1942",
+      "status": "prototype",
+      "summary": "1942年制造的减重、小机翼原型，装 VK-105PF2 发动机；两架建成，成为雅克-3的直接前身。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1392382231"
+    },
+    {
+      "id": "f2",
+      "title": "Як-1",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

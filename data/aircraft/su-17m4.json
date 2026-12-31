@@ -1,0 +1,402 @@
+{
+  "id": "su-17m4",
+  "familyId": "su-17-family",
+  "name": {
+    "zh": "苏-17M4",
+    "en": "Sukhoi Su-17M4",
+    "aliases": [
+      "Su-17M4",
+      "苏-17M4",
+      "S-54",
+      "Fitter-K",
+      "装配工"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制；共青城尤里·加加林航空工厂（KnAAPO）批量生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1980-06-19",
+  "retired": "1998",
+  "summary": "苏-17M4 是苏-17 变后掠翼战斗轰炸机家族的最后一种量产型，1980 年首飞、1981 年起批产，出口型为 Su-22M4。该机换装 PrNK-54 导航攻击系统和 Klyon-54 激光测距/照射装置，可挂 Kh-25、Kh-29 等精确制导武器，保留 2 门 NR-30 机炮和 4,000 kg 最大载弹量。俄军于 1998 年退役该型，但 Su-22M4 仍在多个国家服役。",
+  "overview": [
+    {
+      "text": "苏-17 是苏霍伊在苏-7 基础上发展的变后掠翼战斗轰炸机。1966 年 8 月 2 日首飞的 Su-7IG（S-22I）验证了可变后掠翼，1969 年 S-32 发展为准量产型并开始批量生产，至 1990 年 Su-17/20/22 系列共生产 2,867 架，成为苏联、华约国家和多个出口用户的主力对地攻击机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "苏-17M4 是该系列最后一种量产型，1980 年 6 月 19 日首飞，1981–1988 年在共青城生产，出口型 Su-22M4 则生产到 1990 年。它取消了进气道调节锥，最大速度限制在 Mach 1.75，改用固定锥内的 Klyon-54 激光测距/照射装置和 PrNK-54 导航攻击系统，并可在 BA-58“Vyuga”吊舱配合下使用 Kh-27PS、Kh-58 反辐射导弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "该机保留双 30 mm NR-30 机炮、10 个挂点和 4,000 kg 最大载弹量，可挂 S-5/S-8 火箭弹、Kh-25、Kh-29 空地导弹和 R-60、R-73 自卫空空导弹。Su-17M4 在苏联末期投入使用，俄军于 1998 年将其退役；出口型 Su-22M4 则长期在越南、安哥拉、伊朗、利比亚等国服役，波兰的 Su-22M4 于 2025 年 9 月退役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗轰炸机",
+    "苏-17",
+    "Su-17M4",
+    "Fitter-K",
+    "变后掠翼",
+    "对地攻击",
+    "fighter-bomber"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗轰炸机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 19.02,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 13.68,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机翼后掠角 30° 时；63° 时为 10.02 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 5.12,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 38.5,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "后掠角 30° 时；63° 时为 34.5 m²。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 12160,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 19430,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 16,400 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1860,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空；海平面 1,400 km/h（M=1.13）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "combatRadius": {
+      "value": 1150,
+      "unit": "km",
+      "basis": "reported",
+      "note": "hi-lo-hi 剖面，带 2,000 kg 武器。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ferryRange": {
+      "value": 2300,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文维基百科列高空最大航程 2,300 km、低空 1,380 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 14200,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 230,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingLoading": {
+      "value": 443,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.68,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Lyulka AL-21F-3",
+      "type": "加力涡喷发动机",
+      "thrustDry": {
+        "value": 76.4,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "17,200 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 109.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "24,700 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "不可逆液压助力机械操纵（配 SAU-22M 自动飞行控制）",
+    "features": [
+      "不可逆液压助力",
+      "机械式主操纵",
+      "全动式平尾",
+      "变后掠翼液压驱动（GMP-22）",
+      "SAU-22M 自动控制与地形跟随"
+    ],
+    "notes": "操纵面由不可逆液压助力器驱动，变后掠翼由液压马达和同步轴驱动；SAU-22M 可执行自动航线飞行和低空地形跟随。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架可换装雪橇以适应简易或雪地跑道，前轮可转向，并配减速伞。",
+    "sourceIds": [
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 10,
+    "gun": "2× 30 mm Nudelman-Rikhter NR-30 机炮（每门 80 发）",
+    "weapons": [
+      {
+        "weaponId": "s-5",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-5 57 mm 无制导火箭弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-8 80 mm 无制导火箭弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "kh-25",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-25ML 激光制导空地导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "kh-29",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Kh-29L/T/D 激光或电视制导空地导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "r-60",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-60 近距空空导弹，用于自卫。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-73 近距空空导弹，用于自卫。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "10 个挂点，最大载弹量 4,000 kg；还可挂 Kh-23、Kh-58、Kh-27PS 等导弹和各型炸弹、火箭巢，当前武器目录未收录其中部分型号。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-17m4/hero.jpg",
+      "width": 3035,
+      "height": 2023,
+      "alt": "霍登卡机场停放的苏-17M4 战斗轰炸机（71 红）",
+      "caption": "2012 年 8 月 11 日停放在莫斯科霍登卡机场的苏-17M4 战斗轰炸机（71 红，c/n 50820）。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-17M-4_Fitter-K_71_red_(8477698603).jpg",
+      "sourceTitle": "File:Sukhoi Su-17M-4 Fitter-K 71 red (8477698603).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/su-17m4/flight.jpg",
+      "width": 1200,
+      "height": 779,
+      "alt": "苏-17M4 战斗轰炸机低空进近",
+      "caption": "1990 年 9 月 17 日在德国新鲁平上空低空进近的苏-17M4 战斗轰炸机。",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Su-17M-4_(12155318894).jpg",
+      "sourceTitle": "File:Su-17M-4 (12155318894).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-17",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-17",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-17",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "il-96-family",
+  "name": {
+    "zh": "伊尔-96 宽体客机系列",
+    "en": "Ilyushin Il-96 family"
+  },
+  "aliases": [
+    "Il-96 family",
+    "Il-96",
+    "Il-96-300",
+    "Il-96-400",
+    "Ил-96",
+    "Il-96-400M"
+  ],
+  "summary": "苏联/俄罗斯伊留申设计局在 Il-86 基础上发展的四发宽体远程客机家族，1988年首飞；量产型 Il-96-300 是俄罗斯总统专机的基础，后续有 Il-96M/T、俄罗斯化的 Il-96-400/400T、2023年首飞的 Il-96-400M 以及政府专机型 300PU/400VPU 等改型。",
+  "timeline": [
+    {
+      "id": "il-96",
+      "designation": "伊尔-96-300",
+      "designationEn": "Ilyushin Il-96-300",
+      "year": "1988",
+      "status": "in-service",
+      "aircraftId": "il-96",
+      "summary": "1988年9月28日首飞、1993年投入民航的基本型，装4台 PS-90A，采用超临界翼、翼梢小翼、玻璃座舱和电传操纵；两级载客262人、最大起飞重量250吨、载30吨商载航程约10,000千米。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "il-96-300pu",
+      "designation": "伊尔-96-300PU（总统专机）",
+      "designationEn": "Ilyushin Il-96-300PU",
+      "status": "in-service",
+      "summary": "高度定制的政府/总统专机型（PU 即指挥所），加装保密通信和办公设备；共5架，由俄罗斯特种飞行队运营，是俄罗斯总统的主要专机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-96m",
+      "designation": "伊尔-96M",
+      "designationEn": "Ilyushin Il-96M",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "加长10米、最大起飞重量270吨的加长型，计划装4台普惠 PW2037 和西方航电；1993年启动，因美国进出口银行融资受阻而放弃，未投入量产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-96-400t",
+      "designation": "伊尔-96-400T（货型）",
+      "designationEn": "Ilyushin Il-96-400T",
+      "status": "in-service",
+      "summary": "Il-96-400 的货运型，装4台 PS-90A1；只建造了少量飞机，长期封存，2023年底起由 Sky Gates 恢复商业货运。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-96-400m",
+      "designation": "伊尔-96-400M",
+      "designationEn": "Ilyushin Il-96-400M",
+      "year": "2023",
+      "status": "testing",
+      "summary": "Il-96-400T 的客运型，机身比 Il-96-300 加长9.65米，计划载客390人；2023年11月1日首飞，2025年起被纳入俄罗斯国产民机量产准备计划。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-96-400tz",
+      "designation": "伊尔-96-400TZ（加油机方案）",
+      "designationEn": "Ilyushin Il-96-400TZ",
+      "year": "2015",
+      "status": "cancelled",
+      "summary": "2015年提出的加油机方案，计划装 ORM-1 加油系统、可输送65吨以上燃油；后因军方与伊留申分歧而取消，两架机体改回 Il-96-400T 交付 Sky Gates。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-96-400vpu",
+      "designation": "伊尔-96-400VPU（空中指挥所）",
+      "designationEn": "Ilyushin Il-96-400VPU",
+      "status": "testing",
+      "summary": "以 Il-96-400 改装的空中指挥所，属于“Zveno-3S”项目，计划用两架替代现役 Il-80，正在改装测试。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "il-96-550",
+      "designation": "伊尔-96-550（双层方案）",
+      "designationEn": "Ilyushin Il-96-550",
+      "status": "cancelled",
+      "summary": "计划载客550–600人的双层改型，拟装库兹涅佐夫 NK-93 桨扇发动机，项目未继续发展。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Ilyushin Il-96",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-96",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ил-96",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB-96",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

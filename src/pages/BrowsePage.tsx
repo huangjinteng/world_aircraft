@@ -109,9 +109,11 @@ export function BrowsePage() {
   }, [filterOpen]);
 
   const writeParams = (mutate: (params: URLSearchParams) => void, replace = false) => {
-    const next = new URLSearchParams(searchParams);
-    mutate(next);
-    setSearchParams(next, { replace });
+    setSearchParams((previous) => {
+      const next = new URLSearchParams(previous);
+      mutate(next);
+      return next;
+    }, { replace });
   };
 
   const setQuery = (value: string) => {

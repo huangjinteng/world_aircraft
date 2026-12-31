@@ -1,0 +1,117 @@
+{
+  "id": "yak-42-family",
+  "name": {
+    "zh": "雅克-42 家族：Clobber",
+    "en": "Yak-42 family (Clobber)"
+  },
+  "aliases": [
+    "Yak-42 family",
+    "Yak-42",
+    "Yak-142",
+    "Yak-242",
+    "Clobber",
+    "雅克-42系列",
+    "Як-42"
+  ],
+  "summary": "苏联雅科夫列夫设计局研制的三发中程窄体客机家族，从雅克-42基本型、国际航线型雅克-42ML和增程型雅克-42D，到西方航电型雅克-142、发动机试验台雅克-42LL，以及未投产的雅克-42M/雅克-242方案，后期设计最终演变为MC-21。",
+  "timeline": [
+    {
+      "id": "yak-42",
+      "designation": "雅克-42",
+      "designationEn": "Yakovlev Yak-42",
+      "year": "1980",
+      "status": "in-service",
+      "aircraftId": "yak-42",
+      "summary": "1975年3月7日首飞，1980年12月22日投入苏联民航定期航线（英文维基信息框作1977年，与正文不一致）；三发窄体客机，1977—2003年生产约187架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-42ml",
+      "designation": "雅克-42ML",
+      "designationEn": "Yakovlev Yak-42ML",
+      "year": "1981",
+      "status": "retired",
+      "summary": "改进航电的国际航线型，1981年7月在列宁格勒—赫尔辛基航线投入服务。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-42d",
+      "designation": "雅克-42D",
+      "designationEn": "Yakovlev Yak-42D",
+      "year": "1991",
+      "status": "in-service",
+      "summary": "增程型，增加燃油并重新布置客舱；自1991年起可供出口，取代基本型成为主要生产型。到1995年共生产185架，其中105架为雅克-42D。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-42ll",
+      "designation": "雅克-42LL",
+      "designationEn": "Yakovlev Yak-42LL",
+      "year": "1991",
+      "status": "testing",
+      "summary": "D-236桨扇发动机飞行试验台，1991年3月15日首飞；右侧发动机换成装在专用短舱上的 D-236。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yak-142",
+      "designation": "雅克-142",
+      "designationEn": "Yakovlev Yak-142",
+      "year": "1993",
+      "status": "prototype",
+      "summary": "雅克-42D 的西方航电改进型（又称雅克-42A/42-100/42D-100），1993年制成唯一一架（RA-42424），未批量生产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-42m",
+      "designation": "雅克-42M（方案）",
+      "designationEn": "Yakovlev Yak-42M (proposed)",
+      "status": "planned",
+      "summary": "计划装三台 D-436 涡扇、加长机身和新机翼的改进型；英文维基称未建造，俄文维基称未批产，设计后来发展为雅克-242。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-242",
+      "designation": "雅克-242（方案）",
+      "designationEn": "Yakovlev Yak-242 (proposed)",
+      "status": "planned",
+      "summary": "雅克-42M 的进一步发展，改配两台翼下 PS-90 涡扇；设计最终演变为伊尔库特 MC-21。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-42",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-42",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1378273416"
+    },
+    {
+      "id": "f2",
+      "title": "Як-42",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-42",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "id": "su-27ub",
+  "familyId": "flanker-family",
+  "name": {
+    "zh": "苏-27UB",
+    "en": "Sukhoi Su-27UB",
+    "aliases": [
+      "Su-27UB",
+      "苏-27UB",
+      "T-10U",
+      "Flanker-C",
+      "侧卫"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su",
+    "ru"
+  ],
+  "organizations": [
+    {
+      "id": "sukhoi",
+      "role": "prime",
+      "note": "苏霍伊设计局研制。"
+    },
+    {
+      "id": "irkut",
+      "role": "manufacturer",
+      "note": "1986 年起在伊尔库茨克航空工厂批量生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1985-03-07",
+  "summary": "Su-27UB 是 Su-27 的串列双座战斗教练型，1985 年 3 月 7 日首飞，1986 年起在伊尔库茨克批产。它保留单座型的 N001 雷达、10 个挂点和 R-27/R-73 空空导弹能力，主要用于换装训练，也是 Su-30 双座多用途战斗机的直接基础。俄罗斯、中国、越南、埃塞俄比亚等国空军曾装备或仍装备该型。",
+  "overview": [
+    {
+      "text": "Su-27UB 是 Su-27 的串列双座战斗教练型，用于飞行员改装训练，同时保留完整的作战能力。原型于 1985 年 3 月 7 日首飞，1986 年起在伊尔库茨克批量生产；机头设备与单座型相近，装 N001 雷达，后座教官可通过双重操纵和武器控制设备执行训练与作战任务。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "与单座 Su-27S 相比，Su-27UB 的机长和翼展基本不变，但座舱改为串列双座、机高相应增加，空重增至 17,500 kg，最大起飞重量 30,500 kg；2 台 AL-31F 发动机提供 2×12,500 kgf 加力推力，高空最大速度 2,125 km/h、实用升限 17,250 m，仍保持 10 个外挂点和 R-27/R-73 空空导弹能力。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Su-27UB 不仅用于苏联／俄罗斯、中国、越南、埃塞俄比亚等国空军的换装训练，还作为 Su-30 双座多用途战斗机的直接基础；出口型 Su-27UBK 随 Su-27SK 一同出口。俄罗斯和乌克兰等国军队仍有 Su-27UB 在使用，部分国家对其进行了 Su-27UBM 等现代化升级。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗教练机",
+    "苏-27",
+    "Su-27UB",
+    "Flanker-C",
+    "双座",
+    "侧卫",
+    "fighter-trainer"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "串列双座：前座飞行员、后座教官/武器系统军官。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座战斗教练机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.935,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 14.698,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 6.357,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 62.04,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 17500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 30500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 24,000 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2125,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "11,000 m 高度，Mach 2.0；海平面 1,380 km/h。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空；低空 1,300 km。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "combatRadius": {
+      "value": 1680,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高空；俄文维基百科表格列低空 440 km。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 17250,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 285,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingLoading": {
+      "value": 400,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 1.2,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处按最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Saturn AL-31F",
+      "type": "加力涡扇发动机",
+      "thrustDry": {
+        "value": 75.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "7,670 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 122.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "12,500 kgf。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "电传飞控（SDU-10S，纵向四余度）",
+    "features": [
+      "纵向四余度、横航向三余度电传",
+      "静不稳定布局",
+      "自动限制过载/迎角",
+      "前缘襟翼随迎角自动偏转"
+    ],
+    "notes": "Su-27 系列是苏联首种采用电传飞控的现役战斗机；Su-27UB 保留相同的飞控与作战系统。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架每侧单轮，前起落架单轮并可转向。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "俄文维基百科 Su-27UB 规格表列 4,000 kg；同页改进型段落另称 6,000 kg，英文维基百科 Su-27SK 规格列 4,430 kg。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "hardpoints": 10,
+    "gun": "1× 30 mm GSh-30-1 机炮（150 发）",
+    "weapons": [
+      {
+        "weaponId": "r-27",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-27R/ER/T/ET，最多 6 枚。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "r-73",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "R-73 近距空空导弹，最多 6 枚。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "s-8",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "S-8 80 mm 火箭弹，最多 80 枚。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-250 250 kg 级通用炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-500 500 kg 级通用炸弹。",
+        "sourceIds": [
+          "s2"
+        ]
+      }
+    ],
+    "notes": "10 个挂点；Su-27UB 保留单座型的 N001 雷达和作战能力，主要执行换装训练，也可用于空空和对面任务。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/su-27ub/hero.jpg",
+      "width": 1400,
+      "height": 933,
+      "alt": "苏-27UB 双座战斗教练机",
+      "caption": "2012 年 9 月 2 日拍摄的苏-27UB 双座战斗教练机。",
+      "author": "Fedor Leukhin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merlion86_IMG_0187_(7913064118).jpg",
+      "sourceTitle": "File:Merlion86 IMG 0187 (7913064118).jpg"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/su-27ub/photo-2.jpg",
+      "width": 1280,
+      "height": 858,
+      "alt": "苏-27UB 双座战斗教练机侧面",
+      "caption": "2011 年 7 月 19 日拍摄的苏-27UB 双座战斗教练机。",
+      "author": "Fedor Leukhin",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merlion86_IMG_0102_(5960493975).jpg",
+      "sourceTitle": "File:Merlion86 IMG 0102 (5960493975).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sukhoi Su-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Су-27",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-27",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

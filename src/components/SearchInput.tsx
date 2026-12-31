@@ -1,4 +1,5 @@
-import type { FormEvent } from "react";
+import { useEffect, useRef, useState } from "react";
+import type { ChangeEvent, CompositionEvent, FormEvent } from "react";
 import { Search, X } from "lucide-react";
 
 interface SearchInputProps {
@@ -26,9 +27,49 @@ export function SearchInput({
   submitLabel = "检索",
   className,
 }: SearchInputProps) {
+  const [draft, setDraft] = useState(value);
+  const composingRef = useRef(false);
+  const lastValueRef = useRef(value);
+
+  useEffect(() => {
+    if (value === lastValueRef.current) return;
+    lastValueRef.current = value;
+    if (!composingRef.current) setDraft(value);
+  }, [value]);
+
+  const commit = (next: string) => {
+    if (next === lastValueRef.current) return;
+    lastValueRef.current = next;
+    onChange(next);
+  };
+
   const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (composingRef.current) return;
     onSubmit?.();
+  };
+
+  const handleChange = (event: ChangeEvent<HTMLInputElement>) => {
+    const next = event.target.value;
+    setDraft(next);
+    if (!composingRef.current) commit(next);
+  };
+
+  const handleCompositionStart = () => {
+    composingRef.current = true;
+  };
+
+  const handleCompositionEnd = (event: CompositionEvent<HTMLInputElement>) => {
+    composingRef.current = false;
+    const next = event.currentTarget.value;
+    setDraft(next);
+    commit(next);
+  };
+
+  const clear = () => {
+    composingRef.current = false;
+    setDraft("");
+    commit("");
   };
 
   return (
@@ -44,8 +85,10 @@ export function SearchInput({
         <span className="sr-only">{ariaLabel}</span>
         <input
           type="search"
-          value={value}
-          onChange={(event) => onChange(event.target.value)}
+          value={draft}
+          onChange={handleChange}
+          onCompositionStart={handleCompositionStart}
+          onCompositionEnd={handleCompositionEnd}
           placeholder={placeholder}
           aria-label={ariaLabel}
           autoFocus={autoFocus}
@@ -55,10 +98,10 @@ export function SearchInput({
             size === "lg" ? "py-4 text-base" : "py-3 text-sm"
           }`}
         />
-        {value ? (
+        {draft ? (
           <button
             type="button"
-            onClick={() => onChange("")}
+            onClick={clear}
             className="grid size-7 shrink-0 place-items-center text-ink-faint transition-colors hover:text-orange-dark"
             aria-label="清除搜索"
           >

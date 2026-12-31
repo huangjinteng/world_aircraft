@@ -1,0 +1,111 @@
+{
+  "id": "yak-28-family",
+  "name": {
+    "zh": "雅克-28 家族：Brewer / Firebar / Maestro",
+    "en": "Yak-28 family (Brewer / Firebar / Maestro)"
+  },
+  "aliases": [
+    "Yak-28 family",
+    "Yak-28",
+    "Brewer",
+    "Firebar",
+    "Maestro",
+    "雅克-28系列",
+    "Як-28"
+  ],
+  "summary": "苏联雅科夫列夫设计局在 Yak-26 基础上发展的双发后掠翼战术轰炸机家族，涵盖装有不同瞄准雷达的 Yak-28B/L/I 轰炸型、Yak-28R 侦察型、Yak-28U 教练型、Yak-28P 截击型和 Yak-28PP 电子战型，1960—1971年生产约1,180架。",
+  "timeline": [
+    {
+      "id": "yak-129",
+      "designation": "Yak-129",
+      "designationEn": "Yakovlev Yak-129",
+      "year": "1958",
+      "status": "prototype",
+      "summary": "由 Yak-26 机体改造的雅克-28原型，装 R-11A-300 发动机，1958年3月5日首飞；后发展为雅克-28系列。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-28b",
+      "designation": "雅克-28B",
+      "designationEn": "Yakovlev Yak-28B",
+      "year": "1960",
+      "status": "retired",
+      "summary": "装武器瞄准雷达的战术轰炸型（Brewer-A），1960年起在伊尔库茨克批产；是雅克-28家族的首种量产型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-28p",
+      "designation": "雅克-28P",
+      "designationEn": "Yakovlev Yak-28P",
+      "year": "1960",
+      "status": "retired",
+      "aircraftId": "yak-28p",
+      "summary": "专用远程截击型（Firebar），1960年起研制，1962年起在诺沃西比尔斯克生产，1964年开始部署，至1967年共生产435架；装 Orel-D 雷达，取消内置弹舱以增加燃油。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-28r",
+      "designation": "雅克-28R",
+      "designationEn": "Yakovlev Yak-28R",
+      "year": "1963",
+      "status": "retired",
+      "summary": "在雅克-28I 基础上发展的专用战术侦察型（Brewer-D），1963年制成原型，共生产183架；机头加装侦察设备，可换装5种任务设备托盘。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-28u",
+      "designation": "雅克-28U",
+      "designationEn": "Yakovlev Yak-28U",
+      "year": "1964",
+      "status": "retired",
+      "summary": "串列双座教练型（Maestro），1962年制成原型、1964年进入部队；在领航员位置增设教员座舱和1,350升油箱，共生产183架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "yak-28pp",
+      "designation": "雅克-28PP",
+      "designationEn": "Yakovlev Yak-28PP",
+      "year": "1970",
+      "status": "retired",
+      "summary": "苏联首种专用电子战飞机（Brewer-E），1970年部署；取消武装，在弹舱内装电子战设备，是家族最后退役的改型之一。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Yakovlev Yak-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1390406263"
+    },
+    {
+      "id": "f2",
+      "title": "Як-28",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

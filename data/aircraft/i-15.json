@@ -1,0 +1,352 @@
+{
+  "id": "i-15",
+  "familyId": "i-15-family",
+  "name": {
+    "zh": "波利卡尔波夫伊-15",
+    "en": "Polikarpov I-15",
+    "aliases": [
+      "I-15",
+      "TsKB-3",
+      "Chaika",
+      "Чайка",
+      "Chato",
+      "伊-15",
+      "海鸥"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "polikarpov",
+      "role": "prime",
+      "note": "波利卡尔波夫设计局研制；苏联第39、1等厂生产，西班牙CASA按许可生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1933-10",
+  "introduced": "1934",
+  "summary": "伊-15是波利卡尔波夫设计局1933年首飞的苏联双翼（半翼机）战斗机，1934年起批量装备苏联空军，与伊-16单翼机形成高低搭配。它以上翼海鸥式折线、固定起落架和优异的盘旋机动性著称，曾用于西班牙内战、中国抗战和1939年哈拉哈河战役。1937年后逐步被直上翼的伊-15bis和可收放起落架的伊-153取代。",
+  "overview": [
+    {
+      "text": "I-15源于I-14单翼机计划的备份方案（I-14A），由波利卡尔波夫在1933年完成，设计局编号TsKB-3，1933年10月由V. P. 奇卡洛夫首飞，原型装进口Wright R-1820 Cyclone发动机。生产型1934年起先装M-22（Bristol Jupiter许可型），1936年末换装515 kW（700 hp）的M-25（Cyclone许可型）；苏联生产384架，西班牙CASA按许可生产约230–287架（英文维基正文称287架、俄文维基列237架，数字有出入）。1937年起，直上翼、装M-25V的I-15bis投入生产，共2,408架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "I-15采用木制机翼、焊接钢管机身骨架和布/铝蒙皮，上翼呈海鸥式折线，固定式主起落架带整流罩。公开规格（M-25型）：机长6.10 m，上翼展9.75 m（下翼展7.50 m），翼面积21.90 m²，空重1,012 kg，正常起飞重量1,385 kg；最大速度367 km/h（3,000 m），实用升限9,800 m，航程510 km。标准武器为4挺7.62 mm PV-1机枪（3,000发），部分资料列2挺12.7 mm BS方案；翼下可带至多100 kg炸弹，部分资料还列可挂6枚RS-82火箭。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "I-15从1934年起服役，1935年正式被红军空军采用；在西班牙内战中被称为“Chato”，是中国空军1937—1939年接收的347架I-15/I-15bis之一，也参加了1939年哈拉哈河战役。到1939年，它已难以与Ki-27等新式战斗机抗衡。苏德战争初期仍有I-15bis用于对地攻击，1942年末全部退出一线；西班牙的I-15/I-15bis使用到1950年代初。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "二战",
+    "双翼战斗机",
+    "伊-15",
+    "I-15",
+    "海鸥",
+    "西班牙内战",
+    "苏联空军",
+    "Chato"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 6.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.75,
+      "unit": "m",
+      "basis": "reported",
+      "note": "上翼展9.75 m，下翼展7.50 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.2,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基列3.2 m，与英文维基的2.20 m不同，可能与尾轮放下姿态或测量口径有关。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 21.9,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "公开规格对应M-25动力的I-15；I-15bis为直上翼，翼展和翼面积不同。"
+  },
+  "weights": {
+    "empty": {
+      "value": 1012,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基1,012 kg；俄文维基列965 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 1689,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基最大起飞重量；正常起飞重量1,385 kg。俄文维基列空重965 kg、正常1,374 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "不同来源的重量差异较大，可能与燃油、武器和测量状态有关。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 367,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "3,000 m高度；俄文维基列370 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 285,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "2,000 m高度，最大持续巡航状态。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 510,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基510 km；俄文维基列750 km，可能为最大/转场航程口径。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9800,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 62.6,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "notes": "性能数据对应M-25动力的I-15；早期M-22型功率较低，西班牙许可生产的CASA型亦有一定差异。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Shvetsov M-25",
+      "type": "9缸风冷星形活塞发动机，带机械增压器",
+      "power": {
+        "value": 520,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "700 hp（2,300 m）；早期M-22约350 kW（473 hp），I-15bis的M-25V约570 kW（760 hp）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "两叶变距螺旋桨；M-25为Wright R-1820 Cyclone的授权生产型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（拉杆/钢索），无液压助力",
+    "features": [
+      "机械式副翼、升降舵和方向舵操纵",
+      "上翼采用海鸥式折线布局",
+      "固定式主起落架带整流罩",
+      "无电传、自动增稳或动力操纵"
+    ],
+    "notes": "以轻巧和盘旋性能见长；俯冲速度和高速性能相对同期单翼战斗机不足。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "wheelConfig": "固定后三点式：两主轮带整流罩，尾橇",
+    "notes": "起落架不可收放；可在土质跑道起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基列至多100 kg炸弹；俄文维基列40 kg，可能为不同挂载批次或口径差异。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "gun": "4×7.62 mm PV-1机枪（3,000发）；部分资料列2×12.7 mm BS方案",
+    "weapons": [
+      {
+        "weaponId": "rs-82",
+        "roles": [
+          "air-to-ground",
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "部分资料列可挂6枚RS-82；RS-82条目把I-15列为载机之一，但俄文维基未列火箭。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "notes": "目录内没有50 kg级FAB-50，故炸弹未列入weapons，只保留RS-82火箭条目。英文维基现版规格只列炸弹，旧版规格与法文维基则并列列出6枚RS-82，存在来源差异。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/i-15/hero.jpg",
+      "width": 4497,
+      "height": 3191,
+      "alt": "MAKS 2011莫斯科航展上展出的波利卡尔波夫伊-15双翼战斗机",
+      "caption": "MAKS 2011航展上展出的伊-15“海鸥”式双翼战斗机，保留上翼海鸥形折线和固定起落架。",
+      "author": "Peer.Gynt",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polikarpov_I-15._%D0%98%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D0%B0%D1%80%D0%BF%D0%BE%D0%B2%D0%B0_%D0%98-15._Moscow_Airshow_MAKS_2011.jpg",
+      "sourceTitle": "File:Polikarpov I-15. Истребитель Поликарпова И-15. Moscow Airshow MAKS 2011.jpg"
+    },
+    {
+      "id": "airshow",
+      "type": "photo",
+      "src": "/media/aircraft/i-15/airshow.jpg",
+      "width": 4657,
+      "height": 3249,
+      "alt": "MAKS 2011航展上的伊-15战斗机另一角度",
+      "caption": "MAKS 2011航展上的伊-15战斗机（另一角度），可见上翼海鸥式折线、星形发动机整流罩和双叶螺旋桨。",
+      "author": "Peer.Gynt",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAKS_2011._I-15.jpg",
+      "sourceTitle": "File:MAKS 2011. I-15.jpg"
+    },
+    {
+      "id": "spain",
+      "type": "photo",
+      "src": "/media/aircraft/i-15/spain.jpg",
+      "width": 800,
+      "height": 588,
+      "alt": "西班牙内战期间西班牙共和国空军的伊-15（Chato）战斗机历史照片",
+      "caption": "西班牙内战期间西班牙共和国空军的伊-15（“Chato”）战斗机（圣地亚哥航空航天博物馆Ray Wagner藏品，SDASM Archives提供）。",
+      "author": "SDASM Archives",
+      "license": {
+        "name": "No restrictions",
+        "url": "https://www.flickr.com/commons/usage/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polikarpov_I-15_in_Spain.jpg",
+      "sourceTitle": "File:Polikarpov I-15 in Spain.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Polikarpov I-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polikarpov_I-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1389362645"
+    },
+    {
+      "id": "s2",
+      "title": "И-15",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98-15",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "RS-82 (rocket family)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RS-82_(rocket_family)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

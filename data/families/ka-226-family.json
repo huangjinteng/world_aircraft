@@ -1,0 +1,96 @@
+{
+  "id": "ka-226-family",
+  "name": {
+    "zh": "Ka-226 系列",
+    "en": "Kamov Ka-226 family"
+  },
+  "aliases": [
+    "Ka-226",
+    "Hoodlum",
+    "卡-226",
+    "Ka-226T"
+  ],
+  "summary": "俄罗斯卡莫夫在 Ka-26/Ka-126 基础上发展的双发轻型多用途直升机家族，保留共轴双旋翼和可换任务舱，先后推出 Ka-226.50/.80、Ka-226T（Arrius 2G1）、Ka-226TG 以及 2026 年换装 VK-650V 的新版 Ka-226T。",
+  "timeline": [
+    {
+      "id": "ka-226",
+      "designation": "Ka-226",
+      "designationEn": "Kamov Ka-226 Hoodlum",
+      "year": "1997",
+      "status": "in-service",
+      "aircraftId": "ka-226",
+      "summary": "双发轻型多用途型，1997 年 9 月 4 日首飞、2002 年服役；沿用 Ka-26 的共轴双旋翼与可换任务舱，换装两台涡轴发动机和新旋翼系统。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "ka-226-50",
+      "designation": "Ka-226.50",
+      "status": "in-service",
+      "summary": "库梅尔陶生产的早期批次，装 Allison 250-C20R/2 发动机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-226-80",
+      "designation": "Ka-226.80",
+      "status": "in-service",
+      "summary": "装 Allison 250-C20R/2 的军用批次，2015 年向俄国防部交付。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-226t",
+      "designation": "Ka-226T",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "换装 Turbomeca Arrius 2G1 发动机的改进型，2015 年 4 月完成俄罗斯认证，高原高温性能提高。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-226tg",
+      "designation": "Ka-226TG",
+      "status": "in-service",
+      "summary": "基于 Ka-226T 的 Gazprom 专用型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ka-226t-vk650v",
+      "designation": "Ka-226T（VK-650V）",
+      "designationEn": "Ka-226T with VK-650V",
+      "year": "2026",
+      "status": "testing",
+      "summary": "换装 Klimov VK-650V 发动机的新版 Ka-226T，2026 年 3 月开始悬停试验，5 月 22 日完成首次完整飞行。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Kamov Ka-226",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-226",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ка-226",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-226",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

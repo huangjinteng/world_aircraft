@@ -1,0 +1,307 @@
+{
+  "id": "tu-128",
+  "familyId": "tu-128-family",
+  "name": {
+    "zh": "图-128",
+    "en": "Tupolev Tu-128",
+    "aliases": [
+      "Tu-128",
+      "图-128",
+      "Tu-28",
+      "Fiddler",
+      "Fiddler-B"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "tupolev",
+      "role": "prime",
+      "note": "图波列夫设计局在约瑟夫·涅兹瓦尔主持下、以图-98 原型为基础研制。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1961-03-18",
+  "introduced": "1964",
+  "retired": "1990",
+  "summary": "图-128（西方长期称图-28，北约代号 Fiddler）是苏联防空军装备过的最大、最重的超音速截击机，1961 年首飞，1964 年（一说 1966 年）进入服役。它以 RP-S“Smerch”雷达配合 4 枚 R-4 远程空空导弹执行国土防空拦截，共生产 198 架，1990 年退役，由米格-31 接替。",
+  "overview": [
+    {
+      "text": "1950 年代，苏联防空军需要一种能从稀疏基地覆盖北方漫长边境的远程截击机，雅克-28P 的作战半径只有数百公里，拉-250 又告失败。图波列夫设计局由约瑟夫·涅兹瓦尔负责，于 1958 年以图-98 超音速轰炸机原型为基础开始研制，军方最初赋予图-28 的编号，1963 年统一改为图-128。原型于 1961 年 3 月 18 日首飞，1964 年（一说 1966 年）开始服役，到 1970 年停产时共制造 198 架，其中包括 10 架教练型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "图-128 采用大面积低/中单翼、翼下主起落架舱和全动平尾，两台 AL-7F-2 加力涡喷发动机装在机身内，飞行员与领航员串列布置。它的最大起飞重量超过 43 吨，翼载高、机动性有限，设计目标是拦截轰炸机而非与战斗机格斗；机头雷达罩内装 RP-S“Smerch”雷达，对典型目标探测距离约 50 公里、跟踪距离约 40 公里。飞机没有内弹舱，4 枚 R-4 导弹全部挂在翼下，通常为 2 枚雷达制导的 R-4R 和 2 枚红外制导的 R-4T。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "图-128 从 1960 年代中期一直服役到 1990 年，1980 年代逐步由米格-31 替换；公开报道中它只执行过拦截北约侦察气球等任务，没有出口记录。1979 年起大部分飞机升级为图-128M，换装“Smerch-M”雷达和 R-4RM/R-4TM 导弹，重点改善低空拦截能力。图-128UT 是在机头增设教员座舱、取消雷达的教练型；图-138、图-148 等后续方案均停留在设计阶段。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "截击机",
+    "远程截击",
+    "R-4",
+    "图-128",
+    "Fiddler",
+    "苏联防空军"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员与领航员串列布置。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "截击机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 30.06,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 17.53,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 7.15,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 96.94,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 24500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 43000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "不同批次为 43,000–43,700 kg；正常起飞重量 40,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1929,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "无武装状态；携带 4 枚 R-4 时限制为 1,665 km/h（约 Mach 1.5）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2565,
+      "unit": "km",
+      "basis": "reported",
+      "note": "续航时间超过 3 小时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15600,
+      "unit": "m",
+      "basis": "reported",
+      "note": "绝对升限 20,000 m；过载限制 +2.5 g。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Lyulka AL-7F-2",
+      "type": "加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 72.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台不加力推力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 99.1,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台加力推力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "技术数据来自英文 Wikipedia 对图-128 所用 AL-7F-2 的记载。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵",
+    "features": [
+      "常规机械式主操纵",
+      "大后掠翼与全动平尾",
+      "翼下 4 个导弹挂点，无内弹舱"
+    ],
+    "note": "作为高翼载的远程截击机，图-128 未采用电传飞控，设计重点是雷达与远程导弹的截击效率。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，主起落架收入机翼下方的整流舱，前起落架收入机身。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1945,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "公开资料未给出总载弹量；按 4 枚 R-4 的发射重量估算：2×R-4R（492.5 kg）+ 2×R-4T（480 kg）= 1,945 kg。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "hardpoints": 4,
+    "weapons": [
+      {
+        "weaponId": "r-4",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "通常为 2 枚 R-4R 半主动雷达制导型 + 2 枚 R-4T 红外制导型；图-128M 换用 R-4RM/R-4TM。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "notes": "无内弹舱，仅有 4 个翼下挂点；不携带机炮或其他武器。本档案的 maxPayload 为依据导弹发射重量的计算值（basis: calculated），不是官方公布的载弹量指标。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tu-128/hero.jpg",
+      "width": 2722,
+      "height": 1815,
+      "alt": "莫尼诺中央空军博物馆的图-128 原型机（0 红）",
+      "caption": "莫尼诺中央空军博物馆的图-128 原型机（0 红，原 0 黑，2012 年摄）。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-128_0_red_(10229196275).jpg",
+      "sourceTitle": "File:Tupolev Tu-128 0 red (10229196275).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tu-128/flight.jpg",
+      "width": 3185,
+      "height": 2123,
+      "alt": "莫尼诺中央空军博物馆的图-128 原型机另一角度",
+      "caption": "莫尼诺中央空军博物馆的图-128 原型机（0 红，2012 年摄）。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-128_0_red_(10229214405).jpg",
+      "sourceTitle": "File:Tupolev Tu-128 0 red (10229214405).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tupolev Tu-28",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ту-128",
+      "publisher": "Wikipedia（俄语）",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83-128",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "R-4 (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R-4_(missile)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

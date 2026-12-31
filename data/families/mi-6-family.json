@@ -1,0 +1,111 @@
+{
+  "id": "mi-6-family",
+  "name": {
+    "zh": "Mi-6 系列",
+    "en": "Mil Mi-6 family"
+  },
+  "aliases": [
+    "Mi-6",
+    "Hook",
+    "米-6",
+    "V-6"
+  ],
+  "summary": "苏联第一种重型涡轴运输直升机家族，以 V-6 原型为起点，发展出 Mi-6 基本型、Mi-6A、Mi-6T、Mi-6PS 搜救型、Mi-6PZh 消防型和 Mi-22 空中指挥所等，曾长期保持世界最大、最快量产直升机的纪录。",
+  "timeline": [
+    {
+      "id": "v-6",
+      "designation": "V-6（原型）",
+      "designationEn": "Mil V-6 prototype",
+      "year": "1957",
+      "status": "prototype",
+      "summary": "Mi-6 原型（产品 50），1957 年 6 月 5 日由试飞员 R. I. 卡普雷良首飞；最初装 TV-2VM 发动机，后换 D-25V。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-6",
+      "designation": "Mi-6",
+      "designationEn": "Mil Mi-6 Hook-A",
+      "year": "1959",
+      "status": "retired",
+      "aircraftId": "mi-6",
+      "summary": "重型运输基本型，1959 年起在莫斯科和罗斯托夫批产；可载 70 名士兵或 12,000 kg 内部货物，是当时最大的量产直升机，俄罗斯于 2002 年停飞。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-6a",
+      "designation": "Mi-6A",
+      "year": "1971",
+      "status": "retired",
+      "summary": "1971 年推出的改进型，提高可靠性并更新航电，是后期生产的主要标准。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mi-6t",
+      "designation": "Mi-6T",
+      "designationEn": "Mi-6T Hook-A",
+      "status": "retired",
+      "summary": "军用运输型，沿舱壁折叠座椅可载 70 人。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-6ps",
+      "designation": "Mi-6PS",
+      "year": "1966",
+      "status": "retired",
+      "summary": "1966 年研制的搜救型，用于回收“东方”号和“联盟”号飞船返回舱。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-6pzh",
+      "designation": "Mi-6PZh",
+      "status": "retired",
+      "summary": "消防型，舱内装 12,000 L 水箱并挂 6 个 1,500 L 吊袋；唯一原型在巴黎航展后灭火时坠毁。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mi-22",
+      "designation": "Mi-22 / Mi-6VzPU",
+      "designationEn": "Mi-22 Hook-D",
+      "year": "1975",
+      "status": "retired",
+      "summary": "空中指挥所型，装侧视雷达和通信设备，1975 年交付，北约代号 Hook-D。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mil Mi-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ми-6",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8-6",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

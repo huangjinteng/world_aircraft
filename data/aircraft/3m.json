@@ -1,0 +1,334 @@
+{
+  "id": "3m",
+  "familyId": "m-4-family",
+  "name": {
+    "zh": "米亚西舍夫 3M",
+    "en": "Myasishchev 3M",
+    "aliases": [
+      "3M",
+      "M-6",
+      "Izdeliye 201",
+      "Bison-B",
+      "Type 37",
+      "3M Molot"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "myasishchev",
+      "role": "prime",
+      "note": "米亚西舍夫 OKB-23 在 M-4 基础上研制，莫斯科第 23 厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1956-03-27",
+  "introduced": "1958",
+  "retired": "1994",
+  "summary": "米亚西舍夫 3M（北约代号 Bison-B）是 M-4 的主要改进型，1956 年首飞、1958 年服役。该机换装更省油的 VD-7 涡喷发动机，增大机翼并加装空中受油探管，航程从 M-4 的约 5,600 km 提高到约 11,850 km，成为苏联第一种具备洲际往返能力的喷气式战略轰炸机。3M 及其改型后来大量改为海上侦察机和空中加油机，1994 年全部退役。",
+  "overview": [
+    {
+      "text": "针对 M-4 航程不足的问题，米亚西舍夫设计局于 1954 年获准对飞机进行重新设计，内部代号 M-6，后定型为 3M。首架原型由 M-4 改装，1956 年 3 月 27 日首飞，1958 年开始进入远程航空兵服役。3M 换装四台 Dobrynin VD-7 涡喷发动机，耗油率比 AM-3A 降低约 25%，并在机头加装空中受油探管；机翼展长和面积增大，机身中部重新设计以减重和改善气动，部分炮塔被拆除。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "按照 FAS 的统计数据，3M 翼展 53.14 m、翼面积 351.7 m²，机长 51.7 m，空重 74,430 kg，最大起飞重量 181,800 kg；四台 VD-7 单台推力约 11,000 kgf（约 107.9 kN），最大速度 940 km/h，巡航速度 800 km/h，航程 11,850 km，升限 12,500 m，经空中加油后航程可达约 15,400 km。正常载弹量 5,000 kg，最大载弹量 24,000 kg，可挂 FAB-500、FAB-250、FAB-100 系列常规炸弹和核炸弹；乘员 7 人，背、腹、尾炮塔共装 6 门 23 毫米 AM-23 机炮。不同俄文资料对机长、机高等尺寸的记载存在差异。",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "text": "3M 主要装备苏联远程航空兵和海军航空兵，执行战略巡航、远程海上侦察与打击任务，并衍生出 3MD、3MS、3MN、3ME 等一系列改型。随着防空导弹和新型轰炸机的发展，多数 3M 在 1970–1980 年代被改装为 3MS-2、3MN-2 空中加油机，或改为 3M-5 导弹载机试验平台；加油型一直使用到 1994 年。英文维基称 M-4 与 3M 各型合计约 125 架，其中 3M 约 74 架；FAS 则给出总数 93 架，统计口径不同。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "战略轰炸机",
+    "喷气式",
+    "四发",
+    "米亚西舍夫",
+    "3M",
+    "Bison-B",
+    "改进型"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 7,
+      "max": 7
+    },
+    "sourceIds": [
+      "s3"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 51.7,
+      "unit": "m",
+      "basis": "reported",
+      "note": "FAS 数据；俄文资料另记 3M 机长 48.76 m、翼展 53.14 m、机高 14.1 m。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "wingspan": {
+      "value": 53.14,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "height": {
+      "value": 11.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "wingArea": {
+      "value": 351.7,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 74430,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 181800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "FAS 数据；另有俄文资料称试飞中带副油箱起飞重量曾达 202,000 kg。",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 940,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 800,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "range": {
+      "value": 11850,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "notes": "FAS 数据；带空中加油时航程约 15,400 km。乌克兰文资料给出最大速度 947 km/h、航程 11,850 km、升限 12,150 m 等不同数值。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s3"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Dobrynin VD-7",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 107.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "FAS 给出单台 11,000 kgf，约 107.9 kN。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      "notes": "部分改型使用 RD-3M-500A 或推力略低的 VD-7B。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（液压助力）",
+    "features": [
+      "双套驾驶操纵",
+      "液压助力",
+      "自动驾驶仪"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "landingGear": {
+    "layout": "bicycle",
+    "retractable": true,
+    "notes": "沿用 M-4 的自行车式纵列主起落架和翼尖辅助轮；机头受油探管与起落架布局共同构成其外观特征。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 24000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "FAS 数据：正常载弹量 5,000 kg，最大载弹量 24,000 kg。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "gun": "6 × 23 mm AM-23 机炮（背、腹、尾炮塔）",
+    "weapons": [
+      {
+        "weaponId": "fab-500",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-500 系列 500 kg 级无制导通用炸弹。",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "weaponId": "fab-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-250 系列 250 kg 级无制导通用炸弹。",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "weaponId": "fab-100",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "FAB-100 系列 100 kg 级无制导通用炸弹。",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "notes": "FAS 指出 3M 可携带 9,000 kg 级自由落体炸弹，最大载弹量 24,000 kg；目录未收录 FAB-9000 等大型弹种，故以 FAB-500/FAB-250/FAB-100 代表其常规炸弹系列。",
+    "sourceIds": [
+      "s3",
+      "s4"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/3m/hero.jpg",
+      "width": 855,
+      "height": 669,
+      "alt": "1968 年飞行中的米亚西舍夫 3M 轰炸机（Bison-B）",
+      "caption": "1968 年美国海军舰载机拍摄的苏联 3M（Bison-B）轰炸机。",
+      "author": "USN",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myasishchev_3M_Bison_in_flight_1968.jpg",
+      "sourceTitle": "File:Myasishchev 3M Bison in flight 1968.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/3m/flight.jpg",
+      "width": 879,
+      "height": 504,
+      "alt": "美国海军 F-14A 雄猫战斗机拦截苏联米亚西舍夫 3M 轰炸机",
+      "caption": "1983 年美国海军 F-14A 战斗机拦截苏联 3M 轰炸机（序列号 6320301）。",
+      "author": "USN photo by LT Dave Parsons",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-14A_Tomcat_VF-102_intercepting_Myasischev_3M_Bison_c1983.jpg",
+      "sourceTitle": "File:F-14A Tomcat VF-102 intercepting Myasischev 3M Bison c1983.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Myasishchev M-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myasishchev_M-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "М-4 (самолёт)",
+      "publisher": "Википедия",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C-4_(%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Molot M-4 / Mya-4 / 3M, Myasishchev 'Bison'",
+      "publisher": "Federation of American Scientists (nuke.fas.org)",
+      "url": "https://nuke.fas.org/guide/russia/bomber/m-4.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "3М (літак)",
+      "publisher": "Вікіпедія",
+      "url": "https://uk.wikipedia.org/wiki/3%D0%9C%20(%D0%BB%D1%96%D1%82%D0%B0%D0%BA)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

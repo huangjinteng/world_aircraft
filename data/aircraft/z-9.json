@@ -1,0 +1,278 @@
+{
+  "id": "z-9",
+  "familyId": "z-9-family",
+  "name": {
+    "zh": "直-9",
+    "en": "Harbin Z-9",
+    "aliases": ["Z-9", "直-9", "海豚", "Haitun", "Dolphin (China)"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["cn"],
+  "organizations": [
+    {
+      "id": "harbin-aircraft",
+      "role": "prime",
+      "note": "哈尔滨飞机工业集团生产；1980 年引进法国宇航 SA 365N“海豚”专利，后续逐步实现国产化"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1981",
+  "introduced": "1983",
+  "summary": "直-9 是哈尔滨飞机工业集团引进法国 SA 365N“海豚”专利生产的双发轻型多用途直升机，采用涵道尾桨，承担运输、反潜、反舰、搜救和武装侦察等任务，并出口多个国家和地区。",
+  "overview": [
+    {
+      "text": "1980 年 10 月，中法双方签约授权中国生产 SA 365N1“海豚”直升机；1982 年哈飞完成首架直-9 的装配，1983 年该机进入中国人民解放军服役。此后中国逐步推进国产化：直-9A-100 于 1992 年 1 月 16 日在哈尔滨首飞，配装的涡轴-8 发动机同步试制成功；1993 年整机鉴定获批并转入小批量生产，随后定型为直-9B。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "直-9 采用单旋翼带涵道尾桨布局，四叶主旋翼、两台并排安装的涡轴发动机和可收放前三点式起落架；直-9B 的部件国产化率约 70%，以 11 片复合材料尾桨取代了早期型号的设计。该机可载 10 名全副武装士兵，最大起飞重量 4,100 kg，最大速度 305 km/h，转场航程约 1,000 km，实用升限 4,500 m。",
+      "sourceIds": ["s1", "s2", "s3"]
+    },
+    {
+      "text": "直-9 系列已发展出舰载反潜/搜救型（直-9C、直-9D、直-9EC）、武装型（直-9W、直-9WA、直-9WZ）以及出口运输/VIP 型（直-9EH）等。1999 年哈飞在直-9A 基础上研制直-9EA 出口型多用途武装直升机，首笔出口为马里，2000 年 2 月交付 2 架；此后又向毛里塔尼亚、老挝、柬埔寨等国出口。据中国驻加纳大使 2015 年的讲话，中国已向十余个国家和地区出口约 60 架各型直-9。",
+      "sourceIds": ["s4", "s5", "s6", "s7"]
+    }
+  ],
+  "tags": ["通用直升机", "轻型直升机", "直-9", "Z-9", "海豚", "舰载直升机", "utility helicopter", "Dauphin"],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2,
+      "note": "驾驶舱可配 1–2 名飞行员，多数军用任务编 2 人。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "军用多用途型，按兵员/货物运输或任务设备配置，不设旅客座位。"
+    },
+    "troops": {
+      "typical": 10,
+      "max": 10,
+      "note": "直-9B 轻型战术运输型可载 10 名全副武装士兵；出口运输/VIP 型另设旅客座椅，载员数随构型不同。"
+    },
+    "notes": "机舱可载兵员、货物或任务设备；海军型与武装型的舱内布局不同，部分武装型取消了后排座椅。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.11,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-9B 机身长度，不含旋翼；部分资料列含旋翼总长约 13.46 m。",
+      "sourceIds": ["s1"]
+    },
+    "rotorDiameter": {
+      "value": 11.94,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-9B 四叶主旋翼直径。",
+      "sourceIds": ["s1"]
+    },
+    "height": {
+      "value": 4.01,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-9B 公开数据（至旋翼毂/尾桨顶部）。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "以上为直-9B 公开规格；直-9C/D 等海军型因雷达、声呐和挂载设备不同，尺寸与空重略有差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2050,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-9B 公开空重。",
+      "sourceIds": ["s1"]
+    },
+    "maxTakeoff": {
+      "value": 4100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-9B 公开最大起飞重量。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "海军型、武装型和出口型因设备与发动机不同，空重和最大起飞重量可能略有差异。"
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 1900,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "直-9B 机内有效载荷约 1,900 kg，外吊载荷约 1,600 kg；机内可载 10 名武装士兵或相应物资。",
+      "sourceIds": ["s1"]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 305,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "直-9B 公开最大速度；未注明高度与挂载条件。",
+      "sourceIds": ["s1"]
+    },
+    "cruiseSpeed": {
+      "value": 260,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "直-9B 公开巡航速度。",
+      "sourceIds": ["s1"]
+    },
+    "ferryRange": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带内部辅助油箱的转场航程；任务构型航程较短。",
+      "sourceIds": ["s1"]
+    },
+    "serviceCeiling": {
+      "value": 4500,
+      "unit": "m",
+      "basis": "reported",
+      "note": "直-9B 实用升限；有地效/无地效悬停升限分别约 2,600 m 和 1,600 m。",
+      "sourceIds": ["s1"]
+    },
+    "notes": "以上为直-9B 公开数据；不同批次发动机功率、任务载荷与高原/海上条件会影响实际性能。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处仅由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "WZ-8A（涡轴-8A）",
+      "type": "涡轴发动机",
+      "power": {
+        "value": 632,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台约 632 kW（约 848 shp）；早期直-9 使用法国“阿赫耶”发动机，出口型/后期型使用功率更高的涡轴-8 系列或 Arriel 2C 发动机。",
+        "sourceIds": ["s1", "s2"]
+      },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配液压助力与自动驾驶仪（具体飞控体制与余度未公开）",
+    "features": ["单旋翼带涵道尾桨（Fenestron）", "双发并排布局与并列双座驾驶舱", "可加装自动驾驶仪、夜视与仪表飞行设备"],
+    "note": "公开资料未披露直-9 的飞控余度和增稳细节；武装型直-9WA/WZ 另配头盔瞄准具和光电转塔。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式轮式起落架；海军型（直-9EC 等）亦采用可收放式起落架。注意与早期直-8 的不可收放起落架区分。",
+    "sourceIds": ["s1", "s5"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/z-9/hero.jpg",
+      "width": 874,
+      "height": 596,
+      "alt": "参考图，不是该改型本体：马里空军的迷彩涂装直-9 通用直升机（出口型）离开地面飞行",
+      "caption": "参考图，不是该改型本体：2005 年 6 月，马里空军的直-9 通用直升机（出口型，公开资料称马里装备的是直-9EA）在巴马科起飞，参加美军主导的“燧石”联合演习。该机并非中国军队自用的直-9 基本型。",
+      "author": "U.S. Navy Petty Officer 1st Class Jeremy Wood",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbin_Z-9_Malian_Air_Force.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-2",
+      "type": "photo",
+      "src": "/media/aircraft/z-9/photo-2.jpg",
+      "width": 837,
+      "height": 1200,
+      "alt": "参考图，不是该改型本体：驻香港部队的迷彩涂装直-9ZH 指挥侦察直升机在山区上空飞行",
+      "caption": "参考图，不是该改型本体：2012 年，中国人民解放军驻香港部队航空兵团的直-9ZH 指挥侦察直升机（编号 6201）在香港上空飞行。该机为驻港部队使用的指挥侦察型，并非直-9 基本型。",
+      "author": "Tksteven",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%A7%90%E6%B8%AF%E9%83%A8%E9%9A%8A%E8%88%AA%E7%A9%BA%E5%85%B5%E5%9C%98-%E7%9B%B49-ZH.JPG",
+      "sourceTitle": "Wikimedia Commons"
+    },
+    {
+      "id": "photo-3",
+      "type": "photo",
+      "src": "/media/aircraft/z-9/photo-3.jpg",
+      "width": 1280,
+      "height": 720,
+      "alt": "参考图，不是该改型本体：加纳空军的灰色直-9EH 通用直升机在空中飞行",
+      "caption": "参考图，不是该改型本体：2024 年 1 月，加纳空军的直-9EH 通用直升机（编号 GHF 631）在阿克拉上空飞行。直-9EH 是直-9 基本型的出口通用改型。",
+      "author": "Xanderix",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghana_Air_Force_GHF_631.jpg",
+      "sourceTitle": "Wikimedia Commons"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Harbin Z-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "直-9",
+      "publisher": "维基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-9",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "1992年多用途直升机直9首飞",
+      "publisher": "中国航空工业集团",
+      "url": "https://www.avic.com/c/2026-04-08/642417.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "从直5到直20 国产直升机凤凰涅槃振翅舞",
+      "publisher": "中国航空工业集团（中国航空报）",
+      "url": "https://www.avic.com.cn/mobile/c/2021-04-19/511867.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s5",
+      "title": "直-9系列",
+      "publisher": "中航直升机股份有限公司",
+      "url": "https://avicopter.avic.com/c/2023-11-28/594983.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "飞向世界",
+      "publisher": "中国航空新闻网（中国航空报）",
+      "url": "https://ep.cannews.com.cn/index.php?c=PhonePaper&m=showWen&id=195717&paperid=7&banmianid=4721",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "Remarks by Chinese Ambassador to Ghana H.E. Mdm. Sun Baohong at the Commissioning of Z-9EH Helicopters",
+      "publisher": "中国驻加纳大使馆",
+      "url": "https://gh.china-embassy.gov.cn/eng/sgxw/201509/t20150925_6142159.htm",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

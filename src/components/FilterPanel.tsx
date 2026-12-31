@@ -59,7 +59,7 @@ function CheckRow({
 }) {
   return (
     <label
-      className="group flex cursor-pointer items-center justify-between gap-3 py-1.5 text-[13px] text-ink-soft transition-colors hover:text-ink"
+      className="group relative flex cursor-pointer items-center justify-between gap-3 py-1.5 text-[13px] text-ink-soft transition-colors hover:text-ink"
       title={title}
     >
       <span className="flex min-w-0 items-center gap-2.5">

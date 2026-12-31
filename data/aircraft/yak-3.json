@@ -1,0 +1,308 @@
+{
+  "id": "yak-3",
+  "familyId": "yak-3-family",
+  "name": {
+    "zh": "雅克-3",
+    "en": "Yakovlev Yak-3",
+    "aliases": [
+      "Yak-3",
+      "Як-3",
+      "雅克-3",
+      "雅克3"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "yakovlev",
+      "role": "prime",
+      "note": "雅科夫列夫设计局（OKB-115）研制。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1943-02-28",
+  "introduced": "1944-06",
+  "retired": "1952",
+  "summary": "雅克-3是雅科夫列夫在雅克-1基础上发展的轻型活塞式战斗机，1943年2月由雅克-1M原型首飞、1944年6月服役。它通过缩小机翼、减重和强化中低空动力，成为二战中苏联最轻巧灵活的格斗战斗机之一；1944—1946年共生产4,848架，战后还派生出雅克-3P、雅克-3U等改型。",
+  "overview": [
+    {
+      "text": "1941年雅科夫列夫曾以 I-30 方案尝试在雅克-1基础上改用全金属机翼和前缘缝翼，因铝材短缺和战争压力于当年底放弃。1942—1943年，设计局又以雅克-1M重新开始，装 VK-105PF2 发动机，翼面积由17.15 m²减至14.85 m²，并将滑油散热器移至翼根以改善气动和冷却，1943年2月28日首飞。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "雅克-3是苏联陆军航空兵最轻小的主力战斗机之一：空重2,105 kg，VK-105PF2功率约1,240—1,290 hp，最大速度约646 km/h（4,100 m），实用升限约10,400 m，机动性和爬升率突出。武器为1门发动机夹置的20毫米 ShVAK 机炮和2挺同步 UBS 机枪（最初197架只装1挺UBS），机炮和机枪集中在机头轴线，机翼不承载武器。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "雅克-3于1944年6月进入服役，除苏联空军外，法国“诺曼底-涅曼”团、波兰和南斯拉夫空军也使用过。战后衍生出装3门 B-20 机炮的雅克-3P、换装 ASh-82FN 星形发动机的雅克-3U、带火箭助推器的雅克-3RD，以及成为雅克-11教练机前身的雅克-3UTI；苏联空军至1952年退役。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗机",
+    "二战",
+    "活塞式战斗机",
+    "雅克-3",
+    "Yak-3",
+    "苏联空军",
+    "fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 9.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 2.38,
+      "unit": "m",
+      "basis": "reported",
+      "note": "俄文维基数据。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 14.85,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "英文维基14.85 m²；俄文维基14.83 m²。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2105,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 2697,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基；俄文维基列正常起飞重量2,650 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 646,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "4,100米高度；俄文维基为645 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 648,
+      "unit": "km",
+      "basis": "reported",
+      "note": "俄文维基实用航程；英文维基列作战半径550 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10400,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基；俄文维基为10,700 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 18.5,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "俄文维基1,111 m/min，折算为18.5 m/s。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingLoading": {
+      "value": 162,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程和升限等公开参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Klimov VK-105PF2",
+      "type": "V12液冷活塞发动机",
+      "power": {
+        "value": 960,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "英文维基1,290 hp；俄文维基1,240 hp。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "notes": "配三叶恒速螺旋桨；VK-105PF2是战时VK-105系列的改进型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式杆索操纵",
+    "features": [
+      "单座下单翼布局",
+      "小型机翼与混合木/金属结构",
+      "后三点式起落架",
+      "无电传/增稳系统"
+    ],
+    "notes": "雅克-3强调轻巧和低翼载，主操纵面由钢索和拉杆驱动。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "后三点式；主起落架可收放。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "公开资料未列外挂武器，按无对地挂载计为0；标准型雅克-3未设对地挂架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "gun": "1× 20 mm ShVAK 机炮（150发）；2× 12.7 mm UBS 机枪（每挺170发）；最初197架仅装1挺UBS",
+    "weapons": [],
+    "notes": "雅克-3以空战为主；雅克-3T、雅克-3K等改型改用37/45毫米机炮，均未列入武器目录。 标准型为纯机炮武装，无目录内可对应的导弹/炸弹/火箭，故武器列表留空；机炮见 gun 字段。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/yak-3/hero.jpg",
+      "width": 3264,
+      "height": 2448,
+      "alt": "巴黎勒布尔歇航空博物馆室内展出的雅克-3战斗机",
+      "caption": "2022年在巴黎勒布尔歇航空博物馆展出的雅克-3。",
+      "author": "DiscoA340",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakovlev_Yak-3_on_Display_at_Le_Bourget.jpg",
+      "sourceTitle": "File:Yakovlev Yak-3 on Display at Le Bourget.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/yak-3/museum.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "贝尔格莱德航空博物馆内的雅克-3战斗机",
+      "caption": "2006年摄于贝尔格莱德航空博物馆的雅克-3。",
+      "author": "Marko M",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yu_Yak-3.jpg",
+      "sourceTitle": "File:Yu Yak-3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yakovlev Yak-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1385253998"
+    },
+    {
+      "id": "s2",
+      "title": "Як-3",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA-3",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
