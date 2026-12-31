@@ -1,0 +1,296 @@
+{
+  "id": "me-163b",
+  "familyId": "me-163-family",
+  "name": {
+    "zh": "梅塞施密特 Me 163B“彗星”",
+    "en": "Messerschmitt Me 163B Komet",
+    "aliases": [
+      "Me 163B",
+      "Me 163",
+      "Komet",
+      "彗星",
+      "Me 163B-1a"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "de"
+  ],
+  "organizations": [
+    {
+      "id": "messerschmitt",
+      "role": "prime",
+      "note": "梅塞施密特研制；量产由 Klemm 和 Junkers 等参与，火箭发动机由 Walter（HWK）供应。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1942-06-26",
+  "introduced": "1944-07",
+  "retired": "1945-05",
+  "summary": "Me 163B“彗星”是历史上唯一进入一线服役的火箭动力战斗机，采用无尾三角翼布局和 Walter HWK 109-509 液体火箭发动机，装两门 30 mm MK 108 机炮。它以极高的爬升率和速度进行点防御截击，但动力飞行仅约 7.5 分钟、操作危险，1944 年 7 月起随 JG 400 投入使用，1945 年 5 月停止作战。",
+  "overview": [
+    {
+      "text": "Me 163 的技术源头可追溯到亚历山大·利皮施和德国滑翔研究所（DFS）的无尾滑翔机研究，DFS 194 验证了气动布局，利皮施团队 1939 年转入梅塞施密特。Me 163A 是装 Walter RII-203 火箭发动机的试验型，1941 年 10 月 2 日由海尼·迪特马尔飞到 1,003.67 km/h，首次突破 1,000 km/h。Me 163B 为提高量产性重新设计机体，V1 先以无动力滑翔首飞（1942 年 6 月 26 日），首架带动力 B 型于 1943 年 6 月 24 日试飞，1944 年 7 月开始作战使用。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "B 型采用无尾三角翼、木制机翼和全金属机身，机长 5.7 m、翼展 9.3 m，空重 1,905 kg、最大起飞重量 4,309 kg。一台 Walter HWK 109-509A-2 双组元液体火箭发动机最大推力 14.71 kN，可节流至约 0.98 kN；起飞用可抛弃的两轮台车，着陆依靠可收放滑橇和尾轮。两门 30 mm MK 108 机炮装在翼根，备弹各 60 发。1944 年 7 月，B 型 V18 在试飞中达到 1,130 km/h 的非常规记录速度；量产的 B-1a 装有 30 mm 机炮，未装增压座舱。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "1944 年 7 月 28 日，JG 400 的 Me 163B 首次从布兰迪斯起飞拦截美军轰炸机编队；此后主要在莱比锡、施塔加德等地执行点防御任务。英文维基统计其作战期间取得 9 至 18 个确认战果，自身损失约 10 架；火箭燃料的毒性、腐蚀性、短航时和着陆危险性造成大量非战斗损失。1945 年 5 月战争结束时作战停止，火箭燃料与机体多被遗弃，最终仅有少量飞机保存在博物馆。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "火箭战斗机",
+    "截击机",
+    "无尾三角翼",
+    "二战德国",
+    "Me 163",
+    "Komet",
+    "彗星"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座截击机，无乘客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 5.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 19.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 1905,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 4309,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "含 C-Stoff 468 kg 与 T-Stoff 1,550 kg 推进剂。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1130,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "1944 年 7 月 Me 163B V18 试飞达到的非常规记录值；量产作战型的可用速度通常低得多，试飞表格列“不得超过”900 km/h。"
+    },
+    "serviceCeiling": {
+      "value": 12000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "英文维基称可在 3 分钟内爬升到 12,000 m；资料也提到极端情况下更高，但飞行员在无增压座舱中无法长时间耐受。"
+    },
+    "rateOfClimb": {
+      "value": 81,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.42,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 209,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "最大起飞重量时。"
+    },
+    "notes": "该机无常规巡航状态；动力飞行受推进剂限制，最多约 7.5 分钟，作战半径约 40 km。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处由最大速度、爬升率和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Walter HWK 109-509A-2",
+      "type": "双组元液体火箭发动机（T-Stoff 氧化剂 / C-Stoff 燃料）",
+      "thrustDry": {
+        "value": 14.71,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "最大推力 14.71 kN（3,307 lbf），可调至约 0.98 kN；B-1 部分飞机装 109-509B 双燃烧室发动机。"
+      },
+      "notes": "推进剂具强腐蚀性和自燃性，最大动力飞行约 7.5 分钟。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "机械式无尾全动操纵（升降副翼与方向舵）",
+    "features": [
+      "无尾三角翼",
+      "升降副翼（Elevon）混合操纵",
+      "机械式配平",
+      "无增压座舱"
+    ],
+    "note": "无尾布局依靠升降副翼同时提供俯仰和滚转控制；没有常规平尾，也没有电传飞控。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "skid",
+    "retractable": true,
+    "notes": "主起落架为起飞用两轮台车，起飞后抛弃；着陆由可收放滑橇和尾轮承担。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "该机为纯机炮截击机，未设外挂炸弹/导弹挂架；按无外挂载荷计 0 kg。"
+    },
+    "gun": "2× 30 mm Rheinmetall-Borsig MK 108 机炮，各 60 发。",
+    "weapons": [],
+    "notes": "Me 163B 的标准武器为两门 MK 108 机炮。R4M 火箭只在 Me 163A 上进行过试验（德文维基明确说明 B 型因更大的翼下襟翼无法安装）；SG 500“Jägerfaust”无后坐力炮也属试验武器且不在目录，故 weapons 留空。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/me-163b/hero.jpg",
+      "width": 1800,
+      "height": 1383,
+      "alt": "美国空军国家博物馆展出的梅塞施密特 Me 163B 火箭战斗机。",
+      "caption": "美国空军国家博物馆展出的 Me 163B（W.Nr. 191095）。",
+      "author": "USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Me_163B_USAF.jpg",
+      "sourceTitle": "File:Messerschmitt Me 163B USAF.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/me-163b/flight.jpg",
+      "width": 1000,
+      "height": 750,
+      "alt": "苏格兰东福琴国家飞行博物馆馆藏的 Me 163B-1a。",
+      "caption": "苏格兰东福琴国家飞行博物馆馆藏的 Me 163B-1a（编号 15）。",
+      "author": "Guinnog",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Me163efJM.jpg",
+      "sourceTitle": "File:Me163efJM.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Messerschmitt Me 163 Komet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_163_Komet",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Messerschmitt Me 163",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Messerschmitt_Me_163",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

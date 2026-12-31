@@ -1,0 +1,295 @@
+{
+  "id": "gaf-nomad",
+  "familyId": "nomad-family",
+  "name": {
+    "zh": "GAF Nomad",
+    "en": "GAF Nomad",
+    "aliases": [
+      "Nomad",
+      "N22",
+      "N22B",
+      "N24",
+      "N24A",
+      "Missionmaster",
+      "Searchmaster"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "au"
+  ],
+  "organizations": [
+    {
+      "id": "government-aircraft-factories",
+      "role": "prime",
+      "note": "Government Aircraft Factories（GAF，澳大利亚墨尔本）研制并生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1971-07-23",
+  "retired": "1993",
+  "summary": "GAF Nomad 是澳大利亚政府飞机工厂（GAF）研制的双发涡桨上单翼通用/轻型运输机，1971 年 7 月首飞。它采用可收放前三点式起落架和可加长的 N22/N24 两种机身，曾用于澳大利亚陆军、皇家飞行医生服务和海岸巡逻，但销售不振，1985 年停产，澳大利亚军方于 1990 年代将其退役。",
+  "overview": [
+    {
+      "text": "Nomad 的研制始于 1960 年代中期，得到澳大利亚政府支持，定位为可在简易跑道运行的短距起降通用机。N22 原型于 1971 年 7 月 23 日首飞，加长机身 1.14 m 的 N24 于同年 12 月 5 日首飞；批产从 1975 年持续到 1985 年，共生产 172 架。由于销售不足以支撑后续发展，加之政治因素排除了对南非和葡萄牙的潜在销售，项目于 1985 年停产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Nomad 采用上单翼、双发涡桨和可收放前三点式起落架，配 Allison 250-B17B/C 发动机。N22B 可载 12–13 名乘客，N24/N24A 加长型可载 16–17 人；此外还有 N22C 货运型、N22F Floatmaster 浮筒型、Missionmaster 军用运输型和 Searchmaster 海岸巡逻/监视型，后者装备雷达等任务设备。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "Nomad 的用户包括澳大利亚陆军、澳大利亚皇家空军、皇家飞行医生服务队、澳大利亚海关，以及印度尼西亚、菲律宾、泰国等国的军队和民用用户。皇家澳大利亚空军于 1993 年将 Nomad 退役，澳大利亚军队在 1990 年代逐步停用该机；GippsAero 于 2008 年取得型号合格证并计划以 GA18 名称复产，但项目在 2020 年前后终止，未实现量产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "通用运输机",
+    "轻型运输机",
+    "双发涡桨",
+    "上单翼",
+    "澳大利亚",
+    "GAF Nomad",
+    "退役机型"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 12,
+      "max": 13,
+      "note": "N22B 通常按 12 座布置；变型资料列民用 N22B 最多 13 座，N24A 为 16–17 座。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.57,
+      "unit": "m",
+      "basis": "reported",
+      "note": "N22B；N24A 加长至 14.34 m，机身加长约 1.14 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 16.46,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5.52,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 30.1,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2150,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "N22B 空重 4,730 lb（约 2,150 kg）；N24A 为 2,377 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3856,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "N22B 最大起飞重量 8,500 lb，折合约 3,856 kg；Boeing/RAAF 资料列 3,855 kg。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 358,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Boeing Australia/RAAF 100 周年资料列最大速度 193 kt（358 km/h）；GAF 手册与英文维基百科列最大巡航 311 km/h（168 kt）。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 311,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "168 kn，GAF 手册所列巡航速度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1352,
+      "unit": "km",
+      "basis": "reported",
+      "note": "730 nmi，以 140 kn、FL50 巡航可续航约 8 小时。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 7620,
+      "unit": "m",
+      "basis": "reported",
+      "note": "25,000 ft；另一份 Boeing/RAAF 资料列 27,000 ft（约 8,230 m），存在差异。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 7.4,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "N22B，1,460 ft/min。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大/巡航速度、航程、升限与爬升率生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Allison 250-B17B/C",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 400,
+        "unit": "hp",
+        "basis": "reported",
+        "note": "每台 400 shp；部分资料列 B17C 为 420 shp（约 313 kW），数值存在差异。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      },
+      "note": "配三叶 Hartzell 螺旋桨，直径约 90.63 in。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵",
+    "features": [
+      "机械式主操纵",
+      "上单翼",
+      "双发涡桨",
+      "可收放前三点式起落架"
+    ],
+    "note": "该机强调短距起降和简易跑道适用性，未采用电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；N22F Floatmaster 可改装浮筒。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/gaf-nomad/hero.jpg",
+      "width": 768,
+      "height": 512,
+      "alt": "印度尼西亚海军的 GAF Nomad 在 2007 年 IMDEX 展会上",
+      "caption": "印度尼西亚海军的 GAF Nomad 在 2007 年 IMDEX 海事防务展上。",
+      "author": "jimmyweee",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMDEX_2007_Maritime_patrol_(cropped).jpg",
+      "sourceTitle": "File:IMDEX 2007 Maritime patrol (cropped).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/gaf-nomad/flight.jpg",
+      "width": 1680,
+      "height": 1120,
+      "alt": "澳大利亚陆军 A18-306 号 GAF Nomad N22B 在 RAAF Base Wagga 展示",
+      "caption": "澳大利亚陆军 A18-306 号 GAF Nomad N22B 在 RAAF Base Wagga 展示。",
+      "author": "Bidgee",
+      "license": {
+        "name": "CC BY-SA 3.0 au",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Army_(A18-306)_GAF_Nomad_N22B_at_RAAF_Base_Wagga_(1).jpg",
+      "sourceTitle": "File:Australian Army (A18-306) GAF Nomad N22B at RAAF Base Wagga (1).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "GAF Nomad",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GAF_Nomad",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393861259"
+    },
+    {
+      "id": "s2",
+      "title": "The Australian GAF Nomad aircraft",
+      "publisher": "Naval Historical Society of Australia",
+      "url": "https://navyhistory.au/the-australian-gaf-nomad-aircraft/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "Nomad transport and utility aircraft",
+      "publisher": "Boeing Australia / Royal Australian Air Force",
+      "url": "https://www.boeing.com.au/resources/en-au/pdf/RAAF-100-Years/Nomad-PC.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

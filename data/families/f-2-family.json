@@ -1,0 +1,72 @@
+{
+  "id": "f-2-family",
+  "name": { "zh": "三菱 F-2 系列", "en": "Mitsubishi F-2 family" },
+  "aliases": ["F-2", "F-2A/B", "FS-X", "次期支援戦闘機", "Viper Zero"],
+  "summary": "日本以 F-16 为基础、与美国合作研制的多用途战斗机家族。1995 年 XF-2A 首飞，2000 年 F-2A/B 开始服役，先后发展出单座 F-2A、双座 F-2B、持续进行的能力向上改修以及未获采用的 F-2 Super Kai 方案，至今仍是航空自卫队反舰与对地打击的主力。",
+  "timeline": [
+    {
+      "id": "xf-2a",
+      "designation": "XF-2A（XF-2 原型机）",
+      "designationEn": "Mitsubishi XF-2A",
+      "year": "1995",
+      "status": "prototype",
+      "summary": "XF-2 计划的原型机，1995 年 10 月 7 日首飞；共制造 4 架原型机（2 架单座 XF-2A、2 架双座 XF-2B），其中部分后来继续用于飞行试验。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-2a",
+      "designation": "F-2A",
+      "designationEn": "Mitsubishi F-2A",
+      "year": "2000",
+      "status": "in-service",
+      "aircraftId": "mitsubishi-f-2a",
+      "summary": "单座多用途战斗机，2000 年开始交付部队，承担反舰、对地和制空任务；采用 J/APG 系列有源相控阵雷达与数字电传飞控，是 F-2 家族的主力型号。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-2b",
+      "designation": "F-2B",
+      "designationEn": "Mitsubishi F-2B",
+      "year": "2000",
+      "status": "in-service",
+      "summary": "双座训练型，在保留作战能力的同时承担 F-2 的换装训练和高级训练任务；因后座占用了部分设备与燃油空间，航电和燃油容量较单座型有所缩减。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-2-super-kai",
+      "designation": "F-2 Super Kai",
+      "designationEn": "F-2 Super Kai (proposed)",
+      "year": "2004",
+      "status": "cancelled",
+      "summary": "2004 年洛克希德·马丁提出的 F-2B 改进方案，拟换装更先进 AESA 雷达、增加保形油箱并兼容 AIM-120、AIM-9X、AGM-154 等武器；未被日本防卫省采用，F-4 后继机最终选择了 F-35A。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "f-2-capability-upgrade",
+      "designation": "F-2 能力向上改修",
+      "designationEn": "F-2 capability upgrade",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "2010 年代起分批实施的升级，包括换装 J/APG-2 有源相控阵雷达、获得 AAM-4/AAM-5 运用能力、加装 JDAM/GPS 接收机、整合 AN/AAQ-33 瞄准吊舱和 Link 16 数据链等；后续继续引入 ASM-3 改进型等远程打击能力。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Mitsubishi F-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "F-2 (航空機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/F-2_(航空機)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

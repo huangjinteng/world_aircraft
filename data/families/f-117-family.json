@@ -1,0 +1,94 @@
+{
+  "id": "f-117-family",
+  "name": {
+    "zh": "F-117“夜鹰”家族",
+    "en": "F-117 Nighthawk family"
+  },
+  "aliases": [
+    "F-117 系列",
+    "F-117 family",
+    "Nighthawk",
+    "夜鹰",
+    "Have Blue",
+    "Senior Trend"
+  ],
+  "summary": "美国洛克希德 Skunk Works 研制的隐身攻击机家族，从 Have Blue 验证机发展出 F-117A，是世界上第一种投入实战的隐身战机；曾提出舰载 F-117N 和陆基 F-117B 方案，均未投产。",
+  "timeline": [
+    {
+      "id": "have-blue",
+      "designation": "Have Blue",
+      "designationEn": "Lockheed Have Blue",
+      "year": "1977",
+      "status": "prototype",
+      "summary": "洛克希德 Skunk Works 的隐身验证机，1977 年 12 月 1 日首飞；两架验证机验证了多面体外形、吸波材料和电传飞控，为 F-117 奠定基础。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "yf-117a",
+      "designation": "YF-117A",
+      "designationEn": "Lockheed YF-117A",
+      "year": "1981",
+      "status": "prototype",
+      "summary": "F-117 的全尺寸发展型，首架 1981 年 6 月 18 日在 Groom Lake 首飞，共 5 架；整个计划直到 1988 年 11 月才对外公开。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f-117a",
+      "designation": "F-117A“夜鹰”",
+      "designationEn": "Lockheed F-117A Nighthawk",
+      "year": "1983",
+      "status": "retired",
+      "aircraftId": "f-117a",
+      "summary": "生产型单座隐身攻击机，1982 年首架交付、1983 年 10 月具备初始作战能力；共交付 59 架，2008 年 4 月 22 日退役，部分飞机继续用于试飞和训练。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f-117n",
+      "designation": "F-117N“海鹰”",
+      "designationEn": "Lockheed F-117N Sea Hawk",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "洛克希德向美国海军提出的舰载型方案，换装 F414 发动机、气泡座舱、可加挂约 8,000 lb 武器并可携带 AIM-120；未获订货。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f-117b",
+      "designation": "F-117B / A/F-117X",
+      "designationEn": "Lockheed F-117B",
+      "year": "1993",
+      "status": "cancelled",
+      "summary": "与 F-117N 配套的陆基多任务方案，拟增加加力燃烧室和更多任务能力，向美国空军和英国皇家空军推销；未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed F-117 Nighthawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Remembering the F-117 Nighthawk",
+      "publisher": "Air Mobility Command, U.S. Air Force",
+      "url": "https://www.amc.af.mil/News/Article-Display/Article/1499939/remembering-the-f-117-nighthawk/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

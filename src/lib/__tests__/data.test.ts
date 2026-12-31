@@ -11,8 +11,11 @@ describe("published dataset", () => {
     const { errors, warnings } = summarize(issues);
     expect(errors, issues.filter((issue) => issue.severity === "error").map((issue) => `${issue.file}: ${issue.message}`).join("\n")).toBe(0);
     expect(warnings, issues.filter((issue) => issue.severity === "warning").map((issue) => `${issue.file}: ${issue.message}`).join("\n")).toBe(0);
-    expect(dataset.aircraft.length).toBe(310);
-    expect(dataset.families.length).toBe(213);
+    expect(dataset.aircraft.length).toBe(374);
+    expect(dataset.families.length).toBe(275);
+    expect(dataset.countries.length).toBe(28);
+    expect(dataset.organizations.length).toBe(98);
+    expect(dataset.weapons.length).toBe(107);
   });
 
   it("contains the required Chinese current-generation variants and iteration links", () => {
@@ -458,6 +461,164 @@ describe("published dataset", () => {
       ) as { armament?: { weapons?: unknown[] } };
       expect(raw.armament?.weapons).toEqual([]);
       expect(AircraftSchema.safeParse(raw).success).toBe(true);
+    }
+  });
+
+  it("contains the v0.7 country-dimension expansion", () => {
+    const dataset = loadDataset();
+    const ids = new Set(dataset.aircraft.map((item) => item.id));
+    for (const id of [
+      "a-10c",
+      "f-117a",
+      "f-111f",
+      "b-25j",
+      "p-38l",
+      "f-5e",
+      "av-8b",
+      "a-4e",
+      "avro-lancaster-b1",
+      "de-havilland-mosquito-fb6",
+      "english-electric-canberra-b6",
+      "english-electric-lightning-f6",
+      "panavia-tornado-gr4",
+      "mirage-iii-e",
+      "mirage-f1-c",
+      "super-etendard",
+      "caravelle",
+      "bf-110g-4",
+      "ju-88a-4",
+      "me-163b",
+      "macchi-c202",
+      "fiat-g91",
+      "aermacchi-mb339",
+      "casa-c295",
+      "casa-c101",
+      "saab-j35f-draken",
+      "saab-j29f-tunnan",
+      "saab-105",
+      "pilatus-pc-21",
+      "pilatus-pc-12",
+      "fokker-f27",
+      "fokker-f28",
+      "vl-myrsky",
+      "valmet-vinka",
+      "mitsubishi-f-2a",
+      "mitsubishi-f-15j",
+      "kawasaki-t-4",
+      "kawasaki-p-1",
+      "kawasaki-c-2",
+      "kai-fa-50",
+      "kai-kf-21",
+      "kai-surion",
+      "hal-tejas",
+      "hal-dhruv",
+      "iai-kfir",
+      "iai-lavi",
+      "tai-kaan",
+      "tai-t-129",
+      "embraer-e190",
+      "embraer-emb314-super-tucano",
+      "embraer-kc-390",
+      "avro-canada-cf-105",
+      "bombardier-crj-700",
+      "de-havilland-canada-dhc-6",
+      "cac-ca-27-sabre",
+      "gaf-nomad",
+      "aero-l-39c",
+      "aero-l-29-delfin",
+      "aero-l-159",
+      "pzl-ts-11-iskra",
+      "pzl-m28-skytruck",
+      "pzl-p-11c",
+      "an-178",
+      "an-71",
+    ]) {
+      expect(ids.has(id), `missing ${id}`).toBe(true);
+    }
+
+    const links = (familyId: string) =>
+      new Set(
+        dataset.families
+          .find((family) => family.id === familyId)
+          ?.timeline.map((variant) => variant.aircraftId)
+          .filter(Boolean) ?? [],
+      );
+    const expected: Array<[string, string]> = [
+      ["a-10-family", "a-10c"],
+      ["f-117-family", "f-117a"],
+      ["f-111-family", "f-111f"],
+      ["b-25-family", "b-25j"],
+      ["p-38-family", "p-38l"],
+      ["f-5-family", "f-5e"],
+      ["harrier-family", "av-8b"],
+      ["a-4-family", "a-4e"],
+      ["lancaster-family", "avro-lancaster-b1"],
+      ["mosquito-family", "de-havilland-mosquito-fb6"],
+      ["canberra-family", "english-electric-canberra-b6"],
+      ["lightning-family", "english-electric-lightning-f6"],
+      ["tornado-family", "panavia-tornado-gr4"],
+      ["mirage-iii-family", "mirage-iii-e"],
+      ["mirage-f1-family", "mirage-f1-c"],
+      ["super-etendard-family", "super-etendard"],
+      ["caravelle-family", "caravelle"],
+      ["bf-110-family", "bf-110g-4"],
+      ["ju-88-family", "ju-88a-4"],
+      ["me-163-family", "me-163b"],
+      ["c202-family", "macchi-c202"],
+      ["g-91-family", "fiat-g91"],
+      ["mb-339-family", "aermacchi-mb339"],
+      ["c-295-family", "casa-c295"],
+      ["c-101-family", "casa-c101"],
+      ["saab-j-35-family", "saab-j35f-draken"],
+      ["j-29-family", "saab-j29f-tunnan"],
+      ["saab-105-family", "saab-105"],
+      ["pc-21-family", "pilatus-pc-21"],
+      ["pc-12-family", "pilatus-pc-12"],
+      ["f27-family", "fokker-f27"],
+      ["f28-family", "fokker-f28"],
+      ["myrsky-family", "vl-myrsky"],
+      ["vinka-family", "valmet-vinka"],
+      ["f-2-family", "mitsubishi-f-2a"],
+      ["f-15-family", "mitsubishi-f-15j"],
+      ["kawasaki-t-4-family", "kawasaki-t-4"],
+      ["p-1-family", "kawasaki-p-1"],
+      ["c-2-family", "kawasaki-c-2"],
+      ["fa-50-family", "kai-fa-50"],
+      ["kf-21-family", "kai-kf-21"],
+      ["surion-family", "kai-surion"],
+      ["tejas-family", "hal-tejas"],
+      ["dhruv-family", "hal-dhruv"],
+      ["kfir-family", "iai-kfir"],
+      ["lavi-family", "iai-lavi"],
+      ["kaan-family", "tai-kaan"],
+      ["t-129-family", "tai-t-129"],
+      ["e190-family", "embraer-e190"],
+      ["super-tucano-family", "embraer-emb314-super-tucano"],
+      ["kc-390-family", "embraer-kc-390"],
+      ["cf-105-family", "avro-canada-cf-105"],
+      ["crj-family", "bombardier-crj-700"],
+      ["dhc-6-family", "de-havilland-canada-dhc-6"],
+      ["ca-27-family", "cac-ca-27-sabre"],
+      ["nomad-family", "gaf-nomad"],
+      ["l-39-family", "aero-l-39c"],
+      ["l-29-family", "aero-l-29-delfin"],
+      ["l-159-family", "aero-l-159"],
+      ["ts-11-family", "pzl-ts-11-iskra"],
+      ["m28-family", "pzl-m28-skytruck"],
+      ["p-11-family", "pzl-p-11c"],
+      ["an-178-family", "an-178"],
+      ["an-71-family", "an-71"],
+    ];
+    for (const [familyId, id] of expected) {
+      expect(links(familyId).has(id), `${familyId} should link ${id}`).toBe(true);
+    }
+
+    // v0.7 adds ten countries/regions to the taxonomy, all with at least one aircraft.
+    for (const countryId of ["in", "kr", "br", "ca", "au", "pl", "cs", "cz", "nl", "fi"]) {
+      expect(
+        dataset.aircraft.some((item) => item.countryIds.includes(countryId)),
+        `${countryId} should have at least one aircraft`,
+      ).toBe(true);
     }
   });
 

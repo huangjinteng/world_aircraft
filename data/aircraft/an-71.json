@@ -1,0 +1,235 @@
+{
+  "id": "an-71",
+  "familyId": "an-71-family",
+  "name": {
+    "zh": "安东诺夫 An-71",
+    "en": "Antonov An-71",
+    "aliases": [
+      "An-71",
+      "安-71",
+      "Madcap",
+      "Ан-71"
+    ]
+  },
+  "categoryId": "special",
+  "countryIds": [
+    "su"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "苏联时期安东诺夫设计局（今乌克兰安东诺夫）研制。"
+    }
+  ],
+  "status": "cancelled",
+  "firstFlight": "1985-07-12",
+  "summary": "An-71 是苏联时期安东诺夫设计局在 An-72 基础上研制的战术预警机，用于支援前线航空兵。原型机 1985 年 7 月 12 日首飞，共建造 3 架；因“织女星-M”雷达等问题和苏联解体，项目在 1990 年代初取消，未进入服役。",
+  "overview": [
+    {
+      "text": "苏联空军此前由防空军专属的 A-50/Tu-126 提供预警，无法直接支援前线航空兵的战术航空兵。An-71 由此提出，作为 An-72 的改型，在重新设计的后机身上安装背负式旋转雷达罩，垂尾前掠、弦长加大；货舱内布置电子设备和 6 个操作员席位。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "首架原型机 1985 年 7 月 12 日首飞。由于 Vega-M“Kvant”雷达的问题未能解决，加上苏联解体后的经费困难，项目最终取消，仅有 3 架原型机。An-71 常被误传为舰载预警机，实际是陆基前线航空兵预警机；真正为航母准备的是重新设计的 An-75，后也被放弃。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "An-71 从未服役。俄文维基百科称两架曾飞行的原型机均已不再使用，其中一架长期停在基辅安东诺夫机场，另一架于 2010 年 10 月 16 日移交给乌克兰国家航空博物馆；英文资料也记载一架被送往该馆保存展出。2000 年代初乌克兰曾向印度推销 An-71，但未成交。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "预警机",
+    "机载预警与控制",
+    "苏联",
+    "安东诺夫",
+    "An-71",
+    "Madcap",
+    "AWACS",
+    "special"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 6,
+      "max": 6,
+      "note": "规格栏列 6 人；货舱内设 6 个操作员席位"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "预警机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 23.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 31.89,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 9.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 19760,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 32100,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 650,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 530,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10800,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Progress D-436K",
+      "type": "涡扇发动机",
+      "notes": "沿用 An-72 的翼上安装布局；公开资料未给出该型推力值。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "自动飞行控制系统与液压作动（沿用 An-72 平台）",
+    "features": [
+      "自动飞行控制系统",
+      "液压作动操纵面",
+      "常规气动布局"
+    ],
+    "notes": "该机由 An-72 运输机平台改装，公开资料未给出独立的飞控细节。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "沿用 An-72 的可收放前三点式起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-71/hero.jpg",
+      "width": 1200,
+      "height": 798,
+      "alt": "基辅茹良尼乌克兰国家航空博物馆的 An-71",
+      "caption": "乌克兰国家航空博物馆（基辅茹良尼）展出的 An-71（CCCP-780361，2012 年 7 月摄）。",
+      "author": "Jefferry",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AN-71_CCCP-780361_Zhulyany.jpg",
+      "sourceTitle": "File:AN-71 CCCP-780361 Zhulyany.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/an-71/museum.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "乌克兰国家航空博物馆保存的 An-71 预警机",
+      "caption": "乌克兰国家航空博物馆保存的 An-71 预警机（2011 年 3 月 31 日摄）。",
+      "author": "Oleg V. Belyakov",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-71_at_Ukraine_State_Aviation_Museum.jpg",
+      "sourceTitle": "File:Antonov An-71 at Ukraine State Aviation Museum.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-71",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-71",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-71",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-71",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

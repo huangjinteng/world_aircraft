@@ -1,0 +1,303 @@
+{
+  "id": "casa-c295",
+  "familyId": "c-295-family",
+  "name": {
+    "zh": "CASA C-295M",
+    "en": "CASA C-295M",
+    "aliases": [
+      "C-295",
+      "CASA C-295",
+      "Airbus C295",
+      "C295M",
+      "T.21"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "es"
+  ],
+  "organizations": [
+    {
+      "id": "casa",
+      "role": "prime",
+      "note": "Construcciones Aeronáuticas S.A. 研制；2000 年 CASA 并入 EADS，现为 Airbus Defence and Space 的一部分。"
+    },
+    {
+      "id": "airbus-defence-and-space",
+      "role": "manufacturer",
+      "note": "现由 Airbus Defence and Space 在西班牙塞维利亚圣巴勃罗机场生产；印度和印度尼西亚另行许可总装。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-11-28",
+  "introduced": "2001-11",
+  "summary": "CASA C-295M 是西班牙 CASA 在 CN-235 基础上发展的中型双发涡桨战术运输机，1997 年 11 月首飞、2001 年起交付西班牙空军。它可载约 9,250 kg 货物或 70 余名士兵，能在半铺装跑道短距起降，并派生出海上巡逻、预警、电子侦察和武装 ISR 等型号；目前由 Airbus Defence and Space 生产，已获得 38 个国家的订单。",
+  "overview": [
+    {
+      "text": "C-295 的研制定位于 1996 年 11 月启动，以 CASA/IPTN CN-235 为基础加长机身、提高载重并换装更大功率发动机。首架原型机于 1997 年 11 月 28 日首飞，1999 年 4 月西班牙空军订购 9 架，2001 年 11 月开始交付并逐步形成战斗力。2000 年 CASA 并入 EADS 后，飞机先后称为 EADS CASA C-295 和 Airbus C295，但生产仍在塞维利亚。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "C-295M 为军用运输型，机长 24.5 m、翼展 25.8 m、机高 8.7 m、机翼面积 59 m²，最大起飞重量 23,200 kg，最大商载 9,250 kg，可载 71 名士兵（另可选 4 座）、48 名伞兵、24 副担架或 5 个标准货盘。两台 Pratt & Whitney Canada PW127G 涡桨发动机各 1,972 kW，最大速度 576 km/h、巡航速度 480 km/h、升限 7,620 m，带 8,000 kg 载荷航程 2,150 km。机身为增压结构，尾部有货桥/跳板；起落架为可收放前三点式，可在未铺垫或半铺装跑道上起降。座舱采用双人制数字综合航电，包含 Thales Topdeck 系统。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "C-295 的改型覆盖海上巡逻/反潜（MPA/Persuader，配 FITS 任务系统和可选六个翼下挂点）、空中预警（AEW&C）、武装 ISR/炮艇、消防和加拿大 CC-295 搜索救援型等。C-295W 增加翼尖小翼并于 2012 年 12 月首飞。到 2025 年 11 月，C-295 已获 329 架订单、238 架在服役，用户包括西班牙、波兰、埃及、印度、印度尼西亚、加拿大、巴西、墨西哥、葡萄牙和爱尔兰等。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战术运输机",
+    "涡桨飞机",
+    "多用途",
+    "西班牙",
+    "CASA",
+    "C-295",
+    "Airbus",
+    "空中客车"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "飞行员与副驾驶；任务型另加操作员。"
+    },
+    "passengers": {
+      "typical": 51,
+      "max": 71,
+      "note": "军用运输以 troops 计；行政/客用构型最多约 51 座。"
+    },
+    "troops": {
+      "typical": 70,
+      "max": 75,
+      "note": "C-295M 可载 71 名士兵（另可选 4 座）；C-295W 资料表列 70 名。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 24.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 25.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "C-295M 翼展约 25.8 m；C-295W 因翼尖小翼为 27.59 m。"
+    },
+    "height": {
+      "value": 8.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "英文维基 C-295W 表列 8.66 m。"
+    },
+    "wingArea": {
+      "value": 59,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 23200,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "note": "最大着陆重量同为 23,200 kg。"
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 9250,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "最大商载 9,250 kg；英文维基 C-295W 表列 9,000 kg。"
+    },
+    "volume": {
+      "value": 65.1,
+      "unit": "m³",
+      "basis": "calculated",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "按货舱 12.69 × 2.70 × 1.90 m 计算所得近似值。"
+    },
+    "notes": "货舱尺寸 12.69 × 2.70 × 1.90 m；可载 5 个 108×88 英寸货盘（1 个在尾部货桥）或 3 辆轻型车辆。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 576,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "西班牙语维基 C-295M 规格；部分官方资料只列最大巡航速度 260 kt（约 480 km/h）。"
+    },
+    "cruiseSpeed": {
+      "value": 480,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "约 260 kt。"
+    },
+    "range": {
+      "value": 2150,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "带 8,000 kg 商载；不同载荷下差异较大。"
+    },
+    "serviceCeiling": {
+      "value": 7620,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "约 25,000 ft；部分用户资料列 30,000 ft（9,144 m）。"
+    },
+    "notes": "C-295W 的公开数据与 C-295M 略有差异：C-295W 翼展 27.59 m、最大商载 9,000 kg、转场航程 5,750 km。本档案以 C-295M 为主。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处由最大速度、巡航速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney Canada PW127G",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 1972,
+        "unit": "kW",
+        "basis": "reported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "note": "单台 2,645 shp（1,972 kW），驱动六叶 Hamilton Sundstrand 568F-5 复合材料螺旋桨。"
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械式操纵，配双人制数字综合航电与自动驾驶",
+    "features": [
+      "液压助力主操纵",
+      "双人制驾驶舱",
+      "Thales Topdeck 数字综合航电",
+      "自动驾驶",
+      "双发涡桨"
+    ],
+    "note": "该机未采用电传飞控；可操作于未铺装和半铺装跑道。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "Messier-Dowty 设计的前三点式可收放起落架，带先导轮双轮、低压轮胎和防滑系统。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/casa-c295/hero.jpg",
+      "width": 2524,
+      "height": 1731,
+      "alt": "葡萄牙空军的 C-295 运输机抵达英国费尔福德参加 2014 年皇家国际航空纹身会。",
+      "caption": "葡萄牙空军 C-295（编号 16708）抵达英国费尔福德参加 2014 年皇家国际航空纹身会。",
+      "author": "Adrian Pingstone",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portuguese_Air_Force_C-295_arrives_RIAT_Fairford_10thJuly2014_arp.jpg",
+      "sourceTitle": "File:Portuguese Air Force C-295 arrives RIAT Fairford 10thJuly2014 arp.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/casa-c295/flight.jpg",
+      "width": 3900,
+      "height": 2600,
+      "alt": "西班牙空军第 35 联队的 C-295（T.21-04）在莱昂机场。",
+      "caption": "西班牙空军第 35 联队的 C-295（T.21-04），摄于莱昂机场。",
+      "author": "Bene Riobó",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T.21-04_C-295_Ej%C3%A9rcito_del_Aire_LEN.jpg",
+      "sourceTitle": "File:T.21-04 C-295 Ejército del Aire LEN.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Airbus C295",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_C295",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "CASA C-295",
+      "publisher": "Wikipedia (Español)",
+      "url": "https://es.wikipedia.org/wiki/CASA_C-295",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

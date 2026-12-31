@@ -1,0 +1,328 @@
+{
+  "id": "f-117a",
+  "familyId": "f-117-family",
+  "name": {
+    "zh": "F-117A“夜鹰”",
+    "en": "Lockheed F-117A Nighthawk",
+    "aliases": [
+      "F-117",
+      "F-117A",
+      "Nighthawk",
+      "夜鹰",
+      "Stealth Fighter"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "lockheed-martin",
+      "role": "prime",
+      "note": "F-117 由洛克希德（1995 年并入洛克希德·马丁）研制和生产。"
+    },
+    {
+      "id": "lockheed-martin-skunk-works",
+      "role": "designer",
+      "note": "洛克希德先进发展项目（Skunk Works）负责隐身外形、飞控和系统集成。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1981-06-18",
+  "introduced": "1983-10",
+  "retired": "2008-04-22",
+  "summary": "F-117A“夜鹰”是洛克希德 Skunk Works 研制的单座隐身攻击机，也是世界上第一种投入实战的隐身飞机。它采用多面体外形、吸波材料和四余度电传飞控，武器全部内置，1983 年服役、2008 年退役。退役后部分飞机仍用于研究、试飞和假想敌训练。",
+  "overview": [
+    {
+      "text": "F-117 的技术基础是洛克希德 Skunk Works 的 Have Blue 验证机，后者于 1977 年 12 月 1 日首飞，证明多面体外形、吸波材料和电传飞控可以显著降低雷达散射截面。1978 年 11 月，美国国防部批准研制生产型 F-117；首架 YF-117A 于 1981 年 6 月 18 日在 Groom Lake 首飞，首架生产型 1982 年交付，1983 年 10 月达到初始作战能力。1982—1990 年共交付 59 架生产型，整个项目直到 1988 年 11 月才对外公开。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "F-117 的机身由平面多面体拼接而成，雷达散射截面约 0.001 m²；两台通用电气 F404-F1D2 涡扇发动机不带加力，扁平尾喷口把热排气与冷空气混合以降低红外特征。飞机在三轴上都静不稳定，依靠四余度电传飞控维持可控；机头装红外/热成像传感器和激光测距/指示器，不装雷达，武器全部置于两个内部弹舱。每个弹舱挂 1 枚 2,000 lb 级弹药，典型挂载为 GBU-10/GBU-12/GBU-27 激光制导炸弹或 GBU-31 JDAM，最大载弹量约 2,300 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "F-117 于 1989 年在巴拿马行动中首次参战，此后参加了 1991 年海湾战争、1999 年科索沃战争、2001 年阿富汗战争和 2003 年伊拉克战争。美国空军 2008 年 4 月 22 日正式退役该机，但保留部分飞机用于研究、试飞、假想敌和训练任务；截至 2020 年代，仍有少量 F-117 在试验和训练中飞行。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "隐身攻击机",
+    "隐身技术",
+    "F-117",
+    "夜鹰",
+    "Nighthawk",
+    "Skunk Works",
+    "退役"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座攻击机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 20.09,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 13.21,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.78,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 72,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 13381,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 23814,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1100,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大速度，约 Mach 0.92。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1720,
+      "unit": "km",
+      "basis": "reported",
+      "note": "约 930 nmi。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 14000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 329,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.4,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric F404-F1D2",
+      "type": "非加力涡扇发动机",
+      "thrustDry": {
+        "value": 40.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 9,040 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "为隐身需要取消了加力燃烧室，并对进气道和尾喷口做了专门处理。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控（FBW）",
+    "features": [
+      "全轴静不稳定",
+      "四余度电传飞控",
+      "无机械备份",
+      "多面体气动布局需持续修正"
+    ],
+    "note": "F-117 的飞控与航电大量借用 F-16、B-52、F/A-18 和 F-15E 的成熟部件，以降低开发成本。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；无外挂能力，武器全部收纳于内部弹舱。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "5,000 lb，为两个内部弹舱的合计载弹量。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "internalStations": 2,
+    "weapons": [
+      {
+        "weaponId": "gbu-31-jdam",
+        "roles": [
+          "air-to-ground",
+          "land-attack"
+        ],
+        "integration": "integrated",
+        "note": "2006 年后集成；每个内部弹舱挂 1 枚 2,000 lb 级 JDAM。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "gbu-12-paveway-ii",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "500 lb 级激光制导炸弹，公开规格列出 GBU-12。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "b61-12",
+        "roles": [
+          "land-attack"
+        ],
+        "integration": "unconfirmed",
+        "note": "F-117 具备 B61 系列核重力炸弹挂载能力，但没有公开证据表明已集成 B61-12，且该机于 2008 年退役。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "F-117 的两个内部弹舱各挂 1 枚 2,000 lb 级弹药，最大载弹量约 2,300 kg。公开规格还列出 GBU-10、GBU-27 和 BLU-109 等武器，但目录中没有对应条目；GBU-38 和 AGM-65 未见 F-117 的可靠集成证据，故未列入。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-117a/hero.jpg",
+      "width": 875,
+      "height": 495,
+      "alt": "美国空军 F-117A“夜鹰”隐身攻击机静态展示",
+      "caption": "美国空军 F-117A（80-0786）在英国皇家国际航空表演静态展示（2003 年 7 月 19 日摄）。",
+      "author": "MilborneOne",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:03-RIAT2003-80-0786-F-117A-USAF.jpg",
+      "sourceTitle": "File:03-RIAT2003-80-0786-F-117A-USAF.jpg"
+    },
+    {
+      "id": "hangar",
+      "type": "photo",
+      "src": "/media/aircraft/f-117a/hangar.jpg",
+      "width": 1910,
+      "height": 2870,
+      "alt": "机库内的两架 F-117A“夜鹰”",
+      "caption": "美国空军第 37 战术战斗机联队的两架 F-117A 在机库内，摄于“沙漠盾牌”行动期间。",
+      "author": "U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DF-ST-91-03307_(5375836416).jpg",
+      "sourceTitle": "File:DF-ST-91-03307 (5375836416).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed F-117 Nighthawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Remembering the F-117 Nighthawk",
+      "publisher": "Air Mobility Command, U.S. Air Force",
+      "url": "https://www.amc.af.mil/News/Article-Display/Article/1499939/remembering-the-f-117-nighthawk/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

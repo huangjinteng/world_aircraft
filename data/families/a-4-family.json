@@ -1,0 +1,121 @@
+{
+  "id": "a-4-family",
+  "name": {
+    "zh": "A-4“天鹰”家族",
+    "en": "A-4 Skyhawk family"
+  },
+  "aliases": [
+    "A-4 系列",
+    "A-4 family",
+    "Skyhawk",
+    "天鹰",
+    "Scooter",
+    "Heinemann's Hot-Rod"
+  ],
+  "summary": "美国道格拉斯公司研制的单座舰载轻型攻击机家族，以体积小、结构简单和载弹多样著称，从 A-4A 发展到 A-4E/F/M，并衍生出 TA-4 教练型和 A-4AR 等出口升级型；A-4 在越南战争及多次中东、南美冲突中广泛使用。",
+  "timeline": [
+    {
+      "id": "a-4a",
+      "designation": "A-4A（A4D-1）",
+      "designationEn": "Douglas A-4A Skyhawk",
+      "year": "1954",
+      "status": "retired",
+      "summary": "首种生产型，1954 年 6 月 22 日首飞，1956 年开始交付；装 J65 涡喷发动机，3 个挂点，共生产 166 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "a-4e",
+      "designation": "A-4E“天鹰”",
+      "designationEn": "Douglas A-4E Skyhawk",
+      "year": "1961",
+      "status": "retired",
+      "aircraftId": "a-4e",
+      "summary": "A4D-5，1961 年 7 月首飞、1962 年 11 月开始交付；换装 J52-P-6A、加强机体并把挂点增至 5 个，共生产 499 架。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f4"
+      ]
+    },
+    {
+      "id": "a-4f",
+      "designation": "A-4F",
+      "designationEn": "Douglas A-4F Skyhawk",
+      "year": "1966",
+      "status": "retired",
+      "summary": "A-4E 的改进型，1966 年 8 月 31 日首飞，增加机背航电鼓包和翼面扰流板，共生产 147 架；1973—1986 年装备美国海军“蓝天使”表演队。",
+      "sourceIds": [
+        "f1",
+        "f4"
+      ]
+    },
+    {
+      "id": "a-4m",
+      "designation": "A-4M“天鹰”II",
+      "designationEn": "Douglas A-4M Skyhawk II",
+      "year": "1970",
+      "status": "retired",
+      "summary": "美国海军陆战队专用型，1970 年 4 月首飞、同年 11 月开始交付；换装 J52-P-408 和 ARBS 角速率轰炸系统，共生产 158 架。",
+      "sourceIds": [
+        "f1",
+        "f4"
+      ]
+    },
+    {
+      "id": "a-4ar",
+      "designation": "A-4AR“战鹰”",
+      "designationEn": "Lockheed Martin A-4AR Fightinghawk",
+      "year": "1997",
+      "status": "retired",
+      "summary": "阿根廷空军的 A-4M 升级型，1997 年首飞并开始交付；换装 APG-66 雷达和现代航电，2020 年代退役。",
+      "sourceIds": [
+        "f5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Douglas A-4 Skyhawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_A-4_Skyhawk",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "A-4 Skyhawk",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/a-4.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "Technical Data",
+      "publisher": "The Skyhawk Association",
+      "url": "https://skyhawk.org/article/-technical-data",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f4",
+      "title": "Leichter Jagdbomber Douglas A-4 Skyhawk",
+      "publisher": "FlugRevue",
+      "url": "https://www.flugrevue.de/klassiker/leichter-jagdbomber-douglas-a-4-skyhawk/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "Lockheed Martin A-4AR Fightinghawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/A-4AR_Fightinghawk",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

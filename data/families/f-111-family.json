@@ -1,0 +1,139 @@
+{
+  "id": "f-111-family",
+  "name": {
+    "zh": "F-111“土豚”家族",
+    "en": "F-111 Aardvark family"
+  },
+  "aliases": [
+    "F-111 系列",
+    "F-111 family",
+    "Aardvark",
+    "土豚",
+    "TFX"
+  ],
+  "summary": "美国通用动力研制的双座双发可变后掠翼战斗轰炸机家族，源于 TFX 计划，经历 F-111A/B/C/D/E/F、FB-111A 战略型和 EF-111A 电子战型；F-111F 于 1996 年退役。",
+  "timeline": [
+    {
+      "id": "f-111a",
+      "designation": "F-111A",
+      "designationEn": "General Dynamics F-111A Aardvark",
+      "year": "1964",
+      "status": "retired",
+      "summary": "首型生产型，1964 年 12 月首飞，1967 年 10 月交付内利斯空军基地，参加越南战争。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f-111b",
+      "designation": "F-111B",
+      "designationEn": "General Dynamics F-111B",
+      "year": "1965",
+      "status": "cancelled",
+      "summary": "美国海军舰队防空截击型，1965 年首飞；因重量超标、机动性和着舰性能不足，1968 年取消，未投产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f-111c",
+      "designation": "F-111C",
+      "designationEn": "General Dynamics F-111C",
+      "year": "1968",
+      "status": "retired",
+      "summary": "澳大利亚皇家空军型，1968 年首飞、1973 年开始交付；机体和机翼加强、机翼加长，可挂更多武器，2010 年退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f-111d",
+      "designation": "F-111D",
+      "designationEn": "General Dynamics F-111D",
+      "year": "1970",
+      "status": "retired",
+      "summary": "采用 Mark II 航电的攻击型，1970 年 5 月 15 日首飞，因航电延误仅生产 96 架，1990 年代退役。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "f-111e",
+      "designation": "F-111E",
+      "designationEn": "General Dynamics F-111E",
+      "year": "1969",
+      "status": "retired",
+      "summary": "改进进气道的过渡型，1969 年首飞，主要部署在英国 Upper Heyford 的第 20 战术战斗机联队，1990 年代退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f-111f",
+      "designation": "F-111F“土豚”",
+      "designationEn": "General Dynamics F-111F Aardvark",
+      "year": "1970",
+      "status": "retired",
+      "aircraftId": "f-111f",
+      "summary": "最后一种战术空军司令部型号，1970—1976 年生产 106 架，装 TF30-P-100 发动机和 Mark IIB 航电，1972 年 1 月服役，1996 年退役。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "fb-111a",
+      "designation": "FB-111A",
+      "designationEn": "General Dynamics FB-111A",
+      "year": "1968",
+      "status": "retired",
+      "summary": "战略空军司令部的中程战略轰炸型，生产型 1968 年 7 月 13 日首飞，1969 年服役；可带 AGM-69 SRAM 和核弹，1990 年改称 F-111G，1990 年代退役。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "ef-111a",
+      "designation": "EF-111A“渡鸦”",
+      "designationEn": "General Dynamics/ Grumman EF-111A Raven",
+      "year": "1977",
+      "status": "retired",
+      "summary": "由 F-111A 改装的电子战型，1977 年原型首飞，共改装 42 架，1983 年具备完全作战能力，1998 年全部退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "General Dynamics F-111 Aardvark",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "F-111",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/f-111.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "F-111 (16.885J Aircraft Systems Engineering, Fall 2004)",
+      "publisher": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/c1ea68389ca0a7780d5c3c28058a22c4_f_111_final_c_87_127.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

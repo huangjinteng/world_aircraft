@@ -1,0 +1,161 @@
+{
+  "id": "mitsubishi-f-15j",
+  "familyId": "f-15-family",
+  "name": {
+    "zh": "三菱 F-15J“鹰”",
+    "en": "Mitsubishi F-15J Eagle",
+    "aliases": ["F-15J", "Mitsubishi F-15J", "F-15J Eagle", "Peace Eagle", "和平鹰"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["jp"],
+  "organizations": [
+    {
+      "id": "mitsubishi",
+      "role": "manufacturer",
+      "note": "日本方面主承包商，负责国内总装、散件组装与许可生产。"
+    },
+    {
+      "id": "mcdonnell-douglas",
+      "role": "designer",
+      "note": "原设计方；F-15J 以 F-15C 单座型为基础，F-15DJ 以 F-15D 为基础。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1980-06-04",
+  "introduced": "1981",
+  "summary": "F-15J 是日本航空自卫队装备的 F-15C 许可生产型单座制空战斗机，由三菱重工承担日本国内总装和生产，1980 年首飞、1981 年开始交付。它长期是航空自卫队防空拦截的主力，经过 J-MSIP 多阶段改进后可使用 AAM-4、AAM-5 等国产空空导弹，目前仍在进行 JSI 雷达与电子战升级。",
+  "overview": [
+    {
+      "text": "为替换 F-104J/DJ 和 F-4EJ，日本在 1975 年选定 F-15，1978 年由三菱重工获得许可生产资格。首架美制 F-15J 于 1980 年 6 月 4 日首飞，日本国内总装的首机于 1981 年首飞并开始交付。日文维基百科记载单座 F-15J 共 165 架、双座 F-15DJ 共 48 架，合计 213 架；英文维基百科则载有 139 架许可生产 F-15J 及 2 架美制机等不同统计，本条采用日文条目的总数并保留这一分歧。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F-15J/DJ 与 F-15C/D 的主要差别在电子战和自卫系统：以国产 J/ALQ-8 干扰机、J/APR-4 雷达告警接收机等替代美制 TEWS，发动机由 IHI 许可生产，并采用日本自己的数据链设备。1980 年代后期起，航空自卫队按 J-MSIP 标准升级中央计算机、武器控制系统和发动机；此后又换装 AN/APG-63(V)1 雷达，增加 AAM-3、AAM-4 和 AAM-5 等国产空空导弹的运用能力。2019 年起，日本为约 68 架单座机启动 JSI 升级，计划换装 AN/APG-82(V)1 AESA 雷达、ADCP II 任务计算机和 EPAWSS 电子战系统，并整合远程空对地和反舰导弹。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F-15J 的固定武装为 1 门 20 毫米 JM61A1 六管机炮，机体有 10 个外挂点，可使用 AIM-9L、AIM-7F/M、AAM-3、AAM-4、AAM-5 等空空导弹，改修机还进行过 AIM-120 的试验运用。日本在 2025 年 3 月末保有约 200 架 F-15J/DJ；未实施 J-MSIP 的早期型正逐步由 F-35A/B 替换，而升级后的单座机计划继续服役到 2030 年代。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["制空战斗机", "重型战斗机", "单座", "F-15改型", "许可生产", "日本航空自卫队", "Eagle", "鹰"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座制空战斗机；双座型为 F-15DJ。" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 19.43, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 13.05, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 5.63, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 56.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 12700, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 30845, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2650, "unit": "km/h", "basis": "reported", "note": "高空约 Mach 2.5；低空约 Mach 1.2（1,450 km/h）。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 20000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "rateOfClimb": { "value": 254, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 358, "unit": "kg/m²", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 1.12, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、爬升率和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney F100-PW-220 / F100-IHI-220E",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 77.62, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 111.2, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "note": "由 IHI 许可生产；早期型使用 F100-PW-100（F100-IHI-100），后期改用带数字发动机控制的 F100-PW-220E。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "模拟式控制增稳系统（CAS）",
+    "features": ["三轴模拟式控制增稳", "液压机械式主操纵", "无数字电传飞控"],
+    "notes": "F-15J/DJ 沿用 F-15C/D 的操纵系统；数字三余度电传飞控是后来 F-15E 的改进。",
+    "sourceIds": ["s3"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s3"]
+  },
+  "armament": {
+    "maxPayload": { "value": 7300, "unit": "kg", "basis": "reported", "note": "美国空军 F-15C 的 16,000 lb 外挂能力；F-15J 机体与 F-15C 同源。英文 F-15J 条目另列 10 个外挂点。", "sourceIds": ["s3", "s1"] },
+    "hardpoints": 10,
+    "gun": "1× 20 mm JM61A1“火神”六管机炮（940 发）",
+    "weapons": [
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "近距红外制导空空导弹，日本许可生产。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "aim-7f-sparrow", "roles": ["air-to-air"], "integration": "integrated", "note": "中距半主动雷达制导空空导弹，F-15J 使用 AIM-7F/M。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "aam-3", "roles": ["air-to-air"], "integration": "integrated", "note": "日本国产近距红外制导空空导弹，1990 年代起使用。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "aam-4", "roles": ["air-to-air"], "integration": "integrated", "note": "日本国产主动雷达制导中距空空导弹；AAM-4B 需配合升级后的雷达和任务计算机。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "tested", "note": "部分改修机完成运用改装，日文资料称有试验运用实绩，但未成为 F-15J 的制式中距弹。", "sourceIds": ["s1", "s2"] }
+    ],
+    "notes": "F-15J 还可使用 AAM-5 近距导弹；该弹未收录于武器目录。JSI 计划曾提出整合 AGM-158B JASSM-ER 等远程导弹，但相关采购与整合仍在推进，未列为现役武器。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mitsubishi-f-15j/hero.jpg",
+      "width": 4177,
+      "height": 2785,
+      "alt": "日本航空自卫队 F-15J 战斗机在那霸航空祭起飞",
+      "caption": "2018 年 12 月 8 日，日本航空自卫队 F-15J 战斗机在冲绳那霸航空祭起飞。",
+      "author": "Balon Greyjoy",
+      "license": { "name": "CC0", "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20181208_Mitsubishi_F-15J_takeoff_Naha_Air_Show_2018-2.jpg",
+      "sourceTitle": "File:20181208 Mitsubishi F-15J takeoff Naha Air Show 2018-2.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/mitsubishi-f-15j/flight.jpg",
+      "width": 1878,
+      "height": 1126,
+      "alt": "日本航空自卫队 F-15 战斗机与美空军 KC-135 加油机编队飞行",
+      "caption": "2009 年 7 月 30 日，日本航空自卫队 F-15 战斗机在冲绳附近与美空军 KC-135 进行空中加油训练。",
+      "author": "Angelique Perez, U.S. Air Force",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Japan_Air_Self_Defense_Force_F-15_(modified).jpg",
+      "sourceTitle": "File:A Japan Air Self Defense Force F-15 (modified).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mitsubishi F-15J",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-15J",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-15J (航空機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/F-15J_(航空機)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "McDonnell Douglas F-15 Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

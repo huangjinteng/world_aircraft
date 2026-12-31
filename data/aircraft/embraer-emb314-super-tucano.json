@@ -1,0 +1,369 @@
+{
+  "id": "embraer-emb314-super-tucano",
+  "familyId": "super-tucano-family",
+  "name": {
+    "zh": "Embraer EMB 314 Super Tucano（A-29）",
+    "en": "Embraer EMB 314 Super Tucano",
+    "aliases": [
+      "A-29",
+      "A-29 Super Tucano",
+      "ALX",
+      "EMB-314",
+      "Super Tucano"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "br"
+  ],
+  "organizations": [
+    {
+      "id": "embraer",
+      "role": "prime",
+      "note": "Embraer 研制；美国市场的 A-29 由 Sierra Nevada Corporation 与 Embraer 在杰克逊维尔总装。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1999-06-02",
+  "introduced": "2003",
+  "summary": "Embraer EMB 314 Super Tucano（A-29）是巴西在 EMB 312 Tucano 基础上发展的单发涡桨轻型攻击/武装侦察与高级教练机，1999 年 6 月首飞、2003 年起交付巴西空军。它兼具低成本反叛乱、边境巡逻与飞行员训练能力，装备 5 个挂点、翼内 12.7 mm 机枪和现代化玻璃座舱，已出口美洲、非洲和亚洲多国。",
+  "overview": [
+    {
+      "text": "Super Tucano 源于 1980 年代的 EMB-312H 研究，巴西空军的 ALX 项目在 1995 年授予 Embraer 研制合同。生产构型的 ALX/EMB-314 原型于 1999 年 6 月 2 日首飞，同年 10 月双座原型首飞；巴西空军最终接收 99 架，其中 33 架单座 A-29A、66 架双座 A-29B，首架于 2003 年 12 月交付。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "与 EMB-312 相比，EMB-314 换装 1,196 kW 的 PT6A-68C 涡桨、加强机体和起落架以承受 1,550 kg 外挂并延长疲劳寿命，座舱加装凯夫拉装甲和两台翼内 12.7 mm M3P 机枪。五个挂点可携带 Mk 81/82 炸弹、MAA-1 空空导弹、BLG-252 集束炸弹及 70 mm 火箭巢等；座舱为夜视兼容玻璃座舱，配 HOTAS、抬头显示、任务计算机、数据链和弹射座椅。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "A-29 已出口哥伦比亚、智利、厄瓜多尔、印度尼西亚、黎巴嫩、尼日利亚、菲律宾、葡萄牙等用户，并由 Sierra Nevada 在美国为阿富汗及美国空军生产。2024 年葡萄牙批准采购 12 架 A-29N（北约标准构型），巴西空军则与 Embraer 签署 68 架 A-29M 现代化升级合同；该机目前仍是多国空军在役的低成本轻型攻击和高级教练平台。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型攻击机",
+    "涡桨",
+    "高级教练机",
+    "反叛乱",
+    "A-29",
+    "Super Tucano",
+    "巴西航空工业"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座，无旅客座位；A-29A 为单座构型。"
+    },
+    "notes": "串列双座配 Martin-Baker Mk 10 LCX 零-零弹射座椅；单座 A-29A 为可选构型。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.38,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 11.14,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.97,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 19.4,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 3200,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 5400,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 590,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 520,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1330,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 2855,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱的转场航程；Embraer 资料称带 3 个副油箱最大航程 1,550 nmi。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 550,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高-低-高剖面，带 1,500 kg 外挂。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10668,
+      "unit": "m",
+      "basis": "reported",
+      "note": "35,000 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 16.4,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大/巡航速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney Canada PT6A-68C",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 1196,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约 1,604 shp。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "note": "五叶 Hartzell 恒速、可顺桨、可反桨螺旋桨，直径 2.39 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力的常规机械式操纵",
+    "features": [
+      "常规主操纵面",
+      "串列双座玻璃座舱",
+      "HOTAS 操纵杆",
+      "零-零弹射座椅"
+    ],
+    "note": "公开资料强调现代化航电、HOTAS 与夜间/全天候任务能力，未采用全权限电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，为高起飞重量和重型外挂加强，适应简易跑道与高温高湿环境。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1550,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "5 个挂点合计 1,550 kg（3,300 lb）；AFA 资料列外挂武器最大 3,714 lb（约 1,684 kg），数值存在差异。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 5,
+    "gun": "2× 12.7 mm FN Herstal M3P 机炮（M3W，每翼 1 门、各 200 发）；可挂 20 mm M20A1 机炮吊舱",
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "可挂 Mk 82 通用炸弹（最多 5 枚）；巴西、哥伦比亚等用户曾在实战中使用。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hydra-70",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "LAU-68A/G 等 70 mm 火箭发射巢，对应 Hydra 70 系列；资料同时列出 LM-70/19 与 APKWS 选项。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "规格资料列出的空对空导弹选项之一。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "规格资料列出的空地导弹选项。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "另可携带 MAA-1A/B、Python 3/4、M117、BLG-252、Paveway II 等武器，其中多数不在本目录；A-29N/A-29M 正扩展数据链和制导武器能力。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/embraer-emb314-super-tucano/hero.jpg",
+      "width": 2000,
+      "height": 1333,
+      "alt": "巴西空军的两架 EMB-314 Super Tucano 涡桨轻型攻击机",
+      "caption": "巴西空军的两架 EMB-314 Super Tucano，翼下挂有 SUU-20 炸弹/火箭发射装置。",
+      "author": "Matt Morgan",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_EMB-314_Super_Tucano_Brazilian_Air_Force_1.jpg",
+      "sourceTitle": "File:Embraer EMB-314 Super Tucano Brazilian Air Force 1.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/embraer-emb314-super-tucano/flight.jpg",
+      "width": 1400,
+      "height": 933,
+      "alt": "巴西空军单座 A-29A Super Tucano 在 Cruzex 2006 演习中飞行",
+      "caption": "巴西空军单座 A-29A Super Tucano 在 2006 年 Cruzex 演习中飞行；A-29A 在机内增设一个 400 L 油箱。",
+      "author": "Rob Schleiffert",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A-29A_Super_Tucano_Rob_Schleiffert.jpg",
+      "sourceTitle": "File:A-29A Super Tucano Rob Schleiffert.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Embraer EMB 314 Super Tucano",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393234819"
+    },
+    {
+      "id": "s2",
+      "title": "A-29 Super Tucano",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/a-29/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "A-29 Super Tucano",
+      "publisher": "Embraer",
+      "url": "https://www.embraer.com/defense-security-air/a-29-super-tucano/en/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "lightning-family",
+  "name": {
+    "zh": "英国电气 Lightning 家族",
+    "en": "English Electric Lightning family"
+  },
+  "aliases": [
+    "Lightning family",
+    "Lightning 系列",
+    "闪电家族",
+    "English Electric Lightning"
+  ],
+  "summary": "英国电气研制的超音速截击机家族。从 1954 年的 P.1 研究机和 1959 年的 F.1，到 F.1A、F.2、F.3、最终量产型 F.6，以及并列双座 T.4/T.5 教练型和出口 F.52/F.53 等。双发上下串联、机头进气和大后掠机翼使其成为冷战时期爬升与高速性能最突出的英国截击机。",
+  "timeline": [
+    {
+      "id": "lightning-p1a",
+      "designation": "English Electric P.1A",
+      "designationEn": "English Electric P.1A",
+      "year": "1954",
+      "status": "prototype",
+      "summary": "超音速研究机，首架 WG760 于 1954 年 8 月 4 日首飞；装 2 台 Avon 无加力发动机，验证了机头进气、双发上下串联和低展弦比机翼的布局。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lightning-f1",
+      "designation": "Lightning F.1",
+      "designationEn": "English Electric Lightning F.1",
+      "year": "1959",
+      "status": "retired",
+      "summary": "首种批产截击型，1959 年开始交付，共 19 架；装 AI.23 雷达、2 门机鼻 ADEN 机炮，机身武器舱可换装 Firestreak 导弹或火箭巢。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lightning-f1a",
+      "designation": "Lightning F.1A",
+      "designationEn": "English Electric Lightning F.1A",
+      "year": "1961",
+      "status": "retired",
+      "summary": "F.1 的改进型，1961 年起交付，共 28 架；换装 Avon 210R 发动机，加装空中受油探管和 UHF 电台。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lightning-f2",
+      "designation": "Lightning F.2",
+      "designationEn": "English Electric Lightning F.2",
+      "year": "1962",
+      "status": "retired",
+      "summary": "F.1 的改进型，1962 年起交付，共 44 架；部分后来升级为 F.2A（31 架），装 Avon 211R、加大机腹油箱和拦阻钩。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lightning-f3",
+      "designation": "Lightning F.3",
+      "designationEn": "English Electric Lightning F.3",
+      "year": "1964",
+      "status": "retired",
+      "summary": "性能提升型，装 Avon 301R、AI.23B 雷达和 Red Top 导弹，取消机鼻机炮；共生产 70 架，并衍生出 F.3A 增程型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lightning-f6",
+      "designation": "Lightning F.6",
+      "designationEn": "English Electric Lightning F.6",
+      "year": "1965",
+      "status": "retired",
+      "aircraftId": "english-electric-lightning-f6",
+      "summary": "最终生产型，在 F.3A 基础上加装弯曲前缘机翼、加大机腹油箱和翼上转场油箱，并重新装回机炮；共生产 39 架，另有 9 架由 F.3、15 架由 F.3A 改装，1966 年起装备部队。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "lightning-t4",
+      "designation": "Lightning T.4",
+      "designationEn": "English Electric Lightning T.4",
+      "status": "retired",
+      "summary": "基于 F.1A 的并列双座教练型，共生产 20 架；部分改装为 T.5 原型和沙特 T.54。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lightning-f53",
+      "designation": "Lightning F.53",
+      "designationEn": "English Electric Lightning F.53",
+      "status": "retired",
+      "summary": "F.6 的出口多用途型，增加翼下挂点可挂炸弹和火箭巢；共生产 46 架，分别交付沙特阿拉伯（34 架）和科威特（12 架 F.53K）。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "English Electric Lightning",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/English_Electric_Lightning",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "English Electric Lightning",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/English_Electric_Lightning",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Aircraft Photo of XR769 – English Electric Lightning F6, UK - Air Force",
+      "publisher": "AirHistory.net",
+      "url": "https://www.airhistory.net/photo/669676",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

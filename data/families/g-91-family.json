@@ -1,0 +1,118 @@
+{
+  "id": "g-91-family",
+  "name": {
+    "zh": "菲亚特 G.91 家族",
+    "en": "Fiat G.91 family"
+  },
+  "aliases": [
+    "G.91",
+    "Gina",
+    "G.91R",
+    "Fiat G.91"
+  ],
+  "summary": "意大利菲亚特为北约 NBMR-1 竞赛研制的轻型攻击/侦察战斗机家族，G.91R 为单座生产型，另有双座教练型、表演型、双发 G.91Y 和多种未采用方案；曾在意、德、葡服役至 1990 年代。",
+  "timeline": [
+    {
+      "id": "g-91-prototype",
+      "designation": "G.91 原型机",
+      "designationEn": "Fiat G.91 prototype",
+      "status": "prototype",
+      "summary": "首架原型机于 1956 年 8 月 9 日在都灵卡塞莱首飞；1958 年 1 月赢得北约 NBMR-1 轻型战术支援战斗机竞赛。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1956"
+    },
+    {
+      "id": "g-91-r",
+      "designation": "G.91R",
+      "designationEn": "Fiat G.91R",
+      "status": "retired",
+      "summary": "单座战术侦察/攻击系列，含意大利的 R/1 以及德国 R/3、混合型 R/4 等；意大利空军 1961 年服役，1995 年退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1959",
+      "aircraftId": "fiat-g91"
+    },
+    {
+      "id": "g-91-r-3",
+      "designation": "G.91R/3",
+      "designationEn": "Fiat G.91R/3",
+      "status": "retired",
+      "summary": "德国空军专用单座型，装 2 门 30 mm DEFA 机炮和 4 个翼下挂架；德国许可生产 294 架，1962 年服役至 1982 年。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1961"
+    },
+    {
+      "id": "g-91-r-4",
+      "designation": "G.91R/4",
+      "designationEn": "Fiat G.91R/4",
+      "status": "retired",
+      "summary": "原为希腊、土耳其生产的混合型，装 4 挺 12.7 mm 机枪和 R/3 的四个挂架；德国接收 50 架后，40 架转交葡萄牙。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1961"
+    },
+    {
+      "id": "g-91-t-3",
+      "designation": "G.91T/3",
+      "designationEn": "Fiat G.91T/3",
+      "status": "retired",
+      "summary": "德国空军双座教练型，机身加长并加高垂尾；共生产 66 架，其中 22 架由 Dornier 生产，部分用于 F-4 武器系统官训练。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1962"
+    },
+    {
+      "id": "g-91-pan",
+      "designation": "G.91PAN",
+      "designationEn": "Fiat G.91PAN",
+      "status": "retired",
+      "summary": "由预生产型改装的“三色箭”表演机，拆除武装并加装烟雾发生器；1964–1981 年在 Frecce Tricolori 服役，后由 MB-339PAN 接替。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1963"
+    },
+    {
+      "id": "g-91-y",
+      "designation": "G.91Y",
+      "designationEn": "Fiat/Aeritalia G.91Y",
+      "status": "retired",
+      "summary": "双发改进型，换装两台 General Electric J85 发动机并重新设计结构，推力增加约 60%、载弹量提高 75%；共生产 67 架，意大利使用至 1990 年代。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1966"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Fiat G.91",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fiat_G.91",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Fiat G.91",
+      "publisher": "Wikipedia (Italiano)",
+      "url": "https://it.wikipedia.org/wiki/Fiat_G.91",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

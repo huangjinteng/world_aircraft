@@ -1,0 +1,105 @@
+{
+  "id": "lavi-family",
+  "name": {
+    "zh": "IAI 狮（Lavi）家族",
+    "en": "IAI Lavi family"
+  },
+  "aliases": [
+    "Lavi family",
+    "狮式战斗机",
+    "Lavi B-01",
+    "Lavi B-02",
+    "Lavi TD"
+  ],
+  "summary": "以色列 IAI 于 1980 年代研制的单发鸭式三角翼多用途战斗机家族，计划以 B-01/B-02 原型、生产型和双座教练型取代幼狮，因成本与政治争议于 1987 年取消，仅原型试飞并留下 B-03 技术验证机。",
+  "timeline": [
+    {
+      "id": "lavi-b01",
+      "designation": "Lavi B-01（首架原型）",
+      "designationEn": "Lavi B-01",
+      "year": "1986",
+      "status": "prototype",
+      "summary": "1986 年 12 月 31 日首飞，为串列双座测试机（后座装测试设备）；试飞验证了气动和数字飞控方案，后被拆解。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "iai-lavi",
+      "designation": "Lavi（狮）生产型计划",
+      "designationEn": "IAI Lavi",
+      "year": "1986",
+      "status": "cancelled",
+      "aircraftId": "iai-lavi",
+      "summary": "1980 年立项、1982 年全尺寸研制，目标 300 架（含 60 架战斗教练型）；1987 年 8 月 30 日内阁以 12:11 取消，未投产，仅 B-01/B-02 两架原型完成试飞。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "lavi-b02",
+      "designation": "Lavi B-02",
+      "designationEn": "Lavi B-02",
+      "year": "1987",
+      "status": "prototype",
+      "summary": "1987 年 3 月 30 日首飞，增加机腹油箱、空中受油探管和若干航电；B-02 现存哈采里姆以色列空军博物馆。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lavi-td",
+      "designation": "Lavi TD（B-03 技术验证机）",
+      "designationEn": "Lavi TD (B-03)",
+      "year": "1989",
+      "status": "retired",
+      "summary": "取消后用 B-01/B-02 部件拼装的 B-03 于 1989 年 9 月 25 日首飞，作为 IAI 技术验证和试飞平台使用，1990 年代停飞。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lavi-trainer",
+      "designation": "Lavi 双座教练型（计划）",
+      "designationEn": "Lavi two-seat trainer (planned)",
+      "status": "cancelled",
+      "summary": "计划中 300 架需求含 60 架具备作战能力的双座教练/转换型，首批 30 架生产型曾拟全部为双座以加速服役；随项目取消未实现。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "IAI Lavi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IAI_Lavi",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1379623640"
+    },
+    {
+      "id": "f2",
+      "title": "IAF Aircraft Inventory: Israel Aircraft Industries (IAI) Lavi",
+      "publisher": "Jewish Virtual Library",
+      "url": "https://jewishvirtuallibrary.org/israel-aircraft-industries-iai-lavi",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f3",
+      "title": "פרויקט הלביא",
+      "publisher": "Wikipedia (Hebrew)",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98_%D7%94%D7%9C%D7%91%D7%99%D7%90",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

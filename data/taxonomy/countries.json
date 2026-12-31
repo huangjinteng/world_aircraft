@@ -236,6 +236,148 @@
       ],
       "iso": "PK",
       "historical": false
+    },
+    {
+      "id": "in",
+      "name": {
+        "zh": "印度",
+        "en": "India"
+      },
+      "aliases": [
+        "IND",
+        "印度共和国",
+        "Republic of India"
+      ],
+      "iso": "IN",
+      "historical": false
+    },
+    {
+      "id": "kr",
+      "name": {
+        "zh": "韩国",
+        "en": "South Korea"
+      },
+      "aliases": [
+        "KOR",
+        "大韩民国",
+        "南韩",
+        "Republic of Korea"
+      ],
+      "iso": "KR",
+      "historical": false
+    },
+    {
+      "id": "br",
+      "name": {
+        "zh": "巴西",
+        "en": "Brazil"
+      },
+      "aliases": [
+        "BRA",
+        "巴西联邦共和国",
+        "Federative Republic of Brazil"
+      ],
+      "iso": "BR",
+      "historical": false
+    },
+    {
+      "id": "ca",
+      "name": {
+        "zh": "加拿大",
+        "en": "Canada"
+      },
+      "aliases": [
+        "CAN",
+        "加拿大"
+      ],
+      "iso": "CA",
+      "historical": false
+    },
+    {
+      "id": "au",
+      "name": {
+        "zh": "澳大利亚",
+        "en": "Australia"
+      },
+      "aliases": [
+        "AUS",
+        "澳大利亚联邦",
+        "Commonwealth of Australia"
+      ],
+      "iso": "AU",
+      "historical": false
+    },
+    {
+      "id": "pl",
+      "name": {
+        "zh": "波兰",
+        "en": "Poland"
+      },
+      "aliases": [
+        "POL",
+        "波兰共和国",
+        "Republic of Poland"
+      ],
+      "iso": "PL",
+      "historical": false
+    },
+    {
+      "id": "cs",
+      "name": {
+        "zh": "捷克斯洛伐克",
+        "en": "Czechoslovakia"
+      },
+      "aliases": [
+        "Czechoslovakia",
+        "CSK",
+        "捷克斯洛伐克社会主义共和国"
+      ],
+      "iso": "CS",
+      "historical": true,
+      "period": "1918–1992"
+    },
+    {
+      "id": "cz",
+      "name": {
+        "zh": "捷克",
+        "en": "Czech Republic"
+      },
+      "aliases": [
+        "Czechia",
+        "CZE",
+        "捷克共和国"
+      ],
+      "iso": "CZ",
+      "historical": false
+    },
+    {
+      "id": "nl",
+      "name": {
+        "zh": "荷兰",
+        "en": "Netherlands"
+      },
+      "aliases": [
+        "NLD",
+        "荷兰王国",
+        "Kingdom of the Netherlands",
+        "Holland"
+      ],
+      "iso": "NL",
+      "historical": false
+    },
+    {
+      "id": "fi",
+      "name": {
+        "zh": "芬兰",
+        "en": "Finland"
+      },
+      "aliases": [
+        "FIN",
+        "芬兰共和国",
+        "Republic of Finland"
+      ],
+      "iso": "FI",
+      "historical": false
     }
   ]
 }

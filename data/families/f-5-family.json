@@ -1,0 +1,106 @@
+{
+  "id": "f-5-family",
+  "name": {
+    "zh": "F-5“虎”家族",
+    "en": "F-5 Tiger family"
+  },
+  "aliases": [
+    "F-5 系列",
+    "F-5 family",
+    "Tiger",
+    "虎",
+    "Tiger II",
+    "Freedom Fighter",
+    "T-38"
+  ],
+  "summary": "美国诺斯罗普研制的轻型超音速战斗机家族，从 N-156F/F-5A“自由战士”发展到 F-5E/F“虎”II，并衍生出 T-38“禽爪”教练机和 F-20“虎鲨”；F-5E 仍在多国及美军假想敌部队服役。",
+  "timeline": [
+    {
+      "id": "t-38",
+      "designation": "T-38“禽爪”",
+      "designationEn": "Northrop T-38 Talon",
+      "year": "1959",
+      "status": "in-service",
+      "summary": "双座超音速教练机，1959 年 3 月 10 日首飞；与 F-5 共享基本气动布局和 J85 发动机，至今仍在美军服役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "n-156f",
+      "designation": "N-156F",
+      "designationEn": "Northrop N-156F",
+      "year": "1959",
+      "status": "prototype",
+      "summary": "单座战斗机原型，1959 年 7 月 30 日首飞，共 3 架；后发展为 F-5A。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f-5a",
+      "designation": "F-5A“自由战士”",
+      "designationEn": "Northrop F-5A Freedom Fighter",
+      "year": "1963",
+      "status": "retired",
+      "summary": "单座出口型，1962 年获军事援助计划选用，1963 年起交付；无火控雷达，以对地攻击为主，共生产 636 架（含原型）。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f-5e",
+      "designation": "F-5E“虎”II",
+      "designationEn": "Northrop F-5E Tiger II",
+      "year": "1972",
+      "status": "in-service",
+      "aircraftId": "f-5e",
+      "summary": "F-5E“虎”II，1972 年 8 月 11 日首飞，1973 年交付；换装 J85-GE-21、AN/APQ-159 雷达和更大的机翼边条，诺斯罗普生产 792 架，另有瑞士、韩国、台湾许可生产。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f-5f",
+      "designation": "F-5F“虎”II",
+      "designationEn": "Northrop F-5F Tiger II",
+      "year": "1974",
+      "status": "in-service",
+      "summary": "F-5E 的双座战斗教练型，1974 年 9 月 25 日首飞；保留 1 门 M39 机炮和 AN/APQ-157 雷达。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f-20",
+      "designation": "F-20“虎鲨”",
+      "designationEn": "Northrop F-20 Tigershark",
+      "year": "1982",
+      "status": "cancelled",
+      "summary": "F-5E 的单发改进型，1982 年 8 月 30 日首飞，换装 F404 发动机和 APG-67 雷达；因市场原因未获订单，项目 1986 年终止。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Northrop F-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_F-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "F-5 Tiger",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/f-5.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

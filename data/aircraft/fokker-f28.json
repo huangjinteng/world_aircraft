@@ -1,0 +1,282 @@
+{
+  "id": "fokker-f28",
+  "familyId": "f28-family",
+  "name": {
+    "zh": "福克 F28“伙伴”",
+    "en": "Fokker F28 Fellowship",
+    "aliases": [
+      "F28",
+      "F.28",
+      "Fellowship",
+      "F28-4000",
+      "F28 Mk 4000"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "nl"
+  ],
+  "organizations": [
+    {
+      "id": "fokker",
+      "role": "prime",
+      "note": "福克牵头研制并总装；MBB/VFW 分担机身和尾翼，Short Brothers 制造外翼。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1967-05-09",
+  "introduced": "1969-03",
+  "summary": "福克 F28“伙伴”是荷兰福克公司研制的双发涡扇支线客机，1967 年 5 月首飞，1969 年 3 月由 Braathens 投入航线。该机采用 T 形尾翼、尾部两台 Spey 涡扇和尾部减速板，载客 65–85 人，是 1960 年代欧洲研制的短程支线喷气客机之一；福克共生产 241 架，1987 年停产，由 Fokker 70/100 接替，现仅余极少量政府/军方用户。",
+  "overview": [
+    {
+      "text": "F28 于 1962 年 4 月正式启动，由福克牵头、德国 MBB/VFW 与英国 Shorts 分担机身、尾翼和外翼制造，总装在阿姆斯特丹史基浦。首架原型 PH-JHG 于 1967 年 5 月 9 日首飞，1969 年 2 月获德国适航当局型号合格证，同年 3 月 28 日 Braathens 首先投入航线。主要型别包括 F28-1000（65 座）、-2000（加长至 79 座）、-3000/-4000（加宽机翼并改进客舱）、短命的 -6000 和未投产的 -5000；生产于 1987 年结束，共 241 架。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "F28 为下单翼、T 形尾翼、尾置双发布局，装两台 Rolls-Royce Spey Mk 555-15/15H 涡扇（单台 43.9 千牛），F28-4000 最大起飞重量 33,110 千克、翼展 25.07 米、机长 29.6 米、载客最多 85 人。机尾锥可分裂张开作为减速板，早期型号未装推力反向器；着陆时机翼上表面有升力卸除板，起落架为前三点可收放并采用低压轮胎和主轮防滑刹车，以便使用未铺装跑道。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "F28 在 1970–1990 年代服务于欧洲、北美、南美、非洲和亚洲的多家航空公司。至 2019 年已无定期客运用户，最后一架商业运营机于 2019 年 9 月存放；阿根廷 LADE 的 2 架政府/军用运输机至 2025 年仍在用，是最后的运营方。本档案按退出定期客运记为 retired，少量政府用户的使用晚于大部分商业机队。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "喷气客机",
+    "福克",
+    "F28",
+    "Fellowship",
+    "伙伴"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3,
+      "note": "最低飞行机组 2 人；驾驶舱设第三乘员位，部分运营人配置飞行工程师。"
+    },
+    "passengers": {
+      "max": 85,
+      "note": "F28-4000 最多 85 座（五座一排）；F28-1000 为 65 座，F28-2000 为 79 座。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 29.6,
+      "unit": "m",
+      "basis": "reported",
+      "note": "F28-4000；F28-1000/-3000 为 27.4 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 25.07,
+      "unit": "m",
+      "basis": "reported",
+      "note": "F28-4000/-3000；F28-1000/-2000 为 23.6 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 8.47,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 79,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "F28-4000/-3000；F28-1000/-2000 为 76.4 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 17611,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "F28-4000。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 33110,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "F28-4000；F28-1000/-2000 为 29,480 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 808,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "F28-4000 最大巡航速度；F28-1000/-2000 约 848 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 656,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "F28-4000 远程巡航速度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2872,
+      "unit": "km",
+      "basis": "reported",
+      "note": "F28-4000 最大商载航程；F28-1000/-2000 约 1,705 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10668,
+      "unit": "m",
+      "basis": "reported",
+      "note": "35,000 ft，EASA 型号合格证数据。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由最大巡航速度、航程和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Spey Mk 555-15H",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 43.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台推力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "F28-1000/2000 装 Spey Mk 555-15，F28-3000/4000 装 555-15H；两者单台推力均约 43.9 kN。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规钢索机械操纵（舵面气动平衡），液压驱动增升/减速装置",
+    "features": [
+      "副翼、升降舵、方向舵由复式钢索驱动",
+      "除方向舵外操纵面采用气动平衡",
+      "机尾分裂式减速板",
+      "液压升力卸除板，着陆后使用"
+    ],
+    "note": "未采用电传飞控；早期型号不装推力反向器，依靠尾部减速板和升力卸除板缩短着陆滑跑。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，采用低压轮胎和主轮防滑刹车，可在未铺装跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/fokker-f28/hero.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "法国 TAT 航空的福克 F28-4000（F-GDUZ）在里斯本机场",
+      "caption": "1993 年 6 月，以法国航空/TAT 涂装运营的福克 F28-4000（F-GDUZ）在里斯本波尔特拉机场。",
+      "author": "Pedro Aragão",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fokker_F28-4000_Fellowship%2C_Air_France_(TAT)_JP5830141.jpg",
+      "sourceTitle": "File:Fokker F28-4000 Fellowship, Air France (TAT) JP5830141.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/fokker-f28/flight.jpg",
+      "width": 1200,
+      "height": 798,
+      "alt": "印尼巴达维亚航空的福克 F28-4000（PK-YCM）在古晋机场",
+      "caption": "2005 年 7 月，巴达维亚航空（Batavia Air）的福克 F28-4000（PK-YCM）在马来西亚古晋国际机场。",
+      "author": "M Radzi Desa",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batavia_Air_Fokker_F-28-4000_Fellowship_MRD-4.jpg",
+      "sourceTitle": "File:Batavia Air Fokker F-28-4000 Fellowship MRD-4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Fokker F28 Fellowship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fokker_F28_Fellowship",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Fokker F28",
+      "publisher": "Wikipedia（荷兰语）",
+      "url": "https://nl.wikipedia.org/wiki/Fokker_F28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Fokker F28",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Fokker_F28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

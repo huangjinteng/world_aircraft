@@ -1,0 +1,263 @@
+{
+  "id": "bombardier-crj-700",
+  "familyId": "crj-family",
+  "name": {
+    "zh": "Bombardier CRJ700",
+    "en": "Bombardier CRJ700",
+    "aliases": [
+      "CRJ-700",
+      "CRJ700",
+      "Canadair CL-600-2C10",
+      "CRJ700 series",
+      "CRJ700ER"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "ca"
+  ],
+  "organizations": [
+    {
+      "id": "bombardier",
+      "role": "prime",
+      "note": "由 Bombardier 研制；2020 年 CRJ 项目被三菱重工收购，现由 MHI RJ Aviation（MHIRJ）提供支持。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1999-05-27",
+  "introduced": "2001",
+  "summary": "Bombardier CRJ700 是加拿大庞巴迪在 CRJ100/200 基础上研制的 70 座级双发支线喷气客机，1999 年 5 月首飞、2001 年由 Brit Air 投入运营。它采用两台 CF34-8C5 系列涡扇、T 形尾翼和 2+2 客舱布局，并与 CRJ900/1000 共用型号等级；虽然生产已于 2020 年结束，但大量飞机仍在全球支线航空服役。",
+  "overview": [
+    {
+      "text": "CRJ700 是庞巴迪 1994 年启动的 CRJ-X 计划的产物，目标是研制比 50 座 CRJ100/200 更大的支线喷气机。项目 1997 年正式启动，1999 年 5 月 27 日首飞，2001 年由法航旗下的 Brit Air 率先投入运营。系列后续发展出加长的 CRJ900、CRJ1000，以及为符合美国航企范围条款而减少座位的 CRJ550 和 CRJ705。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "CRJ700 采用尾吊双发、T 形尾翼和 2+2 四座并排客舱，机身长 32.3 m、翼展 23.2 m，最大起飞重量约 34,019 kg（CRJ700ER）。两台 GE CF34-8C5B1 涡扇各 13,790 lbf，最大速度 Mach 0.825；各次型与布局载客 68–78 人，NextGen 基准布局为 70 座。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "三菱重工于 2020 年 6 月完成对 CRJ 项目的收购，庞巴迪在同年 12 月交付最后一批订单后结束总装，MHI RJ Aviation 继续为现有机队提供支持和改装。CRJ700 的运营商包括 SkyWest（为 Delta Connection、American Eagle、United Express 执飞）、PSA Airlines、Endeavor Air 和 GoJet 等。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "喷气客机",
+    "庞巴迪",
+    "CRJ",
+    "CRJ700",
+    "双发",
+    "T 形尾翼"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 70,
+      "max": 78,
+      "note": "CRJ700 系列各次型与布局载客 68–78 人；典型 70 座。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 32.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 23.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 7.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 70.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 20069,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "原文表列 MZFW 62,300 lb 与最大商载 18,055 lb，相减得 44,245 lb，折合约 20,069 kg 的运行空重。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 34019,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "CRJ700ER 为 75,000 lb；CRJ700 系列最大起飞重量范围约 29,484–34,019 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 876,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 0.825。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3763,
+      "unit": "km",
+      "basis": "reported",
+      "note": "CRJ700 系列资料列 1,432–2,032 nmi，取上限（约 3,763 km）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12497,
+      "unit": "m",
+      "basis": "reported",
+      "note": "41,000 ft，CRJ 系列通用升限。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric CF34-8C5B1",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 61.3,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台 13,790 lbf（约 61.3 kN），ISA+15°C 平推；CRJ900/1000 使用 CF34-8C5/C5A1。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力操纵（配数字航电与自动驾驶）",
+    "features": [
+      "常规液压助力主操纵",
+      "电子飞行仪表系统（EFIS）",
+      "数字自动驾驶",
+      "T 形尾翼"
+    ],
+    "note": "CRJ 系列以常规液压助力主操纵为主，配数字化航电和自动飞行系统，未采用全权限电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，主起落架收入机身两侧短舱。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/bombardier-crj-700/hero.jpg",
+      "width": 1117,
+      "height": 745,
+      "alt": "Brit Air 的 Bombardier CRJ-700（F-GRZA）在巴黎戴高乐机场",
+      "caption": "Brit Air 的 CRJ-700（F-GRZA）在巴黎戴高乐机场；CRJ700 于 2001 年由 Brit Air 投入运营。",
+      "author": "Eric Salard",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-GRZA_(7446799514).jpg",
+      "sourceTitle": "File:F-GRZA (7446799514).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/bombardier-crj-700/flight.jpg",
+      "width": 3108,
+      "height": 2064,
+      "alt": "Delta Connection（SkyWest）的 Canadair CRJ700（N613QX）在盐湖城机场",
+      "caption": "Delta Connection（SkyWest 执飞）的 Canadair CRJ700（N613QX）在盐湖城国际机场。",
+      "author": "Aero Icarus",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Connection_Canadair_CRJ700;_N613QX@SLC;09.10.2011_621ab_(6300028326).jpg",
+      "sourceTitle": "File:Delta Connection Canadair CRJ700; N613QX@SLC;09.10.2011 621ab (6300028326).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bombardier CRJ700 series",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bombardier_CRJ700_series",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1387519336"
+    },
+    {
+      "id": "s2",
+      "title": "CRJ Series",
+      "publisher": "MHI RJ Aviation ULC (MHIRJ)",
+      "url": "https://mhirj.com/en/products-and-services/crj-series",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

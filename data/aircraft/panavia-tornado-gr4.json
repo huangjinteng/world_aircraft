@@ -1,0 +1,429 @@
+{
+  "id": "panavia-tornado-gr4",
+  "familyId": "tornado-family",
+  "name": {
+    "zh": "帕纳维亚 Tornado GR4",
+    "en": "Panavia Tornado GR4",
+    "aliases": [
+      "Tornado GR4",
+      "Tornado GR.4",
+      "GR4",
+      "狂风 GR4",
+      "Panavia Tornado"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "gb",
+    "de",
+    "it"
+  ],
+  "organizations": [
+    {
+      "id": "panavia",
+      "role": "prime",
+      "note": "英国、德国、意大利三国联合的 Panavia Aircraft GmbH 负责 Tornado 总体研制与持续保障。"
+    },
+    {
+      "id": "bae-systems",
+      "role": "partner",
+      "note": "英国工业合作伙伴；GR4 中期升级由 British Aerospace（后 BAE Systems）承担。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1993-05-29",
+  "introduced": "1998-05",
+  "retired": "2019-03",
+  "summary": "Tornado GR4 是英国皇家空军 Tornado GR1 的中期升级型，1993 年首架改装原型首飞、1998 年起交付一线中队，2019 年 3 月退役。它保留变后掠翼和低空突防能力，换装新航电并集成了 Storm Shadow、Brimstone、Paveway IV 等精确制导武器，是 RAF 冷战后主要的纵深打击平台。",
+  "overview": [
+    {
+      "text": "Tornado 是英国、德国和意大利通过 Panavia 联合研制的变后掠翼多用途战机，1974 年 8 月 14 日原型首飞，1979 年起交付 IDS 型。RAF 的 IDS 最初称 GR1，1980 年代初开始服役，共接收 228 架，承担低空突防、精确打击、反舰和侦察任务。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "GR1 中期升级（MLU）于 1994 年批准，由 British Aerospace（后 BAE Systems）实施；142 架 GR1 在 1996–2003 年改装为 GR4，首架改装原型 1993 年 5 月 29 日在 Warton 首飞，1998 年 5 月首个一线中队（第 IX(B) 中队）接收。升级换装新的任务计算机、MIL-STD-1553B 和 1760A 武器总线、前视红外、彩色显示器、夜视兼容设备和 Litening 瞄准吊舱，使 GR4 能发射 Storm Shadow、Brimstone 和 Paveway IV，并保留 ALARM、AIM-9L 等武器和 RAPTOR 侦察吊舱。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "text": "GR4 参加了 1999 年科索沃、2003 年伊拉克、阿富汗、2011 年利比亚以及 2014 年后的伊拉克/叙利亚行动；2019 年 1 月执行最后一次作战任务，3 月从 RAF 退役，由 Typhoon 和 F-35B 接替。Tornado 家族其他用户的 IDS/ECR 改型仍在部分国家服役，但 GR4 这一英国升级型已经退出现役。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗轰炸机",
+    "多用途战机",
+    "变后掠翼",
+    "英国皇家空军",
+    "Tornado",
+    "精确打击",
+    "冷战"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "飞行员与武器系统军官 2 人，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 16.72,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 13.91,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "后掠角 25° 时翼展 13.91 m；全后掠 67° 时为 8.60 m。"
+    },
+    "height": {
+      "value": 5.95,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 26.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 13890,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 27215,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "正常起飞重量约 20,410 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2400,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "在 9,000 m 高度、Mach 2.2；多数非 ADV 型因进气道斜板被锁定/限制而达不到该速度，海平面约 1,482 km/h。"
+    },
+    "combatRadius": {
+      "value": 1574,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s5"
+      ],
+      "note": "Hi-Lo-Hi 剖面作战半径 >850 nmi（>1,574 km）；Lo-Lo-Lo >500 nmi（约 926 km），Hi-Hi-Hi 带 1 小时待机 >700 nmi（约 1,296 km）。"
+    },
+    "ferryRange": {
+      "value": 3890,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15240,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 767,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.77,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、作战半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Turbo-Union RB199-34R Mk 103",
+      "type": "三转子加力涡扇发动机",
+      "thrustDry": {
+        "value": 43.8,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台 43.8 kN。"
+      },
+      "thrustAfterburner": {
+        "value": 76.8,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台加力 76.8 kN。"
+      },
+      "note": "两台发动机并排安装在机身尾部，带反推力装置。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "模拟式四余度指令与增稳系统（CSAS）电传飞控，配数字自动驾驶/飞行指引和机械备份",
+    "features": [
+      "四余度模拟电传（CSAS）",
+      "数字式自动驾驶与飞行指引系统（AFDS）",
+      "保留机械备份操纵",
+      "可变后掠翼（25°–67°）",
+      "人工感力与增稳"
+    ],
+    "note": "Tornado 的主飞行操纵为混合式电传：模拟四余度 CSAS 驱动主操纵面，并保留一定机械备份能力；机翼后掠角由飞行员选择。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架收入机身两侧，前起落架位于座舱下方。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "公开规格给出外部挂载能力 9,000 kg（19,800 lb）。"
+    },
+    "hardpoints": 7,
+    "gun": "1× 27 mm Mauser BK-27 转管机炮（机身右下侧，180 发）；GR4 沿用该机炮",
+    "weapons": [
+      {
+        "weaponId": "brimstone",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s5"
+        ],
+        "note": "GR4 可挂 12 枚 Brimstone（三联装挂架）；Panavia 资料称其为 Dual Mode Seeker Brimstone。"
+      },
+      {
+        "weaponId": "storm-shadow",
+        "roles": [
+          "land-attack"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1",
+          "s3",
+          "s4",
+          "s5"
+        ],
+        "note": "GR4 可挂 2 枚 Storm Shadow 巡航导弹；2019 年最终作战行动中仍有使用。"
+      },
+      {
+        "weaponId": "paveway-iv",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ],
+        "note": "GR4 典型最多挂 5 枚 Paveway IV，CUSP 升级（2008 年起）完成集成。"
+      },
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ],
+        "note": "GR4 保留对 AIM-9L 的 legacy 能力（Panavia 官方说明）；后期又集成了 AIM-132 ASRAAM（ASRAAM 不在目录）。"
+      },
+      {
+        "weaponId": "we-177",
+        "roles": [
+          "land-attack"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "GR4 规格表将 WE.177 与 B61 列为最多 4 枚的战术核炸弹选项；英国 WE.177 于 1998 年退役，GR4 后期不再使用。"
+      }
+    ],
+    "notes": "GR4 规格表还列出 ALARM 反辐射导弹、Paveway II/III、BL755、JP233/MW-1、B61 等未在目录内的武器；B61 为核炸弹。挂点布局为每侧机翼 2 个挂架、机腹 3 个挂架（Panavia 官方称共 13 个挂载点）。",
+    "sourceIds": [
+      "s1",
+      "s3",
+      "s5"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/panavia-tornado-gr4/hero.jpg",
+      "width": 3600,
+      "height": 2400,
+      "alt": "第 12 中队的 Tornado GR4 在阿富汗坎大哈机场准备起飞",
+      "caption": "第 12 中队的 Tornado GR4 在阿富汗坎大哈机场准备起飞（2009 年 6 月 29 日摄）。",
+      "author": "SAC Neil Chapman",
+      "license": {
+        "name": "OGL v1.0",
+        "url": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:12_Sqn_Tornado_at_Kandahar_Airfield_MOD_45150433.jpg",
+      "sourceTitle": "File:12 Sqn Tornado at Kandahar Airfield MOD 45150433.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/panavia-tornado-gr4/flight.jpg",
+      "width": 1200,
+      "height": 788,
+      "alt": "一架 RAF Tornado GR4 低空飞越苏格兰边区",
+      "caption": "一架 RAF Tornado GR4 低空飞越苏格兰边区的 Ettrick/Yarrow 谷地（2016 年 4 月 21 日摄）。",
+      "author": "Walter Baxter",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_low_flying_RAF_Tornado_GR4_-_geograph.org.uk_-_7370237.jpg",
+      "sourceTitle": "File:A low flying RAF Tornado GR4 - geograph.org.uk - 7370237.jpg"
+    },
+    {
+      "id": "detail",
+      "type": "photo",
+      "src": "/media/aircraft/panavia-tornado-gr4/detail.jpg",
+      "width": 1280,
+      "height": 853,
+      "alt": "第 617 中队的 Tornado GR4 在 2013 年 RIAT 展示",
+      "caption": "第 617 中队的 Tornado GR4 于 2013 年 RIAT 公开展示（尾部为 70 周年彩绘）。",
+      "author": "Jim.van.de.Burgt",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013Riat-4262.jpg",
+      "sourceTitle": "File:2013Riat-4262.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Panavia Tornado",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Panavia Tornado",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Panavia_Tornado",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "GR.4/4A",
+      "publisher": "Panavia Aircraft GmbH",
+      "url": "https://www.panavia.de/aircraft/systems-and-capabilities/gr44a",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Ende einer Ära: Royal Air Force mustert Tornado aus",
+      "publisher": "Flug Revue",
+      "url": "https://www.flugrevue.de/militaer/ende-einer-aera-royal-air-force-abschied-vom-tornado/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "Tornado IDS – Systems and Capabilities",
+      "publisher": "Panavia Aircraft GmbH",
+      "url": "https://www.panavia.de/aircraft/systems-and-capabilities/ids",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

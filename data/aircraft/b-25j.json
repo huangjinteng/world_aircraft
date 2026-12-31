@@ -1,0 +1,356 @@
+{
+  "id": "b-25j",
+  "familyId": "b-25-family",
+  "name": {
+    "zh": "B-25J“米切尔”",
+    "en": "North American B-25J Mitchell",
+    "aliases": [
+      "B-25J",
+      "B-25",
+      "Mitchell",
+      "米切尔",
+      "Mitchell III"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "north-american-aviation",
+      "role": "prime"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1943-12",
+  "summary": "B-25J 是北美 B-25“米切尔”中型轰炸机产量最大的改型，1943 年 12 月起在堪萨斯城生产，共建造 4,318 架。它恢复透明机头的水平轰炸构型，同时大量改装为机头装 8 挺机枪的扫射型，是二战中用途最广的中型轰炸机之一。B-25J 战后继续在美国和国际用户中服役到 20 世纪 60 年代。",
+  "overview": [
+    {
+      "text": "B-25 是北美航空公司应美国陆军 1939 年中型轰炸机需求研制的双发飞机，1940 年 8 月 19 日首飞。B-25J 是最后一个工厂生产的系列型，1943 年 12 月起在堪萨斯城工厂投产，共建造 4,318 架，是 B-25 家族产量最大的改型。它回归透明机头的水平轰炸构型，同时大量飞机在交付前或野战改装为“扫射型”（J2），把机头改为 8 挺固定 .50 英寸机枪。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "text": "B-25J 保持 B-25 家族的双发、平直翼、双垂尾和前三点的布局，装两台赖特 R-2600-13“双旋风”星形活塞发动机，各 1,700 马力。正常炸弹舱载弹 3,000 lb（1,361 kg），机翼挂架可带 8 枚 5 英寸 HVAR 火箭；自卫武器为 12—18 挺 .50 英寸机枪，扫射型的机头固定机枪是其主要对地攻击手段。B-25J 没有 B-25G/H 的 75 毫米机炮。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "B-25J 在二战各战场广泛使用，除美军外还装备英国、加拿大、澳大利亚、苏联、荷兰和中国等用户；战后许多飞机改为教练机、运输机或测绘机，美国空军最后一架 VB-25J 于 1960 年退役。B-25 家族中更早的 B-25B 因 1942 年杜立特空袭而闻名，B-25G/H 则以 75 毫米机炮和低空反舰任务见长。B-25J 的多样化用途使其成为战后民间保留数量最多的二战中型轰炸机之一。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "中型轰炸机",
+    "二战",
+    "B-25",
+    "米切尔",
+    "Mitchell",
+    "美国陆军航空军",
+    "退役"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 5,
+      "max": 6,
+      "note": "正常轰炸型 5 人，扫射型或部分任务配置 6 人。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位"
+    },
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 16.3,
+      "unit": "m",
+      "basis": "reported",
+      "note": "53 ft 5.75 in（B-25J 轰炸型）；Wikipedia B-25H 规格列 52 ft 11 in（16.13 m）。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "wingspan": {
+      "value": 20.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.99,
+      "unit": "m",
+      "basis": "reported",
+      "note": "16 ft 4.75 in。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "wingArea": {
+      "value": 56.67,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "610 ft²；Wikipedia B-25H 规格列 618 ft²。",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 9571,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "21,100 lb。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 18960,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "41,800 lb，为短程最大过载重量；正常满载约 33,500 lb（15,195 kg）。",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 438,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "272 mph（13,000 ft）；Hill Aerospace Museum 另列 303 mph，属不同测量条件/资料差异。",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 370,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "range": {
+      "value": 2173,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,350 mi。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "ferryRange": {
+      "value": 4345,
+      "unit": "km",
+      "basis": "reported",
+      "note": "Hill Aerospace Museum 列 2,700 mi 转场航程。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 7380,
+      "unit": "m",
+      "basis": "reported",
+      "note": "24,200 ft。",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Wright R-2600-13 “Twin Cyclone”",
+      "type": "14 缸双排星形气冷活塞发动机",
+      "power": {
+        "value": 1268,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 1,700 hp（1,268 kW）。",
+        "sourceIds": [
+          "s2",
+          "s3"
+        ]
+      },
+      "note": "部分资料将后期型发动机列为 R-2600-29 或其他子型，功率同为约 1,700 hp。",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配液压助力",
+    "features": [
+      "常规机械操纵",
+      "液压助力",
+      "双发双翼布局",
+      "可调桨距恒速螺旋桨"
+    ],
+    "note": "B-25J 未采用电传飞控，操纵系统为 1940 年代典型的钢索-拉杆与液压助力混合布局。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；双垂尾、全身金属半硬壳结构，无舰载拦阻钩。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1361,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "内部弹舱正常载弹 3,000 lb；短程任务最大约 4,000 lb（1,814 kg），机翼挂架另可带 8 枚 HVAR 或外挂炸弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "gun": "12—18× 12.7 mm M2 勃朗宁机枪；扫射型机头最多 8 挺固定机枪，另有背部、腰部和尾部活动机枪",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "500 lb 级通用炸弹，B-25J 弹舱和挂架的典型弹药。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "an-m43-1000lb",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "1,000 lb 级通用炸弹，短程任务可使用。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hvar",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "5 英寸高速度航空火箭，部分 B-25J 的机翼挂架可带 8 枚。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "B-25J 没有 B-25G/H 的 75 毫米机炮；常规轰炸型为透明机头（2 挺固定 + 1 挺活动机枪），扫射型改为 8 挺固定机枪机头，全机机枪数量因配置而异（12—18 挺）。内部弹舱正常载弹 3,000 lb（1,361 kg），短程最大约 4,000 lb（1,814 kg）。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/b-25j/hero.jpg",
+      "width": 2560,
+      "height": 1440,
+      "alt": "红牛涂装的 B-25J“米切尔”轰炸机",
+      "caption": "红牛（Red Bull）收藏的 B-25J“米切尔”（N6123C）在德国吉尔伦基兴机场（2007 年 6 月摄）。",
+      "author": "Jim van de Burgt",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007%2C_B-25J_Mitchell%2C_Geilenkirchen%2C_N6123C%2C_Red_Bull_-_1010656_(54042208009).jpg",
+      "sourceTitle": "File:2007, B-25J Mitchell, Geilenkirchen, N6123C, Red Bull - 1010656 (54042208009).jpg"
+    },
+    {
+      "id": "wwii",
+      "type": "photo",
+      "src": "/media/aircraft/b-25j/wwii.jpg",
+      "width": 800,
+      "height": 514,
+      "alt": "二战期间第 340 轰炸大队的 B-25J“米切尔”",
+      "caption": "二战期间美国陆军航空军第 340 轰炸大队第 489 轰炸中队的 B-25J。",
+      "author": "USAAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:340bg-1.jpg",
+      "sourceTitle": "File:340bg-1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "North American B-25 Mitchell",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_B-25_Mitchell",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "North American Mitchell",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/services/aircraft/b-25.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "B-25J “Mitchell”",
+      "publisher": "Hill Aerospace Museum",
+      "url": "https://www.aerospaceutah.org/b-25j-mitchell/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Kansas History, Winter 2015 — B-25J production in Kansas City",
+      "publisher": "Kansas Historical Society",
+      "url": "https://www.kansashistory.gov/publicat/history/2015winter.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

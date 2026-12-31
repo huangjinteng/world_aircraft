@@ -1,0 +1,81 @@
+{
+  "id": "fa-50-family",
+  "name": { "zh": "KAI FA-50 系列", "en": "KAI FA-50 Fighting Eagle family" },
+  "aliases": ["FA-50", "FA-50 Fighting Eagle", "FA-50PH", "FA-50GF", "FA-50PL", "FA-50M", "T-50IQ", "TA-50"],
+  "summary": "韩国 KAI 以 T-50“金鹰”超音速教练机为基础发展的战斗/攻击机家族：TA-50 提供战斗入门训练和轻型攻击能力，FA-50 成为主力出口型，并继续发展 Block 20/70 和单座 F-50 方案。",
+  "timeline": [
+    {
+      "id": "ta-50",
+      "designation": "TA-50",
+      "designationEn": "KAI TA-50 Golden Eagle",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "T-50 的战斗入门训练和轻型攻击型，2011 年韩国空军首个 TA-50 中队形成作战能力；装 20 毫米 M197 机炮，翼尖可挂 AIM-9，翼下可挂 AGM-65、Mk 82 等武器。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "fa-50",
+      "designation": "FA-50“战斗鹰”",
+      "designationEn": "KAI FA-50 Fighting Eagle",
+      "year": "2011",
+      "status": "in-service",
+      "aircraftId": "kai-fa-50",
+      "summary": "双座轻型战斗机/攻击机，2011 年 5 月首飞、2013 年开始交付韩国空军，共采购 60 架；增加内部燃油、战术数据链、EL/M-2032 雷达和完整的空对空/空对地武器能力。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "fa-50-block-20",
+      "designation": "FA-50 Block 20",
+      "designationEn": "FA-50 Block 20",
+      "year": "2023",
+      "status": "testing",
+      "summary": "面向出口的深度改进型，换装 AESA 雷达、加装受油探管和 1,100 升保形油箱、增加头盔显示和更广泛的弹药兼容性；马来西亚订购 18 架 FA-50M，首架于 2026 年 10 月交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "fa-50-block-70",
+      "designation": "FA-50 Block 70",
+      "designationEn": "FA-50 Block 70",
+      "year": "2024",
+      "status": "planned",
+      "summary": "面向超视距空战的升级型，计划配 AESA 雷达、头盔显示器和 AIM-9X，并整合 AIM-120 AMRAAM；波兰 FA-50PL 与菲律宾后续批次均瞄准这一标准，部分能力仍在研制和验证中。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "f-50",
+      "designation": "F-50（单座型方案）",
+      "designationEn": "KAI F-50",
+      "year": "2024",
+      "status": "planned",
+      "summary": "FA-50 的单座多用途战斗机改型，2016 年曾因 KF-21 项目而取消，2024 年 KAI 重新启动单座改装套件研制，计划以增加内部燃油提高航程和载荷，目标 2028 年完成。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "t-50iq",
+      "designation": "T-50IQ（伊拉克 FA-50 型）",
+      "designationEn": "KAI T-50IQ",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "伊拉克订购的 24 架 FA-50 改型，2017 年起交付；可挂 AIM-9 和 JDAM，用于轻型攻击和训练任务。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "KAI T-50 Golden Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "FA-50 파이팅 이글",
+      "publisher": "Wikipedia (Korean)",
+      "url": "https://ko.wikipedia.org/wiki/FA-50_파이팅_이글",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

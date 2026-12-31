@@ -1,0 +1,90 @@
+{
+  "id": "surion-family",
+  "name": { "zh": "KAI KUH-1“苏里昂”系列", "en": "KAI KUH-1 Surion family" },
+  "aliases": ["KUH-1", "Surion", "수리온", "Marineon", "KUH-1M", "MUH-1"],
+  "summary": "韩国航空宇宙产业（KAI）为韩国军队研制的双发中型通用直升机家族，2010 年首飞、2012 年服役，发展出医疗后送、海军陆战队两栖型“Marineon”、武装型 MAH 以及警用、消防、海警和出口型。",
+  "timeline": [
+    {
+      "id": "kuh-1-prototype",
+      "designation": "KUH-1 原型机",
+      "designationEn": "KUH-1 Surion prototype",
+      "year": "2010",
+      "status": "prototype",
+      "summary": "韩国型直升机项目（KHP-KUH）的原型机，2010 年 3 月 10 日首飞；2012 年完成阿拉斯加低温测试，2013 年 3 月正式完成研制。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "kuh-1",
+      "designation": "KUH-1“苏里昂”",
+      "designationEn": "KAI KUH-1 Surion",
+      "year": "2012",
+      "status": "in-service",
+      "aircraftId": "kai-surion",
+      "summary": "基本型军用通用直升机，2012 年 12 月开始交付韩国陆军，替换 UH-1H 和 500MD；到 2024 年 6 月生产结束时，韩国陆军共接收 210 架 KUH-1 和 8 架 KUH-1M。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "kuh-1m",
+      "designation": "KUH-1M（医疗后送型）",
+      "designationEn": "KUH-1M",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "医疗后送型，2016 年 1 月首飞，配救援绞车、气象雷达、可拆卸辅助油箱、交通防撞系统和可载 6 名伤员的电动担架；2020 年向韩国陆军交付 8 架。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "muh-1-marineon",
+      "designation": "MUH-1“Marineon”（两栖型）",
+      "designationEn": "MUH-1 Marineon",
+      "year": "2015",
+      "status": "in-service",
+      "summary": "韩国海军陆战队的两栖通用型，与 KUH-1 零件通用率约 96%，增加浮力装置、辅助油箱、专用电台和可折叠主旋翼；2015 年 1 月首飞，2016 年订购 30 架、2018 年 1 月首批两架交付。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "mah-marineon",
+      "designation": "MAH“Marineon”（武装型）",
+      "designationEn": "MAH Marineon",
+      "year": "2024",
+      "status": "testing",
+      "summary": "由 MUH-1 发展的海军陆战队武装型，2021 年在 ADEX 展示，2024 年 12 月首飞；装短翼 6 个挂点、20 毫米机炮转塔，可挂火箭巢和空空导弹，2026 年 10 月宣布完成研制。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "kuh-1p-chamsuri",
+      "designation": "KUH-1P“Chamsuri”（警用型）",
+      "designationEn": "KUH-1P Chamsuri",
+      "year": "2013",
+      "status": "in-service",
+      "summary": "韩国警察厅选用，2013 年首架交付；配气象雷达、交通防撞系统、惯性导航、外部绞车和摄像设备，至 2020 年已有约 10 架服役。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "kuh-1e",
+      "designation": "KUH-1E（出口型）",
+      "designationEn": "KUH-1E",
+      "year": "2019",
+      "status": "prototype",
+      "summary": "2019 年首尔 ADEX 公开的出口型原型，采用 Garmin G5000H 航电、加强机体、外挂油箱和武器短翼，可执行通用和攻击任务；尚未获得出口订单。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "KAI KUH-1 Surion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KAI_KUH-1_Surion",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "KUH-1 수리온",
+      "publisher": "Wikipedia (Korean)",
+      "url": "https://ko.wikipedia.org/wiki/KUH-1_수리온",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

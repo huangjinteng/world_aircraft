@@ -1,0 +1,316 @@
+{
+  "id": "avro-lancaster-b1",
+  "familyId": "lancaster-family",
+  "name": {
+    "zh": "阿芙罗 Lancaster B.I",
+    "en": "Avro Lancaster B.I",
+    "aliases": [
+      "Lancaster B.I",
+      "Lancaster Mk I",
+      "兰开斯特 B.I",
+      "Lancaster"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "avro",
+      "role": "prime",
+      "note": "阿芙罗（A.V. Roe）设计并主导生产；Metropolitan-Vickers、Armstrong Whitworth 等参与分包生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1941-01-09",
+  "introduced": "1942-03",
+  "summary": "Lancaster B.I 是英国阿芙罗在 Manchester 基础上发展的四发重型轰炸机，1941 年首飞、1942 年起执行夜间战略轰炸，是英国轰炸机司令部的主力机型。它拥有长而通畅的弹舱、7 人机组和 8 挺 .303 in 自卫机枪，正常载弹 14,000 lb，特种改型还能携带 Tallboy 和 Grand Slam 深侵彻炸弹。",
+  "overview": [
+    {
+      "text": "Lancaster 直接源自双发的 Avro Manchester。Avro 在 1940 年把 Manchester 的机身与四发新机翼结合，原型 BT308 于 1941 年 1 月 9 日在 Ringway 首飞；性能明显改善后，仍在生产线上的 Manchester 被改装为 Lancaster B.I，首批生产型于 1941 年 10 月出厂。1942 年 3 月起，第 44 中队的 B.I 开始执行作战任务，Lancaster 迅速成为英国轰炸机司令部夜间战略轰炸的主力。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "B.I 采用中单翼、四发布局，翼展 31.09 m，装 4 台 Merlin XX（单台 1,280 hp）；长而通畅的弹舱可容纳 4,000 lb、8,000 lb、12,000 lb 等大直径炸弹，正常载弹量 14,000 lb。自卫武器为机鼻 2 挺、机背 2 挺、机尾 4 挺 .303 in Browning 机枪，早期型另有腹部炮塔；后期加装 H2S 雷达并改进了半球形雷达罩和座舱。标准乘员 7 人，包括飞行员、飞行工程师、领航员、轰炸/机鼻射手、无线电员和两名机枪手。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "B.I 的特种改型可挂 12,000 lb 的 Tallboy 和 22,000 lb 的 Grand Slam 深侵彻炸弹，由第 617 中队使用；1943 年 5 月攻击鲁尔区水坝的 Upkeep 跳弹则由改装的 B.III (Special) 携带。战后 Lancaster 被 Avro Lincoln 接替，但仍在海上巡逻、搜救和测绘等岗位使用到 1950 年代。B.I 是英国轰炸机司令部昼夜间轰炸行动中使用最广泛的英国重型轰炸机之一，现存可飞行的 PA474 即为 B.I。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战略轰炸机",
+    "二战",
+    "四发活塞",
+    "英国轰炸机司令部",
+    "夜间轰炸",
+    "兰开斯特"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 7,
+      "max": 7
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "无旅客座位，仅 7 人机组"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 21.13,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 31.09,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 6.25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 120.5,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 16738,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 30844,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "正常最大起飞重量 68,000 lb（30,844 kg）；典型任务起飞重量约 55,000 lb（24,948 kg）。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 454,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "在 4,000 m 高度、起飞重量 28,576 kg 时。"
+    },
+    "cruiseSpeed": {
+      "value": 320,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4070,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "正常载弹构型最大航程（2,530 mi）。"
+    },
+    "serviceCeiling": {
+      "value": 6500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "在 63,000 lb（28,576 kg）重量下。"
+    },
+    "rateOfClimb": {
+      "value": 3.7,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "63,000 lb、9,200 ft 高度时；为爬升率而非持续爬升率。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "Rolls-Royce Merlin XX",
+      "type": "V-12 液冷活塞发动机",
+      "power": {
+        "value": 950,
+        "unit": "kW",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台 1,280 hp（950 kW）。"
+      },
+      "note": "后期 B.I 换装 Merlin 22/24；B.II 使用 Bristol Hercules 星型发动机，B.III 使用帕卡德授权生产的 Merlin。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式飞行操纵（液压/钢索助力）",
+    "features": [
+      "副翼、升降舵和方向舵机械操纵",
+      "四台发动机独立油门与螺旋桨控制",
+      "配平片和襟翼液压操纵"
+    ],
+    "note": "该机未采用电传飞控；机体按战时快速生产设计，操纵面采用金属骨架蒙布。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "主起落架向后收入内侧发动机舱，尾轮固定。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6400,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "正常最大载弹量 14,000 lb（6,400 kg）；B.I Special 挂 Tallboy/Grand Slam 时达 22,000 lb（10,000 kg），属特种改型且炸弹不在武器目录。"
+    },
+    "gun": "8× .303 in（7.7 mm）Browning Mk II 机枪：机鼻 2、机背 2、机尾 4；早期型另有腹部 2 挺",
+    "weapons": [
+      {
+        "weaponId": "british-500lb-mc",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "标准 500 lb 级中型高爆炸弹；弹舱还可携带 1,000 lb、4,000 lb 等不在目录内的炸弹。"
+      }
+    ],
+    "notes": "最大正常载弹量 14,000 lb；B.I Special 可携带 Tallboy（12,000 lb）和 Grand Slam（22,000 lb）深侵彻炸弹，这些特种炸弹和 4,000 lb 「Cookie」均不在武器目录。第 617 中队的水坝攻击使用的是 B.III (Special) 所挂的 Upkeep 跳弹。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/avro-lancaster-b1/hero.jpg",
+      "width": 2556,
+      "height": 1771,
+      "alt": "英国战纪念飞行队的 Avro Lancaster B.I（PA474）在林肯郡上空飞行",
+      "caption": "英国战纪念飞行队（BBMF）的 Lancaster B.I（PA474，涂装为第 460 中队 RAAF）在林肯郡上空飞行（2018 年 9 月 29 日摄）。",
+      "author": "Cpl Phil Major ABIPP",
+      "license": {
+        "name": "OGL v1.0",
+        "url": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Britain_Memorial_flight_Avro_Lancaster_(cropped).jpg",
+      "sourceTitle": "File:Battle of Britain Memorial flight Avro Lancaster (cropped).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/avro-lancaster-b1/flight.jpg",
+      "width": 2450,
+      "height": 1772,
+      "alt": "三架第 44 中队的 Avro Lancaster B.I 编队飞行",
+      "caption": "第 44 中队的 3 架 Lancaster B.I（W4125、W4162、W4187）于 1942 年 9 月 29 日在云层上空编队飞行。",
+      "author": "Royal Air Force official photographer",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Royal_Air_Force_in_Britain,_29_September_1942_TR197.jpg",
+      "sourceTitle": "File:The Royal Air Force in Britain, 29 September 1942 TR197.jpg"
+    },
+    {
+      "id": "detail",
+      "type": "detail",
+      "src": "/media/aircraft/avro-lancaster-b1/detail.jpg",
+      "width": 3704,
+      "height": 879,
+      "alt": "Lancaster B.I 飞行中可见机鼻、机背和机尾的机枪位置",
+      "caption": "战纪念飞行队 Lancaster B.I（PA474）飞行中可见机鼻、机背与机尾的 .303 机枪位置（2011 年 7 月 9 日摄）。",
+      "author": "Tony Hisgett",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancaster_Mk_I_gun_positions.jpg",
+      "sourceTitle": "File:Lancaster Mk I gun positions.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Avro Lancaster",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avro_Lancaster",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Avro Lancaster",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Avro_Lancaster",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

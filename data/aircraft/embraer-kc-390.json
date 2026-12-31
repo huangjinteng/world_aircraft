@@ -1,0 +1,289 @@
+{
+  "id": "embraer-kc-390",
+  "familyId": "kc-390-family",
+  "name": {
+    "zh": "Embraer C-390 Millennium（KC-390）",
+    "en": "Embraer C-390 Millennium",
+    "aliases": [
+      "KC-390",
+      "C-390",
+      "KC-390 Millennium",
+      "EMB-390 KC"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "br"
+  ],
+  "organizations": [
+    {
+      "id": "embraer",
+      "role": "prime",
+      "note": "Embraer Defesa e Segurança 研制并总装。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2015-02-03",
+  "introduced": "2019",
+  "summary": "Embraer C-390 Millennium（研制阶段称 KC-390）是巴西航空工业公司研制的中型双发喷气式军用运输/加油机，2015 年 2 月首飞、2019 年 9 月首架交付巴西空军。它具备 26 吨级载重、尾部货舱门和电传飞控，可按任务快速切换运输、空投、医疗后送、搜救和空中加油配置，已出口葡萄牙、匈牙利、荷兰等国家。",
+  "overview": [
+    {
+      "text": "KC-390 项目于 2000 年代后期启动，巴西空军在 2011 年前后与 Embraer 签署全面研制合同。首架原型机 2014 年 10 月 21 日下线，2015 年 2 月 3 日首飞，飞行约 1 小时 30 分钟并重点检查电传飞控品质。2019 年 9 月首架飞机交付巴西空军，随后系列更名为 C-390 Millennium，可执行加油任务的构型称 KC-390。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "该机采用上单翼、T 形尾翼和两台翼下 IAE V2500-E5 涡扇，最大速度约 Mach 0.93、巡航 Mach 0.8。货舱长 18.5 m、宽 3.45 m、高 2.95 m，可从尾部舱门装载 26 吨货物，或运载 80 名士兵、66 名伞兵、74 副担架；最大空投重量约 19 吨。全权限电传飞控、主动侧杆、自动油门、Rockwell Collins Pro Line Fusion 航电和双 HUD 降低机组工作量，低压轮胎和多轮主起落架使飞机能在简易或受损跑道起降。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "C-390 可按模块化任务系统快速改装，并能在机翼两侧吊舱为受油机提供约 1,500 L/min 的加油能力，自身也可作为受油机。飞机配备 Gabbiano 战术雷达、定向红外对抗、雷达/导弹告警和干扰弹等自卫设备。除巴西外，葡萄牙、匈牙利、荷兰等国已订购或接收该机，巴西空军还与 Embraer 研究用于反潜和海上巡逻的 C-390 IVR 构型。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "军用运输机",
+    "战术运输机",
+    "空中加油",
+    "涡扇",
+    "巴西航空工业",
+    "C-390",
+    "KC-390"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "两名飞行员和一名装载员。"
+    },
+    "troops": {
+      "typical": 80,
+      "max": 80,
+      "note": "或 66 名伞兵；医疗构型可运 74 副担架和 8 名医护人员。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "军用运输机，无固定旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 35.2,
+      "unit": "m",
+      "basis": "reported",
+      "note": "AIRPOWER24 展页列 33.43 m、翼展 33.94 m，与英文维基百科/Embraer 数据不同；本档案采用后者。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 35.05,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 11.84,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 35000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 87000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基百科列 191,800 lb（约 87,000 kg）；AIRPOWER24 展页列 72,000 kg，数值存在差异。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 26000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "最大商载 26,000 kg，可空投约 19,000 kg；货舱 18.5 × 3.45 × 2.95 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "货舱可通过尾部大型货桥/舱门装卸；可载 80 名士兵、66 名伞兵、74 副担架和 8 名护理人员，或 7 个 463L 托盘。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 988,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 Mach 0.93。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 870,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 0.8（470 kt）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 5019,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2,710 nmi，载重 14,000 kg；载重 23,000 kg 时约 2,722 km，载重 26,000 kg 时约 2,000 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 8464,
+      "unit": "km",
+      "basis": "reported",
+      "note": "4,570 nmi，带辅助油箱的最大转场航程；另列 3,370 nmi 的基础转场航程。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 10973,
+      "unit": "m",
+      "basis": "reported",
+      "note": "36,000 ft。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大/巡航速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "IAE V2500-E5",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 139.4,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台 31,330 lbf（约 139.4 kN）；AIRPOWER24 展页列每台约 120 kN。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "全权限数字电传飞控（FBW）",
+    "features": [
+      "主动侧杆",
+      "自动油门",
+      "包线保护与载荷因数限制（可达 3g）",
+      "双 HUD 与夜视兼容座舱"
+    ],
+    "note": "配 Rockwell Collins Pro Line Fusion 航电、Gabbiano 战术雷达、定向红外对抗及雷达/导弹告警系统。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前轮双胎、主起落架为多轮小车式，配低压轮胎，可在简易、未铺装或受损跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/embraer-kc-390/hero.jpg",
+      "width": 4173,
+      "height": 2782,
+      "alt": "Embraer KC-390 在 2019 年巴黎航展静态展示",
+      "caption": "Embraer KC-390 在 2019 年巴黎航展（Le Bourget）静态展示。",
+      "author": "Matti Blume",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_KC-390,_Paris_Air_Show_2019,_Le_Bourget_(SIAE0824).jpg",
+      "sourceTitle": "File:Embraer KC-390, Paris Air Show 2019, Le Bourget (SIAE0824).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/embraer-kc-390/flight.jpg",
+      "width": 4800,
+      "height": 3208,
+      "alt": "葡萄牙空军的 C-390 Millennium（26901）在 2024 年 Beja 航展",
+      "caption": "葡萄牙空军的 C-390 Millennium（26901）在 2024 年 Beja 航展；葡萄牙是该机的首个出口用户。",
+      "author": "joaomrt",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beja_Airshow_2024_(53776678020).jpg",
+      "sourceTitle": "File:Beja Airshow 2024 (53776678020).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Embraer C-390 Millennium",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1392970264"
+    },
+    {
+      "id": "s2",
+      "title": "Embraer C-390",
+      "publisher": "AIRPOWER24 / Austrian Federal Ministry of Defence",
+      "url": "https://www.airpower.gv.at/embraer_c-390/?lang=en",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

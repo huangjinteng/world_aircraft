@@ -1,0 +1,125 @@
+{
+  "id": "tejas-family",
+  "name": {
+    "zh": "HAL 光辉（Tejas）家族",
+    "en": "HAL Tejas family"
+  },
+  "aliases": [
+    "Tejas family",
+    "LCA Tejas",
+    "光辉战斗机",
+    "Light Combat Aircraft",
+    "LCA"
+  ],
+  "summary": "印度航空发展局（ADA）与 HAL 研制的轻型多用途战斗机家族，从 LCA 技术验证机起步，经历 Mk1 IOC/FOC、教练型、Mk1A 和海军原型，并延伸至 Mk2 等后续计划。",
+  "timeline": [
+    {
+      "id": "lca-td",
+      "designation": "LCA 技术验证机（TD-1/TD-2）",
+      "designationEn": "LCA Technology Demonstrators TD-1/TD-2",
+      "year": "2001",
+      "status": "prototype",
+      "summary": "TD-1 于 2001 年 1 月 4 日首飞，TD-2 于 2003 年跟进；采用无尾复合三角翼和四余度数字电传飞控，验证了气动、飞控与结构方案，为 Mk1 生产型奠基。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tejas-mk1-ioc",
+      "designation": "Tejas Mk1 IOC",
+      "designationEn": "Tejas Mk1 (IOC configuration)",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "2011 年 1 月获 IOC-I，2013 年 12 月获 IOC-II；首批 IOC 构型 2016 年组成第 45 中队，具备近距空空导弹和精确制导武器使用能力。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "hal-tejas",
+      "designation": "Tejas Mk1 FOC",
+      "designationEn": "HAL Tejas Mk1 (FOC)",
+      "year": "2015",
+      "status": "in-service",
+      "aircraftId": "hal-tejas",
+      "summary": "印度空军 2015 年开始接装 Mk1，2019 年 2 月获 FOC；单座型共交付 32 架，装备第 45、第 18 中队，具备空中受油和 +9 g 过载能力，2025 年 3 月由 Mk1 原型完成 Astra Mk1 试射。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ]
+    },
+    {
+      "id": "tejas-trainer",
+      "designation": "Tejas Trainer",
+      "designationEn": "Tejas Trainer",
+      "year": "2009",
+      "status": "in-service",
+      "summary": "双座作战转换/教练型，PV-5 原型于 2009 年 11 月 26 日首飞；可兼顾铅入战斗教练和对地攻击任务，截至 2025 年已交付约 8 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tejas-mk1a",
+      "designation": "Tejas Mk1A",
+      "designationEn": "Tejas Mk1A",
+      "year": "2022",
+      "status": "testing",
+      "summary": "在 Mk1 基础上换装 AESA 雷达（EL/M-2052 或国产 Uttam）、电子战与自卫干扰系统，改进航电和维护性；首架原型 2022 年 5 月 20 日首飞，2024 年 3 月首架量产型试飞，印度空军已订购 141 架，计划 2027 年组建首支中队。",
+      "sourceIds": [
+        "f1",
+        "f3",
+        "f4"
+      ]
+    },
+    {
+      "id": "tejas-navy",
+      "designation": "Tejas 海军型（NP-1/NP-2）",
+      "designationEn": "LCA Navy (NP-1/NP-2)",
+      "year": "2012",
+      "status": "cancelled",
+      "summary": "海军型双座原型 NP-1 于 2012 年 4 月 27 日首飞，已完成滑跃起飞和拦阻着舰试验；印度海军 2016 年退出，转而发展双发舰载战斗机 TEDBF，项目未进入量产。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "HAL Tejas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HAL_Tejas",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393631639"
+    },
+    {
+      "id": "f2",
+      "title": "एचएएल तेजस",
+      "publisher": "Wikipedia (Hindi)",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%9A%E0%A4%8F%E0%A4%8F%E0%A4%B2_%E0%A4%A4%E0%A5%87%E0%A4%9C%E0%A4%B8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "India successfully tests Astra air-to-air missile",
+      "publisher": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/asia-pacific/india-successfully-tests-astra-air-to-air-missile/3507882",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "f4",
+      "title": "LCA – HAL",
+      "publisher": "Hindustan Aeronautics Limited",
+      "url": "https://hal-india.co.in/backend/product/lca/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

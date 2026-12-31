@@ -1,0 +1,123 @@
+{
+  "id": "dhruv-family",
+  "name": {
+    "zh": "HAL 德鲁夫（Dhruv / ALH）家族",
+    "en": "HAL Dhruv (ALH) family"
+  },
+  "aliases": [
+    "Dhruv family",
+    "ALH family",
+    "德鲁夫直升机",
+    "先进轻型直升机",
+    "Advanced Light Helicopter"
+  ],
+  "summary": "HAL 研制的 5.5 吨级双发多用途直升机家族，从 1992 年首飞的 ALH 原型发展到 Mk I/II/III、海上型、武装型 Rudra 和民用型，并派生出 Prachand 轻型武装直升机。",
+  "timeline": [
+    {
+      "id": "alh-prototype",
+      "designation": "ALH 原型机（Z-3182）",
+      "designationEn": "ALH prototype Z-3182",
+      "year": "1992",
+      "status": "prototype",
+      "summary": "首架 ALH 原型 Z-3182 于 1992 年 8 月 20 日在班加罗尔首飞，德国 MBB 任设计顾问；原定 LHTEC T800 发动机因 1998 年制裁断供，改用 Turbomeca TM 333 系列。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "hal-dhruv",
+      "designation": "Dhruv ALH（先进轻型直升机）",
+      "designationEn": "HAL Dhruv ALH",
+      "year": "2002",
+      "status": "in-service",
+      "aircraftId": "hal-dhruv",
+      "summary": "2002 年 1 月开始交付；Mk I 用 TM 333-2B2 和机械仪表，Mk II 改玻璃座舱，Mk III 换装 Shakti-1H 并增加电子战和显示系统。HAL 累计生产超过 400 架，装备印度三军、海岸警卫队并出口尼泊尔、马尔代夫、毛里求斯等。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "dhruv-mk2",
+      "designation": "Dhruv Mk II",
+      "designationEn": "Dhruv Mk II",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "在 Mk I 基础上换装 HAL-IAI 玻璃座舱，2007 年开始生产，共向印度军队交付约 20 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "dhruv-mk3",
+      "designation": "Dhruv Mk III",
+      "designationEn": "Dhruv Mk III",
+      "year": "2011",
+      "status": "in-service",
+      "summary": "换装 Shakti-1H 发动机、Saab IADS 显示与移动地图、光电转塔、红外抑制器、导弹/激光/雷达告警和自动箔条抛射器；首批于 2011/2012 年交付。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "dhruv-rudra",
+      "designation": "HAL Rudra（ALH-WSI / Mk IV）",
+      "designationEn": "HAL Rudra (ALH-WSI / Mk IV)",
+      "year": "2007",
+      "status": "in-service",
+      "summary": "武装型“鲁德拉”，2007 年 8 月 16 日首飞；装 20 mm 机炮、70 mm 火箭和反坦克/空空导弹，用于武装侦察、近距离支援和反装甲任务。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "dhruv-mk3-mr",
+      "designation": "Dhruv Mk III MR（海上侦察型）",
+      "designationEn": "Dhruv Mk III MR",
+      "year": "2021",
+      "status": "in-service",
+      "summary": "为印度海军和海岸警卫队发展的海上侦察/搜救型，配 120 海里级监视雷达、光电转塔、探照灯和 12.7 mm 机枪；2017 年订货、2021 年起交付，因旋翼不可折叠多作岸基使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "dhruv-ng",
+      "designation": "Dhruv NG（民用改进型）",
+      "designationEn": "Dhruv NG",
+      "year": "2025",
+      "status": "testing",
+      "summary": "14 座民用型，装两台 Shakti-1H1C 发动机和民用取证玻璃座舱；2025 年 12 月 30 日首飞，最大起飞重量 5,500 kg，最大速度 285 km/h、航程 630 km、升限 6,000 m。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "HAL Dhruv",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HAL_Dhruv",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "एचएएल ध्रुव",
+      "publisher": "Wikipedia (Hindi)",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%9A%E0%A4%8F%E0%A4%8F%E0%A4%B2_%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "DHRUV – HAL",
+      "publisher": "Hindustan Aeronautics Limited",
+      "url": "https://hal-india.co.in/backend/product/dhruv/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

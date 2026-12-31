@@ -1,0 +1,129 @@
+{
+  "id": "c-295-family",
+  "name": {
+    "zh": "CASA C-295 / Airbus C295 家族",
+    "en": "CASA C-295 / Airbus C295 family"
+  },
+  "aliases": [
+    "C-295",
+    "CASA C-295",
+    "Airbus C295",
+    "C295"
+  ],
+  "summary": "西班牙 CASA 在 CN-235 基础上发展的双发涡桨战术运输机家族，以 C-295M 为军用运输基准型，并派生 C-295W、海上巡逻/反潜、空中预警、武装 ISR、消防以及加拿大 CC-295 等型号。",
+  "timeline": [
+    {
+      "id": "c-295-prototype",
+      "designation": "C-295 原型机",
+      "designationEn": "CASA C-295 prototype",
+      "status": "prototype",
+      "summary": "首架原型机由 CN-235 改装，1997 年 11 月 28 日首飞；第二架标准生产型原型机于 1998 年 12 月 22 日首飞。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1997"
+    },
+    {
+      "id": "c-295m",
+      "designation": "C-295M",
+      "designationEn": "CASA C-295M",
+      "status": "in-service",
+      "summary": "军用运输基准型，1999 年西班牙空军订购 9 架，2001 年 11 月起交付；最大商载 9,250 kg，可载 71 名士兵，能在半铺装跑道短距起降。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "2001",
+      "aircraftId": "casa-c295"
+    },
+    {
+      "id": "c-295-persuader",
+      "designation": "C-295 Persuader / MPA",
+      "designationEn": "CASA C-295 Persuader / MPA",
+      "status": "in-service",
+      "summary": "海上巡逻/反潜型，配 FITS 任务系统和可选六个翼下挂点；葡萄牙、智利等国使用，葡萄牙于 2008 年起接收。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "2008"
+    },
+    {
+      "id": "c-295-aew",
+      "designation": "C-295 AEW&C",
+      "designationEn": "CASA C-295 AEW&C",
+      "status": "prototype",
+      "summary": "空中预警与控制型，配 EL/M-2075 Phalcon 有源相控阵雷达的大型雷达罩；2011 年 6 月 7 日开始试飞，未进入批量生产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "2011"
+    },
+    {
+      "id": "c-295w",
+      "designation": "C-295W",
+      "designationEn": "Airbus C-295W",
+      "status": "in-service",
+      "summary": "增加翼尖小翼的改进型，2012 年 12 月 21 日首飞，提高高温高原起降性能和航程；印度、加拿大等国订购。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "2012"
+    },
+    {
+      "id": "c-295-firefighter",
+      "designation": "C-295 Firefighter",
+      "designationEn": "CASA C-295 Firefighter",
+      "status": "testing",
+      "summary": "专用空中消防型，机身内安装水箱和投放系统；2013 年 10 月开始试飞。",
+      "sourceIds": [
+        "f2"
+      ],
+      "year": "2013"
+    },
+    {
+      "id": "cc-295-kingfisher",
+      "designation": "CC-295 Kingfisher",
+      "designationEn": "Airbus CC-295 Kingfisher",
+      "status": "in-service",
+      "summary": "加拿大皇家空军搜索救援型，基于 C-295W，订购 16 架；2020 年起交付，2025 年 5 月投入作战使用。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "2020"
+    },
+    {
+      "id": "c-295-isr",
+      "designation": "C-295 ISR / AC-295",
+      "designationEn": "CASA C-295 ISR / AC-295 gunship",
+      "status": "in-service",
+      "summary": "武装 ISR/炮艇型，可装 12.7 mm 机枪、小口径机关炮、火箭发射器、激光制导炸弹和反坦克导弹；沙特等国采购了带机枪的武装构型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "2017"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Airbus C295",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_C295",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "CASA C-295",
+      "publisher": "Wikipedia (Español)",
+      "url": "https://es.wikipedia.org/wiki/CASA_C-295",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

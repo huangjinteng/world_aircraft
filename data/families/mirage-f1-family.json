@@ -1,0 +1,141 @@
+{
+  "id": "mirage-f1-family",
+  "name": {
+    "zh": "达索 Mirage F1 家族",
+    "en": "Dassault Mirage F1 family"
+  },
+  "aliases": [
+    "Mirage F1 family",
+    "Mirage F1 系列",
+    "幻影 F1 家族",
+    "Mirage F1"
+  ],
+  "summary": "达索在 Mirage III 之后发展的常规布局战斗机家族。1966 年原型首飞，1970 年代起发展出法国 F1C 截击型、F1B 教练型、F1CR 侦察型和 F1CT 攻击型，以及 F1E、F1AZ/F1CZ、F1M、MF2000 等出口/升级型；法国于 2014 年退役全部 F1，部分出口改型仍在服役。",
+  "timeline": [
+    {
+      "id": "mirage-f1-prototype",
+      "designation": "Mirage F1 原型（F1-01）",
+      "designationEn": "Dassault Mirage F1 prototype",
+      "year": "1966",
+      "status": "prototype",
+      "summary": "1966 年 12 月 23 日首飞，装 Atar 9K 系列发动机和常规后掠上单翼；F1 最初作为 Mirage III 的后继，1960 年代末被法国空军选用。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "mirage-f1-c",
+      "designation": "Mirage F1C",
+      "designationEn": "Dassault Mirage F1C",
+      "year": "1973",
+      "status": "retired",
+      "aircraftId": "mirage-f1-c",
+      "summary": "法国空军全天候截击型，首架生产型 1973 年 2 月 15 日首飞、1974 年 3 月 14 日交付；装 Cyrano IV 雷达、R.530/R.550 导弹，法国 F1C 于 1994 年退役，出口改型仍在部分国家使用。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ]
+    },
+    {
+      "id": "mirage-f1-b",
+      "designation": "Mirage F1B",
+      "designationEn": "Dassault Mirage F1B",
+      "status": "retired",
+      "summary": "并列双座教练型，保留截击作战能力；法国以及伊拉克、约旦、利比亚等出口用户使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mirage-f1-cr",
+      "designation": "Mirage F1CR",
+      "designationEn": "Dassault Mirage F1CR",
+      "year": "1983",
+      "status": "retired",
+      "summary": "法国空军的战术侦察型，机腹挂载侦察吊舱并保留部分自卫武器；1980 年代服役，2014 年随法国 F1 家族全部退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mirage-f1-ct",
+      "designation": "Mirage F1CT",
+      "designationEn": "Dassault Mirage F1CT",
+      "status": "retired",
+      "summary": "由 F1C-200 升级的对地攻击型，用于替换 Mirage IIIE 的近距离支援任务；2014 年随法国 F1 家族全部退役。",
+      "sourceIds": [
+        "f1",
+        "f4"
+      ]
+    },
+    {
+      "id": "mirage-f1-az",
+      "designation": "Mirage F1AZ / F1CZ",
+      "designationEn": "Dassault Mirage F1AZ / F1CZ",
+      "year": "1975",
+      "status": "retired",
+      "summary": "南非的出口改型：F1AZ 为对地攻击型，F1CZ 为截击型；1970 年代中期交付，参加过边境战争，后全部退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mirage-f1-m",
+      "designation": "Mirage F1M",
+      "designationEn": "Dassault Mirage F1M",
+      "status": "retired",
+      "summary": "西班牙 F1CE/F1EE/F1BE 的现代化升级型，换装新航电和电子战设备；西班牙于 2013 年退役全部 F1M。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mirage-f1-mf2000",
+      "designation": "Mirage F1 MF2000",
+      "designationEn": "Dassault Mirage F1 MF2000",
+      "status": "in-service",
+      "summary": "摩洛哥 F1CH/F1EH 的深度升级型，由 Aerosud 与 Thales 等实施，换装 RC400 雷达和 ICMS 等航电，部分飞机仍在摩洛哥服役。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Dassault Mirage F1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Dassault Mirage F1",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Mirage F1: origins, characteristics and performance data",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-f1/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "Mirage F1 C",
+      "publisher": "CAEA (Centre d'Accueil de l'Armée de l'air)",
+      "url": "https://www.caea.fr/avions/mirage-f1/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

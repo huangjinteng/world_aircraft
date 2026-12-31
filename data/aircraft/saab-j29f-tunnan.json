@@ -1,0 +1,318 @@
+{
+  "id": "saab-j29f-tunnan",
+  "familyId": "j-29-family",
+  "name": {
+    "zh": "Saab J 29F“圆桶”",
+    "en": "Saab J 29F Tunnan",
+    "aliases": [
+      "J 29F",
+      "Saab 29",
+      "Tunnan",
+      "Flygande Tunnan",
+      "圆桶",
+      "飞行圆桶"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "se"
+  ],
+  "organizations": [
+    {
+      "id": "saab",
+      "role": "prime",
+      "note": "萨博研制并生产；J 29F 由 J 29B/E 在萨博和林雪平工厂改装。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1954-03-20",
+  "introduced": "1955-02",
+  "retired": "1976-08",
+  "summary": "Saab J 29F“圆桶”是瑞典萨博研制的后掠翼喷气战斗机家族的最终量产改型，1954 年 3 月由 J 29B/E 改装而成，1955 年起交付。它换装带瑞典加力燃烧室的 RM 2B 发动机，保留四门 20 毫米机炮，并可挂火箭、炸弹及 Rb 24（AIM-9B）导弹；瑞典空军 1960 年代起逐步将其转为对地攻击和训练用途，1976 年退出军用，奥地利使用的 30 架服役至 1972 年。",
+  "overview": [
+    {
+      "text": "萨博从 1945 年末的 JxR/R 1001 方案起步研制瑞典第一种自行设计的喷气战斗机，借助德国后掠翼资料确定 25° 后掠薄翼，1948 年 9 月 1 日原型首飞。J 29A/B/E 等型自 1951 年起交付，至 1956 年共建造 661 架，是萨博产量最大的机型。J 29F 由 J 29B 和 J 29E 改装，采用带锯齿前缘的 E 型机翼和 RM 2B 加力发动机，1954 年 3 月 20 日首飞，1955 年 2 月至 1958 年 12 月共完成 308 架改装。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "“圆桶”采用圆截面机身、中单翼和机头进气，座舱布置在进气道上方；机翼较薄，主起落架收入机身以适应简易跑道。固定武器为四门 20 mm akan m/47C（Hispano Mk V）机炮，每门 180 发；机翼下有 8 个内侧挂架，另有两个外侧挂架用于副油箱或燃烧弹，德文资料给出 8 个挂架最大载弹量 1,000 千克。可挂武器包括 75–180 毫米系列火箭、200 千克燃烧弹，以及从 1963 年起使用的 Rb 24（AIM-9B）红外空空导弹。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "J 29 在瑞典服役至 1960 年代后期，部分飞机继续作为靶机拖曳和电子战训练平台使用到 1976 年；1954 年 J 29B 曾以 977 千米/小时创造 500 千米闭合航线世界速度纪录。1961–1964 年，瑞典 J 29B 参加了联合国刚果维和行动。瑞典共向奥地利出售 30 架 J 29F，后者使用至 1972 年（德文维基记为 1973 年），如今仅有 SE-DXB 等极少数飞机保持适航或公开展出。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗机",
+    "喷气式战斗机",
+    "后掠翼",
+    "Saab 29",
+    "Tunnan",
+    "圆桶",
+    "冷战"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 10.23,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 11,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.75,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 24.15,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 4845,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 8375,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1060,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1100,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 32.1,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由最大速度、航程和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Svenska Flygmotor RM2B（de Havilland Ghost 许可生产，装瑞典自增加力燃烧室）",
+      "type": "带加力燃烧室的离心式涡轮喷气发动机",
+      "thrustDry": {
+        "value": 21.1,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 27.58,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "RM 2B 的加力燃烧室由瑞典自行研制；J 29A 使用不带加力的 RM 2，J 29F 使用 RM 2B。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（液压助力）",
+    "features": [
+      "后掠中单翼；J 29E/F 采用锯齿前缘以改善高速特性",
+      "液压操纵副翼、起落架和襟翼",
+      "常规机械式方向舵与升降舵"
+    ],
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；机翼较薄，主起落架收入机身，可在简易跑道起降。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "德文维基所列 8 个外挂点的最大载弹量；不含两个外侧副油箱/燃烧弹挂架。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "hardpoints": 8,
+    "gun": "4× 20 mm akan m/47C（Hispano Mk V 许可生产）机炮，每门 180 发。",
+    "weapons": [
+      {
+        "weaponId": "aim-9b-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "瑞典编号 Rb 24；J 29F 自 1963 年起可在第 3 挂架携带，通常为 2 枚。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "notes": "J 29F 以四门 20 毫米机炮为主要固定武器；1960 年代起增配 Rb 24（AIM-9B）空空导弹，因此这里列出该弹。其 75–180 毫米火箭、200/600 千克燃烧弹和副油箱未以对应的瑞典型号收入武器目录，故未逐项列出；8 个内侧挂架之外另有 2 个外侧副油箱/燃烧弹挂架。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/saab-j29f-tunnan/hero.jpg",
+      "width": 3250,
+      "height": 1725,
+      "alt": "保存在瑞典的 J 29F“圆桶”（SE-DXB）在 2025 年进行飞行表演",
+      "caption": "2025 年 8 月 16 日，瑞典 J 29F“圆桶”（原编号 29670，现注册号 SE-DXB）在卡尔斯塔德进行飞行表演。",
+      "author": "TunaFish Spotting",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_J_29F_Tunnan_29670_SE-DXB_p%C3%A5_uppvisning_i_Karlstad_2025_(cropped).jpg",
+      "sourceTitle": "File:Saab J 29F Tunnan 29670 SE-DXB på uppvisning i Karlstad 2025 (cropped).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/saab-j29f-tunnan/flight.jpg",
+      "width": 3872,
+      "height": 2592,
+      "alt": "瑞典空军历史飞行队的 J 29F“圆桶”在 2013 年沃丁顿航展上",
+      "caption": "2013 年 7 月，瑞典空军历史飞行队（Swedish Air Force Historic Flight）的 J 29F“圆桶”在沃丁顿国际航展上。",
+      "author": "John5199",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_J29_Tunnan%2C_Swedish_Air_Force._Waddington_Airshow_2013.jpg",
+      "sourceTitle": "File:Saab J29 Tunnan, Swedish Air Force. Waddington Airshow 2013.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Saab 29 Tunnan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_29_Tunnan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Saab 29 Tunnan",
+      "publisher": "Wikipedia（瑞典语）",
+      "url": "https://sv.wikipedia.org/wiki/Saab_29_Tunnan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Saab 29",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Saab_29",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

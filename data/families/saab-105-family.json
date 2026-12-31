@@ -1,0 +1,118 @@
+{
+  "id": "saab-105-family",
+  "name": {
+    "zh": "Saab 105 / SK 60 系列",
+    "en": "Saab 105 / SK 60 family"
+  },
+  "aliases": [
+    "Saab 105",
+    "SK 60",
+    "Sk 60",
+    "Saab 105Ö",
+    "Team 60"
+  ],
+  "summary": "瑞典萨博研制的双发轻型喷气教练/多用途飞机家族，瑞典空军编号 SK 60；1963 年首飞，衍生出 SK 60A 教练型、B/C 攻击/侦察型、D/E 联络型、出口奥地利的 105Ö 以及换装 FJ44 发动机的 SK 60W，瑞典机队于 2024 年退役。",
+  "timeline": [
+    {
+      "id": "saab-105-prototype",
+      "designation": "Saab 105 原型机",
+      "designationEn": "Saab 105 prototype",
+      "year": "1963",
+      "status": "prototype",
+      "summary": "萨博自筹资金研制的原型，1963 年 6 月 29 日首飞，共 2 架；采用两台 Turbomeca Aubisque 涡扇和并列双座，为瑞典空军 SK 60 奠定基础。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "sk-60a",
+      "designation": "Saab 105 / SK 60（SK 60A）",
+      "designationEn": "Saab SK 60A",
+      "year": "1967",
+      "status": "retired",
+      "aircraftId": "saab-105",
+      "summary": "SK 60A 双座教练/联络型，瑞典空军共接收 149 架；1967 年 7 月开始喷气飞行训练，替代 J 28C“吸血鬼”。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "saab-105oe",
+      "designation": "Saab 105Ö",
+      "designationEn": "Saab 105Ö (Saab 105OE)",
+      "year": "1970",
+      "status": "retired",
+      "summary": "奥地利出口型，基于 105XT，换装通用电气 J85-17B 并加强机翼；1970 年 7 月首架交付，1970–1972 年共 40 架，2020 年 12 月退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "sk-60b-c",
+      "designation": "SK 60B / SK 60C",
+      "designationEn": "Saab SK 60B / SK 60C",
+      "status": "retired",
+      "summary": "由 SK 60A 改装的轻型攻击型（SK 60B，带新武器瞄准具）和攻击/侦察型（SK 60C，加长机鼻装相机，共 1 架新造和 29 架改装）；可挂机炮吊舱、火箭、炸弹和 AIM-9 导弹。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "sk-60d-e",
+      "designation": "SK 60D / SK 60E",
+      "designationEn": "Saab SK 60D / SK 60E",
+      "status": "retired",
+      "summary": "1970 年代中期由 SK 60A 改装的四座联络型，拆除弹射座椅后加装两个座位；SK 60D 用于联络运输（10 架），SK 60E 配民用仪表用于预备役飞行员训练，后转作联络机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "sk-60w",
+      "designation": "SK 60W",
+      "designationEn": "Saab SK 60W",
+      "year": "1995",
+      "status": "retired",
+      "summary": "换装两台 Williams Rolls FJ44（RM 15）涡扇和数字发动机控制的升级型，1995 年 8 月首飞，1990 年代后期约 115 架 SK 60A/B/C 改装；随瑞典机队于 2024 年 6 月 18 日退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "sk-60-retirement",
+      "designation": "SK 60 退役",
+      "designationEn": "SK 60 retirement",
+      "year": "2024",
+      "status": "retired",
+      "summary": "瑞典空军 SK 60 机队 2024 年 6 月 18 日正式退役，结束 57 年服役；初级训练改由 Grob G 120TP 承担，高级训练转由“鹰狮”承担。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Saab 105",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_105",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Saab 105",
+      "publisher": "Wikipedia（瑞典语）",
+      "url": "https://sv.wikipedia.org/wiki/Saab_105",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

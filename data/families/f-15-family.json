@@ -48,6 +48,7 @@
       "designationEn": "Mitsubishi F-15J Eagle",
       "year": "1981",
       "status": "in-service",
+      "aircraftId": "mitsubishi-f-15j",
       "summary": "日本航空自卫队许可生产型，1981 年首飞并开始交付；三菱重工生产 139 架，另有 2 架美国制造，现正进行 AESA 雷达等升级。",
       "sourceIds": ["f1", "f8"]
     },

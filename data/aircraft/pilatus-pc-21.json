@@ -1,0 +1,285 @@
+{
+  "id": "pilatus-pc-21",
+  "familyId": "pc-21-family",
+  "name": {
+    "zh": "皮拉图斯 PC-21",
+    "en": "Pilatus PC-21",
+    "aliases": [
+      "PC-21",
+      "PC21",
+      "Pilatus PC-21"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "ch"
+  ],
+  "organizations": [
+    {
+      "id": "pilatus",
+      "role": "prime",
+      "note": "瑞士皮拉图斯飞机公司在施坦斯研制并总装。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2002-07-01",
+  "introduced": "2008",
+  "summary": "皮拉图斯 PC-21 是瑞士皮拉图斯公司研制的单发涡桨高级教练机，采用阶梯式串列双座、玻璃座舱和嵌入式模拟训练系统，2002 年 7 月首飞。它由 1,600 马力的 PT6A-68B 驱动，速度和滚转性能接近喷气教练机；自 2008 年起交付瑞士、新加坡等用户，至 2020 年代已装备十多个国家的空军或试飞机构，并继续获得西班牙、加拿大和印度尼西亚的订单。",
+  "overview": [
+    {
+      "text": "PC-21 的研制可追溯到 1997 年 11 月对改装 PC-7 Mk II 的试验，1999 年 1 月正式启动，2002 年 4 月 30 日首架原型机出厂、7 月 1 日首飞，2004 年 12 月取得瑞士民航适航证。2005 年 8 月首架预生产型首飞，2008 年起新加坡（首个出口用户，19 架）和瑞士等用户开始接收。至 2023 年春约有 244 架在役；西班牙在 2020 年和 2023 年分两批订购 40 架，加拿大于 2026 年以 CT-157“Siskin II”名义采购，印度尼西亚则在 2026 年 12 月签订 12 架改进型订单。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "飞机为单发涡桨、串列双座布局，装一台 PT6A-68B 和五叶哈泽尔螺旋桨，座舱增压并配分子筛供氧系统和 Martin-Baker CH16C 零高度零速度弹射座椅。液压助力副翼与扰流板、自动偏航补偿、数字式动力管理和抗过载系统使其具备接近喷气教练机的滚转和过载能力；座舱内三块大尺寸液晶显示器和前后座平视显示器构成全数字玻璃座舱，开放式任务系统可模拟雷达、电子战和武器投放。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "PC-21 主要承担基础、高级和任务管理训练，也用于试飞员培训。公开规格给出一台 1,200 kW 涡桨、最大速度 685 千米/小时、实用升限 11,580 米、航程 1,333 千米；机身预留 4 个翼下和 1 个机腹挂点，可承载最多 1,150 千克外挂，用于反叛乱等任务，但训练型通常不挂实弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "教练机",
+    "高级教练机",
+    "涡桨",
+    "玻璃座舱",
+    "Pilatus PC-21",
+    "皮拉图斯"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员在前、教员在后，阶梯式串列座舱。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座教练机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.233,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.108,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.74,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 15.221,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2270,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "特技构型最大起飞重量；正常构型为 4,250 kg，最大滑行重量 3,120 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 685,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 620,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "10,000 ft（3,048 m）高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1333,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11580,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 20.317,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "海平面。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 208,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由最大速度、巡航速度和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney Canada PT6A-68B",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 1200,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约 1,600 shp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "配五叶哈泽尔恒速螺旋桨，直径 2.39 m。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力常规操纵，数字式动力管理和自动驾驶",
+    "features": [
+      "液压助力副翼与扰流板，滚转速率约 200°/s",
+      "自动偏航补偿/抑制系统",
+      "数字式动力管理系统",
+      "全数字玻璃座舱、前后座平视显示器和自动驾驶",
+      "抗过载系统，特技过载限制 +8.0/−4.0 g"
+    ],
+    "note": "未采用电传飞控，通过液压助力、人机工效和数字发动机管理获得接近喷气教练机的操纵品质。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pilatus-pc-21/hero.jpg",
+      "width": 3000,
+      "height": 1999,
+      "alt": "澳大利亚空军 PC-21（A54-032）在 2023 年澳大利亚国际航展上起飞",
+      "caption": "2023 年 3 月，澳大利亚空军 PC-21（A54-032）在澳大利亚国际航展上起飞，为“Roulettes”表演队执行展示任务。",
+      "author": "Bidgee（Robert Myers）",
+      "license": {
+        "name": "CC BY-SA 3.0 AU",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Australian_Air_Force_(A54-032)_Pilatus_PC-21_taking_off_for_the_RAAF_Roulettes_display_at_the_2023_Australian_International_Airshow.jpg",
+      "sourceTitle": "File:Royal Australian Air Force (A54-032) Pilatus PC-21 taking off for the RAAF Roulettes display at the 2023 Australian International Airshow.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/pilatus-pc-21/flight.jpg",
+      "width": 768,
+      "height": 1024,
+      "alt": "两架皮拉图斯 PC-21 在帕耶讷航展上编队飞行",
+      "caption": "2004 年 9 月，两架皮拉图斯 PC-21 在瑞士帕耶讷航展（Air Payerne '04）上编队飞行。",
+      "author": "Daniel Baumgartner",
+      "license": {
+        "name": "CC BY-SA 2.5",
+        "url": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pilatus_pc-21_1.jpg",
+      "sourceTitle": "File:Pilatus pc-21 1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Pilatus PC-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pilatus_PC-21",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Pilatus PC-21",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Pilatus_PC-21",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

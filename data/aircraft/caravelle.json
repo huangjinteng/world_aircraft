@@ -1,0 +1,270 @@
+{
+  "id": "caravelle",
+  "familyId": "caravelle-family",
+  "name": {
+    "zh": "南方飞机 Caravelle III（SE 210）",
+    "en": "Sud Aviation Caravelle III (SE 210)",
+    "aliases": [
+      "Caravelle",
+      "Caravelle III",
+      "SE 210 Caravelle",
+      "卡拉维尔",
+      "Sud Aviation Caravelle"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "fr"
+  ],
+  "organizations": [
+    {
+      "id": "sud-aviation",
+      "role": "prime",
+      "note": "Sud Aviation（前身为 SNCASE）研制并生产；1970 年并入 Aérospatiale。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1959-12-30",
+  "introduced": "1960-04",
+  "summary": "Caravelle III 是法国南方飞机（Sud Aviation）SE 210「卡拉维尔」短程喷气客机的改进型，1959 年 12 月 30 日首飞、1960 年 4 月由 Alitalia 投入航线，共生产 78 架。它采用尾吊两台 Rolls-Royce Avon 涡喷、5 座一排客舱，标准载客 80 人，是 1960 年代欧洲最成功的喷气客机之一；整个 Caravelle 家族到 1972 年停产共生产 282 架。",
+  "overview": [
+    {
+      "text": "Caravelle 由法国 SNCASE（后并入 Sud Aviation）在 1950 年代研制，是世界上最早采用尾吊发动机布局的喷气客机之一，驾驶舱风挡设计又借鉴了 Comet。首架原型 1955 年 5 月 27 日首飞，1959 年 4 月 26 日由 SAS 投入定期航线；到 1972 年停产共生产 282 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Caravelle III 是 Caravelle I/IA 的改进型，换装 Rolls-Royce Avon RA-29 Mk.527/527B 发动机，1959 年 12 月 30 日首飞，1960 年 4 月由 Alitalia 投入航线；共生产 78 架，是早期型号中销量最大的。飞机采用 5 座一排布局，标准 80 座、高密度约 90–99 座，机长 32.01 m，翼展 34.3 m；两台 5,170 kgf 推力的 Avon 使其最大速度约 805 km/h，航程约 1,700 km。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "Caravelle 被法国航空、北欧航空、瑞士航空、芬兰航空、意大利航空等欧洲和非洲、南美用户使用；后期 10R/10B/11R 型改用 JT8D 涡扇，航程增至 2,800–3,400 km，12 型加长到 36.24 m、可载 140 人。最后一架在役的 Caravelle（10B）一直飞到 2005 年；法国、比利时、荷兰等地仍保存有展出机体。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "客机",
+    "喷气客机",
+    "尾吊发动机",
+    "法国",
+    "Caravelle",
+    "支线客机"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3
+    },
+    "passengers": {
+      "typical": 80,
+      "max": 99,
+      "note": "Caravelle III 标准 80 座；高密度或后期布局约 90–99 座，来源之间对最大座位数有差异。"
+    },
+    "notes": "5 座一排客舱布局；飞行机组 2–3 人（是否配随机工程师因运营方而异）。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 32.01,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 34.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 8.65,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Caravelle I/III/VI 的机高 8.65 m。"
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 46000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "note": "Caravelle III 常见最大起飞重量约 46 t；公开规格表列 I/III/VI 区间 43,500–51,000 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 805,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "note": "Caravelle III 最大速度约 805 km/h（Mach 0.75 量级）；另有资料将 746–845 km/h 列为 I/III/VI 的最大巡航速度区间。"
+    },
+    "range": {
+      "value": 1700,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "Caravelle III 航程约 1,700 km；公开规格表列 I/III/VI 区间 1,650–2,500 km。"
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Caravelle I/III/VI 升限区间 11,000–12,000 m。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Avon RA-29 Mk.527/527B",
+      "type": "涡轮喷气发动机",
+      "thrustDry": {
+        "value": 50.7,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台 5,170 kgf（约 50.7 kN）；Caravelle I 使用 Mk.522，VI 型使用 Mk.531。"
+      },
+      "note": "两台发动机吊挂在后机身两侧；后期 10R/10B/11R/12 型改用 Pratt & Whitney JT8D 涡扇。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式飞行操纵（液压助力）",
+    "features": [
+      "常规机械式主操纵面",
+      "液压助力",
+      "尾吊双发布局",
+      "无电传飞控"
+    ],
+    "note": "尾吊发动机使机翼保持干净并降低客舱噪声；副翼、升降舵和方向舵由常规液压助力系统驱动。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架收入机身两侧，前轮可转向。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/caravelle/hero.jpg",
+      "width": 1024,
+      "height": 681,
+      "alt": "法国航空 Caravelle III（F-BHRS）1968 年 8 月进近柏林-泰格尔机场",
+      "caption": "法国航空 Caravelle III（F-BHRS）1968 年 8 月进近柏林-泰格尔机场。",
+      "author": "Ralf Manteufel",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sud_SE-210_Caravelle_III,_F-BHRS,_Air_France_Manteufel-1.jpg",
+      "sourceTitle": "File:Sud SE-210 Caravelle III, F-BHRS, Air France Manteufel-1.jpg"
+    },
+    {
+      "id": "photo",
+      "type": "photo",
+      "src": "/media/aircraft/caravelle/photo.jpg",
+      "width": 1280,
+      "height": 895,
+      "alt": "北欧航空（SAS）Caravelle 于 1966 年 3 月从斯德哥尔摩-阿兰达机场起飞",
+      "caption": "北欧航空（SAS）Caravelle 于 1966 年 3 月从斯德哥尔摩-阿兰达机场起飞。",
+      "author": "Lars Söderström",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAS_Caravelle_Soderstrom-5.jpg",
+      "sourceTitle": "File:SAS Caravelle Soderstrom-5.jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/caravelle/cockpit.jpg",
+      "width": 1440,
+      "height": 1440,
+      "alt": "Caravelle 驾驶舱（荷兰 Aviodrome 博物馆）",
+      "caption": "Caravelle 驾驶舱（荷兰 Aviodrome 博物馆收藏的原 Transavia 机体），2009 年 4 月 21 日摄。",
+      "author": "MilborneOne",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravelle_cockpit.JPG",
+      "sourceTitle": "File:Caravelle cockpit.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Sud Aviation Caravelle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Sud-Aviation SE 210 Caravelle",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Sud-Aviation_SE_210_Caravelle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Sud-Aviation SE 210 Caravelle",
+      "publisher": "Wikipédia (sk)",
+      "url": "https://sk.wikipedia.org/wiki/Sud-Aviation_SE_210_Caravelle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

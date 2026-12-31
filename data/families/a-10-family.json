@@ -1,0 +1,92 @@
+{
+  "id": "a-10-family",
+  "name": {
+    "zh": "A-10“雷电”II 家族",
+    "en": "A-10 Thunderbolt II family"
+  },
+  "aliases": [
+    "A-10 系列",
+    "A-10 family",
+    "Thunderbolt II",
+    "Warthog",
+    "疣猪"
+  ],
+  "summary": "美国费尔柴尔德-共和研制的单座亚音速近距空中支援攻击机家族，以 GAU-8/A 30 毫米机炮、钛合金装甲座舱和长航时巡逻能力为核心，经历 YA-10A 原型、A-10A 批产型、YA-10B 双座试验型和 A-10C 精确交战升级型；未采用的 SPA-10 气象研究方案也出现在家族演进中。",
+  "timeline": [
+    {
+      "id": "ya-10a",
+      "designation": "YA-10A",
+      "designationEn": "Fairchild Republic YA-10A",
+      "year": "1972",
+      "status": "prototype",
+      "summary": "A-X 计划的原型，1972 年 5 月 10 日首飞，1973 年在与 YA-9A 的对比试飞后获选；共建造 2 架试飞原型和若干预生产/试验机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "a-10a",
+      "designation": "A-10A",
+      "designationEn": "Fairchild Republic A-10A Thunderbolt II",
+      "year": "1975",
+      "status": "retired",
+      "summary": "首种批产单座型，1975 年 10 月首架生产型试飞，1976 年 3 月开始交付；共交付 715 架（含原型和试验机），后全部升级为 A-10C 或退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ya-10b",
+      "designation": "YA-10B（N/AW）",
+      "designationEn": "Fairchild Republic YA-10B Night/Adverse Weather",
+      "year": "1979",
+      "status": "prototype",
+      "summary": "由 A-10A 原型改装的串列双座夜间/全天候攻击试验型，1979 年首飞并在爱德华兹空军基地进行飞行评估；空军未采购，仅 1 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "a-10c",
+      "designation": "A-10C",
+      "designationEn": "Fairchild Republic A-10C Thunderbolt II",
+      "year": "2005",
+      "status": "in-service",
+      "aircraftId": "a-10c",
+      "summary": "A-10A 的精确交战（Precision Engagement）升级型，2005 年 1 月 20 日首飞、2007 年 9 月具备初始作战能力；换装新火控、多功能显示器、Link 16 和精确弹药能力，2011 年完成 356 架改装。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "spa-10",
+      "designation": "SPA-10",
+      "designationEn": "SPA-10 (South Dakota School of Mines weather research A-10)",
+      "year": "2018",
+      "status": "cancelled",
+      "summary": "南达科他矿业理工提出将 A-10C 改装为气象研究机的方案，拟拆除军械和军用设备、换装民用发动机与仪器；2018 年因风险和成本取消，仅部分改装 1 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Fairchild Republic A-10 Thunderbolt II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "A-10 Thunderbolt II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/a-10/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

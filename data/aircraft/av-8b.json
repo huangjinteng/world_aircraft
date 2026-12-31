@@ -1,0 +1,427 @@
+{
+  "id": "av-8b",
+  "familyId": "harrier-family",
+  "name": {
+    "zh": "AV-8B“鹞”II",
+    "en": "McDonnell Douglas AV-8B Harrier II",
+    "aliases": [
+      "AV-8B",
+      "Harrier II",
+      "鹞II",
+      "AV-8B Harrier II",
+      "EAV-8B",
+      "Matador II"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "us",
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "mcdonnell-douglas",
+      "role": "prime",
+      "note": "美国麦道公司负责机体设计、总装和生产。"
+    },
+    {
+      "id": "bae-systems",
+      "role": "partner",
+      "note": "英国宇航（BAE Systems 前身）承担约 40% 机体工作份额。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1981-11-05",
+  "introduced": "1985-01",
+  "summary": "AV-8B“鹞”II 是麦克唐纳-道格拉斯与英国 BAE 合作研制的第二代垂直/短距起降攻击机，1981 年首飞、1985 年在美国海军陆战队服役。它采用矢量推力“飞马”发动机、复合材料机翼和 25 毫米机炮，可在两栖攻击舰和简易基地起降。美国海军陆战队于 2026 年 6 月退役最后一支 AV-8B 中队，意大利和西班牙海军仍在使用。",
+  "overview": [
+    {
+      "text": "AV-8B 是“鹞”式家族的第二代，由美国麦克唐纳-道格拉斯与英国霍克·西德利/BAE 在 AV-8A 基础上联合发展。1978 年 11 月 9 日，两架改装自 AV-8A 的 YAV-8B 首飞；1981 年 11 月 5 日首架全尺寸发展型 AV-8B 首飞，1983 年 12 月首架生产型交付，1985 年 1 月在美国海军陆战队服役。AV-8B 采用复合材料机翼、升高的座舱和重新设计的机身，共生产 337 架（不含原型），生产线于 2003 年关闭。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "AV-8B 以单台罗尔斯·罗伊斯“飞马”矢量推力涡扇发动机为动力，不依赖弹射器和拦阻索，可在两栖攻击舰、轻型航母、前沿简易机场和直升机甲板起降。机腹装 25 毫米 GAU-12 机炮吊舱，6 个翼下挂点和 1 个机腹挂点可带 4,200 kg 外挂，包括 Mk 82、GBU-12、AIM-9L、AGM-65、Hydra 70 和 AIM-120（Plus 型）；夜间攻击型加装前视红外，Plus 型换装 AN/APG-65 雷达，具备超视距空战能力。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "text": "美国海军陆战队是 AV-8B 最大用户，自 1985 年起使用，2026 年 6 月 3 日最后一支 VMA-223 中队举行落日仪式，标志其服役结束，由 F-35B 接替。意大利海军仍保留 AV-8B Plus 并计划与 F-35B 并行使用，西班牙海军的 EAV-8B“斗牛士”II 计划服役到 2032 年前后。该机也是英国 Harrier II（GR.5/7/9）的技术基础，但英国型号由 BAe 主导，不属于本档案的 AV-8B。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "垂直/短距起降",
+    "舰载攻击机",
+    "鹞II",
+    "Harrier II",
+    "AV-8B",
+    "美国海军陆战队",
+    "意大利海军",
+    "西班牙海军"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座攻击机；TAV-8B 双座教练型不在本档案范围"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.12,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.55,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 22.61,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "西班牙海军数据为 22.18 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 6340,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "西班牙海军列 6,336 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 14100,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "短距滑跑起飞 31,000 lb（约 14,100 kg）；垂直起飞约 9,415 kg（20,755 lb）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1083,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 0.9；西班牙海军列海平面 1,065 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2200,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3300,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 556,
+      "unit": "km",
+      "basis": "reported",
+      "note": "约 300 nmi；不同任务剖面差异较大。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15240,
+      "unit": "m",
+      "basis": "reported",
+      "note": "50,000 ft，西班牙海军公开值；其他资料约 13,100—16,000 m。",
+      "sourceIds": [
+        "s4"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 75,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约 14,700 ft/min。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 460.4,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.948,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce Pegasus F402-RR-408 (Mk 107)",
+      "type": "矢量推力涡扇发动机",
+      "thrustDry": {
+        "value": 105,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 23,500 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "四个旋转喷口可向下偏转，配合升力增强喷气襟翼实现垂直/短距起降。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力操纵，配矢量喷管和反应控制",
+    "features": [
+      "推力矢量喷管",
+      "悬停反应控制系统（RCS）",
+      "喷气襟翼增升",
+      "机械/液压操纵"
+    ],
+    "note": "AV-8B 未采用电传飞控；悬停和低速姿态控制依靠喷口偏转和机身首尾的反应喷嘴。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式；主起落架和鼻轮可收放，翼尖有辅助支撑轮；依靠矢量推力实现垂直/短距起降，无舰载拦阻钩。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 4200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "9,200 lb，为 7 个挂点的合计能力。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 7,
+    "gun": "1× 25 mm GAU-12“均衡者”五管转管机炮，机腹吊舱内 300 发",
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "Mk 82 500 lb 通用炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "gbu-12-paveway-ii",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "Paveway II 500 lb 激光制导炸弹，配合 LITENING 等瞄准吊舱。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "翼下挂架，最多 4 枚。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "AGM-65 E/F 型，最多 4 枚。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hydra-70",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "LAU-61/LAU-68 70 mm 火箭发射巢。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-120-amraam",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "仅雷达型 AV-8B Plus 可挂；基本型和夜间攻击型未装备。",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "weaponId": "gbu-38-jdam",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "500 lb 级 GPS/INS 制导炸弹，西班牙海军 AV-8B Plus 和美国海军陆战队升级型使用。",
+        "sourceIds": [
+          "s1",
+          "s4"
+        ]
+      }
+    ],
+    "notes": "7 个挂点（6 个翼下 + 1 个机腹），最大外挂 9,200 lb（4,200 kg）。AV-8B Plus 增设 AN/APG-65 雷达并可挂 AIM-120；AV-8B(NA) 夜间攻击型装前视红外但无雷达。",
+    "sourceIds": [
+      "s1",
+      "s4"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/av-8b/hero.jpg",
+      "width": 4595,
+      "height": 3063,
+      "alt": "AV-8B“鹞”II 攻击机在“黄蜂”号两栖攻击舰上降落",
+      "caption": "美国海军陆战队第 22 海军陆战远征队（加强）的 AV-8B 在“黄蜂”号两栖攻击舰上降落（2016 年 5 月 8 日摄）。",
+      "author": "Cpl. Ryan Coleman, 22nd MEU / U.S. Department of Defense Current Photos",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:160508-M-BE869-010_(27003557371).jpg",
+      "sourceTitle": "File:160508-M-BE869-010 (27003557371).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/av-8b/flight.jpg",
+      "width": 5760,
+      "height": 3840,
+      "alt": "AV-8B“鹞”II 攻击机从“黄蜂”号两栖攻击舰起飞",
+      "caption": "美国海军陆战队第 264 中型倾转旋翼机中队（加强）的 AV-8B 从“黄蜂”号两栖攻击舰起飞（2016 年 7 月 18 日摄）。",
+      "author": "Cpl. John A. Hamilton Jr., U.S. Marine Corps",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:160718-M-MK246-033_(28511126145).jpg",
+      "sourceTitle": "File:160718-M-MK246-033 (28511126145).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "McDonnell Douglas AV-8B Harrier II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "VMA-223 celebrates sundown as Marine Corps' final Harrier squadron",
+      "publisher": "U.S. Marine Corps (2nd Marine Aircraft Wing)",
+      "url": "https://www.marines.mil/News/News-Display/Article/4511422/vma-223-celebrates-sundown-as-marine-corps-final-harrier-squadron/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "同一款战机，缘何三种命运",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.mil.cn/wj_208604/16495039.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "9th Aircraft Squadron (AV-8B 'Harrier')",
+      "publisher": "Armada Española",
+      "url": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/buquesaeronaves/prefLang-en/01flotilla-aeronaves-aviones--029-escuadrilla-aeronaves-av-8-b-harrier-ii-plus",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

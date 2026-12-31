@@ -162,7 +162,7 @@
 
 ## 5. 武器 ID 白名单
 
-只能使用以下 ID。未列出的武器不要新建，可在记录备注里用文字补充，或留给后续维护。
+只能使用 `data/taxonomy/weapons.json` 中已存在的 ID（以该文件为准；截至 v0.7 共 107 种）。未登记的武器不要直接引用；如需新增，先在武器目录中补充名称、类别、来源等字段。下面列出常用条目，完整列表以武器目录为准。
 
 - 美国：`aim-9x-sidewinder`、`aim-9b-sidewinder`、`aim-9l-sidewinder`、`aim-120-amraam`、`aim-7e-sparrow`、`aim-7f-sparrow`、`aim-54a-phoenix`、`agm-88g-aargm`、`agm-84-harpoon`、`agm-158-jassm`、`agm-158c-lrasm`、`agm-154-jsow`、`agm-179-jagm`、`agm-114-hellfire`、`agm-65-maverick`、`agm-69-sram`、`agm-86b-alcm`、`gbu-31-jdam`、`gbu-32-jdam`、`gbu-38-jdam`、`gbu-39-sdb`、`gbu-57-mop`、`gbu-12-paveway-ii`、`b61-12`、`b83-1`、`b43`、`mk-82`、`m117`、`an-m64-500lb`、`an-m43-1000lb`、`hvar`、`hydra-70`
 - 俄罗斯/苏联：`r-73`、`r-77-1`、`r-27`、`r-60`、`kh-31`、`kh-59`、`kh-101`、`kh-102`、`kh-555`、`ks-10`、`fab-500`、`fab-250`、`ofab-100`、`9k121-vikhr`、`igla-s`、`s-8`、`kh-25`
@@ -172,6 +172,7 @@
 - 英国：`british-500lb-mc`
 - 日本：`japanese-250kg`
 - 土耳其：`mam-l`、`mam-c`、`cirit`
+- v0.6/v0.7 新增（示例）：`r-4`、`r-8`、`fab-50`、`r-530`、`r-550-magic`、`red-top`、`aam-3`、`aam-4`、`astra-mk1`、`python-5`、`aim-4-falcon`、`stinger`。
 
 ## 6. 家族文件
 

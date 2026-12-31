@@ -1,0 +1,376 @@
+{
+  "id": "tai-t-129",
+  "familyId": "t-129-family",
+  "name": {
+    "zh": "TAI T129 ATAK",
+    "en": "TAI T129 ATAK",
+    "aliases": [
+      "T129",
+      "T-129 ATAK",
+      "ATAK",
+      "T129A",
+      "T129B"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "tr"
+  ],
+  "organizations": [
+    {
+      "id": "turkish-aerospace-industries",
+      "role": "prime",
+      "note": "TAI 为总装和系统集成主承包商，负责任务航电、武器集成、飞行测试与出口。"
+    },
+    {
+      "id": "leonardo",
+      "role": "partner",
+      "note": "Leonardo（原 AgustaWestland）是 A129 平台的设计方和合作伙伴，提供技术转让与平台支持。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2009-09-28",
+  "introduced": "2014-04-22",
+  "summary": "T129 ATAK 是土耳其航空航天工业公司（TAI）与意大利 Leonardo（原 AgustaWestland）在 A129“猫鼬”基础上发展的双发、串列座舱、全天候武装/战术侦察直升机，针对炎热高原环境优化。首架原型 2009 年首飞，2014 年起交付土耳其部队，并已出口菲律宾、尼日利亚和索马里。",
+  "overview": [
+    {
+      "text": "T129 ATAK 是 TAI 与意大利 AgustaWestland（今 Leonardo）在 A129“猫鼬”基础上发展的双发串列座舱武装/战术侦察直升机。2007 年 3 月土耳其选定 AgustaWestland 合作，同年 9 月签署 51 架（另有 40 架选择权）合同，2008 年 6 月生效；TAI 负责总装、航电与武器集成，AgustaWestland 提供平台、技术转让和系统支持。首架原型 P1 于 2009 年 9 月 28 日在意大利首飞，土耳其总装的首架原型 P6 于 2011 年 8 月 17 日首飞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "T129 针对炎热高原环境优化，采用两具 LHTEC CTS800-4A 涡轴发动机（土耳其按许可生产）、五叶主旋翼、串列座舱和抗坠毁结构/油箱。航电包括 Aselsan ASELFLIR-300T 光电转塔、AVCI 头盔瞄准系统、任务计算机和电子战自卫套件；机头装 1 门 20 mm M197 三管机炮，短翼 4 个挂点，可挂 8 枚 UMTAS/L-UMTAS 反坦克导弹、16 枚 Cirit 70 mm 制导火箭、8 枚空射 Stinger 或 70 mm 非制导火箭。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "T129 于 2014 年 4 月起交付首批（T129A EDH 应急构型），9 架 EDH 至 2015 年 7 月全部交付，后续生产 T129B 多用途型，首架 T129B1 于 2015 年 11 月 18 日交付土耳其陆军。土耳其陆军、宪兵和警察部队均已装备；出口方面，菲律宾 6 架于 2024 年交付完毕，尼日利亚 2023 年起交付 6 架，索马里 2025 年接收 6 架，孟加拉国于 2026 年签署 6 架协议。由于美国对 CTS800 发动机出口许可的限制，土耳其正研制国产 TEI TS1400 发动机。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s6"
+      ]
+    }
+  ],
+  "tags": [
+    "武装直升机",
+    "攻击直升机",
+    "双发",
+    "串列座舱",
+    "土耳其",
+    "T129",
+    "ATAK",
+    "出口"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "两名机组：前座武器操作员、后座飞行员。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.54,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 11.9,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基规格（TAI 数据）：全长 14.54 m、高 3.4 m、主旋翼直径 11.9 m、旋翼面积 111.22 m²。土耳其语维基另列全长 13.64 m、高 3.96 m，数据存在差异。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2900,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "土耳其语维基列空重 2,900 kg；英文维基规格未列空重。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 5056,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "土耳其语维基列 5,000 kg；Vertipedia 列 T129A 最大起飞重量 5,000 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "土耳其语维基列最大武器载荷 1,200 kg，4 个挂点各约 300 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 281,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基标注为“最大巡航速度”；土耳其语维基列最大速度 278 km/h，Vertipedia 列 T129A 最大平飞速度 269 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 537,
+      "unit": "km",
+      "basis": "reported",
+      "note": "土耳其语维基列 561 km；Vertipedia 列最大航程 1,000 km（可能对应转场构型）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 4572,
+      "unit": "m",
+      "basis": "reported",
+      "note": "土耳其语维基列 6,096 m，存在明显分歧；Vertipedia 未列 T129A 实用升限。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 13.26,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "土耳其语维基列 14.0 m/s。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处依据公开速度、升限与航程参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "LHTEC CTS800-4A",
+      "type": "涡轮轴发动机",
+      "power": {
+        "value": 1024,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 1,024 kW（1,373 hp）；Vertipedia 列 T129A 额定 1,014 kW。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "LHTEC 为 Rolls-Royce 与 Honeywell 合资，土耳其由 TEI 按许可生产；后续计划换装国产 TEI TS1400。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "全数字四轴飞行控制系统",
+    "features": [
+      "四轴数字飞控",
+      "自动飞行控制",
+      "AVCI 头盔瞄准系统（武器随头瞄准线转动）"
+    ],
+    "notes": "土耳其语维基列“全数字四轴飞控”；英文维基描述 AVCI 头盔瞄准系统可与武器/传感器随动。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "notes": "不可收放后三点式（尾轮）起落架；Vertipedia 标注为不可收放轮式起落架，中文媒体称“后三点式”并称主起落架带两级液压减震支柱。",
+    "sourceIds": [
+      "s4",
+      "s5"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "土耳其语维基列最大武器载荷 1,200 kg（4 个挂点各约 300 kg）；英文维基列 4 个挂点。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "hardpoints": 4,
+    "gun": "1× 20 mm M197 三管机炮（500 发）",
+    "weapons": [
+      {
+        "weaponId": "cirit",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "70 mm Cirit 制导火箭，最多 16 枚（4×4）；T129B 的标准配置之一。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "weaponId": "stinger",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "T129 的空对空武器为机载型 Stinger（ATAS，Air-to-Air Stinger），公开资料列最多 8 枚；目录以 FIM-92 Stinger 条目对应。",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "notes": "T129B 公开挂载包括 UMTAS/L-UMTAS 反坦克导弹、Cirit、空射 Stinger（ATAS，目录以 stinger 条目对应）和 70 mm 非制导火箭；UMTAS 等未收录。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tai-t-129/hero.jpg",
+      "width": 5021,
+      "height": 3535,
+      "alt": "T129 ATAK 在 2018 年范堡罗国际航展上展出",
+      "caption": "土耳其 T129 ATAK 于 2018 年范堡罗国际航展上展出（P2 原型机）。",
+      "author": "Steve Lynes",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EGLF_-_TAI_T-129_Atak_-_P2_(28723994207).jpg",
+      "sourceTitle": "File:EGLF - TAI T-129 Atak - P2 (28723994207).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/tai-t-129/flight.jpg",
+      "width": 1672,
+      "height": 1254,
+      "alt": "T129 ATAK 在 2019 年巴黎航展进行飞行表演",
+      "caption": "T129 ATAK 在 2019 年巴黎航展进行飞行表演。",
+      "author": "New York-air",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T129_ATAK_24.jpg",
+      "sourceTitle": "File:T129 ATAK 24.jpg"
+    },
+    {
+      "id": "display",
+      "type": "photo",
+      "src": "/media/aircraft/tai-t-129/display.jpg",
+      "width": 4288,
+      "height": 2256,
+      "alt": "编号 1001 的 T129 在 2014 年范堡罗航展静态展示",
+      "caption": "编号 1001 的 T129 在 2014 年范堡罗航展静态展示。",
+      "author": "MilborneOne",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T-129-1001-FAR14-3651.JPG",
+      "sourceTitle": "File:T-129-1001-FAR14-3651.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TAI/AgustaWestland T129 ATAK",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/TAI%2FAgustaWestland_T129_ATAK",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393840039"
+    },
+    {
+      "id": "s2",
+      "title": "TUSAŞ T-129 Atak",
+      "publisher": "Wikipedia (Turkish)",
+      "url": "https://tr.wikipedia.org/wiki/TUSA%C5%9E_T-129_Atak",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "T129 ATAK – Brochure",
+      "publisher": "Turkish Aerospace Industries (TAI)",
+      "url": "https://www.tusas.com/content/files/uploads/200/06.%20Brochure%20-%20T129%20ATAK.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "AgustaWestland T129A",
+      "publisher": "Vertipedia – Vertical Flight Society",
+      "url": "https://vertipedia.vtol.org/aircraft/getAircraft?aircraftid=95",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s5",
+      "title": "土耳其武装直升机动力尴尬：美拒转让技术",
+      "publisher": "央视网（来源：中国新闻网）",
+      "url": "http://military.cntv.cn/2015/10/09/ARTI1444381337241488.shtml",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "T129 ATAK Multirole Combat Helicopter and MilDaR Fire Control Radar",
+      "publisher": "Defence Turkey",
+      "url": "https://defenceturkey.com/news/t129-atak-multirole-combat-helicopter-and-mildar-fire-control-radar",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

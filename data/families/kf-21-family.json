@@ -1,0 +1,81 @@
+{
+  "id": "kf-21-family",
+  "name": { "zh": "KAI KF-21“博拉梅”系列", "en": "KAI KF-21 Boramae family" },
+  "aliases": ["KF-21", "KF-21 Boramae", "Boramae", "보라매", "KF-X", "KF-21EX", "KF-21N"],
+  "summary": "韩国航空宇宙产业（KAI）与国防科学研究所（ADD）研制的双发 4.5 代战斗机家族，Block I 以制空为主，Block II 扩展多用途能力，Block III/KF-21EX 计划引入内置弹舱和更高隐身水平，另研究过舰载型和电子战型。",
+  "timeline": [
+    {
+      "id": "kf-21-prototype",
+      "designation": "KF-21 原型机",
+      "designationEn": "KAI KF-21 prototype",
+      "year": "2021",
+      "status": "prototype",
+      "summary": "首架原型机于 2021 年 4 月在泗川出厂，2022 年 7 月 19 日首飞；共制造 6 架原型机（4 架单座、2 架双座），2026 年 1 月完成约 1,600 架次的开发飞行试验。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "kf-21-block-1",
+      "designation": "KF-21 Block I",
+      "designationEn": "KF-21 Block I",
+      "year": "2024",
+      "status": "testing",
+      "aircraftId": "kai-kf-21",
+      "summary": "首批量产型，2024 年 7 月开始生产，韩国空军订购 40 架（2024 年 20 架、2025 年追加 20 架），首架于 2026 年 9 月 22 日交付第 156 战斗机中队；以空战为主，采用半隐身外形和半埋式挂架。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "kf-21-block-2",
+      "designation": "KF-21 Block II",
+      "designationEn": "KF-21 Block II",
+      "year": "2028",
+      "status": "planned",
+      "summary": "多用途改进型，与 Block I 机体基本相同，重点整合空对地、反舰武器和侦察能力；韩国空军计划在 2032 年前再装备 80 架，2028 年起开始部署。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "kf-21-block-3-ex",
+      "designation": "KF-21 Block III / KF-21EX",
+      "designationEn": "KF-21 Block III / KF-21EX",
+      "year": "2030",
+      "status": "planned",
+      "summary": "计划中的深度隐身型，拟增加内置弹舱、改进 AESA 雷达和隐身涂层，并换装国产发动机；目标是达到 5.5 代战斗机水平，具体服役时间尚未确定。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "kf-21n",
+      "designation": "KF-21N（舰载型）",
+      "designationEn": "KF-21N",
+      "year": "2022",
+      "status": "cancelled",
+      "summary": "2022 年公布的舰载型方案，机翼加大约 20%、可折叠，并加强起落架以适应弹射/滑跃起飞；韩国海军后来选择发展无人机指挥舰而非有人舰载战斗机航母，方案未获采购。",
+      "sourceIds": ["f1"]
+    },
+    {
+      "id": "kf-21ej",
+      "designation": "KF-21EJ（电子战型）",
+      "designationEn": "KF-21EJ",
+      "year": "2024",
+      "status": "planned",
+      "summary": "以双座 KF-21 为基础的伴随式电子战/干扰机方案，2024 年公开；计划在 2030 年代中期前交付约 20 架，用于压制敌防空雷达和干扰通信。",
+      "sourceIds": ["f1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "KAI KF-21 Boramae",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "KF-21 보라매",
+      "publisher": "Wikipedia (Korean)",
+      "url": "https://ko.wikipedia.org/wiki/KF-21_보라매",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

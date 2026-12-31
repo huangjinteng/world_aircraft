@@ -1,0 +1,334 @@
+{
+  "id": "aero-l-159",
+  "familyId": "l-159-family",
+  "name": {
+    "zh": "Aero L-159“阿尔卡”",
+    "en": "Aero L-159 ALCA",
+    "aliases": [
+      "L-159",
+      "L-159A",
+      "ALCA",
+      "Advanced Light Combat Aircraft",
+      "阿尔卡"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "cz"
+  ],
+  "organizations": [
+    {
+      "id": "aero-vodochody",
+      "role": "prime",
+      "note": "捷克 Aero Vodochody 研制生产，波音曾于 1998–2004 年作为战略合作伙伴。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1997-08",
+  "introduced": "2000-04-10",
+  "summary": "L-159 ALCA 是捷克 Aero Vodochody 在 L-59/L-39 基础上研制的亚音速轻型多用途战斗机，单座 L-159A 于 1997 年首飞、2000 年交付捷克空军。该机采用西方涡扇、航电和武器系统，执行对空、对地、侦察和近距支援任务，并以双座型承担战斗入门训练。",
+  "overview": [
+    {
+      "text": "1993 年，捷克军事专家提出以国产新机替换苏制战机；受预算限制，放弃超音速的 L-X 方案，转而以 L-39/L-59 为基础发展 L-159。捷克政府 1995 年订购 72 架 L-159A，1997 年 8 月首架两座原型机首飞（英文条目正文记 8 月 2 日，导言记 8 月 4 日），1998 年 8 月单座 L-159A 首飞，2000 年 4 月 10 日开始交付捷克空军。波音 1998 年成为战略合作伙伴，2004 年退出。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "L-159 沿用 L-39/59 的气动布局，但加强机体与座舱装甲，加长机头容纳 FIAR Grifo-L 脉冲多普勒雷达；装 1 台 28.2 kN 的 Honeywell/ITEC F124-GA-100 涡扇，机翼 6 个挂点加机腹 1 个挂点，共 7 个，最大外挂 2,340 kg。座舱采用 HOTAS 布局、平视显示器和多功能显示器，液压飞行操纵系统、Grifo-L 雷达、Sky Guardian 200 雷达告警接收机和干扰弹投放器构成主要内容。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "捷克空军最初接收 72 架，2003 年因预算缩减保留 24 架；部分库存机后来出售给伊拉克空军和 Draken International。伊拉克的 L-159A 曾用于打击“伊斯兰国”，Draken 的 L-159E 用作假想敌训练机。捷克文维基百科称 2025 年捷克空军保有 25 架 L-159，其中 20 架处于现役状态。2017 年 Aero 恢复生产并向伊拉克交付新造 L-159T1；双座型 L-159T1/T1+/T2 由单座机或新造机体改装，承担训练任务。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型战斗机",
+    "轻型攻击机",
+    "高级教练机",
+    "L-159",
+    "ALCA",
+    "捷克空军",
+    "fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1,
+      "note": "L-159A 单座；L-159B/T 系列为双座"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机构型，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.72,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.54,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含翼尖油箱",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.87,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 18.8,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 4350,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 8000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 936,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "不可超过速度 960 km/h",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1570,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 565,
+      "unit": "km",
+      "basis": "reported",
+      "note": "低-低-低剖面，带机炮吊舱、2 枚 Mk 82、2 枚 AIM-9 和 2 个 500 L 副油箱",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13200,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 62,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Honeywell/ITEC F124-GA-100",
+      "type": "无加力涡扇发动机",
+      "thrustDry": {
+        "value": 28.2,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "由两台独立的数字发动机控制单元调节，具备快速推力响应。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式飞行操纵系统（副翼、升降舵、襟翼液压作动）",
+    "features": [
+      "液压飞行操纵系统（承自 L-59 布局）",
+      "HOTAS 驾驶杆与油门杆布局",
+      "液压襟翼三档（收上、起飞 25°、着陆 44°）"
+    ],
+    "notes": "L-159 不是电传飞控机型；其操纵系统在 L-59 的液压飞行操纵系统基础上发展。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "可收放前三点式，前起落架摇臂前伸；机体可承受学员阶段的较重着陆，并可在草地跑道使用。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2340,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "7 个挂点的最大外挂能力",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 7,
+    "gun": "无内置机炮；可挂 1–3 具 ZVI PL-20“普拉门”2×20 mm 机炮吊舱",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "AIM-9L/M Sidewinder 近距空空导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "AGM-65“小牛”空地导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Mk 82 通用炸弹；同等条件下可挂 GBU-12/16 等制导炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "7 个挂点为每侧机翼 3 个加机腹 1 个；翼下外侧挂点用于空空导弹。规格栏另列 CRV7 70 mm 火箭弹巢、CBU-87 集束炸弹、GBU-12/16 激光制导炸弹以及“可装但未装”的 AIM-120 AMRAAM；CRV7、CBU-87、GBU-16 未列入本项目武器目录，故未写入 weapons。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/aero-l-159/hero.jpg",
+      "width": 1974,
+      "height": 1215,
+      "alt": "飞行中的捷克空军 L-159（6063）",
+      "caption": "捷克空军 L-159（编号 6063）飞行中（2011 年 11 月 21 日摄）。",
+      "author": "Milan Nykodym",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aero_L-159_(6063)_in_flight_(1).jpg",
+      "sourceTitle": "File:Aero L-159 (6063) in flight (1).jpg"
+    },
+    {
+      "id": "static",
+      "type": "photo",
+      "src": "/media/aircraft/aero-l-159/static.jpg",
+      "width": 2400,
+      "height": 1600,
+      "alt": "2009 年捷克国际航空展（CIAF）上的 L-159",
+      "caption": "捷克空军 L-159（6068）在 2009 年捷克国际航空展（CIAF，赫拉德茨-克拉洛韦）上与武器展品一同展示。",
+      "author": "Karelj",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CIAF_2009_Alca_L-159_1.jpg",
+      "sourceTitle": "File:CIAF 2009 Alca L-159 1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Aero L-159 ALCA",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_L-159_ALCA",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Aero L-159 ALCA",
+      "publisher": "Wikipedia",
+      "url": "https://cs.wikipedia.org/wiki/Aero_L-159_ALCA",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Lehký bojový letoun L-159",
+      "publisher": "Czech Ministry of Defence",
+      "url": "https://www.mo.gov.cz/scripts/detail.php?id=612",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

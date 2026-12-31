@@ -1,0 +1,372 @@
+{
+  "id": "english-electric-lightning-f6",
+  "familyId": "lightning-family",
+  "name": {
+    "zh": "英国电气 Lightning F.6",
+    "en": "English Electric Lightning F.6",
+    "aliases": [
+      "Lightning F.6",
+      "Lightning F6",
+      "BAC Lightning F.6",
+      "闪电 F.6",
+      "English Electric Lightning"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "english-electric",
+      "role": "prime",
+      "note": "English Electric 研制；1960 年并入英国飞机公司（BAC）后由 BAC 继续生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1965",
+  "introduced": "1966",
+  "retired": "1988",
+  "summary": "Lightning F.6 是英国电气「闪电」截击机的最终量产型，1965 年首飞、1966 年开始交付，1988 年随 RAF 退役。它装两台上下串联的 Avon 301R 加力涡喷，高空最大速度 Mach 2.27，爬升性能突出；武器为 2 枚 Red Top 空空导弹和两门 30 mm ADEN 机炮，航程有限但有翼上转场副油箱。",
+  "overview": [
+    {
+      "text": "Lightning 源于 English Electric 的 P.1 超音速研究机（1954 年首飞），是世界上第一种把两台发动机上下串联布置、以机头进气的高速截击机。它在 1959 年以 Lightning F.1 进入 RAF 服役，最终发展出航程和航电更完善的 F.6。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "F.6 于 1965 年出现，采用 Avon 301R 发动机、加大机腹副油箱和弯扭前缘机翼；机腹副油箱前部重新装回两门 30 mm ADEN 机炮，机翼上方增加可抛副油箱以提升转场航程。两台单台加力 16,360 lbf 的发动机使其能在约 2.8 分钟内从松开刹车爬升到 36,000 ft，并在 40,000 ft 高度达到 Mach 2.27（公开资料对极速有 Mach 2.0–2.27 的不同表述）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "F.6 的主要武器是 2 枚 Red Top 红外制导导弹和两门机炮，早期型和出口型亦可使用 Firestreak；机身两侧挂导弹，机翼上方挂点仅用于转场副油箱，没有对地挂载。F.6 先后装备第 74、56、11、5 等多个中队，1988 年随最后一批 RAF 闪电退役；出口型 F.53 曾在沙特阿拉伯和科威特服役。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "截击机",
+    "超音速",
+    "冷战",
+    "英国",
+    "Lightning",
+    "二代机"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座截击机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 16.84,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "55 ft 3 in（16.84 m）。"
+    },
+    "wingspan": {
+      "value": 10.62,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "34 ft 10 in（10.62 m）。"
+    },
+    "height": {
+      "value": 5.97,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "19 ft 7 in（5.97 m）。"
+    },
+    "wingArea": {
+      "value": 44.08,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "474.5 sq ft（44.08 m²）。"
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 14092,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "31,068 lb（14,092 kg），为含机炮、Red Top 导弹和弹药的零燃油重量；不含武器时为 27,759 lb（12,591 kg）。"
+    },
+    "maxTakeoff": {
+      "value": 20752,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "45,750 lb（20,752 kg）；超过 45,000 lb 时主轮轮胎为一次性使用。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2410,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Mach 2.27（约 40,000 ft 高空）；挂 Red Top 时公开使用限制约 Mach 2.0（36,000 ft）。"
+    },
+    "range": {
+      "value": 1367,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "最大航程亚音速截击剖面 738 nmi（1,367 km）；其最大航程截击半径为 370 nmi（685 km）。"
+    },
+    "combatRadius": {
+      "value": 250,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "超音速截击半径 135 nmi（250 km）。"
+    },
+    "ferryRange": {
+      "value": 1482,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "内部燃油 800 nmi（1,482 km）；带外部副油箱可达 1,100 nmi（2,037 km）。"
+    },
+    "serviceCeiling": {
+      "value": 18288,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "60,000 ft（18,288 m）；动升限 70,000 ft（21,336 m）。"
+    },
+    "rateOfClimb": {
+      "value": 101.6,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "20,000 ft/min（101.6 m/s），持续到 30,000 ft；轻装时可超过 22,000 ft/min。"
+    },
+    "wingLoading": {
+      "value": 371,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "76 lb/sq ft（371 kg/m²），挂 2 枚 Red Top、半油状态。"
+    },
+    "thrustToWeight": {
+      "value": 0.78,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "最大起飞重量状态约 0.78；轻装约 1.03。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、作战半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Avon 301R",
+      "type": "带加力燃烧室的涡轮喷气发动机",
+      "thrustDry": {
+        "value": 56.4,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台 12,690 lbf（56.4 kN）。"
+      },
+      "thrustAfterburner": {
+        "value": 72.8,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台加力 16,360 lbf（72.8 kN）。"
+      },
+      "note": "两台发动机上下串联布置，机头进气；F.6 还可在机翼上方挂转场副油箱。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力机械操纵（配增稳系统）",
+    "features": [
+      "常规机械式主操纵面",
+      "全动平尾",
+      "液压助力",
+      "无电传飞控"
+    ],
+    "note": "闪电采用后掠 60° 的机翼和全动平尾，未采用电传飞控；F.6 的机炮装在机腹副油箱前部。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；F.6 的机炮位于机腹副油箱前部。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "公开规格未列外部对地挂载；武器为机内两门机炮和两枚固定挂点空空导弹，故最大载弹量按 0 kg 记录。"
+    },
+    "hardpoints": 2,
+    "gun": "2× 30 mm ADEN 机炮（F.6 装于机腹副油箱前部）",
+    "weapons": [
+      {
+        "weaponId": "red-top",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "F.6 的标准空空武器为 2 枚 Red Top（机身两侧挂点）；早期型和出口型亦可挂 Firestreak，Firestreak 不在武器目录。"
+      }
+    ],
+    "notes": "机身两侧 2 个挂点各挂 1 枚 Red Top 或 Firestreak；机翼上方 2 个挂点仅用于 260 imp gal 转场副油箱。无对地/反舰挂载。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/english-electric-lightning-f6/hero.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "第 11 中队的 Lightning F.6 抵达 1976 年 IAT",
+      "caption": "第 11 中队 Lightning F.6 于 1976 年 7 月 30 日抵达 IAT；该机后售予南非 Thunder City，注册 ZU-BEW。",
+      "author": "Mike Freer - Touchdown-aviation",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Electric_Lightning_F6,_UK_-_Air_Force_AN2260192.jpg",
+      "sourceTitle": "File:English Electric Lightning F6, UK - Air Force AN2260192.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/english-electric-lightning-f6/flight.jpg",
+      "width": 2901,
+      "height": 1934,
+      "alt": "Lightning F.6（XS904，BQ）高速滑行后滑回",
+      "caption": "Lightning F.6（XS904，BQ）在 2012 年 Cold War Jets Day 完成高速滑行后滑回 Bruntingthorpe。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EE_Lightning_F6_XS904_BQ_(7173122840).jpg",
+      "sourceTitle": "File:EE Lightning F6 XS904 BQ (7173122840).jpg"
+    },
+    {
+      "id": "cockpit",
+      "type": "cockpit",
+      "src": "/media/aircraft/english-electric-lightning-f6/cockpit.jpg",
+      "width": 2769,
+      "height": 4085,
+      "alt": "Lightning F.6（XS922）座舱",
+      "caption": "Lightning F.6（XS922）座舱段，2011 年 RIAT 展出。",
+      "author": "Craig Sunter",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_EE_Lightning_Man_9_7_11_-_T.A.S_Fair_weekend_(5919467648).jpg",
+      "sourceTitle": "File:Cockpit EE Lightning Man 9 7 11 - T.A.S Fair weekend (5919467648).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "English Electric Lightning",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/English_Electric_Lightning",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "English Electric Lightning",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/English_Electric_Lightning",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Aircraft Photo of XR769 – English Electric Lightning F6, UK - Air Force",
+      "publisher": "AirHistory.net",
+      "url": "https://www.airhistory.net/photo/669676",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

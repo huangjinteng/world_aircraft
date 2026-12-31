@@ -1,0 +1,83 @@
+{
+  "id": "vinka-family",
+  "name": {
+    "zh": "Valmet L-70 Vinka 系列",
+    "en": "Valmet L-70 Vinka family"
+  },
+  "aliases": [
+    "Vinka",
+    "L-70",
+    "L-70 Vinka",
+    "Valmet Vinka",
+    "LEKO-70",
+    "L-70 Miltrainer"
+  ],
+  "summary": "芬兰瓦尔梅特公司研制的 L-70 Vinka 初级教练机家族，1975 年首飞、1980 年服役，共生产 30 架；全金属、固定前三点起落架、并列双座，长期作为芬兰空军初级教练机，2022 年退役，其涡轮改型发展为 L-90 Redigo。",
+  "timeline": [
+    {
+      "id": "leko-70-prototype",
+      "designation": "LEKO-70 原型机",
+      "designationEn": "Valmet LEKO-70 prototype",
+      "year": "1975",
+      "status": "prototype",
+      "summary": "原型 LEKO-70 于 1975 年 7 月 1 日在哈利机场首飞，由试飞员 Paavo Janhunen 驾驶；芬兰空军 1977 年 1 月下单 30 架，命名 Vinka。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "l-70-vinka",
+      "designation": "L-70 Vinka",
+      "designationEn": "Valmet L-70 Vinka",
+      "year": "1980",
+      "status": "retired",
+      "aircraftId": "valmet-vinka",
+      "summary": "生产型，1980 年 10 月 13 日进入芬兰空军服役，至 1982 年交付 30 架；主要在考哈瓦/于韦斯屈莱用于初级飞行训练，2022 年 9 月 1 日全部退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "l-70-miltrainer",
+      "designation": "L-70 Miltrainer",
+      "designationEn": "Valmet L-70 Miltrainer",
+      "status": "prototype",
+      "summary": "出口演示型，民用注册号 OH-VAA，曾以 L-70 Miltrainer 名义对外推销，未获订单；本档案照片中的两架均为此型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "l-80-tp-turbo-vinha",
+      "designation": "L-80 TP Turbo-Vinha",
+      "designationEn": "Valmet L-80 TP Turbo-Vinha",
+      "year": "1985",
+      "status": "prototype",
+      "summary": "涡轮螺旋桨改型，换装 360 shp Allison 250、新机翼和可收放起落架；原型 OH-VBB 于 1985 年 2 月 12 日首飞，同年 4 月 24 日坠毁，试飞员 Paavo Janhunen 遇难。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Valmet L-70 Vinka",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Valmet_L-70_Vinka",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Valmet L-70 Vinka",
+      "publisher": "Wikipedia（芬兰语）",
+      "url": "https://fi.wikipedia.org/wiki/Valmet_L-70_Vinka",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "c202-family",
+  "name": {
+    "zh": "马基 C.200 / C.202 / C.205 家族",
+    "en": "Macchi C.200 / C.202 / C.205 family"
+  },
+  "aliases": [
+    "Macchi C.202",
+    "Folgore",
+    "C.200",
+    "C.205 Veltro",
+    "马基战斗机"
+  ],
+  "summary": "意大利马基公司从 C.200 星形发动机战斗机发展出的液冷战斗机家族：C.202 换装 DB 601 并重新设计机身，C.205 换装 DB 605 并加强火力。它们是 1940 年代意大利皇家空军的主力战斗机系列。",
+  "timeline": [
+    {
+      "id": "c-200",
+      "designation": "C.200 Saetta",
+      "designationEn": "Macchi C.200 Saetta",
+      "status": "retired",
+      "summary": "马基 C.200“箭”，星形发动机的全金属战斗机，1937 年首飞，是 C.202 的机体、机翼和尾翼基础。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1937"
+    },
+    {
+      "id": "c-202",
+      "designation": "C.202 Folgore",
+      "designationEn": "Macchi C.202 Folgore",
+      "status": "retired",
+      "summary": "C.202“雷霆”，换装 DB 601/阿尔法·罗密欧 RA.1000 液冷发动机并采用流线型机身；1940 年 8 月 10 日首飞、1941 年 7 月服役，各厂共生产约 1,106 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1940",
+      "aircraftId": "macchi-c202"
+    },
+    {
+      "id": "c-202-cb",
+      "designation": "C.202CB",
+      "designationEn": "Macchi C.202CB",
+      "status": "retired",
+      "summary": "战斗轰炸型，翼下加挂 2 枚 50/100/160 kg 炸弹或副油箱；挂架在系列 XI 后出现，但实际很少使用。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1942"
+    },
+    {
+      "id": "c-202-ec",
+      "designation": "C.202EC",
+      "designationEn": "Macchi C.202EC",
+      "status": "prototype",
+      "summary": "“Esperimento Cannoni”实验型，翼下加装两门 20 mm MG 151 机炮；1943 年 5 月 12 日试飞，结果尚可但未量产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1943"
+    },
+    {
+      "id": "c-202-rf",
+      "designation": "C.202RF",
+      "designationEn": "Macchi C.202RF",
+      "status": "retired",
+      "summary": "照相侦察型，装相机执行侦察任务；产量很少，侦察任务随后由 C.205 承担。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1943"
+    },
+    {
+      "id": "c-205",
+      "designation": "C.205V Veltro",
+      "designationEn": "Macchi C.205V Veltro",
+      "status": "retired",
+      "summary": "C.205V“猎犬”，C.202 的发展型，换装 DB 605 发动机并在机翼装 2 门 20 mm MG 151 机炮；1942 年首飞，是意大利战时后期的重要战斗机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1942"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Macchi C.202 Folgore",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Macchi_C.202_Folgore",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Macchi M.C.202",
+      "publisher": "Wikipedia (Italiano)",
+      "url": "https://it.wikipedia.org/wiki/Macchi_M.C.202",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

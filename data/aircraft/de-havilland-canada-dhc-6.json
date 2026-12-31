@@ -1,0 +1,262 @@
+{
+  "id": "de-havilland-canada-dhc-6",
+  "familyId": "dhc-6-family",
+  "name": {
+    "zh": "de Havilland Canada DHC-6 Twin Otter",
+    "en": "de Havilland Canada DHC-6 Twin Otter",
+    "aliases": [
+      "DHC-6",
+      "Twin Otter",
+      "双水獭",
+      "DHC-6-300",
+      "UV-18A"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "ca"
+  ],
+  "organizations": [
+    {
+      "id": "de-havilland-canada",
+      "role": "prime",
+      "note": "原 de Havilland Canada 研制并生产；2006 年 Viking Air 收购型号合格证，2008 年恢复生产，后重新采用 De Havilland Canada 名称。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1965-05-20",
+  "introduced": "1966",
+  "summary": "de Havilland Canada DHC-6 Twin Otter 是加拿大研制的双发涡桨短距起降（STOL）通用运输机，1965 年 5 月首飞、1966 年投入服务。凭借上单翼、双发涡桨、固定前三点式起落架和可换装浮筒或雪橇的能力，它广泛用于岛屿与偏远地区客货运输、医疗后送和跳伞任务；生产几经中断与重启，至今仍在制造。",
+  "overview": [
+    {
+      "text": "Twin Otter 于 1964 年开始研制，作为 DHC-3 Otter 的双发替代型，首架于 1965 年 5 月 20 日首飞。Series 100 在 1966 年投入运营，随后发展出换装 PT6A-27 的 Series 200 和载重更大的 Series 300。de Havilland Canada 于 1965–1988 年间生产了约 844 架；Viking Air 2006 年买下型号合格证，2008 年以 Series 400 恢复生产，2023 年又推出配 Garmin 航电的 Classic 300-G。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "该机采用上单翼、固定前三点式长行程起落架和双套 PT6A 涡桨，Series 300 每台 620 shp，最多载客 20 人。大展弦比机翼和高升力装置赋予其出色的短距起降性能，使其能在海滩、雪地、草地和简易跑道起降；用户可选择浮筒、雪橇或常规轮胎起落架，并广泛用于通勤航空、货运、医疗后送、搜救和跳伞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Twin Otter 的军用型号包括美国陆军的 UV-18A（“金骑士”跳伞队）和美国空军的 UV-18B（空军学院第 98 飞行训练中队）。凭借 STOL 能力和可靠性，它至今仍是加拿大、马尔代夫、苏格兰等偏远地区航线的重要机型，Series 400 和 Classic 300-G 仍在生产。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "通用运输机",
+    "短距起降",
+    "STOL",
+    "双发涡桨",
+    "Twin Otter",
+    "DHC-6",
+    "加拿大"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 20,
+      "max": 20,
+      "note": "Series 300 载客 20 人；Series 400 为 19 人；通勤布局通常 18–20 座。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 15.77,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 19.81,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5.94,
+      "unit": "m",
+      "basis": "reported",
+      "note": "19 ft 6 in。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 39,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 3363,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "Series 300 空重 7,415 lb，折合约 3,363 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 5670,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "Series 300 最大起飞重量 12,500 lb，折合约 5,670 kg；军用 -400 型可达 14,000 lb。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 337,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Series 300/400 在 FL100 的最大巡航速度 182 kn（337 km/h）；公开资料通常以此作为该机的最大速度，未单列最大平飞速度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 7620,
+      "unit": "m",
+      "basis": "reported",
+      "note": "25,000 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 8.1,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "1,600 ft/min。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大巡航速度、升限与爬升率生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney Canada PT6A-27",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 620,
+        "unit": "hp",
+        "basis": "reported",
+        "note": "每台 620 shp（约 462 kW）；Series 100/200 用 PT6A-20，Series 400 用 PT6A-34（750 shp）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "Series 300 采用两台 PT6A-27 涡桨，可选装浮筒或雪橇起落架。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵",
+    "features": [
+      "机械式主操纵",
+      "气动配平片",
+      "高升力 STOL 机翼",
+      "双发涡桨"
+    ],
+    "note": "该机强调低速操控、短距起降和简易跑道适应性，未采用电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定前三点式起落架，长行程结构适应粗糙跑道；可换装浮筒或雪橇。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/de-havilland-canada-dhc-6/hero.jpg",
+      "width": 1400,
+      "height": 957,
+      "alt": "WinAir 的 de Havilland Canada DHC-6-300 Twin Otter 在圣巴泰勒米机场进近",
+      "caption": "WinAir 的 DHC-6-300 Twin Otter 在圣巴泰勒米机场进近。",
+      "author": "Timo Breidenstein",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WinAir_De_Havilland_Canada_DHC-6-300_Twin_Otter_Breidenstein.jpg",
+      "sourceTitle": "File:WinAir De Havilland Canada DHC-6-300 Twin Otter Breidenstein.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/de-havilland-canada-dhc-6/flight.jpg",
+      "width": 2561,
+      "height": 1016,
+      "alt": "Viking Air 首架 Series 400 Twin Otter（C-FDHT）于 2008 年 10 月 1 日在维多利亚国际机场首飞",
+      "caption": "Viking Air 生产的首架 Series 400 Twin Otter（C-FDHT）于 2008 年 10 月 1 日在维多利亚国际机场首飞。",
+      "author": "Paneuropean",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Flight_Twin_Otter_Series_400_C-FDHT_(cropped).jpg",
+      "sourceTitle": "File:First Flight Twin Otter Series 400 C-FDHT (cropped).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "De Havilland Canada DHC-6 Twin Otter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-6_Twin_Otter",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1387648041"
+    },
+    {
+      "id": "s2",
+      "title": "Twin Otter Classic 300-G",
+      "publisher": "De Havilland Canada",
+      "url": "https://dehavilland.com/twin-otter-classic-300-g/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

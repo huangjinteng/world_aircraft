@@ -1,0 +1,346 @@
+{
+  "id": "super-etendard",
+  "familyId": "super-etendard-family",
+  "name": {
+    "zh": "达索 Super Étendard（超军旗）",
+    "en": "Dassault-Breguet Super Étendard",
+    "aliases": [
+      "Super Étendard",
+      "Super Etendard",
+      "超军旗",
+      "SEM",
+      "Super Étendard Modernisé"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "fr"
+  ],
+  "organizations": [
+    {
+      "id": "dassault",
+      "role": "prime",
+      "note": "Dassault-Breguet（今 Dassault Aviation）研制并生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1974-10-28",
+  "introduced": "1978-06",
+  "retired": "2016-07-12",
+  "summary": "Super Étendard（超军旗）是达索-布雷盖在 Étendard IVM 基础上发展的舰载攻击机，1974 年 10 月 28 日首飞、1978 年 6 月起交付法国海军、2016 年 7 月 12 日退役。它装一台无加力 Atar 8K-50、Agave/Anemone 雷达和 UAT 任务计算机，主要武器为 AM39 Exocet 反舰导弹，并能挂 R.550 Magic 自卫；阿根廷海军曾于 1982 年马岛战争中用它发射 Exocet。",
+  "overview": [
+    {
+      "text": "Super Étendard 是 Dassault-Breguet 在 Étendard IVM 基础上发展的舰载攻击机，用来填补 Jaguar M 舰载型取消后的缺口。原型由一架改装 Étendard IVM 担任，1974 年 10 月 28 日首飞；法国海军在 1978 年 6 月开始接收，共订购 71 架，阿根廷另外订购 14 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "飞机采用单发两侧进气、后掠中单翼和可折叠机翼，装一台 49 kN 的 Atar 8K-50 无加力涡喷，机头 Agave 雷达配合 UAT-40 任务计算机可引导 AM39 Exocet 反舰导弹；固定武器为 2 门 30 mm DEFA 552 机炮，翼下可挂 R.550 Magic 自卫，并具备伙伴加油能力。1980 至 1990 年代，法国海军把 48 架升级为 Super Étendard Modernisé（SEM），换装 Anemone 雷达、UAT-90、夜视座舱，并增加 ASMP 核导弹和激光制导炸弹能力。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "法国海军的 Super Étendard 参加了黎巴嫩、科索沃、阿富汗、利比亚和叙利亚/伊拉克行动，2016 年 7 月 12 日全部退役。阿根廷的 Super Étendard 在 1982 年马岛战争中用 Exocet 攻击英国舰队，阿根廷最终于 2023 年 5 月退役全部该型机；伊拉克曾在 1983–1985 年租用 5 架用于波斯湾攻船作战。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "舰载攻击机",
+    "反舰攻击",
+    "法国海军",
+    "Exocet",
+    "Super Étendard",
+    "冷战"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座舰载攻击机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.31,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "机翼展开 9.6 m；折叠后宽度显著减小。"
+    },
+    "height": {
+      "value": 3.86,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 28.4,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 6500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 12000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1205,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "高空最大速度约 1,205 km/h；无加力发动机。"
+    },
+    "range": {
+      "value": 1820,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 850,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "带 1 枚 AM39 Exocet 与 1 个副油箱，Hi-Lo-Hi 剖面。"
+    },
+    "serviceCeiling": {
+      "value": 13700,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 100,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 423,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.77,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "空重状态约 0.77，最大起飞重量约 0.42。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、作战半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "SNECMA Atar 8K-50",
+      "type": "无加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 49,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台 49 kN（约 11,000 lbf）。"
+      },
+      "note": "无加力燃烧室，亚音速攻击机设计；两侧进气。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械操纵",
+    "features": [
+      "后掠中单翼",
+      "折叠机翼",
+      "舰载拦阻钩",
+      "无加力涡喷"
+    ],
+    "note": "机翼可折叠，前起落架带弹射附件，机尾配拦阻钩；未采用电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；前起落架带弹射附件，机尾配拦阻钩，机翼可折叠。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2100,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "6 个挂点合计最大 2,100 kg（4,600 lb）。"
+    },
+    "hardpoints": 6,
+    "gun": "2× 30 mm DEFA 552 机炮（每门 125 发）",
+    "weapons": [
+      {
+        "weaponId": "exocet-am39",
+        "roles": [
+          "anti-ship"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "1× AM39 Exocet 反舰导弹，由 Agave/Anemone 雷达引导，是 Super Étendard 的核心武器。"
+      },
+      {
+        "weaponId": "r-550-magic",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "2× R.550 Magic 用于自卫，挂在翼下挂架。"
+      }
+    ],
+    "notes": "公开规格还列出 ASMP 核巡航导弹、AS-30L、AN-52 核炸弹、SNEB 火箭弹和常规/激光制导炸弹；这些不在武器目录。4 个翼下挂点和 2 个机身下挂点合计 6 个。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/super-etendard/hero.jpg",
+      "width": 1080,
+      "height": 720,
+      "alt": "法国海军 Super Étendard 在 2005 年 RIAT 公开展示",
+      "caption": "法国海军 Super Étendard 在 2005 年 RIAT 公开展示（机翼挂载 Damocles 瞄准吊舱）。",
+      "author": "Tim Felce (Airwolfhound)",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Super_Etendard_-_RIAT_2005_(cropped).jpg",
+      "sourceTitle": "File:Super Etendard - RIAT 2005 (cropped).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/super-etendard/flight.jpg",
+      "width": 3000,
+      "height": 1962,
+      "alt": "5 架法国海军 Super Étendard 编队飞行并实施伙伴加油",
+      "caption": "1988 年「French Quarter」演习中，5 架法国海军 Super Étendard 编队飞行并实施伙伴加油。",
+      "author": "LCdr. Leenhouts, USN",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Super_Etendards_in_flight_and_refueling_1988.JPEG",
+      "sourceTitle": "File:Super Etendards in flight and refueling 1988.JPEG"
+    },
+    {
+      "id": "photo",
+      "type": "photo",
+      "src": "/media/aircraft/super-etendard/photo.jpg",
+      "width": 800,
+      "height": 478,
+      "alt": "阿根廷海军 Super Étendard（ARA 204）",
+      "caption": "阿根廷海军 Super Étendard（ARA 204）展示马岛战争战果标记，摄于 Comandante Espora 海军航空基地。",
+      "author": "Martin Otero",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Super_Etendard_ARA_204.jpg",
+      "sourceTitle": "File:Super Etendard ARA 204.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Dassault-Breguet Super Étendard",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Dassault Super-Étendard",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Dassault_Super-%C3%89tendard",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

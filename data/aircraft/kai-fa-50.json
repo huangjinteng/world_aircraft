@@ -1,0 +1,146 @@
+{
+  "id": "kai-fa-50",
+  "familyId": "fa-50-family",
+  "name": {
+    "zh": "KAI FA-50“战斗鹰”轻型战斗机",
+    "en": "KAI FA-50 Fighting Eagle",
+    "aliases": ["FA-50", "FA-50 Fighting Eagle", "FA-50PH", "FA-50GF", "FA-50PL", "FA-50M", "T-50IQ"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["kr"],
+  "organizations": [
+    {
+      "id": "korea-aerospace-industries",
+      "role": "prime",
+      "note": "韩国航空宇宙产业（KAI）为 FA-50 的主承包商和生产企业；T-50 系列最初与洛克希德·马丁合作研制。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2011-05-04",
+  "introduced": "2013",
+  "summary": "FA-50“战斗鹰”是韩国 KAI 在 T-50“金鹰”超音速教练机基础上研制的双座轻型战斗机/攻击机，2011 年首飞、2013 年开始交付韩国空军。它兼顾空战、对地攻击和战斗入门训练，已出口菲律宾、伊拉克、波兰和马来西亚，是韩国航空工业最成功的出口机型之一。",
+  "overview": [
+    {
+      "text": "FA-50 由 T-50“金鹰”高级教练机发展而来，保留了串列双座布局和大部分机体结构，但增加了内部燃油、战术数据链、EL/M-2032 多模式火控雷达和完整的武器管理系统。原型机于 2011 年 5 月 4 日首飞，2013 年 8 月开始交付韩国空军，2014 年 10 月第 1 个大队的 20 架达到实战部署状态，韩国共计采购 60 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "FA-50 装备 1 台通用电气 F404-GE-102 带加力涡扇发动机，最大速度约 Mach 1.5，采用三重冗余数字电传飞控。固定武装为 1 门 20 毫米 M197 三管机炮；全机 7 个外挂点可挂 AIM-9L/M 近距空空导弹、AGM-65“小牛”空地导弹、Mk 82 通用炸弹、GBU-31 JDAM 等武器。后续 Block 20/70 计划换装 AESA 雷达、加装空中受油探管和保形油箱，并整合 AIM-120、AIM-9X 等更先进的弹药。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "FA-50 的出口型包括菲律宾的 FA-50PH、伊拉克的 T-50IQ、波兰的 FA-50GF/FA-50PL 以及马来西亚的 FA-50M Block 20。菲律宾的 FA-50PH 自 2017 年起参加马拉维反恐作战，并在 2020 年的一次实弹演习中成功发射 AGM-65“小牛”导弹。KAI 还在推进单座 F-50 方案，计划 2028 年前完成研制。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "tags": ["轻型战斗机", "攻击机", "战斗入门训练", "超音速", "T-50衍生型", "韩国航空宇宙产业", "FA-50"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座，前座飞行员、后座学员或武器系统操作员。" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 13.14, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 9.45, "unit": "m", "basis": "reported", "note": "含翼尖导弹挂架。", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 4.94, "unit": "m", "basis": "reported", "note": "韩文 FA-50 条目数值；英文 T-50 条目为 4.82 m。", "sourceIds": ["s2"] },
+    "wingArea": { "value": 23.69, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 6454, "unit": "kg", "basis": "reported", "note": "韩文 FA-50 条目数值；英文 T-50 条目为 6,470 kg。", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 13500, "unit": "kg", "basis": "reported", "note": "韩文 FA-50 条目数值；英文 T-50 教练型为 10,722 kg。", "sourceIds": ["s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1840, "unit": "km/h", "basis": "reported", "note": "高空约 Mach 1.5；英文 T-50 规格数值。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 444, "unit": "km", "basis": "reported", "note": "带副油箱、2 枚 AIM-9 和 2 枚 AGM-65 的任务剖面。", "sourceIds": ["s2"] },
+    "range": { "value": 2592, "unit": "km", "basis": "reported", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 16764, "unit": "m", "basis": "reported", "note": "韩文 FA-50 条目数值；英文 T-50 条目为 14,630 m。", "sourceIds": ["s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、作战半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "General Electric F404-GE-102",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 53.07, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 78.7, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "note": "由三星 Techwin（现韩华）许可生产。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "三重冗余数字电传飞控（FBW）",
+    "features": ["三重冗余数字电传", "放宽静稳定性", "全权数字发动机控制（FADEC）"],
+    "notes": "T-50 系列是世界上最早采用三重冗余数字电传飞控的教练机之一，FA-50 沿用该设计。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 5400, "unit": "kg", "basis": "reported", "note": "英文 T-50 条目列 5,400 kg（12,000 lb）；韩文 FA-50 条目规格栏另印 9 吨，与其正文所述 5.4 吨限制不一致，本条取较保守且与英文条目一致的数值。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 7,
+    "gun": "1× 20 mm M197 三管机炮（205 发）",
+    "weapons": [
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "FA-50 可挂 AIM-9L/M 近距空空导弹。", "sourceIds": ["s1"] },
+      { "weaponId": "agm-65-maverick", "roles": ["air-to-ground", "anti-ship"], "integration": "integrated", "note": "韩国空军 2014 年进行过实弹发射；菲律宾 FA-50PH 也使用该弹执行对地与对海任务。", "sourceIds": ["s1"] },
+      { "weaponId": "mk-82", "roles": ["air-to-ground"], "integration": "integrated", "sourceIds": ["s1"] },
+      { "weaponId": "gbu-31-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "韩文资料列 FA-50 可挂 3 枚 2,000 磅级 GBU-31 JDAM。", "sourceIds": ["s1", "s2"] }
+    ],
+    "notes": "FA-50 还可使用 GBU-12、GBU-38 等制导炸弹；Block 20/70 计划整合 AIM-120 AMRAAM 和 AIM-9X Sidewinder，目前尚未在韩国现役 FA-50 上全面形成作战能力，故未列入。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kai-fa-50/hero.jpg",
+      "width": 5544,
+      "height": 3808,
+      "alt": "菲律宾空军 FA-50PH 轻型战斗机飞行",
+      "caption": "2024 年 8 月 9 日，菲律宾空军 FA-50PH 轻型战斗机（美国空军摄）。",
+      "author": "Senior Airman Mitchell Corley, U.S. Air Force",
+      "license": { "name": "Public domain" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philippine_Air_Force_FA-50PH.jpg",
+      "sourceTitle": "File:Philippine Air Force FA-50PH.jpg"
+    },
+    {
+      "id": "delivery",
+      "type": "photo",
+      "src": "/media/aircraft/kai-fa-50/delivery.jpg",
+      "width": 2500,
+      "height": 1663,
+      "alt": "韩国空军首架 FA-50 交付后降落",
+      "caption": "2013 年 8 月 21 日，韩国空军首架 FA-50“战斗鹰”在交付仪式后降落。",
+      "author": "Republic of Korea Air Force, Korea Aerospace Industries",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FA-50_Fighting_Eagle_First_delivery_1.jpg",
+      "sourceTitle": "File:FA-50 Fighting Eagle First delivery 1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "KAI T-50 Golden Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "FA-50 파이팅 이글",
+      "publisher": "Wikipedia (Korean)",
+      "url": "https://ko.wikipedia.org/wiki/FA-50_파이팅_이글",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

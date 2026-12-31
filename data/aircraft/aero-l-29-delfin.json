@@ -1,0 +1,263 @@
+{
+  "id": "aero-l-29-delfin",
+  "familyId": "l-29-family",
+  "name": {
+    "zh": "Aero L-29“海豚”",
+    "en": "Aero L-29 Delfín",
+    "aliases": [
+      "L-29",
+      "Delfín",
+      "Delfin",
+      "Maya",
+      "海豚"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "cs"
+  ],
+  "organizations": [
+    {
+      "id": "aero-vodochody",
+      "role": "prime",
+      "note": "捷克斯洛伐克 Aero Vodochody 研制；捷克文资料提及 Let Kunovice 也参与生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1959-04-05",
+  "introduced": "1963",
+  "summary": "L-29“海豚”是捷克斯洛伐克 Aero 研制的双座喷气教练机，1959 年首飞、1963 年开始批产，共生产约 3,600 架，曾是华约国家的标准喷气教练机。该机结构简单、维护方便，可在草地和土跑道起降，除教练外还可加装小型武器执行训练和对地任务；目前各国军队已基本退役，少量由民间运营。",
+  "overview": [
+    {
+      "text": "1950 年代末，苏联和捷克斯洛伐克都在寻找替代活塞教练机的喷气机型。Aero 在 Z. Rublič 和 K. Tomáš 主持下设计的 XL-29 于 1959 年 4 月 5 日首飞，原型装英国 Bristol Siddeley Viper 发动机，随后换装捷克 Motorlet M-701。1961 年，L-29 在莫尼诺与波兰 TS-11、苏联 Yak-30 对比试飞后胜出，成为华约标准教练机；1963 年开始批产，1974 年停产，产量约 3,600 架（捷克文条目称 3,665 架，其中约 2,650 架交付苏联）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "L-29 采用中单翼、翼根进气、T 形尾翼和单台 M-701 涡喷，襟翼与减速板由液压作动，主操纵为手动机械式。起落架为可收放前三点式，机体和起落架结构坚固，可在草地、沙地等未铺装场地使用。座舱为串列双座，教员位置略高，两具弹射座椅联动。翼下挂架可带机炮吊舱、100 kg 级炸弹或火箭，用于武器训练。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "L-29 曾是苏联空军数量最多的喷气教练机，并向华约及其他国家出口，包括埃及、叙利亚、印度尼西亚、尼日利亚和乌干达；在尼日利亚内战和第三次中东战争中曾有实战使用。冷战结束后，大量 L-29 流入私人市场并进行西方化改装，至今仍有极少数保持可飞状态。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气教练机",
+    "华约标准教练机",
+    "L-29",
+    "Delfín",
+    "Maya",
+    "教练机",
+    "trainer"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员与教员串列就座，教员位置略高"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座教练机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 10.81,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 10.29,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.13,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 19.8,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2280,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3280,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 655,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高度 5,000 m",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 894,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带副油箱",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 2755,
+      "unit": "ft/min",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Motorlet M-701c 500",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 1960,
+        "unit": "lbf",
+        "basis": "reported",
+        "note": "规格栏给 1,960 lbf（约 8.7 kN）",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "手动机械式主操纵，襟翼与减速板液压作动",
+    "features": [
+      "主飞行操纵为手动机械式",
+      "襟翼与减速板液压作动",
+      "串列双座，教员座椅略高",
+      "联动式双弹射座椅"
+    ],
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，结构加强，可在草地、沙地和土跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/aero-l-29-delfin/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "保存在立陶宛考纳斯机场的 L-29“海豚”",
+      "caption": "保存在立陶宛考纳斯 Aleksotas 机场的 L-29“海豚”（2008 年 7 月摄）。",
+      "author": "Dmitry A. Mottl",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aero_L-29.jpg",
+      "sourceTitle": "File:Aero L-29.jpg"
+    },
+    {
+      "id": "gallery",
+      "type": "photo",
+      "src": "/media/aircraft/aero-l-29-delfin/gallery.jpg",
+      "width": 2000,
+      "height": 1333,
+      "alt": "Classic Fighters 2015 上的 L-29 ZK-SSU",
+      "caption": "新西兰 Classic Fighters 2015 上的 L-29“海豚”ZK-SSU。",
+      "author": "Oren Rozen",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CF15_L-29_ZK-SSU_040415_03.jpg",
+      "sourceTitle": "File:CF15 L-29 ZK-SSU 040415 03.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Aero L-29 Delfín",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_L-29_Delf%C3%ADn",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Aero L-29 Delfín",
+      "publisher": "Wikipedia",
+      "url": "https://cs.wikipedia.org/wiki/Aero_L-29_Delf%C3%ADn",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

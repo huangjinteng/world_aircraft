@@ -1,0 +1,72 @@
+{
+  "id": "c-2-family",
+  "name": { "zh": "川崎 C-2 系列", "en": "Kawasaki C-2 family" },
+  "aliases": ["C-2", "XC-2", "C-X", "RC-2", "EC-2", "YCX"],
+  "summary": "日本川崎重工为航空自卫队研制的大型喷气式战术运输机家族，由 XC-2 原型机发展为 2016 年服役的 C-2，并衍生出 RC-2 电子侦察机和 EC-2 防区外电子战机；民用货机衍生型 YC-X 未继续推进。",
+  "timeline": [
+    {
+      "id": "xc-2",
+      "designation": "XC-2（C-X 原型机）",
+      "designationEn": "Kawasaki XC-2",
+      "year": "2010",
+      "status": "prototype",
+      "summary": "C-X 计划的原型机，2010 年 1 月 26 日在岐阜基地首飞，同年 3 月交付防卫省；首飞后正式改称 C-2。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "c-2",
+      "designation": "C-2",
+      "designationEn": "Kawasaki C-2",
+      "year": "2016",
+      "status": "in-service",
+      "aircraftId": "kawasaki-c-2",
+      "summary": "量产型大型战术运输机，2016 年 6 月正式服役，2017 年 3 月开发完成并开始交付美保基地第 403 飞行队；最大商载约 37.6 吨，2025 年 3 月末包括原型机在内约 17 架。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "rc-2",
+      "designation": "RC-2（电子情报侦察型）",
+      "designationEn": "Kawasaki RC-2",
+      "year": "2020",
+      "status": "in-service",
+      "summary": "由 C-2 试作 2 号机（18-1202）改装的电子情报收集机，2018 年 2 月首飞，2020 年 10 月正式配属入间基地电子作战群，用于替代 YS-11EB。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "ec-2",
+      "designation": "EC-2（防区外电子战型）",
+      "designationEn": "Kawasaki EC-2 Stand-Off Jammer",
+      "year": "2026",
+      "status": "testing",
+      "summary": "以 C-2 第 3 架量产机为基础发展的防区外电子战机，机头增加雷达罩、机身增加大型天线鼓包；2026 年 3 月 17 日首飞，计划 2027 年服役。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "yc-x",
+      "designation": "YC-X（民用货运型）",
+      "designationEn": "Kawasaki YC-X",
+      "year": "2007",
+      "status": "cancelled",
+      "summary": "基于 C-2 机体提出的民用大型货运机方案，规划最大商载约 37 吨，但因成本与型号合格证等问题未继续推进，2017 年前后事实中止。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Kawasaki C-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "C-2 (航空機・日本)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/C-2_(航空機・日本)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

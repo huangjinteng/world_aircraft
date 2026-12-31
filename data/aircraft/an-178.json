@@ -1,0 +1,278 @@
+{
+  "id": "an-178",
+  "familyId": "an-178-family",
+  "name": {
+    "zh": "安东诺夫 An-178",
+    "en": "Antonov An-178",
+    "aliases": [
+      "An-178",
+      "安-178",
+      "Ан-178"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "ua"
+  ],
+  "organizations": [
+    {
+      "id": "antonov",
+      "role": "prime",
+      "note": "乌克兰安东诺夫设计局自筹资金研制。"
+    }
+  ],
+  "status": "testing",
+  "firstFlight": "2015-05-07",
+  "summary": "An-178 是乌克兰安东诺夫在 An-158 客机基础上研制的短程中型军用运输机，2015 年 5 月 7 日首飞。该机采用两台 D-436-148FM 涡扇、上单翼和电传飞控，商载约 16–18 吨，可运输集装箱、车辆和人员；目前项目仍处于原型机和认证试验阶段，尚未形成批量交付。",
+  "overview": [
+    {
+      "text": "2009 年安东诺夫自筹资金启动 An-178 项目，目标是接替 An-12、An-26 和 An-32，并兼顾民用货运市场。2011 年完成详细设计，2015 年 4 月 16 日首架原型机出厂，5 月 7 日首飞，同年 7 月在巴黎航展亮相。2019 年乌克兰内务部订购 13 架，2021 年乌空军订购首批 3 架；2021 年 12 月首架国产化构型的 An-178-100R 完成制造，用于飞行认证试验。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "An-178 采用上单翼、T 形尾翼、翼梢小翼和全增压货舱。机身直径由 An-158 的约 3.35 m 加大到 3.9 m，货舱截面约 2.75 m × 2.75 m，可运输标准集装箱、车辆、最多约 90 名士兵或 70 名伞兵，也可执行医疗后送。飞控为双通道电传系统 FCS-A 与 FCS-B（各负责两个控制通道），保留应急机械钢索操纵；动力为 2 台 Progress D-436-148FM 涡扇，起落架为可收放前三点式，每侧主起落架为双轮小车。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "An-178 的销售通过订单和意向书推进，包括 2015 年沙特空军 30 架意向以及乌克兰的国内订单，但截至 2021 年底仅完成原型机和首架 An-178-100R，尚未开始批量交付。乌克兰语维基百科称 2020 年已开始批量生产，与英文条目和公开记录不一致，本档案按试验状态处理。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "运输机",
+    "中型运输机",
+    "安东诺夫",
+    "An-178",
+    "乌克兰",
+    "涡扇运输机",
+    "电传飞控",
+    "transport"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "军用运输机构型，人员运输能力计入 troops"
+    },
+    "troops": {
+      "typical": 70,
+      "max": 90,
+      "note": "规格栏列 90 名士兵或 70 名伞兵；设计段落另称最多 99 名步兵或 80 名伞兵"
+    },
+    "notes": "货舱可载 90 名士兵、70 名伞兵，或 48 副担架加 15 名坐姿伤员；另可配置 8 个医疗模块。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 32.23,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 30.57,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 9.57,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 52400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "规格栏给 51,000–52,400 kg，本档案取上限",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxLanding": {
+      "value": 47000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 16000,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "标准商载 16 t，超载构型 18 t；规格栏同时列出 12 t 与 16 t 两档",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 990,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 825,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3680,
+      "unit": "km",
+      "basis": "reported",
+      "note": "载 10 t 商载",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 5300,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12200,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、巡航速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Progress D-436-148FM",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 73.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "规格栏单台 16,534 lbf（约 73.5 kN）；正文称起飞推力 7,800 kgf、应急推力 8,580 kgf",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机吊挂于翼下，另装辅助动力装置。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "双通道电传飞控（FCS-A/FCS-B），带应急机械钢索备份",
+    "features": [
+      "FCS-A 与 FCS-B 各负责两个控制通道",
+      "副翼、扰流板、方向舵与升降舵电传操纵",
+      "应急机械钢索备份"
+    ],
+    "notes": "飞控由 FCS-A 和 FCS-B 两部分组成，各含两个控制通道；包括 4 块控制扰流板和 6 块减升/减速扰流板。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "wheelConfig": "每侧主起落架为双轮小车，前起落架为双轮",
+    "notes": "可收放前三点式，结构面向简易跑道起降设计。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/an-178/hero.jpg",
+      "width": 2241,
+      "height": 1494,
+      "alt": "2016 年柏林舍讷费尔德机场的 An-178（UR-EXP）",
+      "caption": "安东诺夫 An-178 原型机（UR-EXP，机身编号 313）在 2016 年柏林舍讷费尔德机场上空。",
+      "author": "André Gerwing",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonow_An-178_(UR-EXP)_2016-06-02_Andre_Gerwing_Collection_ID_002365.jpg",
+      "sourceTitle": "File:Antonow An-178 (UR-EXP) 2016-06-02 Andre Gerwing Collection ID 002365.jpg"
+    },
+    {
+      "id": "static",
+      "type": "photo",
+      "src": "/media/aircraft/an-178/static.jpg",
+      "width": 4096,
+      "height": 2734,
+      "alt": "2016 年 ILA 柏林航展期间的 An-178",
+      "caption": "An-178 原型机（UR-EXP，机身编号 313）在 2016 年 ILA 柏林航展期间飞行展示。",
+      "author": "Julian Herzog",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonov_An-178_UR-EXP_313_ILA_Berlin_2016_01.jpg",
+      "sourceTitle": "File:Antonov An-178 UR-EXP 313 ILA Berlin 2016 01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Antonov An-178",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-178",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Ан-178",
+      "publisher": "Wikipedia",
+      "url": "https://uk.wikipedia.org/wiki/%D0%90%D0%BD-178",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

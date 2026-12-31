@@ -1,0 +1,81 @@
+{
+  "id": "crj-family",
+  "name": {
+    "zh": "Bombardier CRJ700 系列",
+    "en": "Bombardier CRJ700 series"
+  },
+  "aliases": [
+    "CRJ Series",
+    "CRJ700 series",
+    "CRJ700/900/1000",
+    "CRJ550"
+  ],
+  "summary": "在 CRJ100/200 基础上发展的 70–100 座级双发支线喷气客机系列，包括 CRJ700、加长的 CRJ900/CRJ1000 以及为航企范围条款改型的 CRJ550 和 CRJ705。",
+  "timeline": [
+    {
+      "id": "crj700",
+      "designation": "CRJ700",
+      "designationEn": "Bombardier CRJ700",
+      "year": "1999",
+      "status": "in-service",
+      "aircraftId": "bombardier-crj-700",
+      "summary": "CRJ-X 计划的 70 座级基准型，1999 年 5 月 27 日首飞、2001 年由 Brit Air 投入运营；装两台 CF34-8C5B1，载客 68–78 人，生产持续到 2020 年。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "crj900",
+      "designation": "CRJ900",
+      "designationEn": "Bombardier CRJ900",
+      "year": "2001",
+      "status": "in-service",
+      "summary": "CRJ700 的机身加长型，2001 年 2 月 21 日首飞、2003 年投入运营；典型 76–90 座，装推力更大的 CF34-8C5，是 CRJ 系列中产量较大的支线机型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "crj1000",
+      "designation": "CRJ1000",
+      "designationEn": "Bombardier CRJ1000",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "进一步加长的 100 座级型，2008 年 2 月 28 日首飞、2010 年投入运营；换装 CF34-8C5A1 并采用新翼梢小翼，最多 104 座。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "crj550",
+      "designation": "CRJ550",
+      "designationEn": "Bombardier CRJ550",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "为符合美国航企范围条款而研制的 50 座 CRJ700 改型，2019 年公布并交付 United Express（GoJet）运营，采用新客舱布局。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Bombardier CRJ700 series",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bombardier_CRJ700_series",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1387519336"
+    },
+    {
+      "id": "f2",
+      "title": "CRJ Series",
+      "publisher": "MHI RJ Aviation ULC (MHIRJ)",
+      "url": "https://mhirj.com/en/products-and-services/crj-series",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

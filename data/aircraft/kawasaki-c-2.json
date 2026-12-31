@@ -1,0 +1,138 @@
+{
+  "id": "kawasaki-c-2",
+  "familyId": "c-2-family",
+  "name": {
+    "zh": "川崎 C-2 大型战术运输机",
+    "en": "Kawasaki C-2",
+    "aliases": ["C-2", "XC-2", "C-X", "川崎C-2", "Kawasaki C-2"]
+  },
+  "categoryId": "transport",
+  "countryIds": ["jp"],
+  "organizations": [
+    {
+      "id": "kawasaki",
+      "role": "prime",
+      "note": "川崎重工为 C-X 计划主承包商，负责总装；三菱重工与富士重工（现 SUBARU）等参与机体分担生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-01-26",
+  "introduced": "2016-06",
+  "summary": "川崎 C-2 是日本航空自卫队的双发喷气式大型战术运输机，用于接替 C-1 和部分 C-130H，2010 年首飞、2016 年正式服役。它采用高翼 T 尾、数字电传飞控和 GE CF6 涡扇发动机，最大商载约 37.6 吨，可在短跑道起降并执行洲际空运和人道救援任务。",
+  "overview": [
+    {
+      "text": "C-2 的前身是 2000 年前后启动的 C-X 计划，要求以燃气轮机动力实现比 C-1、C-130 更大的商载和更快的巡航速度，并具备飞往夏威夷的航程。2001 年川崎重工被选为主承包商，与 P-1 巡逻机并行研制，两机共用风挡、外翼、水平尾翼和多种系统。XC-2 原型机于 2010 年 1 月 26 日首飞，2016 年 6 月正式进入服役，2017 年 3 月 27 日开发完成；2022 年 3 月航空自卫队保有 14 架，2025 年 3 月末包括原型机在内约 17 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "C-2 采用双发高翼、T 尾布局，机体尺寸介于 C-130 与 C-17 之间，配两台 GE CF6-80C2K1F 涡扇发动机、数字电传飞控、六块大型液晶显示器和两台平视显示器。货舱长 15.65 米、宽 4 米、高 4 米，可载 8 块 463L 标准货盘、1 架 UH-60JA 直升机或 1 辆 16 式机动战斗车；官方规格给出的最大商载为 37.6 吨，在 32 吨和 36 吨商载下分别限制在 +2.5g 和 +2.25g。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "C-2 从 2017 年起交付美保基地第 403 飞行队，2021 年起装备入间基地第 402 飞行队，并多次执行海外空运、灾害救援和支援乌克兰等任务。由 C-2 改装的 RC-2 电子侦察机于 2020 年服役，EC-2 防区外电子战机于 2026 年 3 月 17 日首飞、计划 2027 年服役。川崎曾以 YC-X 名义向民用货运市场推销，但该计划已中止，C-2 的出口也未取得订单。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["军用运输机", "战略空运", "双发涡扇", "高翼T尾", "电传飞控", "川崎重工", "C-2"],
+  "occupancy": {
+    "crew": { "min": 3, "max": 3 },
+    "troops": { "max": 110, "note": "货舱可搭乘约 110 名人员；另有 2–5 个辅助座位。" },
+    "notes": "标准乘员为 2 名飞行员和 1 名装载长（loadmaster）。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 43.9, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 44.4, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 14.2, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingArea": { "value": 240, "unit": "m²", "basis": "reported", "sourceIds": ["s2"] }
+  },
+  "weights": {
+    "empty": { "value": 69000, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 141400, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "cargo": {
+    "maxPayload": { "value": 37600, "unit": "kg", "basis": "reported", "note": "32 吨（+2.5g）或 36 吨（+2.25g）载荷条件；公开规格列最大商载 37.6 吨。", "sourceIds": ["s1"] },
+    "notes": "货舱可容纳 8 块 463L 货盘，或 1 架 UH-60JA 直升机、1 辆 16 式机动战斗车。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "performance": {
+    "maxSpeed": { "value": 920, "unit": "km/h", "basis": "reported", "note": "约 Mach 0.82。", "sourceIds": ["s1"] },
+    "cruiseSpeed": { "value": 890, "unit": "km/h", "basis": "reported", "note": "约 Mach 0.80。", "sourceIds": ["s1"] },
+    "range": { "value": 7600, "unit": "km", "basis": "reported", "note": "载 20 吨货物。", "sourceIds": ["s1", "s2"] },
+    "ferryRange": { "value": 9800, "unit": "km", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 13100, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric CF6-80C2K1F",
+      "type": "涡扇发动机",
+      "thrustDry": { "value": 265.7, "unit": "kN", "basis": "reported", "note": "单台；日文资料约 22,680 kgf。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（FBW）",
+    "features": ["数字电传飞控", "战术飞行管理系统", "玻璃座舱"],
+    "notes": "与采用光纤传操纵的 P-1 不同，C-2 从可靠性和出口考虑采用数字电传飞控。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架每侧 6 轮、共 12 轮，收入机身下部鼓包。",
+    "sourceIds": ["s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kawasaki-c-2/hero.jpg",
+      "width": 2500,
+      "height": 1695,
+      "alt": "日本航空自卫队 C-2 运输机在美保基地上空飞越",
+      "caption": "2018 年 5 月 27 日，日本航空自卫队 C-2 运输机在美保基地航空祭上进行飞越表演。",
+      "author": "Hunini",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JASDF_C-2_fly_over_at_Miho_Air_Base.jpg",
+      "sourceTitle": "File:JASDF C-2 fly over at Miho Air Base.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/kawasaki-c-2/flight.jpg",
+      "width": 4097,
+      "height": 2731,
+      "alt": "川崎 C-2 运输机从那霸航空祭起飞",
+      "caption": "2018 年 12 月 8 日，川崎 C-2 运输机在冲绳那霸航空祭起飞。",
+      "author": "Balon Greyjoy",
+      "license": { "name": "CC0", "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20181208_Kawasaki_C-2_takeoff_Naha_Air_Show_2018-14.jpg",
+      "sourceTitle": "File:20181208 Kawasaki C-2 takeoff Naha Air Show 2018-14.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kawasaki C-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "C-2 (航空機・日本)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/C-2_(航空機・日本)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

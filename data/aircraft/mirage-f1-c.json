@@ -1,0 +1,346 @@
+{
+  "id": "mirage-f1-c",
+  "familyId": "mirage-f1-family",
+  "name": {
+    "zh": "达索 Mirage F1C",
+    "en": "Dassault Mirage F1C",
+    "aliases": [
+      "Mirage F1C",
+      "Mirage F1 C",
+      "幻影 F1C",
+      "F1C"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "fr"
+  ],
+  "organizations": [
+    {
+      "id": "dassault",
+      "role": "prime",
+      "note": "达索（Dassault）研制并生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1973-02-15",
+  "introduced": "1974-03-14",
+  "retired": "1994",
+  "summary": "Mirage F1C 是达索「幻影 F1」系列的全天候截击型，首架生产型 1973 年 2 月 15 日首飞、1974 年 3 月 14 日交付法国空军，1994 年从法国空军退役。它采用后掠上单翼、单台 Atar 9K-50 发动机、Cyrano IV 雷达和 7 个外挂点，标准截击武器为 R.530 与 R.550 Magic，出口型在多个国家继续使用。",
+  "overview": [
+    {
+      "text": "Mirage F1 是 Dassault 为替代 Mirage III 而研制的常规布局战斗机，采用后掠上单翼和单台 Atar 9K 发动机，原型 F1-01 于 1966 年 12 月 23 日首飞。相比三角翼的 Mirage III，F1 在低速机动、起降和航程上表现更好，并保留了 Mach 2 级别的最大速度。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "F1C 是法国空军的全天候截击型，首架生产型于 1973 年 2 月 15 日首飞、1974 年 3 月 14 日交付。它装 Cyrano IV 雷达、2 门 30 mm DEFA 553 机炮，共有 7 个挂点；标准截击武器为 R.530 中距导弹和翼尖的 R.550 Magic，也可挂 14 枚 250 kg 炸弹执行对地任务。F1C-200 增加了空中受油探管。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "法国 F1C 于 1994 年退役，部分机体改装为 F1CT 对地攻击型并用到 2014 年。出口 F1C 系列（F1CE、F1CG、F1CH、F1CJ、F1CK、F1CZ 等）曾装备西班牙、希腊、摩洛哥、约旦、科威特、南非等国；目前加蓬、伊朗、利比亚和摩洛哥仍在使用 F1 家族的改型，其中部分经过 ASTRAC 等升级。",
+      "sourceIds": [
+        "s1",
+        "s4"
+      ]
+    }
+  ],
+  "tags": [
+    "截击机",
+    "全天候战斗机",
+    "超音速",
+    "法国",
+    "Mirage F1",
+    "冷战"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 15.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 8.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 25,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 7400,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 16200,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "无外挂起飞重量约 10,900 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2338,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "在 11,000 m 高度，Mach 2.2。"
+    },
+    "combatRadius": {
+      "value": 425,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Hi-Lo-Hi 剖面，带 14 枚 250 kg 炸弹，Mach 0.75/0.88。"
+    },
+    "ferryRange": {
+      "value": 3300,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "带最大外挂燃油。"
+    },
+    "serviceCeiling": {
+      "value": 20000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 243,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.66,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、作战半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "SNECMA Atar 9K-50",
+      "type": "带加力燃烧室的涡轮喷气发动机",
+      "thrustDry": {
+        "value": 49.03,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 70.6,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "单台加力推力 70.6 kN，为 F1C 提供 Mach 2.2 的高速性能和较好的低空加速性。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压机械操纵",
+    "features": [
+      "后掠上单翼",
+      "常规尾翼布局",
+      "液压助力主操纵",
+      "无电传飞控"
+    ],
+    "note": "该机采用常规气动布局而非三角翼，低速机动和起降性能优于 Mirage III；未采用电传飞控。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架收入机身内，前轮可转向。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6300,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "挂点额定能力 6,300 kg；公开资料注明实用最大载荷约 4,000 kg。"
+    },
+    "hardpoints": 7,
+    "gun": "2× 30 mm DEFA 553 机炮（每门 150 发）",
+    "weapons": [
+      {
+        "weaponId": "r-530",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "F1C 的中距空空导弹，公开规格列出 2× R.530 或 Super 530F；Super 530F 不在目录。"
+      },
+      {
+        "weaponId": "r-550-magic",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "翼尖挂 2× R.550 Magic 近距红外空空导弹。"
+      }
+    ],
+    "notes": "公开规格还列出 2× AIM-9 Sidewinder、1× AM-39 Exocet、2× AS-30L 和 8 个 SNEB 火箭巢；F1C 本身的截击标准配置是 R.530 加 R.550 Magic。对地炸弹、ASMP 核导弹等不在目录。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mirage-f1-c/hero.jpg",
+      "width": 2931,
+      "height": 1966,
+      "alt": "两架法国空军 Mirage F1C 携带 R.530 和 R.550 Magic 导弹飞行",
+      "caption": "两架法国空军 Mirage F1C（30-MO、30-FO）翼尖挂 R.550 Magic、机腹挂 R.530 飞行，1986 年 5 月 31 日摄。",
+      "author": "USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_French_air_force_Dassault_Mirage_F1C_aircraft.jpg",
+      "sourceTitle": "File:Two French air force Dassault Mirage F1C aircraft.jpg"
+    },
+    {
+      "id": "photo",
+      "type": "photo",
+      "src": "/media/aircraft/mirage-f1-c/photo.jpg",
+      "width": 1024,
+      "height": 698,
+      "alt": "EC 2/30 的 Mirage F1C（30-MB）在 1975 年巴黎航展",
+      "caption": "EC 2/30 Normandie-Niemen 的 Mirage F1C（50，30-MB）在 1975 年巴黎航展，1975 年 6 月 7 日摄。",
+      "author": "RuthAS",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_F1C_50_30-MB_LEB_07.06.75_edited-2.jpg",
+      "sourceTitle": "File:Dassault Mirage F1C 50 30-MB LEB 07.06.75 edited-2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Dassault Mirage F1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Dassault Mirage F1",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Mirage F1: origins, characteristics and performance data",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/mirage-f1/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s4",
+      "title": "Mirage F1 C",
+      "publisher": "CAEA (Centre d'Accueil de l'Armée de l'air)",
+      "url": "https://www.caea.fr/avions/mirage-f1/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

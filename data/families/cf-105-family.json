@@ -1,0 +1,91 @@
+{
+  "id": "cf-105-family",
+  "name": {
+    "zh": "Avro Canada CF-105 Arrow 家族",
+    "en": "Avro Canada CF-105 Arrow family"
+  },
+  "aliases": [
+    "CF-105 Arrow",
+    "Avro Arrow",
+    "Arrow interceptor"
+  ],
+  "summary": "加拿大 Avro 公司在 1950 年代发展的超音速全天候截击机家族，从 CF-103 后掠翼研究和 C105 三角翼方案，到 Mk 1 试飞型和未首飞的 Mk 2，最终于 1959 年随整个项目取消。",
+  "timeline": [
+    {
+      "id": "cf-103",
+      "designation": "CF-103",
+      "designationEn": "Avro Canada CF-103",
+      "year": "1952",
+      "status": "cancelled",
+      "summary": "在 CF-100 基础上发展的后掠翼跨音速改进研究，曾进入木质样机阶段；1952 年 12 月 CF-100 突破音障后，该项目兴趣减退。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "c105-study",
+      "designation": "C105 / CF-105 方案",
+      "designationEn": "Avro C105 / CF-105 design",
+      "year": "1953",
+      "status": "cancelled",
+      "summary": "加拿大皇家空军 1953 年 4 月提出 AIR 7-3 要求后，Avro 在 C104 双发三角翼方案基础上提交 C105 设计，同年 7 月获准开展详细设计。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "arrow-mk1",
+      "designation": "Arrow Mk 1",
+      "designationEn": "Avro Canada CF-105 Arrow Mk 1",
+      "year": "1958",
+      "status": "cancelled",
+      "aircraftId": "avro-canada-cf-105",
+      "summary": "装两台 Pratt & Whitney J75-P-3 的试飞型，1957 年 10 月 4 日下线、1958 年 3 月 25 日首飞；共完成 5 架，试飞达到约 Mach 1.9。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "arrow-mk2",
+      "designation": "Arrow Mk 2",
+      "designationEn": "Avro Canada CF-105 Arrow Mk 2",
+      "year": "1959",
+      "status": "cancelled",
+      "summary": "计划换装 Orenda PS-13 Iroquois 发动机和 Hughes/Falcon 火控的批产构型；首机 RL-206 在 1959 年初已准备好滑行测试，但项目取消，从未首飞。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "arrow-mk2a-mk3",
+      "designation": "Arrow Mk 2A / Mk 3 方案",
+      "designationEn": "Avro Arrow Mk 2A / Mk 3 studies",
+      "year": "1959",
+      "status": "cancelled",
+      "summary": "取消时仍在研究中的改进方案，包括换装推力更大的发动机、提高起飞重量和升限的 Mk 2A/Mk 3，以及可能达到 Mach 3 的改型；均未进入建造。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Avro Canada CF-105 Arrow",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avro_Canada_CF-105_Arrow",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391390963"
+    },
+    {
+      "id": "f2",
+      "title": "Avro Canada Arrow",
+      "publisher": "Canadian Warplane Heritage Museum (CASPIR)",
+      "url": "https://caspir.warplane.com/aircraft/serial-search/aircraft-no/200000380",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

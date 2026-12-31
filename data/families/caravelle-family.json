@@ -1,0 +1,124 @@
+{
+  "id": "caravelle-family",
+  "name": {
+    "zh": "南方飞机 Caravelle 家族",
+    "en": "Sud Aviation Caravelle family"
+  },
+  "aliases": [
+    "Caravelle family",
+    "Caravelle 系列",
+    "卡拉维尔家族",
+    "SE 210"
+  ],
+  "summary": "法国南方飞机（Sud Aviation）研制的短程喷气客机家族。SE 210 Caravelle 于 1955 年首飞、1959 年投入航线，采用尾吊 Avon 涡喷，先后发展出 I、III、VI、10R、10B、11R 和 12 等型，共生产 282 架；它是 1960 年代欧洲最成功的喷气客机之一。",
+  "timeline": [
+    {
+      "id": "caravelle-prototype",
+      "designation": "SE 210 Caravelle 原型",
+      "designationEn": "Sud Aviation SE 210 Caravelle prototype",
+      "year": "1955",
+      "status": "prototype",
+      "summary": "首架原型于 1955 年 5 月 27 日在 Toulouse 首飞；采用尾吊两台 Avon 和 Comet 风格风挡，是法国第一种喷气客机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "caravelle-i",
+      "designation": "Caravelle I",
+      "designationEn": "Sud Aviation Caravelle I",
+      "year": "1958",
+      "status": "retired",
+      "summary": "首种生产型，装 Avon RA-29 Mk.522，载客 80 人，共销售 20 架（另有 IA 型 12 架）；1959 年 4 月由 SAS 投入使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "caravelle-iii",
+      "designation": "Caravelle III",
+      "designationEn": "Sud Aviation Caravelle III",
+      "year": "1959",
+      "status": "retired",
+      "aircraftId": "caravelle",
+      "summary": "改进型，装 Avon Mk.527/527B，1959 年 12 月 30 日首飞、1960 年 4 月由 Alitalia 投入使用；共生产 78 架，是早期型号中销量最大的。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "caravelle-vi-r",
+      "designation": "Caravelle VI-R",
+      "designationEn": "Sud Aviation Caravelle VI-R",
+      "year": "1961",
+      "status": "retired",
+      "summary": "首次装反推装置的改型，装 Avon Mk.533R，1961 年 2 月 6 日首飞、7 月由 United Airlines 投入使用；共生产 56 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "caravelle-10b",
+      "designation": "Caravelle 10B（Super Caravelle）",
+      "designationEn": "Sud Aviation Caravelle 10B (Super Caravelle)",
+      "year": "1964",
+      "status": "retired",
+      "summary": "换装 Pratt & Whitney JT8D 涡扇、机身加长 1.4 m，可载 105 人；1964 年 8 月 31 日首飞，共生产 22 架，主要用户 Finnair。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "caravelle-10r",
+      "designation": "Caravelle 10R",
+      "designationEn": "Sud Aviation Caravelle 10R",
+      "year": "1965",
+      "status": "retired",
+      "summary": "10B 的发动机与 VI-R 机身组合，最大起飞重量约 52 t；1965 年 1 月 8 日首飞，共生产 20 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "caravelle-11r",
+      "designation": "Caravelle 11R",
+      "designationEn": "Sud Aviation Caravelle 11R",
+      "year": "1967",
+      "status": "retired",
+      "summary": "客货混装型，机身加长 0.7 m 并设 3.32 m 货门；1967 年 4 月 21 日首飞，仅生产 6 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "caravelle-12",
+      "designation": "Caravelle 12",
+      "designationEn": "Sud Aviation Caravelle 12",
+      "year": "1971",
+      "status": "retired",
+      "summary": "最后也是最大的改型，机身加长 3.2 m、载客 140 人；1971 年 3 月 12 日首飞，1972 年起交付 12 架，主要供包机市场。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Sud Aviation Caravelle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Sud-Aviation SE 210 Caravelle",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Sud-Aviation_SE_210_Caravelle",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

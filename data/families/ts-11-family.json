@@ -1,0 +1,109 @@
+{
+  "id": "ts-11-family",
+  "name": {
+    "zh": "PZL TS-11“火花”家族",
+    "en": "PZL TS-11 Iskra family"
+  },
+  "aliases": [
+    "TS-11 family",
+    "TS-11 Iskra",
+    "Iskra",
+    "Spark"
+  ],
+  "summary": "波兰 PZL-Mielec 研制的 TS-11“火花”喷气教练机家族，是波兰第一种国产喷气飞机，1960 年首飞、1963 年交付，发展了 bis A/B/D 等生产型、R 侦察型和 MR 表演型，在波兰空军服役至 2021 年。",
+  "timeline": [
+    {
+      "id": "ts-11-prototype",
+      "designation": "TS-11 原型机",
+      "designationEn": "PZL TS-11 prototype",
+      "year": "1960",
+      "status": "prototype",
+      "summary": "1960 年 2 月 5 日首架原型机首飞，装进口 Viper 8 发动机；后续两架原型分别于 1961 年 3 月和 7 月首飞，改用波兰仿制发动机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "pzl-ts-11-iskra",
+      "designation": "TS-11 Iskra（bis A 起）",
+      "designationEn": "PZL TS-11 Iskra",
+      "year": "1963",
+      "status": "retired",
+      "aircraftId": "pzl-ts-11-iskra",
+      "summary": "基本生产型，1963 年起交付 bis A，生产至 1987 年；波兰空军使用至 2021 年，印度亦有使用，退役后部分成为民间可飞行的收藏机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "ts-11-iskra-bis-b",
+      "designation": "TS-11 Iskra bis B",
+      "designationEn": "PZL TS-11 Iskra bis B",
+      "status": "retired",
+      "summary": "第二种批产型，共交付 117 架，翼下 4 个挂点，可用于战斗训练，又称“Iskra 100”。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ts-11-iskra-bis-d",
+      "designation": "TS-11 Iskra bis D",
+      "designationEn": "PZL TS-11 Iskra bis D",
+      "status": "retired",
+      "summary": "第三种批产型，波兰使用 24 架，另生产 76 架出口印度；提高外挂能力，又称“Iskra 200SB”。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ts-11-iskra-r",
+      "designation": "TS-11 Iskra R",
+      "designationEn": "PZL TS-11 Iskra R",
+      "status": "retired",
+      "summary": "海上/侦察型，由 6 架飞机改装 Bendix RDR 雷达，1991 年进行升级。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ts-11-iskra-mr",
+      "designation": "TS-11 Iskra MR",
+      "designationEn": "PZL TS-11 Iskra MR",
+      "year": "1998",
+      "status": "retired",
+      "summary": "按 ICAO 标准更新航电的表演队用型，自 1998 年起由“红白火花”（Biało-Czerwone Iskry）使用，2021 年 8 月完成最后一次表演。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ts-11f",
+      "designation": "TS-11F",
+      "designationEn": "PZL TS-11F Iskra",
+      "status": "planned",
+      "summary": "波兰航空技术研究所提出的现代化升级方案，用于 F-16 改装训练，未批量采用。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "PZL TS-11 Iskra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PZL_TS-11_Iskra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "PZL TS-11 Iskra",
+      "publisher": "Wikipedia",
+      "url": "https://pl.wikipedia.org/wiki/PZL_TS-11_Iskra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

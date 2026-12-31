@@ -1,0 +1,127 @@
+{
+  "id": "bf-110-family",
+  "name": {
+    "zh": "梅塞施密特 Bf 110 家族",
+    "en": "Messerschmitt Bf 110 family"
+  },
+  "aliases": [
+    "Bf 110",
+    "Me 110",
+    "Bf 110 系列",
+    "逐驱者"
+  ],
+  "summary": "德国梅塞施密特 Bf 110 双发重型战斗机家族，1936 年首飞，从“逐驱者”重型战斗机、战斗轰炸机发展到专用夜间战斗机；G-4 是二战后期德国夜间防空的主力，Me 210/Me 410 未能有效取代它。",
+  "timeline": [
+    {
+      "id": "bf-110-v1",
+      "designation": "Bf 110 V1",
+      "designationEn": "Messerschmitt Bf 110 V1",
+      "status": "prototype",
+      "summary": "首架原型机于 1936 年 5 月 12 日由鲁道夫·奥皮茨在奥格斯堡首飞，装两台 DB 600 发动机；早期 B 型因发动机供应问题改用 Jumo 210。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1936"
+    },
+    {
+      "id": "bf-110-b-1",
+      "designation": "Bf 110B-1",
+      "designationEn": "Messerschmitt Bf 110B-1",
+      "status": "retired",
+      "summary": "早期小批量生产型，装 Jumo 210G 发动机，机头 4 挺 MG 17 与 2 门 MG FF 机炮；B 系列共约 45 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1938"
+    },
+    {
+      "id": "bf-110-c-1",
+      "designation": "Bf 110C-1",
+      "designationEn": "Messerschmitt Bf 110C-1",
+      "status": "retired",
+      "summary": "首个大批量生产系列，换装 DB 601 发动机，最大速度约 541 km/h；C-1 装 4 挺 MG 17 和 2 门 MG FF，1940 年作为轰炸机护航战斗机参加不列颠之战。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1939"
+    },
+    {
+      "id": "bf-110-e-1",
+      "designation": "Bf 110E-1",
+      "designationEn": "Messerschmitt Bf 110E-1",
+      "status": "retired",
+      "summary": "强化机体和装甲的战斗轰炸型，可挂至多 1,200 kg 炸弹；E 系列共生产 856 架，主要在地中海和东线使用。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1940"
+    },
+    {
+      "id": "bf-110-f-4",
+      "designation": "Bf 110F-4",
+      "designationEn": "Messerschmitt Bf 110F-4",
+      "status": "retired",
+      "summary": "首种专为夜间截击设计的三座型，1942 年 7 月前后投入使用；F 系列换装 DB 601F，共生产 512 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1942"
+    },
+    {
+      "id": "bf-110-g-4",
+      "designation": "Bf 110G-4",
+      "designationEn": "Messerschmitt Bf 110G-4",
+      "status": "retired",
+      "summary": "G 系列夜间战斗机，装 DB 605B 发动机、FuG 202/220 雷达，并可加装“斜射音乐”机炮；1942 年 12 月至 1945 年 4 月生产 2,293 架，是德国夜间防空的主力。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1943",
+      "aircraftId": "bf-110g-4"
+    },
+    {
+      "id": "bf-110-g-2",
+      "designation": "Bf 110G-2",
+      "designationEn": "Messerschmitt Bf 110G-2",
+      "status": "retired",
+      "summary": "G 系列战斗轰炸/逐驱型，典型武装为 2 门 30 mm MK 108 与 2 门 20 mm MG 151/20，可挂 Wfr.Gr. 21 火箭和炸弹。",
+      "sourceIds": [
+        "f2"
+      ],
+      "year": "1943"
+    },
+    {
+      "id": "bf-110-h",
+      "designation": "Bf 110H",
+      "designationEn": "Messerschmitt Bf 110H",
+      "status": "cancelled",
+      "summary": "G 系列的最终改进方案，计划换装更强发动机；1944 年 2 月戈塔工厂遭空袭、资料毁失，未完成原型机。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1944"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Messerschmitt Bf 110",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_110",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Messerschmitt Bf 110",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Messerschmitt_Bf_110",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

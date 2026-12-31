@@ -1,0 +1,339 @@
+{
+  "id": "p-38l",
+  "familyId": "p-38-family",
+  "name": {
+    "zh": "P-38L“闪电”",
+    "en": "Lockheed P-38L Lightning",
+    "aliases": [
+      "P-38L",
+      "P-38",
+      "Lightning",
+      "闪电"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "lockheed",
+      "role": "prime"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1944",
+  "introduced": "1944-06",
+  "retired": "1965",
+  "summary": "P-38L 是洛克希德 P-38“闪电”产量最大的型号，1944 年 6 月开始交付，共建造 3,923 架。它采用双尾撑、双发和前三点的独特布局，装 1 门 20 毫米机炮和 4 挺 12.7 毫米机枪，并可挂炸弹和 HVAR 火箭。P-38L 在二战后期广泛用于护航、对地攻击和侦察，最后的军事用户洪都拉斯在 1965 年退役该型。",
+  "overview": [
+    {
+      "text": "P-38 是洛克希德为美国陆军 1937 年截击机竞标研制的双尾撑战斗机，XP-38 于 1939 年 1 月 27 日首飞。P-38L 是最后一款大批量生产的型号，1944 年 6 月开始交付，共建造 3,923 架，其中 113 架由联合-伏尔梯公司纳什维尔工厂生产。与 P-38J 相比，P-38L 使用 1,600 马力级的 V-1710-111/113 发动机，并在机翼下增加零长度火箭发射架和加强型挂架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "P-38L 延续双尾撑、中央短舱和前三点的布局，两台艾里逊 V-1710 液冷 V-12 发动机带涡轮增压器，螺旋桨反转以抵消扭矩。武器集中在机头：1 门 20 毫米 Hispano M2(C) 机炮和 4 挺 12.7 毫米 M2 机枪；主挂点可挂 2 枚 2,000 lb 炸弹或副油箱，也可组合挂载 1,000 lb 或 500 lb 级炸弹，机翼外侧的火箭架可携带 10 枚 HVAR。P-38L 的高空性能、双发安全性和长航程使其适合远程护航、侦察和战斗轰炸。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "P-38 在太平洋、欧洲、北非和地中海战场广泛使用，P-38L 在 1944 年下半年随美军各航空队参加欧洲和太平洋作战。战后部分 P-38L 改为 F-5 照相侦察机、P-38M 夜间战斗机或双座教练机，并出口到意大利、洪都拉斯等国；洪都拉斯空军的 P-38 一直使用到 1965 年，是该机最后的军事用户。美国空军则在 1949 年退役了最后一架 P-38。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "重型战斗机",
+    "双尾撑",
+    "二战",
+    "P-38",
+    "闪电",
+    "Lightning",
+    "退役"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.53,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 15.85,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.91,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 30.43,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 5806,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 9798,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 666,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "25,000 ft、军用功率。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 443,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 2092,
+      "unit": "km",
+      "basis": "reported",
+      "note": "规格列为战斗航程 1,300 mi（带副油箱可达更远）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 5311,
+      "unit": "km",
+      "basis": "reported",
+      "note": "3,300 mi。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13411,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 24.1,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约 4,750 ft/min。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 261,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Allison V-1710-111/-113",
+      "type": "V-12 液冷涡轮增压活塞发动机",
+      "power": {
+        "value": 1193,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 1,600 hp（应急功率）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "左右发动机螺旋桨反向旋转，以抵消扭矩。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配液压助力副翼",
+    "features": [
+      "常规机械操纵",
+      "液压助力副翼",
+      "双尾撑布局",
+      "反转螺旋桨抵消扭矩"
+    ],
+    "note": "P-38J-25 批次起采用液压助力副翼，改善了滚转率并降低了操纵力。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；主轮收入双尾撑，机翼两端的短舱容纳发动机和涡轮增压器。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1814,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "4,000 lb，为 2 枚 2,000 lb 炸弹的最大载弹量；典型组合为 1,000 lb 或 500 lb 级炸弹加副油箱。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 2,
+    "gun": "1× 20 mm Hispano M2(C) 机炮（150 发）+ 4× 12.7 mm M2 勃朗宁机枪（每挺 500 发）",
+    "weapons": [
+      {
+        "weaponId": "an-m64-500lb",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "500 lb 级通用炸弹；内翼主挂点最多可挂 4 枚，外翼挂架可再挂 2 枚（典型组合）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "an-m43-1000lb",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "1,000 lb 级通用炸弹；2 个内翼主挂点各挂 1 枚，并可同时带 4 枚 500 lb 炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hvar",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "P-38L 装零长度火箭发射架，规格列每侧最多 7 枚、全机 10 枚 HVAR。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "P-38L 的 2 个内翼主挂点可挂 2×2,000 lb 炸弹或副油箱，也可组合挂载 1,000 lb/500 lb 级炸弹；外翼挂架可带 10 枚 HVAR，或 4× M10 三管 4.5 英寸 M8 火箭发射架（M8 不在目录）。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/p-38l/hero.jpg",
+      "width": 1800,
+      "height": 1361,
+      "alt": "美国空军国家博物馆展出的 P-38L“闪电”战斗机",
+      "caption": "美国空军国家博物馆展出的 P-38L“闪电”（俄亥俄州代顿）。",
+      "author": "U.S. Air Force photo (Signaleer / Alaniaris, Wikimedia Commons)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_P-38L_in_Dayton.jpg",
+      "sourceTitle": "File:Lockheed P-38L in Dayton.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/p-38l/museum.jpg",
+      "width": 1383,
+      "height": 778,
+      "alt": "西雅图飞行博物馆的 P-38L“闪电”",
+      "caption": "美国华盛顿州西雅图飞行博物馆的 P-38L“闪电”（2015 年 4 月摄）。",
+      "author": "Goshimini",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-38L_Museum_of_Flight_201504.jpg",
+      "sourceTitle": "File:P-38L Museum of Flight 201504.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lockheed P-38 Lightning",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_P-38_Lightning",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Lockheed P-38L Lightning",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/USAFmuseum/lockheed-p-38l-lightning/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

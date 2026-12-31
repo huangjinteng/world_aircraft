@@ -1,0 +1,123 @@
+{
+  "id": "b-25-family",
+  "name": {
+    "zh": "B-25“米切尔”家族",
+    "en": "B-25 Mitchell family"
+  },
+  "aliases": [
+    "B-25 系列",
+    "B-25 family",
+    "Mitchell",
+    "米切尔",
+    "PBJ"
+  ],
+  "summary": "美国北美航空公司研制的双发中型轰炸机家族，从 B-25 原型发展到 B-25J，共生产约 9,800 架；各型广泛装备盟国，B-25B 因杜立特空袭闻名，B-25G/H 则以 75 毫米机炮见长。",
+  "timeline": [
+    {
+      "id": "b-25",
+      "designation": "B-25",
+      "designationEn": "North American B-25 Mitchell",
+      "year": "1940",
+      "status": "retired",
+      "summary": "首种生产型，1940 年 8 月 19 日首飞，共建造 24 架；装 R-2600-9 发动机，后期修改外翼上反角以改善稳定性。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "b-25b",
+      "designation": "B-25B",
+      "designationEn": "North American B-25B Mitchell",
+      "year": "1941",
+      "status": "retired",
+      "summary": "取消尾部机枪站，改为背部活动炮塔和可收放腹部炮塔；共建造 120 架，其中 23 架援英称 Mitchell I，1942 年杜立特空袭使用的即为此型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "b-25c-d",
+      "designation": "B-25C / B-25D",
+      "designationEn": "North American B-25C / B-25D Mitchell",
+      "year": "1942",
+      "status": "retired",
+      "summary": "首种大批量生产型，换装 R-2600-13、增加除冰设备和导航员观察窗；C 型在英格尔伍德生产 1,625 架，D 型在堪萨斯城生产 2,290 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "b-25g",
+      "designation": "B-25G",
+      "designationEn": "North American B-25G Mitchell",
+      "year": "1943",
+      "status": "retired",
+      "summary": "在透明机头安装 75 毫米 M4 机炮和 2 挺固定机枪的“炮艇”型，63 架由 C 型改装、另生产 400 架，常用于反舰和对地攻击。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "b-25h",
+      "designation": "B-25H",
+      "designationEn": "North American B-25H Mitchell",
+      "year": "1943",
+      "status": "retired",
+      "summary": "B-25G 的改进型，换装更轻的 T13E1 75 毫米机炮，增加机头固定机枪和机身侧面射击孔，共生产 1,000 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "b-25j",
+      "designation": "B-25J“米切尔”",
+      "designationEn": "North American B-25J Mitchell",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "b-25j",
+      "summary": "最后一个工厂生产的系列型，1943 年 12 月起在堪萨斯城生产，共 4,318 架；回归透明机头的水平轰炸构型，同时大量改装为 8 挺机头机枪的扫射型（J2）。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "pbj-1j",
+      "designation": "PBJ-1J",
+      "designationEn": "North American PBJ-1J",
+      "year": "1944",
+      "status": "retired",
+      "summary": "美国海军/海军陆战队的 B-25J 型，改进无线电设备，常加装搜索雷达和 5 英寸火箭，用于反潜和反舰任务。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "North American B-25 Mitchell",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_B-25_Mitchell",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "North American Mitchell",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/services/aircraft/b-25.html",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "B-25J “Mitchell”",
+      "publisher": "Hill Aerospace Museum",
+      "url": "https://www.aerospaceutah.org/b-25j-mitchell/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

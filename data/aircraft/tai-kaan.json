@@ -1,0 +1,378 @@
+{
+  "id": "tai-kaan",
+  "familyId": "kaan-family",
+  "name": {
+    "zh": "TAI 可汗（KAAN）",
+    "en": "TAI Kaan",
+    "aliases": [
+      "KAAN",
+      "TF-X",
+      "TF Kaan",
+      "MMU",
+      "Millî Muharip Uçak",
+      "可汗"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "tr"
+  ],
+  "organizations": [
+    {
+      "id": "turkish-aerospace-industries",
+      "role": "prime",
+      "note": "TAI 为总研制方和主承包商；英国 BAE Systems 自 2015/2017 年起提供设计协助。"
+    }
+  ],
+  "status": "testing",
+  "firstFlight": "2024-02-21",
+  "summary": "可汗（KAAN，原名 TF-X/MMU）是土耳其航空航天工业公司（TAI）研制的第五代双发隐身多用途战斗机，目标是替换土耳其空军的 F-16。首架原型 P0 于 2024 年 2 月 21 日首飞，第二架原型 P1 于 2026 年 12 月 24 日首飞，目前仍处于试飞与研制阶段，计划 2028 年起交付首批 Block 10。",
+  "overview": [
+    {
+      "text": "KAAN 是土耳其航空航天工业公司（TAI）研制的第五代双发隐身多用途战斗机，原名 TF-X（Turkish Fighter）或 MMU（Millî Muharip Uçak，“国家战斗机”），目标是替换土耳其空军的 F-16 并进入出口市场。项目 2010 年 12 月获国防工业执行委员会批准，2016 年 8 月与 TAI 签署研制合同，英国 BAE Systems 自 2015/2017 年起提供设计协助。首架原型 P0 于 2023 年 3 月 16 日地面滑行、3 月 18 日公开，2024 年 2 月 21 日首飞；第二架原型 P1 于 2026 年 12 月 24 日首飞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "KAAN 采用双发、常规布局、梯形翼和外倾双垂尾的隐身外形，设内部弹舱与外部挂点（公开初步规格为 8 个内部挂点、6 个外部挂点），要求具备超音速巡航、传感器融合、低可探测性和先进数据链。机头配 Aselsan MURAD-600A AESA 雷达，整合 IRST、EOTS 和电子战/自卫套件。原型及首批 Block 10 使用两台通用电气 F110-GE-129（单台加力约 131 kN），后续计划换装国产 TEI TF35000。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "text": "目前 KAAN 处于试飞与研制阶段，尚未列装。TAI 计划 2028 年向土耳其空军交付首批 20 架 Block 10；印度尼西亚于 2025 年签署 48 架采购/合作安排，沙特、阿联酋、巴基斯坦等也表达兴趣。公开资料列出的武器以国产 GÖKDOĞAN/BOZDOĞAN/GÖKHAN 及 SOM 系列为主，早期设计曾预定 AIM-120D 与 AIM-9X，部分型号（如 Meteor）仍属评估/计划。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    }
+  ],
+  "tags": [
+    "第五代战斗机",
+    "隐身",
+    "双发",
+    "土耳其",
+    "可汗",
+    "KAAN",
+    "TF-X",
+    "试飞"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 20.3,
+      "unit": "m",
+      "basis": "reported",
+      "note": "TAI 公开初步规格。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 13.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 71.6,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "公开初步规格（TAI 数据，经英文/土耳其语维基转引）。土耳其语维基称 2025 年计划将机体长度、翼展和高度分别缩减约 0.7 m、0.6 m 和 1 m，后续原型/量产构型可能不同。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 34750,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "TAI 公开初步规格。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "National Interest 等媒体估计最大起飞重量约 27,000–30,000 kg、空重约 17,000–18,000 kg，与 TAI 数据存在明显差异；官方未公布空重。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2210,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mach 1.8；英文维基只给 Mach 1.8。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 16764,
+      "unit": "m",
+      "basis": "reported",
+      "note": "土耳其语维基列 17,000 m；National Interest 约 16,800 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 485,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.75,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "KAAN 仍在试飞，公开资料未提供完整数值化飞行包线；此处依据公开速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric F110-GE-129",
+      "type": "带加力涡扇发动机",
+      "thrustDry": {
+        "value": 76.3,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 131,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台；约 29,000 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "原型与首批 Block 10 使用；后续计划换装国产 TEI TF35000（目标约 160 kN 级/36,000 lbf），计划 2029–2030 年集成测试。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（fly-by-wire）",
+    "features": [
+      "数字电传操纵",
+      "超音速巡航要求（公开指标）",
+      "综合任务计算机与传感器融合",
+      "自主僚机协同（OKU，研制中）"
+    ],
+    "notes": "土耳其媒体称 KAAN 的飞控核心继承自 HÜRJET 的 fly-by-wire 技术；飞行控制、中央管理和任务计算机由 TÜBİTAK BİLGEM 研制。具体余度和作动器配置未公开。",
+    "sourceIds": [
+      "s5",
+      "s1",
+      "s7"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；起落架作动系统由土耳其 TAAC 等供应商参与研制。",
+    "sourceIds": [
+      "s7"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 6000,
+      "unit": "kg",
+      "basis": "estimated",
+      "note": "官方未公布最大载弹量；National Interest 估计内部弹舱加外部挂点总载荷约 6,000–7,000 kg，此处取下限 6,000 kg，标为 estimated。",
+      "sourceIds": [
+        "s6"
+      ]
+    },
+    "hardpoints": 6,
+    "internalStations": 8,
+    "gun": "1× 30 mm 机炮（30×113 mm，按 TAI 初步规格）",
+    "weapons": [
+      {
+        "weaponId": "aim-120-amraam",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "81.cn 报道设计初期预定搭载 AIM-120D；KAAN 尚未进行实弹发射，属过渡/计划方案。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "weaponId": "aim-9x-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "81.cn 报道设计初期预定 AIM-9X 近距空空导弹；尚未见实弹发射。",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "weaponId": "meteor",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "土耳其/希腊媒体称 KAAN 规划的空战武器包括 Meteor，同时国产 GÖKHAN 冲压导弹被描述为 Meteor 级；Meteor 本体的整合未获官方确认，属评估/计划。",
+        "sourceIds": [
+          "s4"
+        ]
+      }
+    ],
+    "notes": "KAAN 处于试飞阶段，未公开任何武器实弹发射。公开资料主要列国产 GÖKDOĞAN、BOZDOĞAN、GÖKHAN 及 SOM 系列；AIM-120/AIM-9X 为早期设计预定，Meteor 为评估/计划，三者均未形成 integrated 状态。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/tai-kaan/hero.jpg",
+      "width": 4096,
+      "height": 2730,
+      "alt": "TAI TF-X（后命名 KAAN）首架原型在安卡拉进行滑行试验",
+      "caption": "TAI TF-X（后命名 KAAN）首架原型 P0 于 2023 年 3 月 17 日在安卡拉进行滑行试验。",
+      "author": "Dimir",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMG-TAI-TFX.jpg",
+      "sourceTitle": "File:IMG-TAI-TFX.jpg"
+    },
+    {
+      "id": "mockup",
+      "type": "photo",
+      "src": "/media/aircraft/tai-kaan/mockup.jpg",
+      "width": 4032,
+      "height": 3024,
+      "alt": "2019 年巴黎航展上展出的 TAI TF-X 展示模型",
+      "caption": "2019 年巴黎航展上展出的 TAI TF-X（MMU）展示模型。",
+      "author": "JohnNewton8",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maquette_TF-X_Le_Bourget_2019.jpg",
+      "sourceTitle": "File:Maquette TF-X Le Bourget 2019.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TAI TF Kaan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/TAI_TF_Kaan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1394093097"
+    },
+    {
+      "id": "s2",
+      "title": "TUSAŞ Kaan",
+      "publisher": "Wikipedia (Turkish)",
+      "url": "https://tr.wikipedia.org/wiki/TUSA%C5%9E_Kaan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "军工世界丨土耳其五代机研制进入新阶段",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/yw_208727/16395147.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "Ankara aims to use the Meteor as a blueprint for its home-produced missile, sources say",
+      "publisher": "eKathimerini",
+      "url": "https://www.ekathimerini.com/politics/foreign-policy/1261235/ankara-aims-to-use-the-meteor-as-a-blueprint-for-its-home-produced-missile-sources-say/",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s5",
+      "title": "ABD basınından Türkiye'nin KAAN'ına övgü dolu sözler",
+      "publisher": "Milliyet",
+      "url": "https://www.milliyet.com.tr/dunya/son-dakika-abd-basinindan-turkiyenin-kaanina-ovgu-dolu-sozler-asyanin-gizli-gucu-f-35i-unutturacak-7493872",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s6",
+      "title": "Turkey Is About to Join the Fifth-Generation Fighter Club",
+      "publisher": "The National Interest",
+      "url": "https://nationalinterest.org/blog/buzz/turkey-is-about-to-join-the-fifth-generation-fighter-club-hk-082425",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s7",
+      "title": "The Strength of Turkish Industry Behind KAAN's Wings",
+      "publisher": "Defence Turkey",
+      "url": "https://defenceturkey.com/news/the-strength-of-turkish-industry-behind-kaans-wings",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

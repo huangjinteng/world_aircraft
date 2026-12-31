@@ -1,0 +1,134 @@
+{
+  "id": "mosquito-family",
+  "name": {
+    "zh": "德·哈维兰 Mosquito 家族",
+    "en": "de Havilland Mosquito family"
+  },
+  "aliases": [
+    "Mosquito family",
+    "Mosquito 系列",
+    "蚊式家族",
+    "DH.98"
+  ],
+  "summary": "德·哈维兰 DH.98「蚊」式木质多用途战机的家族。1940 年原型首飞后发展出快速轰炸型、战斗轰炸型、夜间战斗机、反舰型、照相侦察型、教练型和舰载型，共生产 7,781 架，是二战中最多用途的作战飞机之一。",
+  "timeline": [
+    {
+      "id": "mosquito-prototype",
+      "designation": "DH.98 Mosquito 原型（W4050）",
+      "designationEn": "de Havilland DH.98 Mosquito prototype",
+      "year": "1940",
+      "status": "prototype",
+      "summary": "1940 年 11 月 25 日在 Hatfield 首飞，装 2 台 Merlin 21；试飞速度超过当时的 Spitfire，确立了 Mosquito 以速度、木质结构和双人机组为核心的设计方向。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "mosquito-b4",
+      "designation": "Mosquito B Mk.IV",
+      "designationEn": "de Havilland Mosquito B Mk.IV",
+      "year": "1942",
+      "status": "retired",
+      "summary": "首种批产轰炸型，1942 年起交付第 105 中队；可带 4,000 lb Cookie 或 6 枚 500 lb 炸弹，是 1942–1943 年快速日间轰炸的主力。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mosquito-fb6",
+      "designation": "Mosquito FB Mk.VI",
+      "designationEn": "de Havilland Mosquito FB Mk.VI",
+      "year": "1943",
+      "status": "retired",
+      "aircraftId": "de-havilland-mosquito-fb6",
+      "summary": "产量最大的战斗轰炸型，1943 年初服役；4×20 mm 机炮、4×.303 in 机枪，弹舱可挂 2×250 lb 炸弹、翼下再挂 2×250 lb 或 8 枚火箭，后期挂 500 lb 炸弹；用于低空精确打击和反舰。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "mosquito-nf2",
+      "designation": "Mosquito NF Mk.II",
+      "designationEn": "de Havilland Mosquito NF Mk.II",
+      "year": "1942",
+      "status": "retired",
+      "summary": "首种夜间战斗机，装 AI Mk IV 雷达，1942 年 1 月进入第 157 中队；装 4 门 20 mm 机炮和 4 挺 .303 in 机枪，也用于夜间入侵任务。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mosquito-fb18",
+      "designation": "Mosquito FB Mk.XVIII",
+      "designationEn": "de Havilland Mosquito FB Mk.XVIII",
+      "year": "1944",
+      "status": "retired",
+      "summary": "在 FB.VI 基础上拆除机鼻机枪、安装 57 mm Molins 机炮的反舰型，共改装 27 架，用于打击 U 艇和船只。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mosquito-pr16",
+      "designation": "Mosquito PR Mk.XVI",
+      "designationEn": "de Havilland Mosquito PR Mk.XVI",
+      "year": "1944",
+      "status": "retired",
+      "summary": "装两段式 Merlin 和增压座舱的高空照相侦察型，1944 年起大量使用；可携带相机和 Photoflash 照明弹，部分供 USAAF 使用。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mosquito-fb26",
+      "designation": "Mosquito FB Mk.26",
+      "designationEn": "de Havilland Mosquito FB Mk.26",
+      "year": "1944",
+      "status": "retired",
+      "summary": "加拿大生产的 FB.VI 改型，装帕卡德 Merlin 225，共生产 338 架；战后部分改装为 T.29 教练机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "mosquito-tr33",
+      "designation": "Sea Mosquito TR Mk.33",
+      "designationEn": "de Havilland Sea Mosquito TR Mk.33",
+      "year": "1945",
+      "status": "retired",
+      "summary": "皇家海军舰载鱼雷/打击型，折叠机翼、拦阻钩、ASV 雷达；1944 年 3 月完成首次着舰试验，1945 年至 1946 年生产 50 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "De Havilland Mosquito",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Mosquito",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "De Havilland DH.98 Mosquito",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/De_Havilland_DH.98_Mosquito",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "de Havilland DH98 Mosquito FB Mk.VI",
+      "publisher": "The de Havilland Aircraft Museum",
+      "url": "https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh98-mosquito-fb-mk-vi/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

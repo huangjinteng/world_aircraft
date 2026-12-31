@@ -1,0 +1,79 @@
+{
+  "id": "l-29-family",
+  "name": {
+    "zh": "Aero L-29“海豚”家族",
+    "en": "Aero L-29 Delfín family"
+  },
+  "aliases": [
+    "L-29 family",
+    "L-29 Delfín",
+    "L-29 Delfin",
+    "Maya"
+  ],
+  "summary": "捷克斯洛伐克 Aero 研制的 L-29 喷气教练机家族，1959 年首飞、1963 年批产，曾为华约标准教练机；除基本教练型外，还发展出单座特技型、武装侦察型，并在冷战后广泛进入民间市场。",
+  "timeline": [
+    {
+      "id": "xl-29",
+      "designation": "XL-29 原型机",
+      "designationEn": "Aero XL-29 prototype",
+      "year": "1959",
+      "status": "prototype",
+      "summary": "1959 年 4 月 5 日首飞，初始装英国 Bristol Siddeley Viper 涡喷，第二架原型起改用捷克 Motorlet M-701。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "aero-l-29-delfin",
+      "designation": "L-29",
+      "designationEn": "Aero L-29 Delfín",
+      "year": "1963",
+      "status": "retired",
+      "aircraftId": "aero-l-29-delfin",
+      "summary": "基本双座教练型，1963 年开始批产、1974 年停产，产量约 3,600 架，被华约多数国家选为标准教练机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "l-29a-akrobat",
+      "designation": "L-29A Akrobat",
+      "designationEn": "Aero L-29A Akrobat",
+      "status": "retired",
+      "summary": "单座特技型，取消后座以减重，用于特技飞行表演和竞赛。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "l-29r",
+      "designation": "L-29R",
+      "designationEn": "Aero L-29R",
+      "year": "1965",
+      "status": "cancelled",
+      "summary": "武装侦察型方案，在后座位置安装多台向下相机，1965 年项目终止。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Aero L-29 Delfín",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_L-29_Delf%C3%ADn",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Aero L-29 Delfín",
+      "publisher": "Wikipedia",
+      "url": "https://cs.wikipedia.org/wiki/Aero_L-29_Delf%C3%ADn",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

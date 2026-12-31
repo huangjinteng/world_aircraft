@@ -1,0 +1,84 @@
+{
+  "id": "myrsky-family",
+  "name": {
+    "zh": "VL Myrsky 家族",
+    "en": "VL Myrsky family"
+  },
+  "aliases": [
+    "Myrsky",
+    "VL Myrsky",
+    "Myrsky II",
+    "Storm",
+    "风暴"
+  ],
+  "summary": "芬兰国营飞机制造厂（Valtion lentokonetehdas，后为 Valmet）研制的单发活塞式战斗机家族，1941 年首飞、1944 年服役，包括原型、3 架 Myrsky I、47 架 Myrsky II 和未完成的 Myrsky III，共建造 51 架；该机服役时间短、建造数量有限，1947 年停用。",
+  "timeline": [
+    {
+      "id": "myrsky-prototype",
+      "designation": "VL Myrsky 原型机",
+      "designationEn": "VL Myrsky prototype",
+      "year": "1941",
+      "status": "prototype",
+      "summary": "首架原型于 1941 年 12 月 23 日首飞；装 R-1830-S3C3-G 发动机，试飞显示飞机太重且存在高速颤振问题。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "myrsky-i",
+      "designation": "Myrsky I",
+      "designationEn": "VL Myrsky I",
+      "year": "1942",
+      "status": "prototype",
+      "summary": "预生产型，共 3 架；改进气动、加大机翼并减重，但在高速试飞中因颤振全部损毁，2 名试飞员死亡、1 人重伤。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "myrsky-ii",
+      "designation": "Myrsky II",
+      "designationEn": "VL Myrsky II",
+      "year": "1944",
+      "status": "retired",
+      "aircraftId": "vl-myrsky",
+      "summary": "量产型，共 47 架；1943 年底至 1944 年建成，1944 年 7–8 月起交付，1944 年 8 月起装备第 12、16 侦察航空队，是唯一参加作战的批次。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "myrsky-iii",
+      "designation": "Myrsky III",
+      "designationEn": "VL Myrsky III",
+      "year": "1944",
+      "status": "cancelled",
+      "summary": "换装 Shvetsov M-63 发动机的改进计划；芬兰语维基记载 1944 年 3 月 16 日订购 10 架、1945 年 5 月 30 日取消（英文维基记为 1943 年春订购、未建成），已生产的部件转用于 Myrsky II。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "VL Myrsky",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/VL_Myrsky",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "VL Myrsky",
+      "publisher": "Wikipedia（芬兰语）",
+      "url": "https://fi.wikipedia.org/wiki/VL_Myrsky",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

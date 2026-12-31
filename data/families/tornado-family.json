@@ -1,0 +1,133 @@
+{
+  "id": "tornado-family",
+  "name": {
+    "zh": "帕纳维亚 Tornado 家族",
+    "en": "Panavia Tornado family"
+  },
+  "aliases": [
+    "Tornado family",
+    "Tornado 系列",
+    "狂风家族",
+    "Panavia Tornado"
+  ],
+  "summary": "英国、德国和意大利联合研制的变后掠翼多用途战机家族。1974 年原型首飞后，发展出 IDS 打击/侦察型、RAF 的 GR1/GR4 系列、防空截击型 ADV/F.3 和电子战型 ECR，并出口沙特阿拉伯；各型合计生产近千架，是欧洲冷战后期的核心作战飞机。",
+  "timeline": [
+    {
+      "id": "tornado-prototype",
+      "designation": "Panavia Tornado 原型（P.01）",
+      "designationEn": "Panavia Tornado prototype",
+      "year": "1974",
+      "status": "prototype",
+      "summary": "首架原型 1974 年 8 月 14 日在德国 Manching 首飞；英德意三国的 Panavia 公司负责研制，采用变后掠翼、双发和低空突防设计。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tornado-ids",
+      "designation": "Tornado IDS",
+      "designationEn": "Panavia Tornado IDS",
+      "year": "1979",
+      "status": "in-service",
+      "summary": "常规打击/侦察（IDS）基础型，1979 年起交付；德国、意大利、沙特等用户仍在使用部分 IDS 及其升级型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tornado-gr1",
+      "designation": "Tornado GR1",
+      "designationEn": "Panavia Tornado GR1",
+      "year": "1979",
+      "status": "retired",
+      "summary": "RAF 的 IDS 型，首架 1979 年 6 月 5 日交付，共交付 228 架；参与 1991 年海湾战争，1990 年代起逐步升级或退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tornado-adv",
+      "designation": "Tornado ADV / F.3",
+      "designationEn": "Panavia Tornado ADV / F.3",
+      "year": "1986",
+      "status": "retired",
+      "summary": "防空截击型，加长机身、装 AI.24 Foxhunter 雷达和 Skyflash 导弹；1986 年进入 RAF 服役，2011 年退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tornado-ecr",
+      "designation": "Tornado ECR",
+      "designationEn": "Panavia Tornado ECR",
+      "year": "1990",
+      "status": "in-service",
+      "summary": "电子战/压制敌防空型，拆除机炮、加装电子战设备和发射器；德国空军仍有使用。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tornado-gr1b",
+      "designation": "Tornado GR1B",
+      "designationEn": "Panavia Tornado GR1B",
+      "status": "retired",
+      "summary": "GR1 的反舰型，共改装 26 架，可挂 4 枚 Sea Eagle 反舰导弹，部署在 Lossiemouth，替代 Buccaneer。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "tornado-gr4",
+      "designation": "Tornado GR4",
+      "designationEn": "Panavia Tornado GR4",
+      "year": "1993",
+      "status": "retired",
+      "aircraftId": "panavia-tornado-gr4",
+      "summary": "RAF 的 GR1 中期升级型，142 架于 1996–2003 年改装，首架原型 1993 年 5 月 29 日首飞，1998 年 5 月首个中队接收；增加 Storm Shadow、Brimstone、Paveway IV 等能力，2019 年 3 月退役。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "tornado-gr4a",
+      "designation": "Tornado GR4A",
+      "designationEn": "Panavia Tornado GR4A",
+      "status": "retired",
+      "summary": "由 GR1A 战术侦察型升级而来的 GR4 标准，保留 RAPTOR 侦察吊舱运用能力；随 GR4 于 2019 年从 RAF 退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Panavia Tornado",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Panavia Tornado",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Panavia_Tornado",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "GR.4/4A",
+      "publisher": "Panavia Aircraft GmbH",
+      "url": "https://www.panavia.de/aircraft/systems-and-capabilities/gr44a",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

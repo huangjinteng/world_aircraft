@@ -1,0 +1,271 @@
+{
+  "id": "casa-c101",
+  "familyId": "c-101-family",
+  "name": {
+    "zh": "CASA C-101EB“Aviojet”（E.25“Mirlo”）",
+    "en": "CASA C-101EB Aviojet (E.25 Mirlo)",
+    "aliases": [
+      "C-101",
+      "CASA C-101",
+      "Aviojet",
+      "E.25",
+      "Mirlo",
+      "C-101EB"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "es"
+  ],
+  "organizations": [
+    {
+      "id": "casa",
+      "role": "prime",
+      "note": "CASA 研制，后机身/尾部设计得到 MBB 协助，机翼和进气道设计得到 Northrop 协助；智利 ENAER 曾许可生产 BB/CC 型。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1977-06-27",
+  "introduced": "1980-03-17",
+  "retired": "2025-06",
+  "summary": "CASA C-101“Aviojet”是西班牙研制的单发喷气高级教练/轻型攻击机，1977 年 6 月首飞、1980 年 3 月进入西班牙空军服役，西班牙编号 E.25“Mirlo”。教练型 C-101EB 共生产 88 架，长期承担基础喷气训练并被“鹰”巡逻队使用 40 年；西班牙空军的 C-101EB 教练任务于 2022 年结束，2025 年 6 月随着“鹰”巡逻队换装而正式退役。",
+  "overview": [
+    {
+      "text": "1975 年西班牙空军提出以新型喷气教练机替换 HA-200/HA-220，要求兼顾轻型攻击并具备从本土直飞加那利群岛的转场能力。CASA 在塞维利亚和马德里开展设计，MBB 负责后机身与尾部，Northrop 负责机翼和进气道；1977 年 5 月 28 日原型机 P1（XE-25-01）出厂，6 月 27 日首飞。1980 年 3 月 17 日首批飞机交付西班牙空军，西班牙教练型编号 E.25“Mirlo”，共制造 88 架。西班牙空军官网资料栏将首飞日期写为 1977 年 6 月 29 日，但正文与英文、西语维基均为 6 月 27 日，本档案取 6 月 27 日。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "C-101EB 为串列双座、低平直翼布局，机长 12.25 m、翼展 10.60 m、机高 4.25 m、机翼面积 20 m²，空重 3,080 kg、最大起飞重量 5,600 kg。一台 Garrett TFE731-2 涡扇发动机驱动，最大速度 770 km/h（8,535 m）、巡航速度 734 km/h（9,145 m）、升限 12,495 m（西班牙空军官网数据；部分资料列 12,800 m）。座舱增压并配 Martin-Baker MK-10L 零-零弹射座椅。设计上预留了机身后部内部舱和六个翼下挂架，但西班牙空军的 EB 教练型在官方页面上标注为无武装；武器训练和轻攻击由出口型 BB/CC 等型号承担。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "西班牙以外的用户包括智利、洪都拉斯和约旦。智利按许可生产 C-101BB（T-36 Halcón）和 C-101CC（A-36 Halcón），洪都拉斯接收 4 架 C-101BB，约旦接收 16 架 C-101CC；智利和约旦的飞机已分别于 2022 年和 2018 年退役，洪都拉斯是否仍保持飞行能力资料不一。西班牙的 C-101EB 长期由“鹰”巡逻队使用，2022 年 7 月结束教练飞行，2025 年 6 月正式退役。C-101DD 改进型虽在 1985 年展示，但未获订单。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气教练机",
+    "轻型攻击机",
+    "飞行表演",
+    "西班牙",
+    "CASA",
+    "C-101",
+    "Aviojet",
+    "E.25"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员在前座，教员在后座（稍高）。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座教练机，无额外乘客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "西班牙空军官方数据；英文维基 C-101CC 表列 12.5 m。"
+    },
+    "wingspan": {
+      "value": 10.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "height": {
+      "value": 4.25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "wingArea": {
+      "value": 20,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "C-101CC 规格表；EB 型同翼面积。"
+    },
+    "notes": "本档案记录西班牙教练型 C-101EB（E.25）；出口攻击型 BB/CC 的机长和性能略有不同。"
+  },
+  "weights": {
+    "empty": {
+      "value": 3080,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 5600,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "西班牙空军 EB 型数据；英文维基 Jane's 对 C-101CC 列 6,300 kg，西班牙语维基 CC 表列 5,600 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 770,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "8,535 m 高度，约 Mach 0.7；另一些资料列为 769 km/h。"
+    },
+    "cruiseSpeed": {
+      "value": 734,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "9,145 m 高度，约 Mach 0.56。"
+    },
+    "serviceCeiling": {
+      "value": 12495,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "西班牙空军官网列为 12,495 m；英文维基 C-101CC 规格和部分西班牙资料列 12,800 m。"
+    },
+    "notes": "C-101EB 与 CC 的发动机型号和推力不同，以上最大速度、巡航速度与升限采用西班牙空军 EB 数据；EB 型的爬升率未在所用资料中单列，故未填写。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Garrett TFE731-2-2J",
+      "type": "带齿轮减速的涡扇发动机",
+      "notes": "西班牙空军官网列 EB 型发动机为 TFE731-2-2J；西语维基写作 TFE731-2-3J，资料存在差异。C-101CC 换装推力更大的 TFE731-5-1J（19.13 kN）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械式操纵",
+    "features": [
+      "串列双座，后座抬高",
+      "增压座舱",
+      "Martin-Baker MK-10L 零-零弹射座椅",
+      "机械式主操纵与液压助力"
+    ],
+    "note": "未采用电传飞控；左右座舱盖分别向右打开。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，液压收放，配低压轮胎、盘式刹车和防滑系统，可适应半铺装跑道。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/casa-c101/hero.jpg",
+      "width": 5760,
+      "height": 3840,
+      "alt": "西班牙空军“鹰”巡逻队的 C-101EB 喷气教练机编队飞行。",
+      "caption": "西班牙空军“鹰”巡逻队（Patrulla Águila）的 C-101EB 编队飞行，摄于 2015 年皇家国际航空纹身会。",
+      "author": "Ronnie Macdonald",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CASA_C-101_Aviojet_Spanish_Air_Force_Patrulla_Aguila_(19945001451).jpg",
+      "sourceTitle": "File:CASA C-101 Aviojet Spanish Air Force Patrulla Aguila (19945001451).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/casa-c101/flight.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "西班牙空军的 CASA C-101EB Aviojet 教练机飞行中。",
+      "caption": "西班牙空军 C-101EB“Aviojet”（E.25-88）飞行中。",
+      "author": "Javier Bravo Muñoz",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_AF_CASA_C-101EB_Aviojet.jpg",
+      "sourceTitle": "File:Spanish AF CASA C-101EB Aviojet.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CASA C-101 Aviojet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "CASA C-101 Aviojet",
+      "publisher": "Wikipedia (Español)",
+      "url": "https://es.wikipedia.org/wiki/CASA_C-101_Aviojet",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "CASA C-101 \"Aviojet\" (E.25)",
+      "publisher": "Ejército del Aire y del Espacio de España",
+      "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/tmp/sites/internet.es/Aeronaves/Aeronave/07a4c0f6-9f28-11ee-b1b1-005056bf91c5/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

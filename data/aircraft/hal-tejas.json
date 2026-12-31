@@ -1,0 +1,390 @@
+{
+  "id": "hal-tejas",
+  "familyId": "tejas-family",
+  "name": {
+    "zh": "HAL 光辉（Tejas）Mk1",
+    "en": "HAL Tejas Mk1",
+    "aliases": [
+      "Tejas Mk1",
+      "LCA Tejas",
+      "光辉战斗机",
+      "Light Combat Aircraft",
+      "Tejas"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "in"
+  ],
+  "organizations": [
+    {
+      "id": "hindustan-aeronautics",
+      "role": "prime",
+      "note": "HAL 为主承包商和批产方；印度航空发展局（ADA）负责总体设计，未在 taxonomy 单列。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2001-01-04",
+  "introduced": "2015",
+  "summary": "HAL 光辉（Tejas）是印度航空发展局设计、HAL 制造的轻型多用途战斗机，采用无尾复合三角翼和数字电传飞控，2001 年首飞、2015 年开始服役，是印度国产化程度最高的战斗机之一。Mk1 已交付 30 余架并装备两个中队；后续 Mk1A 换装 AESA 雷达和电子战系统，印度空军已订购 141 架。",
+  "overview": [
+    {
+      "text": "Tejas 源自印度 1983 年启动的轻型战斗机（LCA）计划。航空发展局（ADA）于 1984 年成立并负责总体设计，HAL 为主承包商；1986 年进入项目定义阶段，达索-布雷盖曾提供设计咨询。技术验证机 TD-1 于 2001 年 1 月 4 日首飞，2011 年获得初始作战许可（IOC），2019 年 2 月获得最终作战许可（FOC），首支作战中队于 2016 年组建。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Tejas Mk1 采用无尾复合三角翼、放宽静稳定性与四余度数字电传飞控，机翼和机身大量使用碳纤维复合材料。原型阶段因国产“卡韦里”涡扇发动机未能就绪，改用通用电气 F404-GE-IN20 加力涡扇。Mk1 有 8 个外挂点，其中进气道下方挂点常专用于光电/瞄准吊舱；可挂 R-73、Python-5、I-Derby ER 等近程和中程空空导弹，机头配 Elta EL/M-2032 多模雷达，机炮为 23 mm GSh-23 双管炮。FOC 构型具备 +9 g 过载能力，2018 年完成空中受油试飞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "截至 2025 年 11 月，印度空军约装备 30 架 Mk1 和 6 架教练型，编入第 45“飞匕首”和第 18“飞弹”中队；32 架单座 Mk1 已交付完毕。后续 Mk1A 换装 AESA 雷达、电子战与自卫干扰系统并改进航电和维护性，已订购 141 架，计划 2027 年组建首支中队。更重的 Mk2 和双发 AMCA 仍在研制，2025 年 3 月 Mk1 原型完成 Astra Mk1 试射，为 Mk1A 的武器集成铺路。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型战斗机",
+    "多用途战斗机",
+    "三角翼",
+    "电传飞控",
+    "印度空军",
+    "光辉",
+    "Tejas",
+    "LCA"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座多用途战斗机；双座教练型另行统计。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 13.2,
+      "unit": "m",
+      "basis": "reported",
+      "note": "英文维基规格表标注为 Tejas Mk-1A，印地语维基 Mk1 条目也列 13.2 m；Mk1 与 Mk1A 机体尺寸基本相同。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 8.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 4.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 38.4,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "英文维基“Specifications (Tejas Mk-1A)”与印地语维基“HAL Tejas Mark 1”给出的主要尺寸一致。"
+  },
+  "weights": {
+    "empty": {
+      "value": 6560,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 13500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "部分较早资料列 13,200 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "正常起飞/满载重量约 9,800 kg；内部燃油约 2,458 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2220,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空最大速度。英文维基列 2,220 km/h（Mach 1.8），印地语维基给出同一数值但另标 Mach 1.6，来源之间存在分歧。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "combatRadius": {
+      "value": 739,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基 Mk-1A 规格表所列作战半径；印地语维基 Mk1 条目列携带内部燃油时约 500 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "印地语维基 Mk1 条目列 3,200 km（带 2 个副油箱）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 16000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "印地语维基 Mk1 条目列 16,500 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 255.2,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处依据公开最大速度、升限与航程参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "General Electric F404-GE-IN20",
+      "type": "带加力涡扇发动机（配 FADEC）",
+      "thrustDry": {
+        "value": 53.9,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "印地语维基列 53.9 kN；英文维基只列加力推力 85 kN。",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 85,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "英文维基列 85 kN；印地语维基列 90 kN，存在分歧。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "早期技术验证机使用 F404-F2J3，LSP-2 起换用 F404-GE-IN20；国产 Kaveri 发动机未用于量产型。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控（quadruplex digital FBW）",
+    "features": [
+      "放宽静稳定性布局",
+      "四余度数字电传",
+      "数字飞行控制计算机四通道",
+      "液压伺服舵面综合控制"
+    ],
+    "note": "飞控律由 ADA/NAL 的 CLAW 团队与 HAL 联合开发，并在铁鸟台上完成综合试验。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；起落架最初计划进口，1998 年制裁后由 HAL 等自行研制。Mk1 空军型装有空中受油探管，无舰载着舰钩。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 5300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "英文维基 Mk-1A 规格列 4,500–5,300 kg 外挂；印地语维基 Mk1 规格列 5,300 kg。GlobalSecurity 等较早资料列约 4,000 kg，可能对应较早构型或不同挂点限制。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hardpoints": 8,
+    "gun": "1× 23 mm GSh-23 双管机炮（220 发）",
+    "weapons": [
+      {
+        "weaponId": "r-73",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "Mk1 的近距空空武器；LSP-4 于 2010 年 12 月完成 CMDS 与 R-73 发射试验。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "python-5",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "tested",
+        "note": "LSP 阶段完成 Python-5 发射试验；量产 Mk1 是否全面整合以印度空军公开信息为准。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "astra-mk1",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "tested",
+        "note": "2025 年 3 月 12 日由 Tejas Mk1 原型机试射并直接命中空中目标；印度国防部称该试验是向 Mk1A 量产型集成 Astra 的重要节点。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "notes": "公开资料另列 I-Derby ER（Mk1 的中程空空导弹）、ASRAAM（Mk1A）、Meteor（计划）等，其中部分不在本目录或不属于 Mk1 现役构型，未列入本记录。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/hal-tejas/hero.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "印度空军光辉 Mk1 战斗机停放在停机坪（服役七周年宣传照）",
+      "caption": "印度空军光辉（Tejas）Mk1 战斗机；2023 年 7 月 1 日印度空军庆祝该型服役七周年。",
+      "author": "Government of India",
+      "license": {
+        "name": "GODL-India",
+        "url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tejas_MK1_in_service_for_7_years.jpg",
+      "sourceTitle": "File:Tejas MK1 in service for 7 years.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/hal-tejas/flight.jpg",
+      "width": 3457,
+      "height": 2305,
+      "alt": "第 45 中队的光辉 IOC 构型机编队飞行",
+      "caption": "印度空军第 45“飞匕首”中队的光辉 IOC 构型机进行空中机动（印度国防部照片）。",
+      "author": "Ministry of Defence, Government of India",
+      "license": {
+        "name": "GODL-India",
+        "url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_IOC_variants_of_Squadron_45_Flying_Daggers_doing_air_manoeuvre.jpg",
+      "sourceTitle": "File:HAL Tejas IOC variants of Squadron 45 Flying Daggers doing air manoeuvre.jpg"
+    },
+    {
+      "id": "static",
+      "type": "photo",
+      "src": "/media/aircraft/hal-tejas/static.jpg",
+      "width": 4096,
+      "height": 2731,
+      "alt": "光辉 Mk1 FOC 在新加坡航展静态展示",
+      "caption": "印度空军光辉 Mk1 FOC 在新加坡航展（2022 年）静态展示。",
+      "author": "Government of India",
+      "license": {
+        "name": "GODL-India",
+        "url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg",
+      "sourceTitle": "File:Tejas Singapore Air Show 5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "HAL Tejas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HAL_Tejas",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393631639"
+    },
+    {
+      "id": "s2",
+      "title": "एचएएल तेजस",
+      "publisher": "Wikipedia (Hindi)",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%9A%E0%A4%8F%E0%A4%8F%E0%A4%B2_%E0%A4%A4%E0%A5%87%E0%A4%9C%E0%A4%B8",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "India successfully tests Astra air-to-air missile",
+      "publisher": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/asia-pacific/india-successfully-tests-astra-air-to-air-missile/3507882",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    },
+    {
+      "id": "s4",
+      "title": "LCA – HAL",
+      "publisher": "Hindustan Aeronautics Limited",
+      "url": "https://hal-india.co.in/backend/product/lca/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

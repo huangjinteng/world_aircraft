@@ -1,0 +1,124 @@
+{
+  "id": "e190-family",
+  "name": {
+    "zh": "Embraer E190 / E-Jet 家族",
+    "en": "Embraer E190 / E-Jet family"
+  },
+  "aliases": [
+    "E-Jet family",
+    "Embraer E-Jet",
+    "E190 family",
+    "Embraer 190"
+  ],
+  "summary": "巴西航空工业公司研制的四座并排窄体支线喷气客机家族。第一代包括 E170/E175 和加长的 E190/E195，2010 年代发展出换装新一代发动机的 E2 家族，并衍生出 Lineage 1000 公务机和 E190F 货运改装型。",
+  "timeline": [
+    {
+      "id": "e170",
+      "designation": "E170",
+      "designationEn": "Embraer E170",
+      "year": "2002",
+      "status": "in-service",
+      "summary": "E-Jet 家族的首个型号，2002 年 2 月 19 日首飞，2004 年 3 月 17 日由 LOT 波兰航空投入商业运营；典型 66–78 座，装两台 CF34-8E。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "e175",
+      "designation": "E175",
+      "designationEn": "Embraer E175",
+      "year": "2003",
+      "status": "in-service",
+      "summary": "E170 的机身加长型，2003 年 6 月首飞、2005 年 7 月由加拿大航空投入运营；典型 76–88 座，2026 年仍是第一代 E-Jet 中唯一在产的型号，主要供应美国支线市场。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "e190",
+      "designation": "E190",
+      "designationEn": "Embraer E190",
+      "year": "2004",
+      "status": "in-service",
+      "aircraftId": "embraer-e190",
+      "summary": "E170/E175 的加长型，换装更大的机翼、平尾和 CF34-10E 发动机，2004 年 3 月 12 日首飞、2005 年由 JetBlue 投入运营；典型 96 座、最多 114 座。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "e195",
+      "designation": "E195",
+      "designationEn": "Embraer E195",
+      "year": "2004",
+      "status": "in-service",
+      "summary": "E190 的进一步加长型，2004 年 12 月 7 日首飞、2006 年 9 月由 Flybe 投入运营；典型 100 座、最多 124 座，与 E190 共用发动机和机翼。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lineage-1000",
+      "designation": "Lineage 1000",
+      "designationEn": "Embraer Lineage 1000",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "基于 E190 机身的公务机改型，2008 年 12 月交付首批客户、2009 年 1 月获 FAA 合格证；航程约 7,800 km，最多 19 座。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "e190-e2",
+      "designation": "E190-E2",
+      "designationEn": "Embraer E190-E2",
+      "year": "2016",
+      "status": "in-service",
+      "summary": "E-Jet E2 第二代的首个型号，2016 年 5 月 23 日首飞、2018 年投入使用；换装齿轮传动涡扇、新机翼和先进航电，最多 114 座。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "e195-e2",
+      "designation": "E195-E2",
+      "designationEn": "Embraer E195-E2",
+      "year": "2017",
+      "status": "in-service",
+      "summary": "E190-E2 的加长型，2017 年 3 月 29 日首飞、2019 年投入使用；单级高密度布局最多 146 座。",
+      "sourceIds": [
+        "f2"
+      ]
+    },
+    {
+      "id": "e190f",
+      "designation": "E190F",
+      "designationEn": "Embraer E190F",
+      "year": "2024",
+      "status": "in-service",
+      "summary": "E190 的客运改货运型，2024 年 4 月首飞，2026 年 3 月由 Bridges Air Cargo 在欧洲投入商业运营；最大商载约 10,700 kg。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Embraer E-Jet family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1392689936"
+    },
+    {
+      "id": "f2",
+      "title": "Embraer E-Jet E2 family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_E-Jet_E2_family",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

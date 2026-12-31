@@ -1,0 +1,124 @@
+{
+  "id": "t-129-family",
+  "name": {
+    "zh": "TAI T129 ATAK 家族",
+    "en": "TAI T129 ATAK family"
+  },
+  "aliases": [
+    "T129 family",
+    "T-129 ATAK",
+    "ATAK",
+    "T129A",
+    "T129B"
+  ],
+  "summary": "土耳其 TAI 与 AgustaWestland/Leonardo 在 A129 基础上发展的双发武装/战术侦察直升机家族，涵盖 T129A 应急交付型、T129B 多用途量产型及面向出口的改进批次。",
+  "timeline": [
+    {
+      "id": "t129-p1",
+      "designation": "T129 原型机 P1",
+      "designationEn": "T129 prototype P1",
+      "year": "2009",
+      "status": "prototype",
+      "summary": "2009 年 9 月 28 日在意大利 AgustaWestland 设施首飞，验证土耳其任务航电与武器系统集成；2010 年高海拔悬停试验中因尾桨失效发生事故。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "t129-p6",
+      "designation": "T129 原型机 P6",
+      "designationEn": "T129 prototype P6",
+      "year": "2011",
+      "status": "prototype",
+      "summary": "首架在土耳其 TAI 总装的原型，2011 年 8 月 17 日在安卡拉首飞，是土耳其本地生产与飞行测试的起点。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "t129a-edh",
+      "designation": "T129A EDH（早期交付型）",
+      "designationEn": "T129A EDH",
+      "year": "2014",
+      "status": "in-service",
+      "summary": "应急交付型，装 20 mm 机炮和 70 mm 火箭，不具备先进反坦克导弹能力；2014 年 4 月起交付土耳其陆军，9 架 EDH 至 2015 年 7 月全部交付，后计划升级至 T129B。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f4",
+        "f5"
+      ]
+    },
+    {
+      "id": "tai-t-129",
+      "designation": "T129 ATAK（T129B 多用途型）",
+      "designationEn": "TAI T129 ATAK (T129B)",
+      "year": "2015",
+      "status": "in-service",
+      "aircraftId": "tai-t-129",
+      "summary": "首架 T129B1 于 2015 年 11 月 18 日交付土耳其陆军；增加电子战套件，可挂 8 枚 UMTAS、16 枚 Cirit、8 枚空射 Stinger 和 70 mm 火箭。土耳其陆军、宪兵和警察使用，并出口菲律宾、尼日利亚、索马里，孟加拉国 2026 年订购。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3",
+        "f5"
+      ]
+    },
+    {
+      "id": "t129-export",
+      "designation": "T129B 出口型",
+      "designationEn": "T129B export",
+      "year": "2022",
+      "status": "in-service",
+      "summary": "菲律宾 2018 年选定、2021 年签约 6 架，2022 年首批交付、2024 年交付完毕；尼日利亚 2023 年起交付 6 架，索马里 2025 年接收 6 架。LHTEC CTS800 发动机的美国出口许可是主要制约。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "TAI/AgustaWestland T129 ATAK",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/TAI%2FAgustaWestland_T129_ATAK",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393840039"
+    },
+    {
+      "id": "f2",
+      "title": "TUSAŞ T-129 Atak",
+      "publisher": "Wikipedia (Turkish)",
+      "url": "https://tr.wikipedia.org/wiki/TUSA%C5%9E_T-129_Atak",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "T129 ATAK – Brochure",
+      "publisher": "Turkish Aerospace Industries (TAI)",
+      "url": "https://www.tusas.com/content/files/uploads/200/06.%20Brochure%20-%20T129%20ATAK.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f4",
+      "title": "AgustaWestland T129A",
+      "publisher": "Vertipedia – Vertical Flight Society",
+      "url": "https://vertipedia.vtol.org/aircraft/getAircraft?aircraftid=95",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "f5",
+      "title": "T129 ATAK Multirole Combat Helicopter and MilDaR Fire Control Radar",
+      "publisher": "Defence Turkey",
+      "url": "https://defenceturkey.com/news/t129-atak-multirole-combat-helicopter-and-mildar-fire-control-radar",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

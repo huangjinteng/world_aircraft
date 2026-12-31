@@ -1,0 +1,123 @@
+{
+  "id": "lancaster-family",
+  "name": {
+    "zh": "阿芙罗 Lancaster 家族",
+    "en": "Avro Lancaster family"
+  },
+  "aliases": [
+    "Lancaster family",
+    "Lancaster 系列",
+    "兰开斯特家族",
+    "Avro Lancaster"
+  ],
+  "summary": "英国阿芙罗在 Manchester 基础上发展的四发重型轰炸机家族。B.I 于 1941 年首飞、1942 年投入夜间战略轰炸，随后出现 B.II、B.III、挂载 Upkeep/Tallboy/Grand Slam 的特种型、PR.1 侦察型和加拿大 B.X，并最终发展为 Lincoln 与 Shackleton 等战后衍生机型。",
+  "timeline": [
+    {
+      "id": "lancaster-b1",
+      "designation": "Lancaster B.I",
+      "designationEn": "Avro Lancaster B.I",
+      "year": "1941",
+      "status": "retired",
+      "aircraftId": "avro-lancaster-b1",
+      "summary": "首种批产型，装 4 台 Merlin XX；原型 BT308 于 1941 年 1 月 9 日首飞，1942 年 3 月起在第 44 中队执行作战任务，正常载弹 14,000 lb，是英国夜间战略轰炸的主力。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "lancaster-b2",
+      "designation": "Lancaster B.II",
+      "designationEn": "Avro Lancaster B.II",
+      "year": "1942",
+      "status": "retired",
+      "summary": "换装 Bristol Hercules 星型发动机的改型，由 Armstrong Whitworth 生产 300 架；因 Merlin 供应紧张而投产，性能与 B.I 相近，外观上发动机短舱明显不同。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lancaster-b3",
+      "designation": "Lancaster B.III",
+      "designationEn": "Avro Lancaster B.III",
+      "year": "1943",
+      "status": "retired",
+      "summary": "与 B.I 并行生产，换装美国帕卡德授权生产的 Merlin 28/38；共生产 3,030 架，外观与 B.I 基本一致，是数量最多的改型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lancaster-b3-special",
+      "designation": "Lancaster B.III (Special)",
+      "designationEn": "Avro Lancaster B.III (Special) / Type 464",
+      "year": "1943",
+      "status": "retired",
+      "summary": "由 23 架 B.III 改装的 Type 464 挂弹型，拆除弹舱门和机背炮塔，用于携带 Upkeep 跳弹；1943 年 5 月第 617 中队将其用于鲁尔区水坝攻击。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lancaster-b1-special",
+      "designation": "Lancaster B.I Special",
+      "designationEn": "Avro Lancaster B.I Special",
+      "year": "1944",
+      "status": "retired",
+      "summary": "32 架 B.I 改装为挂 Tallboy（12,000 lb）和 Grand Slam（22,000 lb）深侵彻炸弹的特种轰炸型，拆除部分炮塔、改装弹舱门并换装桨叶更大的发动机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lancaster-pr1",
+      "designation": "Lancaster PR.1",
+      "designationEn": "Avro Lancaster PR.1",
+      "status": "retired",
+      "summary": "由 B.I 改装的照相侦察型，拆除全部炮塔，弹舱携带相机；战时由第 82、541 等中队使用，战后第 683(PR) 中队用于测绘。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lancaster-b7",
+      "designation": "Lancaster B.VII",
+      "designationEn": "Avro Lancaster B.VII",
+      "year": "1944",
+      "status": "retired",
+      "summary": "最后一种英国生产的批产型，机背改装 Martin 250CE 双 .50 in 炮塔并前移，机尾换装 FN-82 双 .50 in 炮塔；共生产约 180 架及 50 架过渡型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "lancaster-bx",
+      "designation": "Lancaster B.X",
+      "designationEn": "Avro Lancaster B.X",
+      "year": "1943",
+      "status": "retired",
+      "summary": "加拿大 Victory Aircraft 生产的 B.III 改型，采用帕卡德 Merlin 和北美仪表；共生产 430 架，战后在加拿大皇家空军用于海上巡逻、搜救和侦察直到 1964 年。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Avro Lancaster",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avro_Lancaster",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Avro Lancaster",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Avro_Lancaster",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

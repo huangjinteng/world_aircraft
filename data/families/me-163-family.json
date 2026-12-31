@@ -1,0 +1,117 @@
+{
+  "id": "me-163-family",
+  "name": {
+    "zh": "梅塞施密特 Me 163 家族",
+    "en": "Messerschmitt Me 163 family"
+  },
+  "aliases": [
+    "Me 163",
+    "Me 163 系列",
+    "Komet",
+    "彗星"
+  ],
+  "summary": "德国梅塞施密特在利皮施无尾滑翔机研究基础上发展的火箭截击机家族，从 DFS 194、Me 163A 到量产型 Me 163B，以及未定型的 C/D 型和 Me 263 改进型；Me 163B 是历史上唯一投入一线作战的火箭动力战斗机。",
+  "timeline": [
+    {
+      "id": "dfs-194",
+      "designation": "DFS 194",
+      "designationEn": "DFS 194",
+      "status": "prototype",
+      "summary": "无尾布局和 Walter R-I-203 火箭发动机的试验机，1940 年在佩内明德试飞，最高约 550 km/h，为 Me 163 奠定气动与推进基础。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1940"
+    },
+    {
+      "id": "me-163-a",
+      "designation": "Me 163A",
+      "designationEn": "Messerschmitt Me 163A",
+      "status": "retired",
+      "summary": "装 Walter RII-203 火箭发动机的试验/训练型，共约 10 架且不装武器；1941 年 10 月 2 日 V4 由海尼·迪特马尔飞到 1,003.67 km/h，首次突破 1,000 km/h。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1941"
+    },
+    {
+      "id": "me-163-b",
+      "designation": "Me 163B",
+      "designationEn": "Messerschmitt Me 163B Komet",
+      "status": "retired",
+      "summary": "量产截击型，装 HWK 109-509A 火箭发动机和两门 30 mm MK 108 机炮；B V1 于 1942 年 6 月 26 日无动力首飞，1944 年 7 月开始作战，共生产约 370 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1942",
+      "aircraftId": "me-163b"
+    },
+    {
+      "id": "me-163-c",
+      "designation": "Me 163C",
+      "designationEn": "Messerschmitt Me 163C",
+      "status": "cancelled",
+      "summary": "计划中的增程改进型，拟装带巡航燃烧室的 HWK 109-509C 发动机和四门 MK 108 机炮；是否完成原型机资料不一，未量产。",
+      "sourceIds": [
+        "f2"
+      ],
+      "year": "1944"
+    },
+    {
+      "id": "me-163-s",
+      "designation": "Me 163S",
+      "designationEn": "Messerschmitt Me 163S",
+      "status": "prototype",
+      "summary": "拆除火箭发动机和部分推进剂、增加教员座位的双座无动力教练型，由 B 型改装，用于滑翔着陆训练。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1944"
+    },
+    {
+      "id": "me-163-d",
+      "designation": "Me 163D",
+      "designationEn": "Messerschmitt Me 163D",
+      "status": "prototype",
+      "summary": "加长机身并改为前三点式起落架的试验型，由 B 型 V18 改装，成为 Me 263/Ju 248 的技术基础。",
+      "sourceIds": [
+        "f2"
+      ],
+      "year": "1944"
+    },
+    {
+      "id": "me-263",
+      "designation": "Me 263（Ju 248）",
+      "designationEn": "Messerschmitt Me 263 / Junkers Ju 248",
+      "status": "prototype",
+      "summary": "原称 Ju 248，装 HWK 109-509C 双燃烧室火箭发动机和可收放前三点式起落架，共完成两架原型机，未投入使用。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1944"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Messerschmitt Me 163 Komet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_163_Komet",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Messerschmitt Me 163",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Messerschmitt_Me_163",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

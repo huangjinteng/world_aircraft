@@ -1,0 +1,104 @@
+{
+  "id": "c-101-family",
+  "name": {
+    "zh": "CASA C-101 Aviojet 家族",
+    "en": "CASA C-101 Aviojet family"
+  },
+  "aliases": [
+    "C-101",
+    "Aviojet",
+    "CASA C-101",
+    "E.25 Mirlo"
+  ],
+  "summary": "西班牙 CASA 研制的单发喷气教练/轻型攻击机家族，C-101EB 是西班牙空军的主要教练型（E.25 Mirlo），另有出口型 BB、CC 和未获订单的 DD 型；西班牙的 C-101EB 于 2025 年退役。",
+  "timeline": [
+    {
+      "id": "c-101-prototype",
+      "designation": "C-101 原型机",
+      "designationEn": "CASA C-101 prototype",
+      "status": "prototype",
+      "summary": "P1 原型机（XE-25-01）1977 年 5 月 28 日出厂、6 月 27 日首飞；共制造 4 架飞行原型机，用于试飞和定型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1977"
+    },
+    {
+      "id": "c-101-eb",
+      "designation": "C-101EB (E.25 Mirlo)",
+      "designationEn": "CASA C-101EB Aviojet (E.25 Mirlo)",
+      "status": "retired",
+      "summary": "西班牙空军教练型，共 88 架；1980 年 3 月 17 日开始交付，长期承担喷气基础训练并供“鹰”巡逻队使用，2022 年结束教练任务，2025 年 6 月全部退役。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "year": "1980",
+      "aircraftId": "casa-c101"
+    },
+    {
+      "id": "c-101-bb",
+      "designation": "C-101BB",
+      "designationEn": "CASA C-101BB",
+      "status": "retired",
+      "summary": "出口教练/攻击型，换装推力更大的 TFE731-3-1J，六个翼下挂架可带至多 500 kg；智利 12 架（T-36 Halcón），洪都拉斯 4 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1981"
+    },
+    {
+      "id": "c-101-cc",
+      "designation": "C-101CC",
+      "designationEn": "CASA C-101CC",
+      "status": "retired",
+      "summary": "轻型攻击型，装 TFE731-5-1J（19.13 kN）发动机，1983 年 11 月 16 日首飞；智利 23 架（A-36 Halcón）、约旦 16 架。智利 2022 年、约旦 2018 年退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1983"
+    },
+    {
+      "id": "c-101-dd",
+      "designation": "C-101DD",
+      "designationEn": "CASA C-101DD",
+      "status": "prototype",
+      "summary": "先进航电改进型，带 HUD、HOTAS、AN/ALR-66 雷达告警接收机和 AGM-65 Maverick 能力；1985 年展示并作为 JPATS 候选，但未获订单。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1985"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "CASA C-101 Aviojet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CASA_C-101_Aviojet",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "CASA C-101 Aviojet",
+      "publisher": "Wikipedia (Español)",
+      "url": "https://es.wikipedia.org/wiki/CASA_C-101_Aviojet",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "CASA C-101 \"Aviojet\" (E.25)",
+      "publisher": "Ejército del Aire y del Espacio de España",
+      "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/tmp/sites/internet.es/Aeronaves/Aeronave/07a4c0f6-9f28-11ee-b1b1-005056bf91c5/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

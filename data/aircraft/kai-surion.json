@@ -1,0 +1,148 @@
+{
+  "id": "kai-surion",
+  "familyId": "surion-family",
+  "name": {
+    "zh": "KAI KUH-1“苏里昂”通用直升机",
+    "en": "KAI KUH-1 Surion",
+    "aliases": ["KUH-1", "Surion", "KUH-1 Surion", "수리온", "苏里昂"]
+  },
+  "categoryId": "helicopter",
+  "countryIds": ["kr"],
+  "organizations": [
+    {
+      "id": "korea-aerospace-industries",
+      "role": "prime",
+      "note": "KAI 为韩国型直升机项目（KHP-KUH）的主承包商和生产商，欧洲直升机公司（现空客直升机）作为技术伙伴参与研制。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2010-03-10",
+  "introduced": "2012-12",
+  "summary": "KUH-1“苏里昂”是韩国航空宇宙产业（KAI）与欧洲直升机公司合作研制的双发中型通用直升机，2010 年首飞、2012 年开始交付，用于替换韩国陆军的 UH-1H 和 500MD。它可执行兵员/物资运输、医疗后送、搜救和警用任务，并发展出海军陆战队“Marineon”等多种改型。",
+  "overview": [
+    {
+      "text": "“苏里昂”来自 2006 年启动的韩国型直升机项目（KHP-KUH），由 KAI、韩国国防科学研究所（ADD）、韩国航空宇宙研究院（KARI）与欧洲直升机公司共同研制。首架原型机于 2010 年 3 月 10 日首飞，2012 年 12 月开始交付韩国陆军。生产于 2024 年 6 月结束，韩国陆军共接收 210 架 KUH-1 和 8 架 KUH-1M，取代了使用数十年的 UH-1H 和 500MD。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "KUH-1 采用双发、单旋翼带尾桨布局，装两台韩华航空航天许可生产的 T700-701K 涡轴发动机，单台功率 1,383 千瓦，配双通道 FADEC 和红外抑制排气装置。机体、座舱和油箱采取抗弹、抗坠毁设计，可载 2 名飞行员和最多 9 名全副武装士兵；任务设备包括雷达警告接收机、激光警告接收机、干扰弹投放器、头盔显示器和昼夜光电传感器。起落架为固定前三点式，前轮双轮、主轮单轮。",
+      "sourceIds": ["s1", "s3", "s4"]
+    },
+    {
+      "text": "KUH-1 衍生出医疗后送型 KUH-1M、海军陆战队两栖型 MUH-1 Marineon、警用型 KUH-1P、森林消防型 KUH-1FS、海警型 KUH-1CG 和出口型 KUH-1E 等；其中 MUH-1 于 2015 年首飞、2018 年开始交付。该机服役后曾出现结冰防护和旋翼桅杆质量问题，2018 年一架 MUH-1 在浦项坠毁后，韩国对相关部件进行了整改。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["通用直升机", "运输直升机", "双发涡轴", "韩国航空宇宙产业", "KUH-1", "Surion", "수리온"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 4 },
+    "passengers": { "max": 13, "note": "含 9 名士兵在内的最大乘员数；可载 9 名全副武装士兵。" },
+    "troops": { "typical": 9, "max": 9 },
+    "notes": "基本型配 2 名飞行员，任务时可增加 2 名舱门机枪手。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 19.0, "unit": "m", "basis": "reported", "note": "含旋翼。", "sourceIds": ["s1", "s2"] },
+    "rotorDiameter": { "value": 15.8, "unit": "m", "basis": "reported", "sourceIds": ["s2"] },
+    "height": { "value": 5.0, "unit": "m", "basis": "reported", "note": "含尾桨；韩文资料为 4.5 m。", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 5136, "unit": "kg", "basis": "reported", "sourceIds": ["s2"] },
+    "maxTakeoff": { "value": 8709, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 279, "unit": "km/h", "basis": "reported", "note": "最大平飞速度；英文资料给出 270–283 km/h 的范围。", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 828, "unit": "km", "basis": "reported", "note": "带辅助油箱。", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 4595, "unit": "m", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "GE / Hanwha Aerospace T700-701K",
+      "type": "涡轴发动机",
+      "power": { "value": 1383, "unit": "kW", "basis": "reported", "note": "单台；约 1,855 shp，配双通道 FADEC。韩文资料另列最大 1,915 shp。", "sourceIds": ["s1", "s2"] },
+      "note": "T700 的许可生产与本地化改型，尾喷口装有红外抑制装置。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械操纵，带自动飞行控制系统",
+    "features": ["自动飞行控制系统", "液压机械式主操纵", "抗坠毁结构与油箱"],
+    "notes": "2011–2016 年荷兰国家航空航天实验室曾为 KUH-1 验证过试验性电传飞控，但量产型仍采用液压机械操纵加自动飞行控制。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定前三点式起落架：前起落架双轮、主起落架单轮，不可收放。",
+    "sourceIds": ["s3", "s4"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kai-surion/hero.jpg",
+      "width": 2500,
+      "height": 1786,
+      "alt": "韩国陆军 KUH-1“苏里昂”通用直升机试验飞行",
+      "caption": "2013 年 4 月，韩国陆军 KUH-1“苏里昂”通用直升机进行试验飞行。",
+      "author": "Republic of Korea Air Force (ROKAF)",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KUH-1_Surion_Demo_flight.jpg",
+      "sourceTitle": "File:KUH-1 Surion Demo flight.jpg"
+    },
+    {
+      "id": "alaska",
+      "type": "photo",
+      "src": "/media/aircraft/kai-surion/alaska.jpg",
+      "width": 2500,
+      "height": 1667,
+      "alt": "KUH-1“苏里昂”原型机在美国阿拉斯加进行低温测试",
+      "caption": "2012 年 12 月，KUH-1“苏里昂”原型机在美国阿拉斯加进行低温测试。",
+      "author": "Korea Aerospace Industries (KAI)",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KUH-1_Surion_in_Alaska.jpg",
+      "sourceTitle": "File:KUH-1 Surion in Alaska.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "KAI KUH-1 Surion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KAI_KUH-1_Surion",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "KUH-1 수리온",
+      "publisher": "Wikipedia (Korean)",
+      "url": "https://ko.wikipedia.org/wiki/KUH-1_수리온",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "KAI KUH-1 Surion",
+      "publisher": "Vertical Flight Society (Vertipedia)",
+      "url": "https://vertipedia.vtol.org/aircraft/getAircraft?aircraftid=171",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "KUH-1 Surion Amphibious Helicopter",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kuh-1-surion-amphibious-helicopter/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

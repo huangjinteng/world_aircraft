@@ -1,0 +1,302 @@
+{
+  "id": "pilatus-pc-12",
+  "familyId": "pc-12-family",
+  "name": {
+    "zh": "皮拉图斯 PC-12",
+    "en": "Pilatus PC-12",
+    "aliases": [
+      "PC-12",
+      "PC-12NG",
+      "PC-12 NGX",
+      "PC-12 Spectre",
+      "U-28A Draco"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "ch"
+  ],
+  "organizations": [
+    {
+      "id": "pilatus",
+      "role": "prime",
+      "note": "瑞士皮拉图斯飞机公司在施坦斯研制并生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1991-05-31",
+  "introduced": "1994",
+  "summary": "皮拉图斯 PC-12 是瑞士皮拉图斯公司研制的单发涡桨多用途运输机，1991 年 5 月首飞、1994 年取得瑞士和美国适航证，可载 1–2 名机组和最多 9 名乘客。该机以大型后货舱门、短距和未铺装跑道起降能力以及单发涡桨的经济性著称，广泛用于公务、支线和医疗救护，并衍生出 U-28A“Draco”等特种任务型；2023 年 5 月第 2,000 架交付，至 2025 年仍在持续改进生产。",
+  "overview": [
+    {
+      "text": "PC-12 项目于 1987 年启动、1989 年公开，1991 年 5 月 31 日首飞，1994 年 3 月 30 日获瑞士型号合格证、同年 7 月获美国 FAA 认可，随后开始交付。使用中最大起飞重量由最初 4,100 千克提升到 4,500 千克（1996 年）和 4,740 千克（2005 年）；2008 年推出换装 PT6A-67P 和 Honeywell Primus Apex 玻璃座舱的 PC-12 NG（/47E），2019 年推出采用 PT6E-67XP、FADEC 和自动油门、最大巡航 537 千米/小时的 NGX，2025 年又发布 PC-12 PRO（/47G）。2023 年 5 月交付第 2,000 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "飞机为单发涡桨、增压客舱布局，配 T 形尾翼和后机身货舱门；客舱可布置 6–9 个旅客座位，也可改为行政、客货混合、货运或医疗救护构型（2 副担架和 3 名医护人员）。公开规格中 PC-12 NG 空重 2,810 千克、最大起飞重量 4,740 千克，翼展 16.28 米；座舱采用四块 10 英寸显示屏、可选合成视景、三轴自动驾驶和冗余电源，强调单驾驶运行和短距起降能力。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "民用方面，PC-12 被公务机运营商、支线航空公司、分时共享机队和澳大利亚皇家飞行医生服务等使用；军用方面，美国空军将其改装为 U-28A“Draco”特种作战侦察机，芬兰空军则使用 6 架 PC-12 NG 执行联络任务。至 2023 年 5 月，PC-12 机队累计飞行超过 1,000 万小时。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "多用途运输机",
+    "涡桨",
+    "单发",
+    "公务机",
+    "Pilatus PC-12",
+    "皮拉图斯"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 6,
+      "max": 9,
+      "note": "行政布置通常 6–8 座，支线客运最多 9 座；医疗构型可放 2 副担架和 3 名医护人员。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 16.28,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.26,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 25.81,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2810,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 4740,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxLanding": {
+      "value": 4500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "PC-12 NG 规格；早期 PC-12/41 最大起飞重量 4,100 kg，PC-12/45 为 4,500 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 537,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "PC-12 NGX 最大巡航速度 290 kt；PC-12 NG 规格为巡航 528 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 528,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "PC-12 NG 巡航速度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3417,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高航速巡航、VFR 备份油量。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9144,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 9.75,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由巡航速度、航程和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney Canada PT6A-67P",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 890,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "PC-12 NG 使用，flat-rated 至约 1,200 shp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "PC-12 NGX 使用 PT6E-67XP（带 FADEC），早期 PC-12/45 等使用 PT6A-67B。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配三轴自动驾驶",
+    "features": [
+      "三轴自动驾驶为标准配置，支持单驾驶运行",
+      "Honeywell Primus Apex 玻璃座舱，四块 10 英寸显示屏",
+      "可选合成视景、天气雷达和雷达高度表",
+      "未采用电传飞控"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，可在短跑道和未铺装跑道起降。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pilatus-pc-12/hero.jpg",
+      "width": 1600,
+      "height": 1067,
+      "alt": "皮拉图斯 PC-12/47E 演示机（VH-FMM）在 2011 年澳大利亚国际航展上静态展示",
+      "caption": "2011 年 3 月，皮拉图斯 PC-12/47E 工厂演示机（VH-FMM）在澳大利亚阿瓦隆航展上静态展示。",
+      "author": "Robert Frola",
+      "license": {
+        "name": "GFDL",
+        "url": "http://www.gnu.org/copyleft/fdl.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VH-FMM_Pilatus_PC-12-47E_Factory_Demonstrator_(6485866531).jpg",
+      "sourceTitle": "File:VH-FMM Pilatus PC-12-47E Factory Demonstrator (6485866531).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/pilatus-pc-12/flight.jpg",
+      "width": 1024,
+      "height": 651,
+      "alt": "在法国圣特罗佩拉莫勒机场停机坪上的 PC-12/45（LX-LAB）",
+      "caption": "2005 年 8 月，Jetfly Aviation 的 PC-12/45（LX-LAB）停放在法国圣特罗佩拉莫勒机场。",
+      "author": "Dale Coleman",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12-45%2C_Jetfly_Aviation_JP532772.jpg",
+      "sourceTitle": "File:Pilatus PC-12-45, Jetfly Aviation JP532772.jpg"
+    },
+    {
+      "id": "cabin",
+      "type": "cabin",
+      "src": "/media/aircraft/pilatus-pc-12/cabin.jpg",
+      "width": 4000,
+      "height": 2664,
+      "alt": "皮拉图斯 PC-12 客舱内景，可见真皮座椅和舷窗",
+      "caption": "2012 年，美国奥兰多 NBAA 展会上展出的 PC-12 客舱内景。",
+      "author": "JetRequest.com",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-12_cabin_interior.jpg",
+      "sourceTitle": "File:Pilatus PC-12 cabin interior.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Pilatus PC-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pilatus_PC-12",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Pilatus PC-12",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Pilatus_PC-12",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

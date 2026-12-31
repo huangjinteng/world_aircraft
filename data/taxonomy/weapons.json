@@ -2977,6 +2977,293 @@
           "type": "wikipedia"
         }
       ]
+    },
+    {
+      "id": "r-530",
+      "name": {
+        "zh": "R.530 中程空空导弹",
+        "en": "Matra R.530"
+      },
+      "aliases": [
+        "R.530",
+        "Matra R.530",
+        "R530"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "fr"
+      ],
+      "summary": "R.530 是法国马特拉研制的第一代中程空空导弹，有半主动雷达和红外两种导引头，装备 Mirage III、Mirage F1 等法国战机。",
+      "guidance": "半主动雷达寻的或红外寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Matra R.530",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Matra_R.530",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "r-550-magic",
+      "name": {
+        "zh": "R.550“魔术”近距空空导弹",
+        "en": "Matra R.550 Magic"
+      },
+      "aliases": [
+        "R.550 Magic",
+        "Magic",
+        "魔术",
+        "R550"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "fr"
+      ],
+      "summary": "R.550“魔术”是法国研制的近距红外制导空空导弹，广泛装备 Mirage III/F1、Super Étendard 等机型，后续发展为 Magic 2。",
+      "guidance": "红外被动寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "R.550 Magic",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R.550_Magic",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "red-top",
+      "name": {
+        "zh": "“红顶”空空导弹",
+        "en": "Red Top"
+      },
+      "aliases": [
+        "Red Top",
+        "红顶",
+        "Hawker Siddeley Red Top"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "gb"
+      ],
+      "summary": "Red Top 是英国霍克·西德利研制的红外制导空空导弹，装备 Lightning 截击机和 Sea Vixen 等，取代早期的 Firestreak。",
+      "guidance": "红外被动寻的，具备全向攻击能力的改进设计。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Red Top (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Red_Top_(missile)",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "aam-3",
+      "name": {
+        "zh": "AAM-3 近距空空导弹",
+        "en": "Mitsubishi AAM-3"
+      },
+      "aliases": [
+        "AAM-3",
+        "Type 90",
+        "90式空空导弹"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "jp"
+      ],
+      "summary": "AAM-3 是日本三菱研制的近距红外制导空空导弹，1991 年起服役，取代 AIM-9 Sidewinder 系列，用于 F-15J、F-2 等机型。",
+      "guidance": "红外成像/被动寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AAM-3",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AAM-3",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "aam-4",
+      "name": {
+        "zh": "AAM-4 中程空空导弹",
+        "en": "Mitsubishi AAM-4"
+      },
+      "aliases": [
+        "AAM-4",
+        "AAM-4B",
+        "Type 99"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "jp"
+      ],
+      "summary": "AAM-4 是日本三菱电机研制的主动雷达制导中程空空导弹，1999 年起服役，用于替代 AIM-7 Sparrow；AAM-4B 采用有源相控阵导引头。",
+      "guidance": "主动雷达寻的；AAM-4B 采用 AESA 导引头。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AAM-4",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AAM-4",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "astra-mk1",
+      "name": {
+        "zh": "“阿斯特拉”Mk1 空空导弹",
+        "en": "Astra Mk1"
+      },
+      "aliases": [
+        "Astra",
+        "Astra Mk1",
+        "阿斯特拉"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "in"
+      ],
+      "summary": "“阿斯特拉”（Astra）是印度国防研究与发展组织研制的超视距空空导弹，装备 HAL Tejas、Su-30MKI 等印度战机。",
+      "guidance": "主动雷达寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Astra (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Astra_(missile)",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "python-5",
+      "name": {
+        "zh": "“怪蛇”5 空空导弹",
+        "en": "Rafael Python 5"
+      },
+      "aliases": [
+        "Python 5",
+        "Python-5",
+        "怪蛇5",
+        "怪蛇-5",
+        "Python"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "il"
+      ],
+      "summary": "Python 5 是以色列拉斐尔公司研制的近距空空导弹，采用双波段红外成像导引头，可装备 Kfir、F-16、Tejas 等多种机型。",
+      "guidance": "红外成像寻的，具备大离轴发射能力。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "Python (missile)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Python_(missile)",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "aim-4-falcon",
+      "name": {
+        "zh": "AIM-4“猎鹰”空空导弹",
+        "en": "AIM-4 Falcon"
+      },
+      "aliases": [
+        "AIM-4",
+        "AIM-4D",
+        "AIM-4F",
+        "Falcon",
+        "猎鹰"
+      ],
+      "kind": "air-to-air-missile",
+      "roles": [
+        "air-to-air"
+      ],
+      "originCountryIds": [
+        "us"
+      ],
+      "summary": "AIM-4“猎鹰”是美国休斯研制的早期空空导弹，采用半主动雷达或红外制导，曾计划装备 Avro Canada CF-105 Arrow 等截击机，并在 F-102、F-106 上服役。",
+      "guidance": "半主动雷达或红外寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "AIM-4 Falcon",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/AIM-4_Falcon",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
+    },
+    {
+      "id": "stinger",
+      "name": {
+        "zh": "FIM-92“毒刺”防空导弹（含 ATAS 机载型）",
+        "en": "FIM-92 Stinger"
+      },
+      "aliases": [
+        "FIM-92",
+        "Stinger",
+        "ATAS",
+        "Air-to-Air Stinger",
+        "毒刺"
+      ],
+      "kind": "other",
+      "roles": [
+        "air-to-air",
+        "other"
+      ],
+      "originCountryIds": [
+        "us"
+      ],
+      "summary": "FIM-92“毒刺”是美国研制的便携式红外制导防空导弹，其机载型 ATAS（Air-to-Air Stinger）广泛装备 AH-64、T129 等武装直升机，用于直升机空战。",
+      "guidance": "被动红外/紫外双色寻的。",
+      "sources": [
+        {
+          "id": "w1",
+          "title": "FIM-92 Stinger",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/FIM-92_Stinger",
+          "accessedAt": "2026-12-31",
+          "type": "wikipedia"
+        }
+      ]
     }
   ]
 }

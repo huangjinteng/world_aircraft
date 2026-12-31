@@ -1,0 +1,359 @@
+{
+  "id": "iai-lavi",
+  "familyId": "lavi-family",
+  "name": {
+    "zh": "IAI 狮（Lavi）",
+    "en": "IAI Lavi",
+    "aliases": [
+      "Lavi",
+      "狮式战斗机",
+      "Lavi B-01",
+      "Lavi B-02",
+      "Lavi TD"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "il"
+  ],
+  "organizations": [
+    {
+      "id": "israel-aerospace-industries",
+      "role": "prime",
+      "note": "IAI 为主研制方；普拉特·惠特尼提供 PW1120 发动机，Lear Siegler 参与数字电传飞控，Grumman 参与机翼和垂尾设计。"
+    }
+  ],
+  "status": "cancelled",
+  "firstFlight": "1986-12-31",
+  "summary": "“狮”（Lavi）是 IAI 在 1980 年代为以色列研制的单发鸭式三角翼多用途战斗机，采用放宽静稳定性、四余度数字电传飞控和 PW1120 发动机，1986 年 12 月首飞。项目因成本、美国反对和政治争议于 1987 年 8 月取消，仅两架原型完成试飞，未投产；其技术积累转入以色列航电、飞控和航空航天工业。",
+  "overview": [
+    {
+      "text": "“狮”是 IAI 在 1980 年代为以色列空军研制的单发第四代多用途战斗机，目标是替换 A-4、F-4 和幼狮，并与 F-16 竞争。项目 1980 年 2 月获政府批准，1982 年 10 月进入全尺寸发展阶段，计划制造 5 架原型（B-01 至 B-05）；B-01 于 1986 年 12 月 31 日首飞，B-02 于 1987 年 3 月 30 日首飞（希伯来语维基记为 1 月 8 日，日期存在分歧），至 1987 年 8 月两机共飞行 82 架次。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Lavi 采用无尾鸭式三角翼布局、放宽静稳定性、四余度数字电传飞控（Lear Siegler/IAI 合作，无机械备份）和大量复合材料。动力为普拉特·惠特尼 PW1120 加力涡扇（由 F100 发展）；机腹和翼下采用半保形挂载以降低阻力，翼尖挂架计划挂 Python 3 近距导弹，机炮为 1 门 30 mm DEFA 552。雷达方案有 Elta EL/M-2035 与 EL/M-2032 等不同记载。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "项目因成本高企、美国反对其出口竞争及以色列财政压力而争议不断。1987 年 8 月 30 日以色列内阁以 12 比 11 决定取消，此时仅 B-01、B-02 完成试飞，B-04/B-05 未完成；后来用前两架部件拼装的 B-03 于 1989 年 9 月 25 日首飞，作为技术验证机使用。Lavi 积累的数字飞控、航电和复合材料技术转入以色列后续航空与电子工业，B-02 原型现存于哈采里姆以色列空军博物馆。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "多用途战斗机",
+    "三角翼",
+    "鸭翼",
+    "电传飞控",
+    "以色列",
+    "Lavi",
+    "狮式",
+    "取消项目"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "生产型计划为单座战斗机。"
+    },
+    "notes": "B-01、B-02 原型为串列双座测试机，后座装测试设备；并非计划的作战构型。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.57,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingspan": {
+      "value": 8.78,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "height": {
+      "value": 4.78,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "wingArea": {
+      "value": 33,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "英文维基列 33 m²；JVL 列 33.05 m²（不含鸭翼）、38.50 m²（含鸭翼）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基与 JVL 的机体尺寸一致。"
+  },
+  "weights": {
+    "empty": {
+      "value": 7031,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 19277,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "JVL 另列正常起飞重量 9,991 kg。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "notes": "JVL 所列最大外挂载荷 7,257 kg；内部燃油 2,722 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1912,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "11,000 m 高度、Mach 1.8；JVL 列 10,975 m、带 50% 内油和 2 枚 Python 3 时 1,965 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 3700,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15240,
+      "unit": "m",
+      "basis": "reported",
+      "note": "JVL 列 15,239 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 254,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "JVL 列“大于 254 m/s”。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 303.2,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.94,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处依据公开速度、升限与航程参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Pratt & Whitney PW1120",
+      "type": "带加力涡扇发动机",
+      "thrustAfterburner": {
+        "value": 91.5,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "约 20,600 lbf；JVL 以 9,337 kg 加力推力表示（约 91.6 kN）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "PW1120 由 F100 核心机发展，计划在以色列 Bet-Shemesh 许可生产。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "四余度数字电传飞控（Lear Siegler/IAI，无机械备份）",
+    "features": [
+      "放宽静稳定性（静不稳定）",
+      "四余度数字电传",
+      "无机械备份",
+      "全动鸭翼与升降副翼综合控制"
+    ],
+    "notes": "飞控由两盒共四个数字通道组成，每通道另有模拟备份；计划成为最早采用全数字飞控的作战飞机之一。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；主起落架安装在机身两侧，轮距较窄。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7257,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "JVL 所列最大外挂载荷，分布在 7 个机腹挂点、4 个翼下挂点和 2 个翼尖挂架。",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    "hardpoints": 13,
+    "gun": "1× 30 mm DEFA 552（改进型）机炮",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "项目清单指定 AIM-9L；公开资料的主用空战武器为 Python 3（目录无此 ID），西班牙 Ejércitos 文章则提到原型曾多次在翼尖挂载 AIM-9 Sidewinder 模型，具体型别未明确。",
+        "sourceIds": [
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "planned",
+        "note": "JVL 列 AGM-65B Maverick 为 Lavi 的计划空地武器；Lavi 取消前仅进行飞行包线试飞，未实弹发射。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "Lavi 在 1987 年取消前仅两架原型试飞（82 架次），未发射任何武器，以上均属计划/未验证集成。JVL 列主用空战武器为 Python 3，另计划挂载 IAI Gabriel IIIAS、火箭和 Mk 80 系列炸弹。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s4"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/iai-lavi/hero.jpg",
+      "width": 1227,
+      "height": 616,
+      "alt": "哈采里姆以色列空军博物馆展出的 Lavi B-02 原型机",
+      "caption": "哈采里姆以色列空军博物馆展出的 Lavi B-02 原型机。",
+      "author": "Bukvoed (assumed)",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAI-Lavi-B-2-hatzerim-2.jpg",
+      "sourceTitle": "File:IAI-Lavi-B-2-hatzerim-2.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/iai-lavi/flight.jpg",
+      "width": 540,
+      "height": 358,
+      "alt": "Lavi 原型机起飞",
+      "caption": "Lavi 原型机起飞（以色列空军照片）。",
+      "author": "Israeli Air Force photographer",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAI_Lavi_IV.jpg",
+      "sourceTitle": "File:IAI Lavi IV.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "IAI Lavi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IAI_Lavi",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1379623640"
+    },
+    {
+      "id": "s2",
+      "title": "IAF Aircraft Inventory: Israel Aircraft Industries (IAI) Lavi",
+      "publisher": "Jewish Virtual Library",
+      "url": "https://jewishvirtuallibrary.org/israel-aircraft-industries-iai-lavi",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "פרויקט הלביא",
+      "publisher": "Wikipedia (Hebrew)",
+      "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98_%D7%94%D7%9C%D7%91%D7%99%D7%90",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "IAI Lavi",
+      "publisher": "Ejércitos (revistaejercitos.com)",
+      "url": "https://www.ejercitos.org/articulos/iai-lavi/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

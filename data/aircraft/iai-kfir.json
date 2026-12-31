@@ -1,0 +1,332 @@
+{
+  "id": "iai-kfir",
+  "familyId": "kfir-family",
+  "name": {
+    "zh": "IAI 幼狮（Kfir）",
+    "en": "IAI Kfir",
+    "aliases": [
+      "Kfir",
+      "幼狮",
+      "KFIR",
+      "Kfir C.2",
+      "Kfir C.7",
+      "Kfir C.10"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "il"
+  ],
+  "organizations": [
+    {
+      "id": "israel-aerospace-industries",
+      "role": "prime",
+      "note": "IAI（其 Bedek 分部）研制并许可生产 J79 发动机；部分机体、航电和升级工作由 IAI 承担。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1973-06",
+  "introduced": "1975",
+  "summary": "幼狮（Kfir）是以色列 IAI 以“幻影”5/“内谢尔”为基础、换装通用电气 J79 发动机和国产航电发展的全天候多用途战斗机，1975 年进入以色列空军服役。以色列于 1990 年代中期撤装，但厄瓜多尔、哥伦比亚、斯里兰卡等国先后使用，部分出口机至今仍在役；美国民营企业 ATAC 也以 F-21 名义使用该机。",
+  "overview": [
+    {
+      "text": "幼狮源自以色列在 1967 年法国取消交付“幻影”5J 后自行仿制/发展的“内谢尔”（Nesher）。为替换“内谢尔”并提升性能，IAI 选用通用电气 J79 涡轮喷气发动机（以色列按许可生产 J79-J1E），重新设计后机身、加宽进气道并增加垂尾根部的冷却进气口。装 J79 的“幻影”技术验证机于 1970 年首飞，改进原型“Ra'am B”于 1973 年 6 月首飞，1975 年 C.1 开始交付以色列空军。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Kfir 保留“幻影”5 的三角翼布局，C.2 起加装固定鸭翼、犬齿前缘和进气道整流片以改善机动性；C.7 换装推力更大的 J79-J1E，增加 2 个进气道下挂点，最大外挂约 9,390 kg，并可挂激光制导炸弹。机载雷达由 EL/M-2001B 测距雷达发展到出口型 C.10 的 EL/M-2032，哥伦比亚 C.10 后又于 2017 年升级 EL/M-2052 AESA 雷达并整合 Python-5 导弹。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "以色列空军 1975 年接收 C.1，1980 年代中后期逐步换装 C.7，1990 年代中期全部撤装。出口用户包括厄瓜多尔（1982 年起，后因事故停飞退役）、哥伦比亚（1989 年起装备 C.7/C.10/C.12，2025 年起以“鹰狮”替换）和斯里兰卡（1995 年起，2021 年获 IAI 升级合同，首架升级型 C.12 于 2026 年 6 月试飞）。美国海军/海军陆战队 1985–1989 年租用 25 架 F-21A 作假想敌，民营企业 ATAC 目前仍使用 F-21。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "多用途战斗机",
+    "三角翼",
+    "鸭翼",
+    "幼狮",
+    "Kfir",
+    "以色列",
+    "出口",
+    "Mach 2"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座多用途战斗机；TC.2/TC.7 为双座教练型。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 15.65,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 8.22,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.55,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 34.8,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "数据为 Kfir C.7（Amos Dor《From Mirage to Kfir》）。"
+  },
+  "weights": {
+    "empty": {
+      "value": 7414,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 16500,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "带满内部燃油的 gross weight 约 10,114 kg；C.7 最大起飞重量比 C.2 增加约 1,540 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2440,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "11,000 m 以上；Mach 2.3。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 1000,
+      "unit": "km",
+      "basis": "reported",
+      "note": "攻击构型约 1,000 km；截击构型约 670 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 17680,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 233,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处依据公开速度、升限与航程参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "IAI Bedek 许可生产的 General Electric J79-J1E",
+      "type": "带加力涡轮喷气发动机",
+      "thrustDry": {
+        "value": 52.9,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 79.62,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "C.7 使用的 J79-J1E 在全加力状态比早期型增加约 4.4 kN 推力。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力操纵（非电传）",
+    "features": [
+      "三角翼布局",
+      "C.2 起加装固定鸭翼",
+      "犬齿前缘与进气道整流片",
+      "C.7 配多功能显示器与改进航电"
+    ],
+    "notes": "Kfir 未采用电传飞控，机动性提升主要来自气动改进和发动机推力增加。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 9390,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "C.7 规格列 9 个外部挂点、最大载弹量约 9,390 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 9,
+    "gun": "2× 30 mm DEFA 553 机炮（每门 140 发）",
+    "weapons": [
+      {
+        "weaponId": "python-5",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "哥伦比亚空军 Kfir C.10 于 2017 年整合 Python-5（英文维基）；C.7 亦可挂 Python 系列近距导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "C.7 规格列 4 枚 AIM-9 Sidewinder 或 Python 系列导弹；公开资料未逐型区分，本记录以目录中的 AIM-9L 代表 Sidewinder 系列。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "早期 C.1/C.2 使用 Shafrir 2、Python 3 等（目录未收录）；C.7/C.10 可用 AIM-9 Sidewinder 系列与 Python 3/4/5 近距导弹，并可挂 Mk 80 系列炸弹、Paveway 激光制导炸弹等。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/iai-kfir/hero.jpg",
+      "width": 1295,
+      "height": 841,
+      "alt": "以色列空军博物馆展出的幼狮 C.2 战斗机",
+      "caption": "以色列空军博物馆（哈采里姆）展出的幼狮 C.2，挂载典型武器配置。",
+      "author": "Bukvoed",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAI-Kfir-hatzerim-1.jpg",
+      "sourceTitle": "File:IAI-Kfir-hatzerim-1.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/iai-kfir/flight.jpg",
+      "width": 2275,
+      "height": 1349,
+      "alt": "厄瓜多尔空军幼狮在“蓝色地平线 1986”演习中起飞",
+      "caption": "厄瓜多尔空军幼狮在“蓝色地平线 1986”联合演习中起飞（美军照片）。",
+      "author": "SSgt Gus Garcia (U.S. Air Force)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecuadoran_Air_Force_Kfir.jpg",
+      "sourceTitle": "File:Ecuadoran Air Force Kfir.jpg"
+    },
+    {
+      "id": "colombian",
+      "type": "photo",
+      "src": "/media/aircraft/iai-kfir/colombian.jpg",
+      "width": 665,
+      "height": 453,
+      "alt": "哥伦比亚空军幼狮飞越里奥内格罗",
+      "caption": "哥伦比亚空军幼狮在 2014 年“闪电”联合演习中飞越里奥内格罗（美国南卡罗来纳州空军国民警卫队照片）。",
+      "author": "S.C. Air National Guard (Maj. Matthew Booth)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colombian_Air_Force_Kfir_(cropped).jpg",
+      "sourceTitle": "File:Colombian Air Force Kfir (cropped).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "IAI Kfir",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IAI_Kfir",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393933086"
+    },
+    {
+      "id": "s2",
+      "title": "כפיר (מטוס)",
+      "publisher": "Wikipedia (Hebrew)",
+      "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

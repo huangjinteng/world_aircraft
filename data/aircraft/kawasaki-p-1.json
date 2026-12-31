@@ -1,0 +1,133 @@
+{
+  "id": "kawasaki-p-1",
+  "familyId": "p-1-family",
+  "name": {
+    "zh": "川崎 P-1 反潜巡逻机",
+    "en": "Kawasaki P-1",
+    "aliases": ["P-1", "XP-1", "P-X", "UP-1", "Kawasaki P-1"]
+  },
+  "categoryId": "special",
+  "countryIds": ["jp"],
+  "organizations": [
+    {
+      "id": "kawasaki",
+      "role": "prime",
+      "note": "川崎重工为 P-X 计划主承包商，负责机体总装；三菱重工、富士重工和日本飞行机等参与分担生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2007-09-28",
+  "introduced": "2013-03",
+  "summary": "川崎 P-1 是日本为海上自卫队专门研制的四发喷气式反潜巡逻机，用于替换 P-3C“猎户座”，2007 年首飞、2013 年开始交付。它采用有源相控阵雷达、机尾磁异探测器和大量声呐浮标，并以光纤传操纵取代传统电传操纵，是当今少数专门设计的岸基喷气反潜巡逻机之一。",
+  "overview": [
+    {
+      "text": "P-1 的前身代号为 P-X，是海上自卫队替换 P-3C 的国产固定翼巡逻机项目。2001 年川崎重工被选为主承包商，P-X 与次期运输机 C-X（后来的 C-2）并行研制并共用航电、风挡、外翼和水平尾翼等部件。XP-1 原型机于 2007 年 7 月 4 日出厂、9 月 28 日首飞，2013 年 3 月 12 日宣布开发完成，同月 29 日首批两架交付厚木基地；2025 年 3 月末海上自卫队保有约 35 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "P-1 采用四台 IHI F7-10 涡扇发动机和下单翼布局，是为反潜任务从头设计的机型，而非客机改型。机头装有东芝 HPS-106 有源相控阵雷达，机尾磁异探测器和机腹声呐浮标发射装置用于搜索潜艇，机内还留有可容纳鱼雷、水雷、深水炸弹或反舰导弹的弹舱，翼下另有 8 个外挂架；公开规格列其最大载荷约 9,000 千克。飞行控制使用光纤传输信号，是世界上较早投入实用的光纤传操纵飞机。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "P-1 的巡航速度和航程明显高于 P-3C，但服役后也暴露出可用率问题。2025 年日本会计检查院指出其发动机腐蚀、航电故障和备件不足导致机队状态欠佳；川崎则在 2023 年成立团队，开始研究 2040 年代接替 P-1 的下一代固定翼巡逻机。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["海上巡逻机", "反潜", "固定翼哨戒机", "光纤飞控", "有源相控阵雷达", "川崎重工", "P-1"],
+  "occupancy": {
+    "crew": { "min": 11, "max": 11 },
+    "passengers": { "typical": 0, "max": 0, "note": "无旅客座位；机上为任务工作站、声呐浮标储存区和休息区。" },
+    "notes": "通常编成为 3 名飞行机组和 8 名任务机组，共 11 人。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 38.0, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 35.4, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 12.1, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "maxTakeoff": { "value": 79700, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 996, "unit": "km/h", "basis": "reported", "note": "约 Mach 0.89。", "sourceIds": ["s1", "s2"] },
+    "cruiseSpeed": { "value": 833, "unit": "km/h", "basis": "reported", "note": "约 Mach 0.75。", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 8000, "unit": "km", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "combatRadius": { "value": 2500, "unit": "km", "basis": "reported", "sourceIds": ["s1"] },
+    "serviceCeiling": { "value": 13520, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "notes": "英文维基百科的规格表标题为 Specifications (XP-1)，部分数据可能来自原型机；日文资料的尺寸、重量和性能数值与之一致。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、巡航速度和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 4,
+      "designation": "IHI F7-10",
+      "type": "涡扇发动机",
+      "thrustDry": { "value": 60, "unit": "kN", "basis": "reported", "note": "单台约 60 kN（13,000 lbf）；日文资料称 F7-IHI-10。", "sourceIds": ["s1", "s2"] },
+      "note": "四台发动机布置在机翼下，靠近机身的两个短舱装有反推力装置。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "光纤传操纵（Fly-by-Optics）",
+    "features": ["以光纤传输飞控信号", "降低电磁干扰", "数字式自动飞行控制"],
+    "notes": "P-1 是世界上较早采用光纤传操纵的量产飞机；机身、发动机和航电高度国产化。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，主起落架收入机身与机翼根部。",
+    "sourceIds": ["s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kawasaki-p-1/hero.jpg",
+      "width": 6032,
+      "height": 3393,
+      "alt": "日本海上自卫队 P-1 反潜巡逻机（5538）在航空自卫队岐阜基地降落",
+      "caption": "2025 年 3 月 14 日，日本海上自卫队 P-1 反潜巡逻机（5538）在航空自卫队岐阜基地降落。",
+      "author": "Hunini",
+      "license": { "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMSDF_P-1_(5538)_landing_at_JASDF_Gifu_Air_Base_March_14,_2025_01.jpg",
+      "sourceTitle": "File:JMSDF P-1 (5538) landing at JASDF Gifu Air Base March 14, 2025 01.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/kawasaki-p-1/flight.jpg",
+      "width": 5520,
+      "height": 3680,
+      "alt": "日本海上自卫队 P-1 固定翼反潜巡逻机",
+      "caption": "日本海上自卫队 P-1 固定翼反潜巡逻机（2016 年 1 月公开照片）。",
+      "author": "海上自衛隊（Japan Maritime Self-Defense Force）",
+      "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMSDF_January_2016_(10).jpg",
+      "sourceTitle": "File:JMSDF January 2016 (10).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kawasaki P-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_P-1",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "P-1 (哨戒機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/P-1_(哨戒機)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

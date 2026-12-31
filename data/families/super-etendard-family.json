@@ -1,0 +1,102 @@
+{
+  "id": "super-etendard-family",
+  "name": {
+    "zh": "达索 Super Étendard 家族",
+    "en": "Dassault Super Étendard family"
+  },
+  "aliases": [
+    "Super Étendard family",
+    "Super Étendard 系列",
+    "超军旗家族",
+    "Super Etendard"
+  ],
+  "summary": "达索-布雷盖在 Étendard IVM 基础上发展的舰载攻击机家族。1974 年原型首飞、1978 年交付法国海军，以 AM39 Exocet 反舰导弹为核心武器；1990 年代升级为 SEM，法国海军用到 2016 年，阿根廷用到 2023 年，伊拉克曾在 1980 年代租用。",
+  "timeline": [
+    {
+      "id": "etendard-ivm",
+      "designation": "Étendard IVM",
+      "designationEn": "Dassault Étendard IVM",
+      "year": "1962",
+      "status": "retired",
+      "summary": "Super Étendard 的前身，法国海军的舰载攻击机，1960 年代初服役；装 Atar 8 发动机、可折叠机翼和拦阻钩，衍生出 IVP 侦察型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "super-etendard-prototype",
+      "designation": "Super Étendard 原型",
+      "designationEn": "Dassault-Breguet Super Étendard prototype",
+      "year": "1974",
+      "status": "prototype",
+      "summary": "由 Étendard IVM 改装的 3 架原型中的首架于 1974 年 10 月 28 日首飞，换装 Atar 8K-50 并采用新机翼和 Agave 雷达。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "super-etendard",
+      "designation": "Super Étendard",
+      "designationEn": "Dassault-Breguet Super Étendard",
+      "year": "1978",
+      "status": "retired",
+      "aircraftId": "super-etendard",
+      "summary": "法国海军量产型，1978 年 6 月起交付，共 71 架；装 Atar 8K-50、Agave 雷达和 AM39 Exocet，1980 年代起升级为 SEM，2016 年 7 月退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "super-etendard-argentina",
+      "designation": "Super Étendard（阿根廷）",
+      "designationEn": "Super Étendard (Argentina)",
+      "year": "1981",
+      "status": "retired",
+      "summary": "阿根廷海军订购 14 架，1981 年起交付，1982 年马岛战争中用 Exocet 攻击英国舰队；最后一架于 2023 年 5 月退役。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "super-etendard-iraq",
+      "designation": "Super Étendard（伊拉克租借）",
+      "designationEn": "Super Étendard (Iraq, leased)",
+      "year": "1983",
+      "status": "retired",
+      "summary": "1983 年 10 月至 1985 年，法国向伊拉克租借 5 架 Super Étendard，用于波斯湾反舰作战，后多数归还法国。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "super-etendard-sem",
+      "designation": "Super Étendard Modernisé（SEM）",
+      "designationEn": "Dassault Super Étendard Modernisé (SEM)",
+      "status": "retired",
+      "summary": "法国海军的现代化升级标准，1990 年代起改装 48 架，换装 Anemone 雷达、UAT-90 任务计算机和夜视座舱，并增加 ASMP 核导弹、激光制导炸弹和侦察吊舱能力。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Dassault-Breguet Super Étendard",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Dassault Super-Étendard",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Dassault_Super-%C3%89tendard",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

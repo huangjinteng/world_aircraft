@@ -1,7 +1,16 @@
 {
   "id": "harrier-family",
-  "name": { "zh": "“鹞”式系列", "en": "Harrier family" },
-  "aliases": ["Harrier", "鹞", "Harrier jump jet", "AV-8B", "Sea Harrier"],
+  "name": {
+    "zh": "“鹞”式系列",
+    "en": "Harrier family"
+  },
+  "aliases": [
+    "Harrier",
+    "鹞",
+    "Harrier jump jet",
+    "AV-8B",
+    "Sea Harrier"
+  ],
   "summary": "“鹞”式家族由 Hawker P.1127/Kestrel 验证机发展而来，经第一代 Harrier GR.1/GR.3 与海军 Sea Harrier，发展到英美军合作的第二代 Harrier II（英国 GR.5/7/9 与美国 AV-8B）。英国 Harrier II 于 2011 年退役，美国 AV-8B 则由 F-35B 接替。",
   "timeline": [
     {
@@ -11,7 +20,10 @@
       "year": "1960",
       "status": "retired",
       "summary": "垂直/短距起降验证机，1960 年 10 月首飞；装 Pegasus 矢量推力涡扇，共 6 架原型，直接发展为 Kestrel 和 Harrier。",
-      "sourceIds": ["f1", "f4"]
+      "sourceIds": [
+        "f1",
+        "f4"
+      ]
     },
     {
       "id": "kestrel",
@@ -20,7 +32,9 @@
       "year": "1964",
       "status": "retired",
       "summary": "英、美、西德三边评估用机，1964 年 3 月 7 日首飞，共 9 架；评估结束后 6 架转交美国，改称 XV-6A。",
-      "sourceIds": ["f4"]
+      "sourceIds": [
+        "f4"
+      ]
     },
     {
       "id": "harrier-gr1",
@@ -29,7 +43,10 @@
       "year": "1967",
       "status": "retired",
       "summary": "首型生产型，1967 年 12 月 28 日首飞，1969 年 4 月 1 日进入皇家空军服役；装 Pegasus 6 发动机，是首种实用化垂直/短距起降攻击机。",
-      "sourceIds": ["f4", "f1"]
+      "sourceIds": [
+        "f4",
+        "f1"
+      ]
     },
     {
       "id": "harrier-gr3",
@@ -38,7 +55,9 @@
       "year": "1982",
       "status": "retired",
       "summary": "GR.1 的升级型，装 Pegasus 103、机头激光测距器和电子战设备；1982 年福克兰战争中由皇家空军第 1 中队从航母上使用，执行近距空中支援等任务。",
-      "sourceIds": ["f4"]
+      "sourceIds": [
+        "f4"
+      ]
     },
     {
       "id": "harrier-gr5",
@@ -47,7 +66,10 @@
       "year": "1985",
       "status": "retired",
       "summary": "Harrier II 的英国型，1985 年 4 月 30 日首飞、1987 年 7 月服役；共 41 架 GR.5 与 21 架 GR.5A，采用复合材料机身/机翼和更大面积机翼。美国 AV-8B 同属第二代，1983 年首架生产型交付、1985 年进入美国海军陆战队服役。",
-      "sourceIds": ["f2", "f1"]
+      "sourceIds": [
+        "f2",
+        "f1"
+      ]
     },
     {
       "id": "harrier-gr7",
@@ -56,7 +78,9 @@
       "year": "1990",
       "status": "retired",
       "summary": "GR.5 的夜间/全天候改进型，1990 年 5 月首飞、8 月服役；加装前视红外、夜视镜、导弹逼近告警系统和电子战设备，所有 GR.7 于 2010 年 7 月退役。",
-      "sourceIds": ["f2"]
+      "sourceIds": [
+        "f2"
+      ]
     },
     {
       "id": "harrier-gr9",
@@ -66,7 +90,11 @@
       "status": "retired",
       "aircraftId": "harrier-gr9",
       "summary": "GR.7 经 JUMP 升级的航电/武器增强型，2003 年 5 月 30 日首飞，2006 年 9 月达到服役状态，2011 年 3 月随英国 Harrier II 机队退役。",
-      "sourceIds": ["f2", "f5", "f3"]
+      "sourceIds": [
+        "f2",
+        "f5",
+        "f3"
+      ]
     },
     {
       "id": "sea-harrier",
@@ -75,7 +103,24 @@
       "year": "1978",
       "status": "retired",
       "summary": "皇家海军舰载型，1978 年首飞，1980 年 4 月以 FRS.1 服役，参加 1982 年福克兰战争；FA.2 于 1993 年 4 月 2 日服役，2006 年从英国海军退役，印度海军使用至 2016 年。",
-      "sourceIds": ["f1", "f4"]
+      "sourceIds": [
+        "f1",
+        "f4"
+      ]
+    },
+    {
+      "id": "av-8b",
+      "designation": "AV-8B“鹞”II",
+      "designationEn": "McDonnell Douglas AV-8B Harrier II",
+      "year": "1981",
+      "status": "in-service",
+      "aircraftId": "av-8b",
+      "summary": "美国麦克唐纳-道格拉斯与英国 BAE 合作研制的第二代垂直/短距起降攻击机，1981 年 11 月 5 日首飞、1985 年 1 月服役；美国海军陆战队 2026 年 6 月 3 日退役最后一支中队，意大利和西班牙海军仍在使用 AV-8B Plus/EAV-8B。",
+      "sourceIds": [
+        "f6",
+        "f7",
+        "f8"
+      ]
     }
   ],
   "sources": [
@@ -117,6 +162,30 @@
       "publisher": "BAE Systems (via GlobalSecurity.org)",
       "url": "https://www.globalsecurity.org/military/library/news/2003/05/mil-030530-bae-systems01.htm",
       "accessedAt": "2026-12-30",
+      "type": "news"
+    },
+    {
+      "id": "f6",
+      "title": "McDonnell Douglas AV-8B Harrier II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f7",
+      "title": "VMA-223 celebrates sundown as Marine Corps' final Harrier squadron",
+      "publisher": "U.S. Marine Corps (2nd Marine Aircraft Wing)",
+      "url": "https://www.marines.mil/News/News-Display/Article/4511422/vma-223-celebrates-sundown-as-marine-corps-final-harrier-squadron/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f8",
+      "title": "同一款战机，缘何三种命运",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.mil.cn/wj_208604/16495039.html",
+      "accessedAt": "2026-12-31",
       "type": "news"
     }
   ]

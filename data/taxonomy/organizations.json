@@ -1256,6 +1256,404 @@
       ],
       "kind": "design_bureau",
       "notes": "苏联里苏诺夫设计局（OKB-22），以获得道格拉斯 DC-3 许可生产的 Li-2 运输机闻名。"
+    },
+    {
+      "id": "fairchild-republic",
+      "name": {
+        "zh": "费尔柴尔德-共和",
+        "en": "Fairchild Republic"
+      },
+      "aliases": [
+        "Fairchild Republic",
+        "Fairchild Republic Company",
+        "费尔柴尔德共和"
+      ],
+      "countryIds": [
+        "us"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "de-havilland",
+      "name": {
+        "zh": "德·哈维兰",
+        "en": "de Havilland Aircraft Company"
+      },
+      "aliases": [
+        "de Havilland",
+        "De Havilland Aircraft Company",
+        "德哈维兰"
+      ],
+      "countryIds": [
+        "gb"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "english-electric",
+      "name": {
+        "zh": "英国电气",
+        "en": "English Electric"
+      },
+      "aliases": [
+        "English Electric",
+        "English Electric Aviation",
+        "英国电气公司"
+      ],
+      "countryIds": [
+        "gb"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "panavia",
+      "name": {
+        "zh": "帕纳维亚",
+        "en": "Panavia Aircraft GmbH"
+      },
+      "aliases": [
+        "Panavia",
+        "Panavia Tornado",
+        "帕那维亚"
+      ],
+      "countryIds": [
+        "gb",
+        "de",
+        "it"
+      ],
+      "kind": "consortium",
+      "notes": "英国、德国、意大利三国联合组建，研制 Tornado 多用途战机。"
+    },
+    {
+      "id": "macchi",
+      "name": {
+        "zh": "马基",
+        "en": "Macchi (Aermacchi)"
+      },
+      "aliases": [
+        "Macchi",
+        "Aermacchi",
+        "马基公司",
+        "Aermacchi S.p.A."
+      ],
+      "countryIds": [
+        "it"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "fiat",
+      "name": {
+        "zh": "菲亚特航空",
+        "en": "Fiat Aviazione"
+      },
+      "aliases": [
+        "Fiat",
+        "Fiat Aviazione",
+        "Aeritalia",
+        "菲亚特航空"
+      ],
+      "countryIds": [
+        "it"
+      ],
+      "kind": "company",
+      "notes": "菲亚特航空部门，后并入 Aeritalia / Alenia。"
+    },
+    {
+      "id": "casa",
+      "name": {
+        "zh": "西班牙航空制造公司",
+        "en": "CASA"
+      },
+      "aliases": [
+        "CASA",
+        "Construcciones Aeronáuticas S.A.",
+        "EADS CASA",
+        "空中客车西班牙"
+      ],
+      "countryIds": [
+        "es"
+      ],
+      "kind": "company",
+      "notes": "后并入 EADS（今空中客车集团）旗下空中客车西班牙。"
+    },
+    {
+      "id": "pilatus",
+      "name": {
+        "zh": "皮拉图斯",
+        "en": "Pilatus Aircraft"
+      },
+      "aliases": [
+        "Pilatus",
+        "Pilatus Aircraft Ltd",
+        "皮拉图斯飞机公司"
+      ],
+      "countryIds": [
+        "ch"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "fokker",
+      "name": {
+        "zh": "福克",
+        "en": "Fokker"
+      },
+      "aliases": [
+        "Fokker",
+        "Fokker Technologies",
+        "福克公司"
+      ],
+      "countryIds": [
+        "nl"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "valmet",
+      "name": {
+        "zh": "瓦尔梅特",
+        "en": "Valmet"
+      },
+      "aliases": [
+        "Valmet",
+        "Valmet Aviation",
+        "VL",
+        "芬兰国家飞机制造厂"
+      ],
+      "countryIds": [
+        "fi"
+      ],
+      "kind": "company",
+      "notes": "芬兰国营瓦尔梅特（Valmet）航空工厂，前身 Valtion Lentokonetehdas（VL）。"
+    },
+    {
+      "id": "kawasaki",
+      "name": {
+        "zh": "川崎重工",
+        "en": "Kawasaki Heavy Industries"
+      },
+      "aliases": [
+        "Kawasaki",
+        "KHI",
+        "川崎"
+      ],
+      "countryIds": [
+        "jp"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "aero-vodochody",
+      "name": {
+        "zh": "爱罗·沃多霍迪",
+        "en": "Aero Vodochody"
+      },
+      "aliases": [
+        "Aero Vodochody",
+        "Aero",
+        "沃多霍迪"
+      ],
+      "countryIds": [
+        "cz"
+      ],
+      "kind": "company",
+      "notes": "前身为捷克斯洛伐克 Aero 公司，现位于捷克；L-29/L-39/L-159 教练机的主要研制方。"
+    },
+    {
+      "id": "pzl",
+      "name": {
+        "zh": "PZL 波兰航空工厂",
+        "en": "PZL"
+      },
+      "aliases": [
+        "PZL",
+        "PZL Warszawa-Okęcie",
+        "PZL Mielec",
+        "波兰航空工厂"
+      ],
+      "countryIds": [
+        "pl"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "hindustan-aeronautics",
+      "name": {
+        "zh": "印度斯坦航空",
+        "en": "Hindustan Aeronautics Limited"
+      },
+      "aliases": [
+        "HAL",
+        "Hindustan Aeronautics",
+        "印度斯坦航空公司"
+      ],
+      "countryIds": [
+        "in"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "korea-aerospace-industries",
+      "name": {
+        "zh": "韩国航空宇宙产业",
+        "en": "Korea Aerospace Industries"
+      },
+      "aliases": [
+        "KAI",
+        "Korea Aerospace Industries",
+        "韩国航空宇宙产业株式会社"
+      ],
+      "countryIds": [
+        "kr"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "embraer",
+      "name": {
+        "zh": "巴西航空工业",
+        "en": "Embraer"
+      },
+      "aliases": [
+        "Embraer",
+        "EMBRAER S.A.",
+        "巴西航空工业公司"
+      ],
+      "countryIds": [
+        "br"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "avro-canada",
+      "name": {
+        "zh": "阿芙罗加拿大",
+        "en": "Avro Canada"
+      },
+      "aliases": [
+        "Avro Canada",
+        "A.V. Roe Canada",
+        "Avro Aircraft"
+      ],
+      "countryIds": [
+        "ca"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "bombardier",
+      "name": {
+        "zh": "庞巴迪",
+        "en": "Bombardier"
+      },
+      "aliases": [
+        "Bombardier",
+        "Bombardier Aerospace",
+        "庞巴迪宇航"
+      ],
+      "countryIds": [
+        "ca"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "de-havilland-canada",
+      "name": {
+        "zh": "德·哈维兰加拿大",
+        "en": "De Havilland Canada"
+      },
+      "aliases": [
+        "de Havilland Canada",
+        "DHC",
+        "德哈维兰加拿大公司"
+      ],
+      "countryIds": [
+        "ca"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "commonwealth-aircraft-corporation",
+      "name": {
+        "zh": "联邦飞机公司",
+        "en": "Commonwealth Aircraft Corporation"
+      },
+      "aliases": [
+        "CAC",
+        "Commonwealth Aircraft Corporation",
+        "澳大利亚联邦飞机公司"
+      ],
+      "countryIds": [
+        "au"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "government-aircraft-factories",
+      "name": {
+        "zh": "澳大利亚政府飞机制造厂",
+        "en": "Government Aircraft Factories"
+      },
+      "aliases": [
+        "GAF",
+        "Government Aircraft Factories",
+        "澳大利亚政府飞机制造厂"
+      ],
+      "countryIds": [
+        "au"
+      ],
+      "kind": "state_entity"
+    },
+    {
+      "id": "israel-aerospace-industries",
+      "name": {
+        "zh": "以色列航空工业",
+        "en": "Israel Aerospace Industries"
+      },
+      "aliases": [
+        "IAI",
+        "Israel Aircraft Industries",
+        "以色列航空航天工业"
+      ],
+      "countryIds": [
+        "il"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "turkish-aerospace-industries",
+      "name": {
+        "zh": "土耳其航空航天工业",
+        "en": "Turkish Aerospace Industries"
+      },
+      "aliases": [
+        "TAI",
+        "TUSAŞ",
+        "Turkish Aerospace Industries",
+        "土耳其航空航天工业公司"
+      ],
+      "countryIds": [
+        "tr"
+      ],
+      "kind": "company"
+    },
+    {
+      "id": "sud-aviation",
+      "name": {
+        "zh": "南方飞机公司",
+        "en": "Sud Aviation"
+      },
+      "aliases": [
+        "Sud Aviation",
+        "Sud-Est",
+        "南方飞机"
+      ],
+      "countryIds": [
+        "fr"
+      ],
+      "kind": "company",
+      "notes": "1970 年并入 Aérospatiale。"
     }
   ]
 }

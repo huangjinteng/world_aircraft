@@ -1,0 +1,357 @@
+{
+  "id": "english-electric-canberra-b6",
+  "familyId": "canberra-family",
+  "name": {
+    "zh": "英国电气 Canberra B.6",
+    "en": "English Electric Canberra B.6",
+    "aliases": [
+      "Canberra B.6",
+      "Canberra B6",
+      "English Electric Canberra B.6",
+      "堪培拉 B.6"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "english-electric",
+      "role": "prime",
+      "note": "英国电气公司（English Electric）设计并生产；Short Brothers & Harland 等参与分包。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1954-01-26",
+  "introduced": "1954-06",
+  "summary": "Canberra B.6 是英国电气「堪培拉」喷气轰炸机的第二代轰炸型，基于 B.5 的机翼整体油箱和增大内油设计，换装 Avon Mk.109 发动机，航程比 B.2 增加约 800 英里。首架生产型于 1954 年 1 月 26 日首飞，同年 6 月起交付第 101 中队，共生产 106 架（含 12 架出口），无固定机炮。",
+  "overview": [
+    {
+      "text": "Canberra 是英国第一种进入一线服役的喷气式轰炸机，由 English Electric 在 Warton 研制；原型 A.1 于 1949 年 5 月首飞。其高升限、高亚音速性能和无需自卫武器的设计思路，使 RAF 在 1950 年代获得了能深入敌方空域的高速轰炸与侦察平台。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "B.6 是第二代堪培拉轰炸型，直接取法 B.5 的机翼整体油箱和 Avon R.A.7 发动机经验，采用 Avon Mk.109 和更大内油，航程比 B.2 增加约 800 英里；1954 年 1 月 26 日首架生产型（WJ754）在 Samlesbury 首飞。B.6 共生产 106 架（含 12 架出口），1954 年 6 月起交付第 101 中队，在 V 轰炸机服役前是轰炸机司令部的主力。B.6 为无炮轰炸型，与后来加装 20 mm 机炮和翼下挂架的 B(I).6 战斗轰炸型不同。",
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "text": "B.6 的机体后来用于多种任务改型：B.6(RC) 电子侦察型、B.15/B.16 远东升级型以及 PR.7 侦察型等；部分 B.6 在退役前被皇家航空研究院用于高空测绘和试验。Canberra 还授权美国 Martin 生产为 B-57，并在澳大利亚、印度等国服役到 20 世纪后期；它还在 1950 年代创造过多项喷气飞机的爬升和高度纪录。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气轰炸机",
+    "冷战",
+    "高空轰炸",
+    "英国",
+    "Canberra",
+    "侦察/轰炸"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "飞行员、领航/轰炸员和操纵员 3 人机组，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 19.96,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "65 ft 6 in（19.96 m）。"
+    },
+    "wingspan": {
+      "value": 19.51,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "64 ft 0 in（19.51 m）。"
+    },
+    "height": {
+      "value": 4.78,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "15 ft 8 in（4.78 m）。"
+    },
+    "wingArea": {
+      "value": 89.19,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "960 sq ft（89.2 m²）。"
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 9820,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "21,650 lb（9,820 kg）。"
+    },
+    "maxTakeoff": {
+      "value": 24948,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "55,000 lb（24,948 kg）；正常起飞重量 46,000 lb（20,865 kg）。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 933,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "在 12,192 m（40,000 ft）高度，对应 Mach 0.88。"
+    },
+    "combatRadius": {
+      "value": 1304,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "B(I).6 规格栏给出的作战航程/半径 810 mi（1,304 km）；B.6 无翼下挂点，实际任务剖面不同。"
+    },
+    "ferryRange": {
+      "value": 5440,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "3,380 mi（5,440 km）。"
+    },
+    "serviceCeiling": {
+      "value": 14630,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "48,000 ft（14,630 m）。"
+    },
+    "rateOfClimb": {
+      "value": 17.3,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "3,400 ft/min（17.3 m/s）。"
+    },
+    "wingLoading": {
+      "value": 234,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "48 lb/sq ft（234 kg/m²）。"
+    },
+    "thrustToWeight": {
+      "value": 0.37,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、作战航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Avon Mk.109",
+      "type": "涡轮喷气发动机",
+      "thrustDry": {
+        "value": 32.9,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "单台 7,400 lbf（约 32.9 kN）；B.2 使用推力较小的 Avon R.A.3（6,500 lbf）。"
+      },
+      "note": "发动机埋入翼根，机翼前缘设进气口；B.6 的 Avon 109 是当时升级的型号。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式飞行操纵（液压助力）",
+    "features": [
+      "常规机械式副翼、升降舵和方向舵",
+      "液压助力",
+      "配平片与襟翼操纵"
+    ],
+    "note": "该机未采用电传飞控；机身按高速高空飞行设计，无防御炮塔。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；前轮可转向，主起落架收入机翼内。翼尖固定副油箱自 B.2 起成为标准。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3628,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "公开规格栏以 B(I).6 为基准：弹舱内加两个翼下挂点合计 8,000 lb（3,628 kg）；B.6 为纯轰炸型，无翼下挂架，常规弹舱内挂 500 lb 级炸弹（典型 9×500 lb）。"
+    },
+    "weapons": [
+      {
+        "weaponId": "british-500lb-mc",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "B.6 弹舱可内挂 500 lb 级炸弹（如 9×500 lb 或 6×1,000 lb 配置）；4,000 lb 炸弹、核航弹及火箭弹不在武器目录。"
+      }
+    ],
+    "notes": "B.6 是轰炸型，没有固定机炮；4 门 20 mm Hispano Mk.V 机炮和翼下挂架属于 B(I).6 战斗轰炸型。Canberra 系列后来还获准投放 WE.177A 等核武器，但 B.6 的具体核投放能力与挂载未在本档案中单列。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/english-electric-canberra-b6/hero.jpg",
+      "width": 1024,
+      "height": 678,
+      "alt": "英国皇家航空研究院的 Canberra B.6 在 1985 年 RIAT 起飞离场",
+      "caption": "皇家航空研究院（RAE）贝德福德机场的一架 Canberra B.6 在 1985 年 RIAT 起飞离场（1985 年 7 月 15 日摄）。",
+      "author": "Mike Freer - Touchdown-aviation",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Electric_Canberra_B6,_UK_-_Air_Force_AN1212399.jpg",
+      "sourceTitle": "File:English Electric Canberra B6, UK - Air Force AN1212399.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/english-electric-canberra-b6/flight.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "皇家航空研究院的 Canberra B.6，1979 年摄",
+      "caption": "RAE Bedford 的 Canberra B.6，1979 年 9 月 14 日摄。",
+      "author": "Mike Freer - Touchdown-aviation",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Electric_Canberra_B6,_UK_-_Air_Force_AN2151090.jpg",
+      "sourceTitle": "File:English Electric Canberra B6, UK - Air Force AN2151090.jpg"
+    },
+    {
+      "id": "detail",
+      "type": "photo",
+      "src": "/media/aircraft/english-electric-canberra-b6/detail.jpg",
+      "width": 1028,
+      "height": 632,
+      "alt": "Canberra B.6（G-BVXC）在地面滑行",
+      "caption": "Canberra B.6（G-BVXC）地面滑行，1995 年摄；该机当时为仅可滑行状态。",
+      "author": "Alan D R Brown",
+      "license": {
+        "name": "GFDL",
+        "url": "http://www.gnu.org/copyleft/fdl.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Electric_Canberra_B6_AN0354162.jpg",
+      "sourceTitle": "File:English Electric Canberra B6 AN0354162.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "English Electric Canberra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/English_Electric_Canberra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "English Electric Canberra",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/English_Electric_Canberra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Canberra",
+      "publisher": "Federation of American Scientists (FAS)",
+      "url": "https://nuke.fas.org/guide/uk/bomber/canberra.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "English Electric Canberra B Mark 6 (RAF aircraft data card, archived PDF)",
+      "publisher": "Royal Air Force / The National Archives (UK)",
+      "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20140414032236mp_/http://www.raf.mod.uk/rafcms/mediafiles/F171FB99_5056_A318_A8B4556DDB50E7B0.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

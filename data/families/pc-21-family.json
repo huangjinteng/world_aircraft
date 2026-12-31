@@ -1,0 +1,82 @@
+{
+  "id": "pc-21-family",
+  "name": {
+    "zh": "皮拉图斯 PC-21 系列",
+    "en": "Pilatus PC-21 family"
+  },
+  "aliases": [
+    "PC-21",
+    "PC21",
+    "CT-157 Siskin II",
+    "Pilatus PC-21"
+  ],
+  "summary": "瑞士皮拉图斯研制的单发涡桨高级教练机族系，以接近喷气教练机的飞行性能、玻璃座舱和嵌入式模拟训练系统为核心，2002 年首飞，2008 年起交付，包括标准 PC-21、加拿大 CT-157“Siskin II”和 2026 年推出的 Next Level Training System 改进型。",
+  "timeline": [
+    {
+      "id": "pc-21-prototype",
+      "designation": "PC-21 原型机",
+      "designationEn": "Pilatus PC-21 prototype",
+      "year": "2002",
+      "status": "prototype",
+      "summary": "首架原型 HB-HZA 于 2002 年 4 月 30 日出厂、7 月 1 日首飞；第二架原型 HB-HZB 于 2004 年 6 月 7 日首飞，2005 年 1 月在一次训练飞行中坠毁。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-21",
+      "designation": "PC-21",
+      "designationEn": "Pilatus PC-21",
+      "year": "2005",
+      "status": "in-service",
+      "aircraftId": "pilatus-pc-21",
+      "summary": "生产型，2004 年 12 月获瑞士型号合格证，首架预生产型 2005 年 8 月首飞；2008 年起交付新加坡（19 架）和瑞士（首批 6 架、后增订 2 架）等用户，之后出口澳大利亚、阿联酋、沙特、卡塔尔、法国、西班牙、约旦、英国 QinetiQ 等国。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "ct-157-siskin-ii",
+      "designation": "CT-157“Siskin II”",
+      "designationEn": "Canadair CT-157 Siskin II (Pilatus PC-21)",
+      "year": "2026",
+      "status": "in-service",
+      "summary": "加拿大以 CT-157“Siskin II”名义采购的 PC-21；2024 年 11 月确认采购，2026 年 5 月接收首批飞机，计划 2030 年代初取代 CT-114“雪鸟”表演队飞机并用于 FAcT 训练。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-21-next-level-training-system",
+      "designation": "PC-21 Next Level Training System",
+      "designationEn": "Pilatus PC-21 Next Level Training System",
+      "year": "2026",
+      "status": "planned",
+      "summary": "2026 年 12 月发布的改进型，升级系统架构、增加大尺寸中央显示屏并增强与地面训练系统的数据链接；印度尼西亚为首发客户，2026 年 12 月签订 12 架订单，计划 2029 年交付。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Pilatus PC-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pilatus_PC-21",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Pilatus PC-21",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Pilatus_PC-21",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

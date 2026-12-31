@@ -1,0 +1,154 @@
+{
+  "id": "kai-kf-21",
+  "familyId": "kf-21-family",
+  "name": {
+    "zh": "KAI KF-21“博拉梅”战斗机",
+    "en": "KAI KF-21 Boramae",
+    "aliases": ["KF-21", "KF-21 Boramae", "Boramae", "보라매", "KF-X"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["kr"],
+  "organizations": [
+    {
+      "id": "korea-aerospace-industries",
+      "role": "prime",
+      "note": "KAI 为 KF-X/KF-21 项目的主承包商，与韩国国防科学研究所（ADD）共同研制；洛克希德·马丁提供有限技术咨询，不拥有设计权。"
+    }
+  ],
+  "status": "testing",
+  "firstFlight": "2022-07-19",
+  "introduced": "2026-09",
+  "summary": "KF-21“博拉梅”是韩国 KAI 与国防科学研究所（ADD）研制的双发 4.5 代多用途战斗机，2021 年 4 月出厂、2022 年 7 月 19 日首飞，2024 年 7 月开始量产。Block I 以空战为主，采用半埋式挂架和半隐身外形；Block II 计划扩展对地、对海能力，Block III（KF-21EX）将进一步引入内置弹舱和更高等级的隐身设计。",
+  "overview": [
+    {
+      "text": "KF-21 的前身是 2001 年提出的 KF-X 计划，目标是替换韩国老旧的 F-4D/E 和 F-5E/F。项目由韩国政府与 KAI 主导，印尼曾以 20% 份额参与研制，后于 2024 年降至 7.5%，并在 2026 年转为直接采购。C109 方案于 2018 年确定，2019 年通过关键设计评审；首架原型机于 2021 年 4 月公开，2022 年 7 月 19 日首飞。2026 年 1 月，42 个月、约 1,600 架次的开发飞行试验完成，量产已于 2024 年 7 月启动。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "KF-21 采用双发、单/双座串列布局，两台 GE F414-GE-400K 涡扇发动机由韩华航空航天许可生产，机体采用放宽静稳定性和三余度数字电传飞控。航电包括韩华系统 APY-016K 有源相控阵雷达、光电瞄准吊舱、红外搜索跟踪系统和综合电子战套件；机体外形和进气道经过低可探测性优化，Block I/II 的武器以半埋方式挂在机腹，尚未设内置弹舱。全机 10 个外挂点，Block I 公开的外部载荷能力约 7,700 千克。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "根据 2026 年公开资料，首架量产型 KF-21 于 9 月 22 日交付韩国空军第 156 战斗机中队，开始装备部队；Block I 的初始作战能力验证、Block II 多用途改型和 Block III 隐身型的研制仍在继续，因此本条状态按 brief 记为 testing。Block II 计划在未来数年内整合 JDAM、GBU-12、反舰导弹等对地/反舰武器，Block III 则计划引入内置弹舱和国产发动机。",
+      "sourceIds": ["s1", "s3"]
+    }
+  ],
+  "tags": ["第四代半战斗机", "多用途战斗机", "双发", "半隐身", "有源相控阵雷达", "韩国航空宇宙产业", "KF-21", "Boramae"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座为主，另有双座型原型机/后续型。" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 16.9, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.2, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "height": { "value": 4.7, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingArea": { "value": 46.5, "unit": "m²", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "weights": {
+    "empty": { "value": 11800, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] },
+    "maxTakeoff": { "value": 25600, "unit": "kg", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2200, "unit": "km/h", "basis": "reported", "note": "约 Mach 1.81。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 1000, "unit": "km", "basis": "estimated", "note": "英文维基百科所列估计值。", "sourceIds": ["s1"] },
+    "ferryRange": { "value": 2900, "unit": "km", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 15240, "unit": "m", "basis": "estimated", "note": "KAI/DAPA 的公开规格表未列实用升限；媒体资料估计约 50,000 ft（15,240 m），另有约 55,000 ft 的说法，本条取较保守的估计值。", "sourceIds": ["s3"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、作战半径和估计升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric F414-GE-400K",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 57.8, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 97.9, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "note": "由韩华航空航天按许可生产；韩国正安排国产替代发动机的预研。",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "flightControl": {
+    "system": "三余度数字电传飞控（FBW）",
+    "features": ["三余度数字电传", "放宽静稳定性", "故障容错飞控计算机"],
+    "notes": "飞控计算机、控制律和软件由韩国自主开发；三余度架构用于保证单点故障后的可控性。",
+    "sourceIds": ["s1"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；Block I/II 尚无内置弹舱，主起落架收入机身两侧。",
+    "sourceIds": ["s1"]
+  },
+  "armament": {
+    "maxPayload": { "value": 7700, "unit": "kg", "basis": "reported", "note": "公开资料所列外挂能力；Block I 的典型空战构型为 4 枚中距弹加 2 枚近距弹。", "sourceIds": ["s1"] },
+    "hardpoints": 10,
+    "gun": "1× 20 mm M61A2“火神”六管机炮（480 发）",
+    "weapons": [
+      { "weaponId": "meteor", "roles": ["air-to-air"], "integration": "integrated", "note": "Block I 的中距空空导弹，欧洲 MBDA“流星”在 AIM-120 获批前已先行整合。", "sourceIds": ["s1"] },
+      { "weaponId": "iris-t", "roles": ["air-to-air"], "integration": "integrated", "note": "Block I 初始近距红外制导空空导弹，与“流星”一同先行整合。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-9x-sidewinder", "roles": ["air-to-air"], "integration": "planned", "note": "美国已批准出口与整合，公开资料未证实韩国现役 Block I 已全面使用，按计划中标注。", "sourceIds": ["s1"] },
+      { "weaponId": "aim-120-amraam", "roles": ["air-to-air"], "integration": "planned", "note": "美国已批准，但整合进度晚于欧洲导弹，尚未证实已形成现役能力。", "sourceIds": ["s1"] }
+    ],
+    "notes": "KF-21 还计划在 Block II 整合 GBU-31/38 JDAM、GBU-12、GBU-39、Mk 82 等对地武器及韩国自研反舰导弹；这些尚未在当前 Block I 上全部形成作战能力，故未列入 weapons。Block III/KF-21EX 计划使用内置弹舱携带导弹和 JDAM。",
+    "sourceIds": ["s1"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kai-kf-21/hero.jpg",
+      "width": 6566,
+      "height": 4377,
+      "alt": "KAI KF-21“博拉梅”战斗机飞行",
+      "caption": "韩国国防部公开的 KF-21 原型机 006 飞行照片（2023 年 12 月 21 日）。",
+      "author": "Ministry of National Defense of the Republic of Korea",
+      "license": { "name": "KOGL Type 1", "url": "http://www.kogl.or.kr/info/licenseType1.do" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KF-21_Boramae_First_Production.jpg",
+      "sourceTitle": "File:KF-21 Boramae First Production.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/kai-kf-21/flight.jpg",
+      "width": 8256,
+      "height": 5504,
+      "alt": "KF-21 003、004 号原型机编队飞行试验",
+      "caption": "2023 年 10 月 12 日，KF-21 003、004 号原型机编队进行飞行试验。",
+      "author": "Defense Acquisition Program Administration (DAPA)",
+      "license": { "name": "KOGL Type 1", "url": "http://www.kogl.or.kr/info/licenseType1.do" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KF-21_prototype_003_and_004_during_flight_testing.jpg",
+      "sourceTitle": "File:KF-21 prototype 003 and 004 during flight testing.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "KAI KF-21 Boramae",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "KF-21 보라매",
+      "publisher": "Wikipedia (Korean)",
+      "url": "https://ko.wikipedia.org/wiki/KF-21_보라매",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "South Korea's KF-21 Jet Fighter Just Got Its Final Certification",
+      "publisher": "The National Interest",
+      "url": "https://nationalinterest.org/blog/buzz/south-koreas-kf-21-jet-fighter-just-got-final-certification-ps-062026",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

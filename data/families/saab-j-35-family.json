@@ -1,0 +1,132 @@
+{
+  "id": "saab-j-35-family",
+  "name": {
+    "zh": "Saab 35“龙”系列",
+    "en": "Saab 35 Draken family"
+  },
+  "aliases": [
+    "Saab 35",
+    "J 35",
+    "Draken",
+    "Dragon",
+    "龙"
+  ],
+  "summary": "瑞典萨博研制的双三角翼超音速截击机家族，1955 年首飞、1960 年服役，历经 J 35A/B/D/F 及 J 35J 等瑞典改型，并出口丹麦、芬兰和奥地利；J 35F 是 1960 年代中期的全天候主力截击型，1987–1991 年有 67 架升级为 J 35J。",
+  "timeline": [
+    {
+      "id": "saab-210",
+      "designation": "Saab 210“小龙”验证机",
+      "designationEn": "Saab 210 Lilldraken",
+      "year": "1952",
+      "status": "prototype",
+      "summary": "双三角翼比例验证机，1952 年 1 月 21 日首飞，用于验证 J 35 的内翼大后掠、外翼小后掠布局；仅用于亚音速试验，现藏于林雪平空军博物馆。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "j-35a",
+      "designation": "J 35A",
+      "designationEn": "Saab J 35A Draken",
+      "year": "1960",
+      "status": "retired",
+      "summary": "首种量产截击型，1959 年底开始交付、1960 年 3 月 8 日进入一线中队，共 90 架；装 RM6BS 发动机和两门 30 毫米机炮，部分飞机交付时未装雷达。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "sk-35c",
+      "designation": "SK 35C",
+      "designationEn": "Saab SK 35C Draken",
+      "year": "1962",
+      "status": "retired",
+      "summary": "由 25 架 J 35A 改装的雙座教练型，1960 年底原型首飞，1961–1962 年完成改装，不装武装，部分可改回战斗型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "j-35d",
+      "designation": "J 35D",
+      "designationEn": "Saab J 35D Draken",
+      "year": "1963",
+      "status": "retired",
+      "summary": "换装推力更大的 RM6CS（Avon 300）的改型，1963–1965 年交付 120 架，是最后装备两门 30 毫米机炮的瑞典“龙”；部分后来改为 S 35E 侦察型或 J 35Ö 出口型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "j-35f",
+      "designation": "J 35F",
+      "designationEn": "Saab J 35F Draken",
+      "year": "1965",
+      "status": "retired",
+      "aircraftId": "saab-j35f-draken",
+      "summary": "J 35F（Filip）全天候截击型，1964 年 6 月 26 日首架批产型首飞、1965–1972 年交付 230 架；PS-01 雷达与 Rb 27/Rb 28“猎鹰”导弹整合，机炮减为一门，是瑞典数量最多的“龙”改型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "s-35e",
+      "designation": "S 35E",
+      "designationEn": "Saab S 35E Draken",
+      "year": "1965",
+      "status": "retired",
+      "summary": "专用侦察型，1965–1968 年交付 60 架（30 架新造、30 架由 J 35D 改装）；机头与机身装 9 具相机，无雷达和固定武器，可挂侦察吊舱和副油箱。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "saab-35xd",
+      "designation": "Saab 35XD",
+      "designationEn": "Saab 35XD (F-35 / RF-35 / TF-35)",
+      "year": "1968",
+      "status": "retired",
+      "summary": "丹麦出口型，1968 年获丹麦订购，1970 年起交付 51 架（F-35 攻击型、RF-35 侦察型、TF-35 教练型）；按北约标准加固并设 9 个挂点，可挂 1,000 lb 级炸弹、火箭与 AGM-12“小斗牛”导弹，1993 年退役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "j-35j",
+      "designation": "J 35J",
+      "designationEn": "Saab J 35J Draken",
+      "year": "1987",
+      "status": "retired",
+      "summary": "由 67 架 J 35F2 升级的延寿型，1987–1991 年改装：增加两个进气道下方导弹挂点、更新电子设备和机炮；瑞典最后一批 J 35J 于 1998 年 12 月—1999 年退役（来源年份略有差异），奥地利 J 35Ö 则用到 2005 年。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Saab 35 Draken",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_35_Draken",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Saab 35 Draken",
+      "publisher": "Wikipedia（瑞典语）",
+      "url": "https://sv.wikipedia.org/wiki/Saab_35_Draken",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

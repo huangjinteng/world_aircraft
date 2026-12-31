@@ -1,0 +1,337 @@
+{
+  "id": "fiat-g91",
+  "familyId": "g-91-family",
+  "name": {
+    "zh": "菲亚特 G.91R",
+    "en": "Fiat G.91R",
+    "aliases": [
+      "G.91",
+      "G.91R",
+      "Gina",
+      "吉娜",
+      "Fiat G.91"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "it"
+  ],
+  "organizations": [
+    {
+      "id": "fiat",
+      "role": "prime",
+      "note": "Fiat Aviazione 研制，Giuseppe Gabrielli 主持；R/3 在德国由 Dornier、Heinkel、Messerschmitt 组成的 Flugzeug-Union Süd 许可生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1956-08-09",
+  "introduced": "1961",
+  "retired": "1995",
+  "summary": "菲亚特 G.91R 是北约 NBMR-1 轻型攻击战斗机竞赛的获胜机型，1956 年首飞，1961 年进入意大利空军服役，德国、葡萄牙也曾大量使用。它轻小、结构简单，可在简易跑道起降，装一台 Orpheus 涡喷发动机、四门 12.7 mm 机枪或两门 30 mm 机炮，并可挂炸弹、火箭和 AIM-9 导弹；意大利使用至 1995 年。",
+  "overview": [
+    {
+      "text": "1953 年北约提出 NBMR-1（轻型战术支援战斗机）需求，要求新机能够在简易机场和公路上起降、使用基本武器并降低成本。菲亚特工程师朱塞佩·加布里埃利以 F-86 的部分设计经验为基础发展 G.91，原型机于 1956 年 8 月 9 日在都灵卡塞莱首飞；1958 年 1 月被宣布为竞赛获胜者。此后意大利、德国和葡萄牙先后采用，总产量 756 架（含原型机），生产线于 1977 年关闭。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "G.91R 是单座战术侦察/攻击型，机头装三台侦察相机。机体为全金属半硬壳结构，后掠翼后掠角 37°，装一台 Bristol Siddeley Orpheus 803 涡喷发动机（22.2 kN）。机长 10.3 m、翼展 8.56 m、空重 3,100 kg、最大起飞重量 5,500 kg，最大速度 1,075 km/h、升限 13,100 m、航程 1,150 km。R/1 和 R/4 装四挺 12.7 mm M3 机枪，R/3 装两门 30 mm DEFA 机炮；R/1 有两个翼下挂架（额定 500 kg），R/3 和 R/4 有四个（额定 680 kg），可挂普通炸弹、火箭巢、Nord AS-20 空地导弹和 AIM-9 响尾蛇导弹。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "意大利空军的 G.91R 从 1961 年服役，取代 F-84F；预生产型曾被改装为 G.91PAN，供“三色箭”飞行表演队使用至 1981 年。德国空军的 G.91R/3 由多尼尔等公司许可生产 294 架，1962 年起服役至 1982 年。葡萄牙自 1966 年起在几内亚、莫桑比克和安哥拉使用 G.91，1993 年退役。意大利空军的 G.91 最终于 1995 年退出现役；2012 年后仍有少量民间适航的 G.91 用于表演和收藏。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型攻击机",
+    "战术侦察机",
+    "冷战",
+    "意大利",
+    "菲亚特",
+    "G.91",
+    "Gina"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座攻击/侦察机，无乘客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 10.3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "G.91R 单座型。"
+    },
+    "wingspan": {
+      "value": 8.56,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 16.4,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 3100,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 5500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "正常起飞重量约 5,440 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1075,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1150,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13100,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 30,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 331,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "约值。"
+    },
+    "thrustToWeight": {
+      "value": 0.42,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Bristol Siddeley Orpheus 803",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 22.2,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "约 5,000 lbf；不同批次推力略有差异。"
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械式操纵",
+    "features": [
+      "后掠翼",
+      "液压助力副翼",
+      "全动水平尾翼",
+      "人工感觉装置"
+    ],
+    "note": "未采用电传飞控；装 Martin-Baker Mk.4 弹射座椅。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，低压轮胎以适应简易跑道；德国 G.91R/3 部分飞机加装着舰钩和火箭助推器。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 680,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "G.91R/3 与 R/4 的四个翼下挂架额定载荷合计 680 kg；R/1 为 500 kg。"
+    },
+    "hardpoints": 4,
+    "gun": "R/1、R/4：4× 12.7 mm M3 Browning 机枪；R/3：2× 30 mm DEFA 机炮。",
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "unconfirmed",
+        "note": "公开资料只说明可挂 500 lb 级普通炸弹，未逐一列明型号；目录无意大利炸弹，故以 Mk 82 代表该级别。具体子型号与用户集成情况未核实。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hvar",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "unconfirmed",
+        "note": "资料列 G.91R 可挂多种火箭巢/火箭弹（常见为 68–80 mm 级），未明确为 127 mm HVAR；此处以目录内 5 英寸级 HVAR 作类别对应，具体弹药未核实。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-9b-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "unconfirmed",
+        "note": "英文维基 G.91R 规格表列可挂 4× AIM-9 Sidewinder，但未指明子型号；本档案按 AIM-9B 记录，具体批次和用户需核实。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "G.91R 的典型外挂为 Matra/SNEB 68 mm 火箭巢、Hispano SURA R80 80 mm 火箭、Nord AS-20 空地导弹、AIM-9 空空导弹及普通炸弹；SNEB、AS-20 和意大利炸弹不在目录。mk-82 与 hvar 为按弹药类别对应，integration 均标 unconfirmed；AIM-9B 的子型号亦待核实。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/fiat-g91/hero.jpg",
+      "width": 1024,
+      "height": 716,
+      "alt": "1971 年德国空军第 43 轻攻击联队的菲亚特 G.91R/3 战斗机。",
+      "caption": "1971 年 8 月，德国空军第 43 轻攻击联队的 G.91R/3（32+67）在奇维诺皇家空军基地。",
+      "author": "RuthAS",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_G-91-R3_3267_LEKG_43_CHIV_07.08.71_edited-2.jpg",
+      "sourceTitle": "File:Fiat G-91-R3 3267 LEKG 43 CHIV 07.08.71 edited-2.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/fiat-g91/flight.jpg",
+      "width": 2400,
+      "height": 1600,
+      "alt": "马耳他航空博物馆馆藏的菲亚特 G.91R/1B 战斗机。",
+      "caption": "马耳他航空博物馆馆藏的 G.91R/1B。",
+      "author": "Oren Rozen",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malta_Aviation_Museum_240915_Fiat_G.91R_01.jpg",
+      "sourceTitle": "File:Malta Aviation Museum 240915 Fiat G.91R 01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Fiat G.91",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fiat_G.91",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Fiat G.91",
+      "publisher": "Wikipedia (Italiano)",
+      "url": "https://it.wikipedia.org/wiki/Fiat_G.91",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

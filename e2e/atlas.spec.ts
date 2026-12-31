@@ -269,4 +269,19 @@ test.describe("世界飞机大全", () => {
     await page.goto("/browse?org=beriev");
     await expect(page.getByRole("link", { name: /查看 别里耶夫 Be-200 牵牛星/ }).first()).toBeVisible();
   });
+
+  test("v0.7 country additions are browsable", async ({ page }) => {
+    await page.goto("/aircraft/a-10c");
+    await expect(page.getByRole("heading", { level: 1, name: /A-10C/ })).toBeVisible();
+
+    await page.goto("/aircraft/hal-tejas");
+    await expect(page.getByRole("heading", { level: 1, name: /Tejas|光辉/ })).toBeVisible();
+
+    await page.goto("/country/in");
+    await expect(page.getByRole("heading", { level: 1, name: /印度/ })).toBeVisible();
+    await expect(page.getByRole("link", { name: /查看 HAL 光辉/ }).first()).toBeVisible();
+
+    await page.goto("/family/saab-j-35-family");
+    await expect(page.getByRole("heading", { level: 1, name: /J 35|Draken|龙/ })).toBeVisible();
+  });
 });

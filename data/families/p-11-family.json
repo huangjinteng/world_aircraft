@@ -1,0 +1,102 @@
+{
+  "id": "p-11-family",
+  "name": {
+    "zh": "PZL P.11 家族",
+    "en": "PZL P.11 family"
+  },
+  "aliases": [
+    "P.11 family",
+    "PZL P.11",
+    "P.11c",
+    "P.11f"
+  ],
+  "summary": "波兰 PZL 在 1930 年代由 P.1/P.7 发展而来的上单翼战斗机家族，以“普瓦夫斯基翼”和全金属结构为特征，包括 P.11a、P.11b、P.11c、罗马尼亚许可生产的 P.11f 和 P.11g 改进型；P.11c 是 1939 年波兰空军的主力战斗机。",
+  "timeline": [
+    {
+      "id": "p-11-i",
+      "designation": "P.11/I",
+      "designationEn": "PZL P.11/I",
+      "year": "1931",
+      "status": "prototype",
+      "summary": "P.11 的首架原型机，1931 年 8 月首飞，装 Bristol Jupiter 星形发动机；随后还有换装 Mercury 发动机的 P.11/II 和 P.11/III 原型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-11a",
+      "designation": "P.11a",
+      "designationEn": "PZL P.11a",
+      "year": "1934",
+      "status": "retired",
+      "summary": "波兰空军订购的首种生产型，共生产 50 架，装授权生产的 575 hp Bristol Mercury IV S2，定位为过渡型号。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-11b",
+      "designation": "P.11b",
+      "designationEn": "PZL P.11b",
+      "year": "1934",
+      "status": "retired",
+      "summary": "罗马尼亚订购的出口型，共 50 架（实际完成 49 架），装 Gnome-Rhône 9Krsd Mistral，1934 年 7 月起交付。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "pzl-p-11c",
+      "designation": "P.11c",
+      "designationEn": "PZL P.11c",
+      "year": "1934",
+      "status": "retired",
+      "aircraftId": "pzl-p-11c",
+      "summary": "主要生产型，1934 年开始生产、1935 年末起进入战斗机中队，共约 150 架；改进座舱视野和武器，是 1939 年波兰空军的主力。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "iar-p-11f",
+      "designation": "P.11f（IAR）",
+      "designationEn": "IAR P.11f",
+      "year": "1936",
+      "status": "retired",
+      "summary": "罗马尼亚 IAR 自 1936 年起许可生产的型号，共 95 架，装罗马尼亚制造的 IAR 9Krse 发动机，曾用于东线作战。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-11g-kobuz",
+      "designation": "P.11g Kobuz",
+      "designationEn": "PZL P.11g Kobuz",
+      "year": "1939",
+      "status": "prototype",
+      "summary": "最后的改进型，装 840 hp Mercury VIII 发动机并改为封闭座舱，最大速度仍约 390 km/h；仅一架原型机在 1939 年 8 月首飞。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "PZL P.11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PZL_P.11",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "PZL P.11",
+      "publisher": "Wikipedia",
+      "url": "https://pl.wikipedia.org/wiki/PZL_P.11",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

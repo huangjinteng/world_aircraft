@@ -1,0 +1,298 @@
+{
+  "id": "fokker-f27",
+  "familyId": "f27-family",
+  "name": {
+    "zh": "福克 F27“友谊”",
+    "en": "Fokker F27 Friendship",
+    "aliases": [
+      "F27",
+      "F.27",
+      "Friendship",
+      "F27-500",
+      "Fokker 27",
+      "F-27"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "nl"
+  ],
+  "organizations": [
+    {
+      "id": "fokker",
+      "role": "prime",
+      "note": "福克研制；美国 Fairchild 按许可证生产 F-27 并发展出加长的 FH-227。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1955-11-24",
+  "introduced": "1958-11",
+  "summary": "福克 F27“友谊”是荷兰福克公司研制的双发涡桨支线客机，1955 年 11 月 24 日首飞，1958 年由爱尔兰航空投入航线。它以“达特”涡桨、增压高置翼客舱和 Redux 胶接结构为特色，福克共生产 592 架，美国 Fairchild 许可生产 207 架，其中包括加长的 FH-227；F27-500 可载 52 人，1987 年停产，现已退出主流客运，仅剩少量遗留运营。",
+  "overview": [
+    {
+      "text": "福克在 1950 年代初为取代 DC-3 启动 F27 设计，选择高置翼、两台 Rolls-Royce Dart 涡桨和增压客舱；1955 年 11 月 24 日首架原型 PH-NIV 首飞，第二架原型加长 0.9 米并增至 32 座。F27-100 于 1958 年交付启动用户爱尔兰航空，同年 11 月投入定期航线；1956 年福克与 Fairchild 签订许可生产协议，后者于 1958 年 4 月 12 日首飞美国组装的 F-27，并独立发展出加长的 FH-227。F27-500 于 1967 年 11 月首飞，机身加长 1.5 米，最多载 52 人。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "F27 采用高置翼、机身增压和胶接结构，客舱地板较低便于装卸，并能在短跑道和未铺装跑道运行。主要型别有 F27-100/200/300/400/500/600/700，以及军用 Troopship 和 Maritime 海上巡逻型；基本规格为机组 2–3 人、载客 44–52 人，空重 11,204 千克、最大起飞重量 19,773 千克，两台 Dart Mk.532-7 各 1,678 千瓦。Fokker 50 是 1980 年代初推出的现代化后继型，1987 年 F27 停产。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "F27 曾广泛装备欧洲、北美、澳洲、非洲和亚洲的航空公司及空军。随着支线喷气机和新型涡桨机替代，在役数量持续下降：2010 年约 65 架、2013 年约 25 架、2018 年约 10 架。本档案按已退出主流定期客运记为 retired；公开统计显示 2018 年时仍有约 10 架在 7 家航空公司服役，因此少量遗留用户可能晚于该时点退役。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "涡桨客机",
+    "福克",
+    "F27",
+    "Friendship",
+    "友谊"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 3,
+      "note": "规格表列机组 2–3 人。"
+    },
+    "passengers": {
+      "max": 52,
+      "note": "F27-500 最多 52 座；F27-100 为 44 座；规格表载客范围 44–52 人。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 25.06,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 29,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 8.71,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 70,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 11204,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 19773,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 520,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Modern Airliners 列为 Mach 0.42（520 km/h）；同一页面另列 Mach 0.38（480 km/h），不同改型/构型数值有差异。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 460,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基规格；另有 480 km/h 的巡航数据。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "range": {
+      "value": 2600,
+      "unit": "km",
+      "basis": "reported",
+      "note": "英文维基规格；F27-500 满载航程约 1,800–1,900 km（不同来源）。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8990,
+      "unit": "m",
+      "basis": "reported",
+      "note": "29,500 ft。",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 7.37,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由巡航速度、航程和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Dart Mk.532-7",
+      "type": "涡桨发动机",
+      "power": {
+        "value": 1678,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台 2,250 等效轴马力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "F27-500 安装；F27-100 等早期型使用 Dart Mk.528，F27-200 使用 Mk.532。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械（手动）主操纵；襟翼电动，起落架/刹车气动",
+    "features": [
+      "主飞行操纵面采用手动机械传动",
+      "襟翼由电力驱动",
+      "起落架、刹车和前轮转向使用压缩空气作动",
+      "高置翼、增压客舱布局"
+    ],
+    "sourceIds": [
+      "s4"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；高置翼和较高离地间隙便于在简易/未铺装跑道运行。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s4"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/fokker-f27/hero.jpg",
+      "width": 1200,
+      "height": 801,
+      "alt": "首架量产型福克 F27（PH-FHF）在 2006 年杜克斯福德航展后起飞",
+      "caption": "2006 年 7 月，保存于荷兰的首架量产型 F27（PH-FHF，涂 NLM 色）在英国杜克斯福德“飞行传奇”航展后起飞。",
+      "author": "YSSYguy",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PHFHF.JPG",
+      "sourceTitle": "File:PHFHF.JPG"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/fokker-f27/flight.jpg",
+      "width": 1024,
+      "height": 683,
+      "alt": "Braathens SAFE 的 F27-100（LN-SUE）在杜塞尔多夫机场滑行",
+      "caption": "1974 年 8 月，Braathens SAFE 的 F27-100“Harald Gille”（LN-SUE）在杜塞尔多夫国际机场滑行。",
+      "author": "Udo K. Haafke",
+      "license": {
+        "name": "GFDL 1.2",
+        "url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Braathens_SAFE_F27_LN-SUE.jpg",
+      "sourceTitle": "File:Braathens SAFE F27 LN-SUE.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Fokker F27 Friendship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fokker_F27_Friendship",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Fokker F27",
+      "publisher": "Wikipedia（荷兰语）",
+      "url": "https://nl.wikipedia.org/wiki/Fokker_F27",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "Fokker F27 Friendship",
+      "publisher": "Modern Airliners",
+      "url": "https://modernairliners.com/fokker-f27-friendship/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s4",
+      "title": "Fokker F27",
+      "publisher": "Wikipedia（意大利语）",
+      "url": "https://it.wikipedia.org/wiki/Fokker_F27",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

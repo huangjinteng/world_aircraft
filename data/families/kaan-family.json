@@ -1,0 +1,106 @@
+{
+  "id": "kaan-family",
+  "name": {
+    "zh": "TAI 可汗（KAAN）家族",
+    "en": "TAI Kaan family"
+  },
+  "aliases": [
+    "KAAN family",
+    "TF-X",
+    "TF Kaan",
+    "MMU",
+    "Millî Muharip Uçak",
+    "可汗战斗机"
+  ],
+  "summary": "土耳其 TAI 研制的第五代双发隐身战斗机家族，以 TF-X/MMU 计划为起点，从 P0、P1 试飞原型走向 Block 10 批产和后续国产发动机改型。",
+  "timeline": [
+    {
+      "id": "kaan-p0",
+      "designation": "KAAN P0（首架原型）",
+      "designationEn": "KAAN P0",
+      "year": "2024",
+      "status": "prototype",
+      "summary": "2023 年 3 月 18 日公开，2024 年 2 月 21 日首飞（13 分钟、230 kn、8,000 ft），5 月 6 日第二次飞行；主要用于基础飞行包线试飞。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "tai-kaan",
+      "designation": "KAAN（TF / MMU）",
+      "designationEn": "TAI Kaan (TF / MMU)",
+      "year": "2024",
+      "status": "testing",
+      "aircraftId": "tai-kaan",
+      "summary": "第五代双发隐身多用途战斗机，目标替换 F-16；原型用 F110-GE-129，规划 20 架 Block 10 于 2028 年交付；P1 于 2026 年 12 月 24 日首飞。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "kaan-p1",
+      "designation": "KAAN P1（第二架原型）",
+      "designationEn": "KAAN P1",
+      "year": "2026",
+      "status": "prototype",
+      "summary": "2026 年 7 月 31 日开始地面测试、2026 年 12 月 24 日首飞，任务系统较 P0 更完整，用于标准战斗机试飞。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "kaan-block10",
+      "designation": "KAAN Block 10",
+      "designationEn": "KAAN Block 10",
+      "year": "2028",
+      "status": "planned",
+      "summary": "首批有限能力量产型，计划 2028 年交付 20 架；使用通用电气 F110-GE-129，后续批次换装国产 TEI TF35000。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "kaan-block1",
+      "designation": "KAAN Block 1（规划）",
+      "designationEn": "KAAN Block 1",
+      "year": "2029",
+      "status": "planned",
+      "summary": "计划 2029 年前完成 Block 1 研制、2030–2033 年交付 10 架；2034–2040 年继续后续批次量产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "TAI TF Kaan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/TAI_TF_Kaan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1394093097"
+    },
+    {
+      "id": "f2",
+      "title": "TUSAŞ Kaan",
+      "publisher": "Wikipedia (Turkish)",
+      "url": "https://tr.wikipedia.org/wiki/TUSA%C5%9E_Kaan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "军工世界丨土耳其五代机研制进入新阶段",
+      "publisher": "中国军网-解放军报",
+      "url": "http://www.81.cn/yw_208727/16395147.html",
+      "accessedAt": "2026-12-31",
+      "type": "news"
+    }
+  ]
+}

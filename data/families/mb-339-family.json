@@ -1,0 +1,128 @@
+{
+  "id": "mb-339-family",
+  "name": {
+    "zh": "阿莱马基 MB-339 家族",
+    "en": "Aermacchi MB-339 family"
+  },
+  "aliases": [
+    "MB-339",
+    "MB 339",
+    "Aermacchi MB-339",
+    "Macchi MB-339"
+  ],
+  "summary": "意大利阿莱马基在 MB-326 基础上发展的串列双座喷气教练/轻型攻击机家族，包括 A、PAN、K、B、C/CD 等改型及多种出口型；自 1979 年起服役，意大利空军的 T-339A 教练型于 2025 年退役，PAN 与 CD 型仍在用。",
+  "timeline": [
+    {
+      "id": "mb-339x",
+      "designation": "MB-339X",
+      "designationEn": "Aermacchi MB-339X",
+      "status": "prototype",
+      "summary": "三架原型机，首架于 1976 年 8 月 12 日首飞；在 MB-326K 基础上重新设计机头、座舱和垂尾。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1976"
+    },
+    {
+      "id": "mb-339-a",
+      "designation": "MB-339A",
+      "designationEn": "Aermacchi MB-339A",
+      "status": "in-service",
+      "summary": "初始生产型，意大利空军 1979 年起交付，共 101 架 A 系列（含 PAN、RM 型）；教练与轻型攻击两用，六个翼下挂点可带 1,815 kg 外挂。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1979",
+      "aircraftId": "aermacchi-mb339"
+    },
+    {
+      "id": "mb-339-k",
+      "designation": "MB-339K Veltro II",
+      "designationEn": "Aermacchi MB-339K Veltro II",
+      "status": "prototype",
+      "summary": "单座专用攻击型，装 2 门 30 mm DEFA 机炮和 6 个翼下挂点；仅制造 1 架，未量产。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1980"
+    },
+    {
+      "id": "mb-339-pan",
+      "designation": "MB-339PAN",
+      "designationEn": "Aermacchi MB-339PAN",
+      "status": "in-service",
+      "summary": "“三色箭”飞行表演队型，拆除翼尖油箱并加装烟雾发生器；1982 年起使用，意大利计划以 M-346 接替。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1982"
+    },
+    {
+      "id": "mb-339-b",
+      "designation": "MB-339B",
+      "designationEn": "Aermacchi MB-339B",
+      "status": "prototype",
+      "summary": "换装 Viper 680-43 发动机并增强轻攻击能力的试验教练型，仅制造 1 架。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "mb-339-c",
+      "designation": "MB-339C / CD",
+      "designationEn": "Aermacchi MB-339C / CD",
+      "status": "in-service",
+      "summary": "改进的数字化座舱型；意大利 CD 型换装现代化航电和受油探管，出口型 CE、CM、CB 等采用 Viper 680-43；新西兰 CB 可使用 AIM-9L 和 AGM-65。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "mb-339-cb",
+      "designation": "MB-339CB",
+      "designationEn": "Aermacchi MB-339CB",
+      "status": "retired",
+      "summary": "新西兰皇家空军教练/武器训练型，1991–2002 年服役 18 架；退役后 9 架售予 Draken International，后转至法国 SDTS。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1991"
+    },
+    {
+      "id": "mb-339-t-bird-ii",
+      "designation": "MB-339 T-Bird II",
+      "designationEn": "Lockheed T-Bird II",
+      "status": "cancelled",
+      "summary": "Aermacchi 与 Lockheed、General Motors 合作参加美国 JPATS 教练机竞标的改型；未中标，项目终止。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1990"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Aermacchi MB-339",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aermacchi_MB-339",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Aermacchi MB-339",
+      "publisher": "Wikipedia (Italiano)",
+      "url": "https://it.wikipedia.org/wiki/Aermacchi_MB-339",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

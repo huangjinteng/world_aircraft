@@ -1,0 +1,149 @@
+{
+  "id": "mitsubishi-f-2a",
+  "familyId": "f-2-family",
+  "name": {
+    "zh": "三菱 F-2A",
+    "en": "Mitsubishi F-2A",
+    "aliases": ["F-2A", "Mitsubishi F-2", "三菱F-2", "Viper Zero", "F-2 支援战斗机"]
+  },
+  "categoryId": "fighter",
+  "countryIds": ["jp"],
+  "organizations": [
+    {
+      "id": "mitsubishi",
+      "role": "prime",
+      "note": "日方主承包商，负责机体研制与总装；项目由日本防卫厅与美方联合推进，洛克希德·马丁承担后机身、机翼前缘襟翼和部分翼盒等约 40% 的机体部件。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1995-10-07",
+  "introduced": "2000",
+  "summary": "F-2A 是日本航空自卫队以 F-16C Block 40 为基础、由三菱重工与美国合作研制的单座多用途战斗机，1995 年首飞、2000 年开始服役，主要承担反舰、对地和制空任务。它采用放大的复合材料主翼、有源相控阵雷达和数字电传飞控，是航空自卫队执行海上打击任务的核心机型之一。",
+  "overview": [
+    {
+      "text": "F-2 源自日本 1980 年代的 FS-X 计划，目标是接替 F-1 支援战斗机。项目在 1987 年转为日美联合研制，以 F-16C Block 40 为基础，由三菱重工担任日方主承包商，美方承担约 40% 的机体部件。首架 XF-2A 于 1995 年 10 月 7 日首飞，量产交付始于 2000 年，2011 年交付完毕；包括 4 架原型机在内共生产 98 架。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "与 F-16 相比，F-2 加长了机身，翼展和翼面积明显放大（翼面积约 34.84 平方米），主翼采用碳纤维复合材料共固化整体成型，机头则为容纳 J/APG-1/APG-2 有源相控阵雷达而加高加宽。它保留单发布局，配数字电传飞控、三片式风挡、减速伞和 11 个外挂点；与美空军最早换装有源相控阵雷达的 F-15C 大致同时，F-2 也是世界上最早在一线战斗机使用 AESA 雷达的机型之一。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "F-2A 在执行反舰和对地任务时可使用 ASM-1/ASM-2/ASM-3 系列反舰导弹、Mk 82 炸弹、JDAM 和 JLAU-3 火箭巢，制空时使用 AAM-3、AAM-4、AAM-5 以及 AIM-9L、AIM-7M，固定武装为 1 门 20 毫米 JM61A2 六管机炮。公开资料显示，2025 年 3 月航空自卫队仍保有约 91 架 F-2A/B，并持续进行雷达、电子战和远程打击能力升级。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["多用途战斗机", "反舰", "有源相控阵雷达", "F-16衍生型", "日本航空自卫队", "F-2", "Viper Zero"],
+  "occupancy": {
+    "crew": { "min": 1, "max": 1 },
+    "passengers": { "typical": 0, "max": 0, "note": "单座战斗机，无旅客座位；双座型为 F-2B。" },
+    "sourceIds": ["s1"]
+  },
+  "dimensions": {
+    "length": { "value": 15.52, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "wingspan": { "value": 11.125, "unit": "m", "basis": "reported", "note": "含翼尖导弹挂架；不含挂架为 10.8 m。", "sourceIds": ["s1"] },
+    "height": { "value": 4.96, "unit": "m", "basis": "reported", "note": "日文资料数值；航空自卫队官网约 5.0 m。", "sourceIds": ["s2"] },
+    "wingArea": { "value": 34.84, "unit": "m²", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 9527, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 22100, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 2124, "unit": "km/h", "basis": "reported", "note": "高空 Mach 2.0；低空约 Mach 1.1。", "sourceIds": ["s1"] },
+    "combatRadius": { "value": 833, "unit": "km", "basis": "reported", "note": "带反舰导弹与两个 600 加仑副油箱时的作战半径，资料记为 450 海里以上。", "sourceIds": ["s1", "s2"] },
+    "ferryRange": { "value": 4000, "unit": "km", "basis": "reported", "note": "转场航程，日文资料数值。", "sourceIds": ["s2"] },
+    "serviceCeiling": { "value": 18000, "unit": "m", "basis": "reported", "sourceIds": ["s1"] },
+    "thrustToWeight": { "value": 0.994, "unit": "ratio", "basis": "reported", "sourceIds": ["s1"] },
+    "wingLoading": { "value": 634.3, "unit": "kg/m²", "basis": "reported", "note": "最大起飞重量状态。", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、作战半径和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "GE F110-IHI-129",
+      "type": "带加力涡扇发动机",
+      "thrustDry": { "value": 76, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "thrustAfterburner": { "value": 131, "unit": "kN", "basis": "reported", "sourceIds": ["s1"] },
+      "note": "由石川岛播磨（IHI）许可生产；日文资料列出推力约 75.62 kN（干推力）和 131.23 kN（加力）。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（三余度）",
+    "features": ["数字电传飞控", "三余度余量管理", "自动改平/姿态恢复模式"],
+    "notes": "飞控计算机、控制律与相关软件主要由日本开发；未采用鸭翼，通过飞控软件实现高机动与控制增稳。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放；垂直尾翼根部设有减速伞舱。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "armament": {
+    "maxPayload": { "value": 8085, "unit": "kg", "basis": "reported", "note": "英文维基百科所列外挂能力；日文资料同样列出有效载荷 8,085 kg。", "sourceIds": ["s1", "s2"] },
+    "hardpoints": 11,
+    "gun": "1× 20 mm JM61A2 六管机炮（M61A2 的日本许可生产型）",
+    "weapons": [
+      { "weaponId": "aam-3", "roles": ["air-to-air"], "integration": "integrated", "note": "日本国产近距红外制导空空导弹。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "aam-4", "roles": ["air-to-air"], "integration": "integrated", "note": "主动雷达制导中距空空导弹，改进型 AAM-4B 需配合 J/APG-2 雷达升级。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "aim-9l-sidewinder", "roles": ["air-to-air"], "integration": "integrated", "note": "近距红外制导空空导弹。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "mk-82", "roles": ["air-to-ground"], "integration": "integrated", "note": "500 磅无制导通用炸弹，部分批次可配 GCS-1 红外制导组件。", "sourceIds": ["s1", "s2"] },
+      { "weaponId": "gbu-31-jdam", "roles": ["air-to-ground"], "integration": "integrated", "note": "2,000 磅级 GPS/惯导制导炸弹；英文资料称可挂 4 枚 2,000 磅级 JDAM。", "sourceIds": ["s1"] }
+    ],
+    "notes": "F-2 还可使用 AIM-7M、AAM-5 以及 ASM-1/ASM-2/ASM-3 系列反舰导弹。目录中没有与 AIM-7M 精确对应的武器 ID，AAM-5 与 ASM 系列亦未收录，故未列入 weapons。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/mitsubishi-f-2a/hero.jpg",
+      "width": 4928,
+      "height": 3264,
+      "alt": "日本航空自卫队 F-2 战斗机从关岛安德森空军基地起飞",
+      "caption": "2013 年 2 月 8 日，日本航空自卫队 F-2 战斗机参加在关岛举行的“对抗北方 2013”联合演习，从安德森空军基地起飞。",
+      "author": "U.S. Pacific Air Forces（Staff Sgt. Alex Montes 摄）",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:130208-F-BN304-437_(8464896880).jpg",
+      "sourceTitle": "File:130208-F-BN304-437 (8464896880).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/mitsubishi-f-2a/flight.jpg",
+      "width": 1600,
+      "height": 1068,
+      "alt": "日本航空自卫队 F-2A 战斗机在澳大利亚达尔文参加“漆黑 2022”演习",
+      "caption": "2022 年 8 月，日本航空自卫队 F-2A 在澳大利亚达尔文参加“漆黑 2022”多国演习。",
+      "author": "wallycacsabre",
+      "license": { "name": "CC BY 2.0", "url": "https://creativecommons.org/licenses/by/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darwin_Pitch_Black_2022_5WAL8947_(52338303680).jpg",
+      "sourceTitle": "File:Darwin Pitch Black 2022 5WAL8947 (52338303680).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Mitsubishi F-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-2 (航空機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/F-2_(航空機)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

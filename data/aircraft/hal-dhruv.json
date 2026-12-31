@@ -1,0 +1,288 @@
+{
+  "id": "hal-dhruv",
+  "familyId": "dhruv-family",
+  "name": {
+    "zh": "HAL 德鲁夫（Dhruv）先进轻型直升机",
+    "en": "HAL Dhruv (Advanced Light Helicopter)",
+    "aliases": [
+      "Dhruv",
+      "ALH",
+      "Advanced Light Helicopter",
+      "德鲁夫",
+      "先进轻型直升机"
+    ]
+  },
+  "categoryId": "helicopter",
+  "countryIds": [
+    "in"
+  ],
+  "organizations": [
+    {
+      "id": "hindustan-aeronautics",
+      "role": "prime",
+      "note": "HAL 负责设计、研制和批产；德国 MBB 曾担任设计顾问，部分出口型航电由以色列 IAI 参与。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1992-08-20",
+  "introduced": "2002",
+  "summary": "HAL 德鲁夫（Dhruv，先进轻型直升机 ALH）是印度研制的 5.5 吨级双发多用途直升机，1992 年首飞、2002 年开始交付，采用四叶复合材料主旋翼和抗坠毁座舱设计。该型广泛用于运输、通用、侦察、医疗后送和海上任务，已生产超过 400 架，并发展出武装型 Rudra 和民用改进型。",
+  "overview": [
+    {
+      "text": "德鲁夫是 HAL 研制的 5.5 吨级双发多用途直升机，即“先进轻型直升机”（ALH）。印度空军和海军 1979 年提出需求，HAL 于 1984 年获得研制合同，德国 MBB 担任设计顾问；首架原型机 Z-3182 于 1992 年 8 月 20 日首飞，2002 年 1 月开始交付，同年 3 月各军种首批接装。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "该机采用常规布局、四片复合材料主旋翼和双发涡轴，约 29% 的空重（占蒙皮面积约 60%）为复合材料，座舱采用凯夫拉/碳纤维并配抗坠毁座椅。早期 Mk I/II 使用单台 807 kW 的 Turbomeca TM 333-2B2，Mk III 换装 1,068 kW 的 HAL/Turbomeca Shakti-1H；机上装四轴自动飞控、玻璃座舱和综合显示系统。1998 年核试验后的制裁使原定 LHTEC T800 发动机断供，促成了 TM 333/Shakti 动力方案。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "军用型包括运输、通用、侦察、医疗后送和海上型；武装型 Rudra（Mk IV）及由该平台发展的 Prachand 轻型武装直升机另行发展。民用型 2003 年取得印度民航总局型号合格证，2025 年 12 月 30 日 Dhruv NG 民用改进型首飞。截至 2024 年 1 月，各型累计生产超过 400 架、飞行时数逾 34 万小时，用户包括印度三军、海岸警卫队以及尼泊尔、马尔代夫、毛里求斯等；厄瓜多尔机队已于 2015 年停飞并退出现役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "通用直升机",
+    "轻型直升机",
+    "双发",
+    "复合材料",
+    "印度",
+    "德鲁夫",
+    "ALH",
+    "Dhruv"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 12,
+      "max": 14,
+      "note": "Jane's 数据：可载 12 名全副武装士兵或 14 名乘员。"
+    },
+    "troops": {
+      "max": 12,
+      "note": "武装士兵（或 14 名普通乘员）。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 15.87,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rotorDiameter": {
+      "value": 13.2,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.98,
+      "unit": "m",
+      "basis": "reported",
+      "note": "滑橇起落架状态。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "Jane's 数据；机宽 3.15 m，主旋翼面积 136.85 m²。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 5800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "Mk III 滑橇型；Mk III 轮式型 gross weight 为 4,445 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "内部燃油约 1,055 kg；Mk II 外挂载荷 1,500 kg，Mk III 为 1,000 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 291,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mk III 不可超越速度（VNE）；巡航速度 250 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 250,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "Mk III。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 630,
+      "unit": "km",
+      "basis": "reported",
+      "note": "Mk III；续航约 3 小时 42 分。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 6100,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 10.33,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值化飞行包线；此处依据公开速度、升限与航程参数生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "HAL/Turbomeca Shakti-1H",
+      "type": "涡轮轴发动机",
+      "power": {
+        "value": 1068,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "Mk III/IV 单台 1,068 kW。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "Mk I/II 使用 Turbomeca TM 333-2B2，单台 807 kW。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "四轴自动飞行控制系统（SFIM）",
+    "features": [
+      "四轴自动飞行控制",
+      "液压助力主操纵",
+      "玻璃座舱（Mk II 起）",
+      "综合显示与健康监测（Mk III）"
+    ],
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "skid",
+    "retractable": false,
+    "notes": "基本军用型为滑橇式（不可收放）；民用/轮式型采用可收放前三点轮式起落架，海军原型亦为可收放前三点式。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/hal-dhruv/hero.jpg",
+      "width": 6000,
+      "height": 4000,
+      "alt": "HAL 德鲁夫 ALH 在 2023 年印度航展上静态展示",
+      "caption": "HAL 德鲁夫（Dhruv）ALH 在 2023 年印度航展（Aero India 2023）上静态展示。",
+      "author": "Shanze1",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HAL_Dhruv_ALH.jpg",
+      "sourceTitle": "File:HAL Dhruv ALH.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/hal-dhruv/flight.jpg",
+      "width": 2592,
+      "height": 1944,
+      "alt": "HAL 德鲁夫在 2009 年印度航展进行特技飞行",
+      "caption": "HAL 德鲁夫在 2009 年印度航展（Aero India 2009）进行特技飞行表演。",
+      "author": "Jinu.raghavan",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ALH_Aerobatic.JPG",
+      "sourceTitle": "File:ALH Aerobatic.JPG"
+    },
+    {
+      "id": "coastguard",
+      "type": "photo",
+      "src": "/media/aircraft/hal-dhruv/coastguard.jpg",
+      "width": 4952,
+      "height": 3301,
+      "alt": "印度海岸警卫队德鲁夫 Mk III 在埃及阿拉曼展出",
+      "caption": "印度海岸警卫队 CG869 号德鲁夫 Mk III 在埃及阿拉曼国际防务展（2024 年 9 月）展出。",
+      "author": "Colin Cooke Photo",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CG869_Dhruv_Mk.III_Indian_Coast_Guard_El_Alamein_5.9.24_(54148886568).jpg",
+      "sourceTitle": "File:CG869 Dhruv Mk.III Indian Coast Guard El Alamein 5.9.24 (54148886568).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "HAL Dhruv",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HAL_Dhruv",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "एचएएल ध्रुव",
+      "publisher": "Wikipedia (Hindi)",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%9A%E0%A4%8F%E0%A4%8F%E0%A4%B2_%E0%A4%A7%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "DHRUV – HAL",
+      "publisher": "Hindustan Aeronautics Limited",
+      "url": "https://hal-india.co.in/backend/product/dhruv/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

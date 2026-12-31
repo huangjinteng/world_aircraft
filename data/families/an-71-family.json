@@ -1,0 +1,77 @@
+{
+  "id": "an-71-family",
+  "name": {
+    "zh": "Antonov An-71 家族",
+    "en": "Antonov An-71 family"
+  },
+  "aliases": [
+    "An-71 family",
+    "An-71 Madcap",
+    "An-75"
+  ],
+  "summary": "苏联安东诺夫在 An-72 运输机基础上发展的战术预警机家族，以背负式旋转雷达罩和前掠垂尾为特征；仅建造 3 架原型机，1985 年首飞，因雷达问题和苏联解体而取消，舰载改型 An-75 和出口方案均未实现。",
+  "timeline": [
+    {
+      "id": "an-71",
+      "designation": "An-71",
+      "designationEn": "Antonov An-71",
+      "year": "1985",
+      "status": "cancelled",
+      "aircraftId": "an-71",
+      "summary": "首架原型机 1985 年 7 月 12 日首飞，共建造 3 架；因 Vega-M“Kvant”雷达问题未能解决，苏联解体后项目取消，未服役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-71-prototypes",
+      "designation": "An-71（后续原型机）",
+      "designationEn": "An-71 prototypes 2 and 3",
+      "status": "cancelled",
+      "summary": "第二、第三架原型机完成制造，其中至少两架曾飞行；均未进入服役。现存飞机分别位于基辅安东诺夫机场和乌克兰国家航空博物馆，后者于 2010 年 10 月移交。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "an-75",
+      "designation": "An-75",
+      "designationEn": "Antonov An-75",
+      "status": "cancelled",
+      "summary": "为苏联航母设计的预警型，发动机改挂翼下并进行大量结构和气动改动；苏联海军航空兵认为改动代价过高，项目取消。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "an-71-export",
+      "designation": "An-71 出口方案（印度）",
+      "designationEn": "An-71 export proposal (India)",
+      "status": "cancelled",
+      "summary": "2000 年代初乌克兰向印度推销 An-71，报价约 2 亿美元，宣称可探测 400 个目标、距离 370 km，但交易未成功。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Antonov An-71",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonov_An-71",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Ан-71",
+      "publisher": "Wikipedia",
+      "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD-71",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

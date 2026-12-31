@@ -1,0 +1,331 @@
+{
+  "id": "vl-myrsky",
+  "familyId": "myrsky-family",
+  "name": {
+    "zh": "VL“风暴”",
+    "en": "VL Myrsky",
+    "aliases": [
+      "Myrsky",
+      "Myrsky II",
+      "VL Myrsky II",
+      "Storm",
+      "风暴"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "fi"
+  ],
+  "organizations": [
+    {
+      "id": "valmet",
+      "role": "prime",
+      "note": "国营飞机制造厂（Valtion lentokonetehdas，后并入 Valmet）研制生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1941-12-23",
+  "introduced": "1944-08",
+  "retired": "1947-05",
+  "summary": "VL Myrsky（“风暴”）是芬兰国营飞机制造厂研制的单发活塞式战斗机，1941 年 12 月首飞，1944 年才交付作战部队。它采用金属机身和胶合板机翼，装一台 1,065 马力的 R-1830“双黄蜂”星形发动机，固定武器为 4 挺 12.7 毫米机枪；由于结构颤振和木材/胶水在芬兰气候下可靠性差，仅建造 51 架，1947 年停止使用。",
+  "overview": [
+    {
+      "text": "芬兰空军在冬季战争前就要求国营飞机制造厂设计国产战斗机；1939 年确定方案后，因无法获得 Bristol Taurus 发动机而改用从德国缴获的 Pratt & Whitney R-1830，机翼也因杜拉铝短缺改用胶合板。原型于 1941 年 12 月 23 日首飞，但过重且高速试验中出现颤振，三架预生产型先后损毁、两名试飞员死亡。问题解决后，47 架 Myrsky II 于 1943–1944 年建成，加上原型与 3 架 Myrsky I 共 51 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Myrsky 为低单翼、单发单座布局，金属机身配织物/胶合板蒙皮，木质机翼；动力为 SFA 许可生产的 794 千瓦 R-1830-SC3-G，最大速度约 530 千米/小时（芬兰语资料为 4,000 米高度 535 千米/小时），升限 9,500 米。固定武器为 4 挺 12.7 毫米 VKT LKk/42 机枪，可挂 2 枚 100 千克炸弹；后三点起落架（含尾轮）可收放。宽起落架和良好的人机工效受到飞行员好评，但木结构在潮湿寒冷环境中开胶严重。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "1944 年 8 月起，30 架 Myrsky 交付第 12、16 侦察航空队；继续战争中 15 架执行 68 次任务，拉普兰战争中 6 架执行 13 次侦察任务。1943–1947 年 10 架因事故损失、4 名飞行员死亡，1947 年 5 月停止使用，最后一飞在 1948 年 2 月。目前芬兰航空博物馆正在修复 MY-14，作为博物馆展品保存。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗机",
+    "活塞式战斗机",
+    "二战",
+    "芬兰",
+    "VL Myrsky",
+    "风暴"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.35,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 11,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 18,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2332,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3211,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "英文维基另列正常起飞重量 2,947 kg；芬兰语维基为空重 2,340 kg、起飞重量 3,213 kg。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 529.5,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基规格；芬兰语维基给出 4,000 m 高度 535 km/h、海平面 470 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 399,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 499,
+      "unit": "km",
+      "basis": "reported",
+      "note": "仅内部燃油。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 933.5,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 9500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 15,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 177,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由最大速度、巡航速度和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "SFA 许可生产 Pratt & Whitney R-1830-SC3-G Twin Wasp",
+      "type": "14 缸双排星形活塞发动机",
+      "power": {
+        "value": 794,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约 1,065 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "配三叶 VLS 8002 恒速螺旋桨；首架原型使用 R-1830-S3C3-G。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵",
+    "features": [
+      "常规机械式主操纵面",
+      "低单翼、单发单座布局",
+      "无增稳或电传系统"
+    ],
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "后三点式，主起落架和尾轮均可收放；主轮间距较宽。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 200,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "2×100 kg 炸弹；公开资料未给出更大的可靠载弹量。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "gun": "4× 12.7 mm VKT LKk/42 机枪（芬兰仿制的 FN Browning M.1939）。",
+    "weapons": [],
+    "notes": "固定武器为 4×12.7 mm VKT LKk/42 机枪，可挂 2×100 kg 炸弹；该机和芬兰制炸弹均不在武器目录内，故 weapons 为空数组。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/vl-myrsky/hero.jpg",
+      "width": 1300,
+      "height": 997,
+      "alt": "1944 年的 VL Myrsky II（MY-5）战斗机",
+      "caption": "1944 年，国营飞机制造厂制造的 VL Myrsky II（MY-5）。",
+      "author": "Unknown author",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VL_Myrsky.jpg",
+      "sourceTitle": "File:VL Myrsky.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/vl-myrsky/flight.jpg",
+      "width": 665,
+      "height": 378,
+      "alt": "芬兰空军 VL Myrsky II 战斗机飞行中",
+      "caption": "1940 年代，芬兰空军的一架 VL Myrsky II 战斗机飞行中。",
+      "author": "Unknown author",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VL_Myrsky_II_in_flight.jpg",
+      "sourceTitle": "File:VL Myrsky II in flight.jpg"
+    },
+    {
+      "id": "museum",
+      "type": "photo",
+      "src": "/media/aircraft/vl-myrsky/museum.jpg",
+      "width": 1024,
+      "height": 682,
+      "alt": "芬兰航空博物馆内正在复原的 VL Myrsky II",
+      "caption": "2018 年，芬兰航空博物馆内正在复原的 VL Myrsky II。",
+      "author": "Flyernzl",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VL_Myrsky_II_20180710_125502_nosig.jpg",
+      "sourceTitle": "File:VL Myrsky II 20180710 125502 nosig.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "VL Myrsky",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/VL_Myrsky",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "VL Myrsky",
+      "publisher": "Wikipedia（芬兰语）",
+      "url": "https://fi.wikipedia.org/wiki/VL_Myrsky",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s3",
+      "title": "VL Myrsky II Technical Data",
+      "publisher": "VL Myrsky restoration project / Aviation Museum Society, Finland",
+      "url": "https://asiakas.kotisivukone.com/files/vlmyrsky.kotisivukone.com/tiedostot/vl_myrsky_ii_fact_sheet_2014-04-19.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "pc-12-family",
+  "name": {
+    "zh": "皮拉图斯 PC-12 系列",
+    "en": "Pilatus PC-12 family"
+  },
+  "aliases": [
+    "PC-12",
+    "PC-12 NG",
+    "PC-12 NGX",
+    "U-28A Draco",
+    "Pilatus PC-12"
+  ],
+  "summary": "瑞士皮拉图斯研制的单发涡桨多用途运输机家族，1991 年首飞、1994 年取证，以增压客舱、大型货舱门和短距起降能力著称；经 PC-12/41、/45、/47、NG、NGX 至 2025 年的 PRO（/47G），累计交付超过 2,000 架，并衍生出 U-28A 等军用特种任务型。",
+  "timeline": [
+    {
+      "id": "pc-12",
+      "designation": "PC-12",
+      "designationEn": "Pilatus PC-12",
+      "year": "1991",
+      "status": "in-service",
+      "aircraftId": "pilatus-pc-12",
+      "summary": "基本型和家族代表，1991 年 5 月 31 日首飞、1994 年 3 月 30 日获瑞士适航证；单发 PT6A 涡桨、增压客舱，可载 6–9 名乘客，2023 年 5 月第 2,000 架交付。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-12-41",
+      "designation": "PC-12/41",
+      "designationEn": "Pilatus PC-12/41",
+      "year": "1994",
+      "status": "retired",
+      "summary": "最初生产型，装 PT6A-67B，最大起飞重量 4,100 kg，采用传统圆表座舱；多数飞机后来按 /45 标准升级。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-12-45",
+      "designation": "PC-12/45",
+      "designationEn": "Pilatus PC-12/45",
+      "year": "1996",
+      "status": "retired",
+      "summary": "1996 年取证，最大起飞重量提高到 4,500 kg；原 /41 可改装，多数飞机后来升级到 Series 10 标准。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-12-47",
+      "designation": "PC-12/47",
+      "designationEn": "Pilatus PC-12/47",
+      "year": "2005",
+      "status": "retired",
+      "summary": "2005 年取证，最大起飞重量 4,740 kg，更新顶板、开关布局、翼尖和客舱加热系统。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-12-ng",
+      "designation": "PC-12 NG（PC-12/47E）",
+      "designationEn": "Pilatus PC-12 NG / PC-12/47E",
+      "year": "2008",
+      "status": "in-service",
+      "summary": "换装 PT6A-67P 和 Honeywell Primus Apex 玻璃座舱，2008 年 5 月首架交付；后续持续改进翼尖、航电和内饰。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-12-ngx",
+      "designation": "PC-12 NGX",
+      "designationEn": "Pilatus PC-12 NGX",
+      "year": "2019",
+      "status": "in-service",
+      "summary": "2019 年发布，PT6E-67XP 带 FADEC 和自动油门，最大巡航 537 km/h，客舱窗户加大 10%、维护间隔延长；2020 年第二季度开始交付。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "pc-12-pro",
+      "designation": "PC-12 PRO（PC-12/47G）",
+      "designationEn": "Pilatus PC-12 PRO",
+      "year": "2025",
+      "status": "in-service",
+      "summary": "2025 年 3 月 14 日发布的 PC-12 PRO（/47G），采用 Garmin G3000 Prime 玻璃座舱、PC-24 风格驾驶盘和 Garmin AutoLand，计划 2025 年秋季开始交付。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Pilatus PC-12",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pilatus_PC-12",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Pilatus PC-12",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Pilatus_PC-12",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

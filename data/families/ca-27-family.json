@@ -1,0 +1,99 @@
+{
+  "id": "ca-27-family",
+  "name": {
+    "zh": "CAC CA-27 Sabre（Avon Sabre）家族",
+    "en": "CAC CA-27 Sabre (Avon Sabre) family"
+  },
+  "aliases": [
+    "Avon Sabre family",
+    "CA-27 family",
+    "CAC Sabre"
+  ],
+  "summary": "澳大利亚联邦飞机制造公司在北美 F-86F Sabre 基础上重新设计、换装 Rolls-Royce Avon 发动机的后掠翼战斗机家族，包括 CA-26 原型、Mk 30/31 和最终生产型 Mk 32。",
+  "timeline": [
+    {
+      "id": "ca-26",
+      "designation": "CA-26 Sabre 原型",
+      "designationEn": "CAC CA-26 Sabre prototype",
+      "year": "1953",
+      "status": "prototype",
+      "summary": "换装 Avon 发动机的 CA-26 原型，1953 年 8 月 3 日首飞，共建造 1 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ca-27-mk30",
+      "designation": "CA-27 Sabre Mk 30",
+      "designationEn": "CAC CA-27 Sabre Mk 30",
+      "year": "1954",
+      "status": "retired",
+      "summary": "首种生产型，装 Avon 20 发动机并加装前缘缝翼，1954 年 8 月 30 日首架交付 RAAF，共生产 22 架；首机 A94-901 曾用于第 76 中队“黑豹”表演队。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "ca-27-mk31",
+      "designation": "CA-27 Sabre Mk 31",
+      "designationEn": "CAC CA-27 Sabre Mk 31",
+      "status": "retired",
+      "summary": "与 Mk 30 相似但采用扩大前缘，生产 20 架，部分 Mk 30 也改装为该标准。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "ca-27-mk32",
+      "designation": "CA-27 Sabre Mk 32",
+      "designationEn": "CAC CA-27 Sabre Mk 32",
+      "status": "retired",
+      "aircraftId": "cac-ca-27-sabre",
+      "summary": "最后的生产批次，装 Avon 26 发动机并增设翼下挂架，共生产 69 架；可挂 AIM-9 Sidewinder、炸弹和火箭，本档案的规格取 Mk 32。",
+      "sourceIds": [
+        "f1",
+        "f3"
+      ]
+    },
+    {
+      "id": "ca-27-raaf-retirement",
+      "designation": "RAAF 退役",
+      "designationEn": "RAAF retirement",
+      "year": "1971",
+      "status": "retired",
+      "summary": "最后一架 RAAF Sabre 于 1971 年 7 月从第 5 作战训练中队退役；出口型在印度尼西亚服役至 1982 年。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "CAC Sabre",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CAC_Sabre",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1387029614"
+    },
+    {
+      "id": "f2",
+      "title": "Introduction of the Sabre Aircraft",
+      "publisher": "Royal Australian Air Force",
+      "url": "https://www.airforce.gov.au/about-us/history/our-journey/introduction-sabre-aircraft",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "f3",
+      "title": "Stíhací letoun CAC CA-27 Avon Sabre, S/N A94-923",
+      "publisher": "Vojenský historický ústav Praha (Military History Institute Prague)",
+      "url": "https://www.vhu.cz/exhibit/stihaci-letoun-cac-ca-27-avon-sabre-sn-a94-923/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

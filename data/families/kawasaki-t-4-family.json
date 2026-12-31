@@ -1,0 +1,72 @@
+{
+  "id": "kawasaki-t-4-family",
+  "name": { "zh": "川崎 T-4 系列", "en": "Kawasaki T-4 family" },
+  "aliases": ["T-4", "XT-4", "KA-850", "MT-X", "川崎T-4"],
+  "summary": "日本川崎重工为航空自卫队研制的双发亚音速中级教练机家族，1985 年 XT-4 首飞、1988 年量产型交付，衍生出“蓝色冲击波”表演型并承担联络任务，2020 年代正推进后继机的日美共同开发。",
+  "timeline": [
+    {
+      "id": "ka-850",
+      "designation": "KA-850（MT-X 方案）",
+      "designationEn": "Kawasaki KA-850",
+      "year": "1981",
+      "status": "planned",
+      "summary": "川崎重工为航空自卫队 MT-X 中级教练机计划提交的方案，1981 年 9 月被选为胜出方案，随后进入 XT-4 原型机研制阶段。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "xt-4",
+      "designation": "XT-4",
+      "designationEn": "Kawasaki XT-4",
+      "year": "1985",
+      "status": "prototype",
+      "summary": "T-4 的飞行原型机，1985 年 7 月 29 日首飞；共制造 4 架飞行原型机和 2 架地面强度试验机，为量产型奠定基础。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "t-4",
+      "designation": "T-4",
+      "designationEn": "Kawasaki T-4",
+      "year": "1988",
+      "status": "in-service",
+      "aircraftId": "kawasaki-t-4",
+      "summary": "量产型中级教练机，1988 年 9 月开始交付，1988–2003 年共生产 208 架；除飞行员训练外还承担联络、要员运输和基地间飞行任务，量产型不武装。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "t-4-blue-impulse",
+      "designation": "T-4“蓝色冲击波”表演型",
+      "designationEn": "Kawasaki T-4 Blue Impulse",
+      "year": "1995",
+      "status": "in-service",
+      "summary": "为航空自卫队特技飞行表演队改装的特技表演型（正式类别为战技研究仕样机），1995 年起接替 T-2 使用；加装发烟装置并强化风挡，结构与发动机基本与量产型相同。",
+      "sourceIds": ["f1", "f2"]
+    },
+    {
+      "id": "t-4-successor",
+      "designation": "T-4 后继机（日美共同开发）",
+      "designationEn": "T-4 successor (Japan–U.S. joint development)",
+      "year": "2024",
+      "status": "planned",
+      "summary": "日本 2021 年起研究 T-4 后继机，2024 年 4 月日美首脑会谈同意共同开发新一代教练机；2025 年三菱重工提出以 T-X 参与竞标，尚处于选型与开发准备阶段。",
+      "sourceIds": ["f1", "f2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Kawasaki T-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_T-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "T-4 (練習機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/T-4_(練習機)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

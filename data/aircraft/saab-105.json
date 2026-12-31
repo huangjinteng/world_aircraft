@@ -1,0 +1,270 @@
+{
+  "id": "saab-105",
+  "familyId": "saab-105-family",
+  "name": {
+    "zh": "Saab 105 / SK 60",
+    "en": "Saab 105 / SK 60",
+    "aliases": [
+      "Saab 105",
+      "SK 60",
+      "Sk 60",
+      "Saab 105Ö",
+      "Saab 105OE",
+      "Saab 105XT"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "se"
+  ],
+  "organizations": [
+    {
+      "id": "saab",
+      "role": "prime",
+      "note": "萨博自筹资金研制；瑞典空军编号 SK 60，出口奥地利的 105Ö 在瑞典生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1963-06-29",
+  "introduced": "1967-07",
+  "retired": "2024-06-18",
+  "summary": "Saab 105 是瑞典萨博自筹资金研制的双发轻型喷气教练/多用途飞机，瑞典空军编号 SK 60，采用并列双座和 T 形尾翼，1963 年 6 月首飞、1967 年开始承担喷气飞行训练。瑞典共接收 150 架，奥地利采购 40 架 105Ö；瑞典 SK 60 在 1990 年代换装 FJ44 发动机成为 SK 60W，并于 2024 年 6 月 18 日全部退役。",
+  "overview": [
+    {
+      "text": "Saab 105 的研制始于 1959 年，是萨博以私人资金推进的轻型多用途喷气机项目，1963 年 6 月 29 日首飞。瑞典空军最初订购 130 架，随后形成双座教练/联络型 SK 60A、轻型攻击型 SK 60B、攻击侦察型 SK 60C 以及四座联络型 SK 60D/E；奥地利采用加大功率、加强机翼的 105Ö（40 架），此外还有 105XT、105G 等出口演示型和未获订单的瑞士、芬兰方案。瑞典共接收 150 架 SK 60。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "飞机为全金属结构、增压座舱，学员和教员并排坐在弹射座椅上；机翼下 6 个挂点可挂火箭、炸弹、机炮吊舱和 AIM-9 空空导弹，但主要任务仍是训练和联络。瑞典型使用 Turbomeca Aubisque（RM 9）涡扇，1990 年代约 115 架换装 Williams FJ44（RM 15）后称为 SK 60W；奥地利 105Ö 则装两台通用电气 J85-17B，单台推力 12.68 kN。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "SK 60 自 1967 年 7 月起用于瑞典空军喷气训练，并长期作为“60 队”（Team 60）表演机；奥地利 105Ö 于 2020 年 12 月退役，瑞典 SK 60 在 2024 年 6 月 18 日结束 57 年服役。后续初级训练由 Grob G 120TP 承担，高级训练则交由“鹰狮”战斗机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "教练机",
+    "喷气教练机",
+    "轻型攻击机",
+    "Saab 105",
+    "SK 60",
+    "Team 60"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员与教员并排乘坐，训练型装两具弹射座椅。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 2,
+      "note": "SK 60D/E 联络型可载 2 名乘客（共 4 座）；训练型通常不加装旅客座椅。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 10.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 16.3,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "尺寸与性能以奥地利 105Ö（J85-17B 动力）规格为准；瑞典 SK 60A 机体尺寸相近。"
+  },
+  "weights": {
+    "empty": {
+      "value": 2849,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 4635,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "105Ö 规格。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 970,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面高度，105Ö 规格。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 2300,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13700,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 70,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "以 105Ö 为准；SK 60W 换装 FJ44 后的性能与 105Ö 不同。"
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由最大速度、升限和爬升率生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric J85-17B",
+      "type": "涡轮喷气发动机",
+      "thrustDry": {
+        "value": 12.68,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台推力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "以奥地利 105Ö 为准；瑞典 SK 60A/B/C 原装 Turbomeca Aubisque（RM 9）涡扇，SK 60W 换装 Williams FJ44（RM 15，单台约 8.45 kN）。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（液压助力），双套操纵",
+    "features": [
+      "并列双座、双套飞行操纵",
+      "T 形尾翼与后掠翼",
+      "液压助力操纵面",
+      "未采用电传飞控"
+    ],
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/saab-105/hero.jpg",
+      "width": 1545,
+      "height": 1080,
+      "alt": "奥地利空军 Saab 105Ö（编号 10）飞行中",
+      "caption": "2009 年，奥地利空军的 Saab 105Ö（编号 10）在瑞典上空飞行。",
+      "author": "Matt Morgan",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_105OE_10.jpg",
+      "sourceTitle": "File:Saab 105OE 10.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/saab-105/flight.jpg",
+      "width": 3500,
+      "height": 2333,
+      "alt": "Saab 105 在 2011 年英国皇家国际航空表演上滑行",
+      "caption": "2011 年，奥地利空军的一架 Saab 105 在英国皇家国际航空表演（RIAT）上滑行。",
+      "author": "Airwolfhound",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_J105_-_RIAT_2011_(15917126853).jpg",
+      "sourceTitle": "File:Saab J105 - RIAT 2011 (15917126853).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Saab 105",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_105",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Saab 105",
+      "publisher": "Wikipedia（瑞典语）",
+      "url": "https://sv.wikipedia.org/wiki/Saab_105",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

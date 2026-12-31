@@ -1,0 +1,289 @@
+{
+  "id": "aero-l-39c",
+  "familyId": "l-39-family",
+  "name": {
+    "zh": "Aero L-39C“信天翁”",
+    "en": "Aero L-39C Albatros",
+    "aliases": [
+      "L-39C",
+      "L-39 Albatros",
+      "L-39",
+      "Albatros",
+      "信天翁"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "cs"
+  ],
+  "organizations": [
+    {
+      "id": "aero-vodochody",
+      "role": "prime",
+      "note": "捷克斯洛伐克爱罗·沃多霍迪（Aero Vodochody）研制生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1968-11-04",
+  "introduced": "1974",
+  "summary": "L-39C“信天翁”是捷克斯洛伐克爱罗·沃多霍迪研制的串列双座喷气教练机，1968 年首飞，1971 年开始批产，1974 年进入捷克斯洛伐克空军服役。它是世界上首种采用涡扇发动机的教练机，以操纵简便、维护经济、可在简易跑道起降著称，曾作为华约国家的标准教练机并广泛出口。",
+  "overview": [
+    {
+      "text": "1964 年，Aero 公司在总设计师扬·弗尔切克（Jan Vlček）领导下启动 C-39 项目，用以替换 L-29。原型机 X-02 于 1968 年 11 月 4 日首飞（英文条目正文另记 1969 年，导言和捷克文条目均为 1968 年，本档案取 1968 年）。1971 年 L-39C 开始批产，1972 年被华约多数国家选为标准教练机，1974 年首批交付捷克斯洛伐克空军，1996 年停产。L-39C 约生产 2,260 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "该机采用低置直翼、单台 AI-25TL 涡扇和串列双座布局，后座教员位置略高。操纵面由推杆机械传动，副翼和方向舵配电动伺服配平片；襟翼、起落架、机轮刹车和减速板由液压驱动。机翼装双缝襟翼和翼尖固定油箱，液压收放的前三点式起落架可在草地等简易跑道使用。基础教练型只保留两个翼下挂点，通常用于副油箱或训练弹。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "到 20 世纪末，已有超过 2,800 架 L-39 各型在 30 多个国家的空军服役。冷战结束后，大量飞机进入民间飞行表演和私人收藏市场，Breitling Jet Team 等表演队长期使用。Aero 后来以 L-59、L-139 和 L-159 延续这一谱系，并在 2018 年首飞 L-39NG（后称 Skyfox），2022 年取得军用型号认证。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气教练机",
+    "高级教练机",
+    "华约标准教练机",
+    "L-39",
+    "Albatros",
+    "涡扇教练机",
+    "trainer"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员与教员串列就座，后座略高"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座教练机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.13,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.46,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.77,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 18.8,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 3455,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 4700,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 750,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高度 5,000 m；不可超过速度 980 km/h（M0.8）",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1100,
+      "unit": "km",
+      "basis": "reported",
+      "note": "内部燃油",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 1750,
+      "unit": "km",
+      "basis": "reported",
+      "note": "内部及外部燃油",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 21,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 250,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.37,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Ivchenko AI-25TL",
+      "type": "涡扇发动机",
+      "thrustDry": {
+        "value": 16.87,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "发动机布置在后机身，肩部半圆形进气道位于座舱后方。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "推杆机械传动，副翼与方向舵带电动伺服配平片",
+    "features": [
+      "推杆式机械主操纵",
+      "副翼和方向舵电动伺服配平片",
+      "襟翼、起落架、机轮刹车与减速板液压驱动",
+      "串列双座，后座略高"
+    ],
+    "notes": "该机未采用电传飞控；设计重点是低成本、易维护和适应学员操作。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "液压收放前三点式，主起落架向内收入翼根，前起落架向前收放；可在草地等简易跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/aero-l-39c/hero.jpg",
+      "width": 5184,
+      "height": 3456,
+      "alt": "2017 年 Wings over Illawarra 航展上的 L-39C“信天翁”",
+      "caption": "一架 L-39C“信天翁”在 2017 年澳大利亚 Wings over Illawarra 航展上。",
+      "author": "BoomerTheDoomer",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L-39C_Albatros.jpg",
+      "sourceTitle": "File:L-39C Albatros.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/aero-l-39c/flight.jpg",
+      "width": 3921,
+      "height": 1998,
+      "alt": "Breitling Jet Team 的 L-39C 着陆",
+      "caption": "Breitling Jet Team 的 L-39C 在 2019 年皇家国际航空展示会（RIAT）着陆。",
+      "author": "Falcon® Photography",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albatros_Landing_(49270776151).jpg",
+      "sourceTitle": "File:Albatros Landing (49270776151).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Aero L-39 Albatros",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Aero L-39 Albatros",
+      "publisher": "Wikipedia",
+      "url": "https://cs.wikipedia.org/wiki/Aero_L-39_Albatros",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

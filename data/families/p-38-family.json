@@ -1,0 +1,102 @@
+{
+  "id": "p-38-family",
+  "name": {
+    "zh": "P-38“闪电”家族",
+    "en": "P-38 Lightning family"
+  },
+  "aliases": [
+    "P-38 系列",
+    "P-38 family",
+    "Lightning",
+    "闪电"
+  ],
+  "summary": "美国洛克希德研制的双尾撑、双发活塞战斗机家族，从 XP-38 发展到 P-38L，共生产约 10,038 架；P-38 在二战中广泛用于制空、护航、对地攻击和照相侦察，战后出口至意大利、洪都拉斯等国。",
+  "timeline": [
+    {
+      "id": "xp-38",
+      "designation": "XP-38",
+      "designationEn": "Lockheed XP-38",
+      "year": "1939",
+      "status": "prototype",
+      "summary": "洛克希德 Model 22 原型，1939 年 1 月 27 日首飞；双尾撑布局和涡轮增压发动机奠定家族基本构型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-38e",
+      "designation": "P-38E",
+      "designationEn": "Lockheed P-38E Lightning",
+      "year": "1941",
+      "status": "retired",
+      "summary": "首种装 20 毫米 Hispano 机炮的批产型，改进液压系统，共生产 210 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-38f",
+      "designation": "P-38F",
+      "designationEn": "Lockheed P-38F Lightning",
+      "year": "1942",
+      "status": "retired",
+      "summary": "增加内翼挂架，可带炸弹或副油箱，共生产 527 架；1942 年起交付并参加北非和欧洲作战。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-38j",
+      "designation": "P-38J",
+      "designationEn": "Lockheed P-38J Lightning",
+      "year": "1943",
+      "status": "retired",
+      "summary": "1943 年 8 月服役，采用下巴式散热器、改进的涡轮增压系统和液压助力副翼，共生产 2,970 架，是 P-38L 的直接前身。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "p-38l",
+      "designation": "P-38L“闪电”",
+      "designationEn": "Lockheed P-38L Lightning",
+      "year": "1944",
+      "status": "retired",
+      "aircraftId": "p-38l",
+      "summary": "最后且产量最大的型号，1944 年 6 月进入美国陆军航空军服役，共 3,923 架；增加零长度 HVAR 火箭发射架和加强挂架，战后出口多国。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "p-38m",
+      "designation": "P-38M",
+      "designationEn": "Lockheed P-38M Night Lightning",
+      "year": "1945",
+      "status": "retired",
+      "summary": "P-38L 改装的串列双座夜间战斗机，机头加装雷达，1945 年交付，仅少量服役。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Lockheed P-38 Lightning",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_P-38_Lightning",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Lockheed P-38L Lightning",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196280/USAFmuseum/lockheed-p-38l-lightning/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ]
+}

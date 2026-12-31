@@ -1,0 +1,286 @@
+{
+  "id": "bf-110g-4",
+  "familyId": "bf-110-family",
+  "name": {
+    "zh": "梅塞施密特 Bf 110G-4",
+    "en": "Messerschmitt Bf 110G-4",
+    "aliases": [
+      "Bf 110G-4",
+      "Me 110G-4",
+      "Bf 110 G-4",
+      "G-4 夜间战斗机"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "de"
+  ],
+  "organizations": [
+    {
+      "id": "messerschmitt",
+      "role": "prime",
+      "note": "Bayerische Flugzeugwerke（1938 年改组为 Messerschmitt AG）研制；G 系列由 Messerschmitt、Gothaer Waggonfabrik 等工厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1942",
+  "introduced": "1943",
+  "retired": "1945",
+  "summary": "Bf 110G-4 是 Bf 110 家族的三座专用夜间战斗机，1942 年末开始生产、1943 年进入部队，换装 DB 605B 发动机并配 FuG 202/220 机载雷达。它以机头四门机炮和可选的“斜射音乐”机炮拦截轰炸机，是二战后期德国夜间防空的主力机型之一，1945 年随战争结束退役。",
+  "overview": [
+    {
+      "text": "Bf 110 是 1930 年代为德国空军研制的双发重型战斗机“逐驱者”（Zerstörer），1936 年 5 月 12 日首飞。它凭借双发、长航程和机头重火力执行护航、战斗轰炸与侦察任务；不列颠之战中作为近距护航战斗机暴露出机动性不足，此后在地中海、东线和本土防空等战场更多转为战斗轰炸机和夜间战斗机。Me 210/Me 410 的研制不顺使 Bf 110 一直生产到 1945 年。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "G-4 是 G 系列中专为夜间截击设计的三座型，沿用加大垂尾和 DB 605B 发动机，机头装 4 挺 MG 17 与 2 门 MG 151/20，后座有 MG 81Z 自卫机枪，并可加装向上射击的 MG FF/M“斜射音乐”。机载雷达由 FuG 202/220“列支敦士登”系列发展到 FuG 220 SN-2。德文维基给出的 G-4 数据为翼展 16.29 m、机长 12.68 m、最大起飞质量 9,800 kg、最大速度 585 km/h（带雷达约 550 km/h）、升限 8,000 m、航程 850 km。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "G-4 于 1942 年 12 月至 1945 年 4 月共生产约 2,293 架，成为德国夜间防空的主力，与 Ju 88 夜间战斗机共同承担本土截击任务。它火力强、留空时间长，但双发平台的机动性、雷达天线带来的阻力和发动机可靠性问题限制了其效率。现存完整的 G-4 极少，英国皇家空军博物馆等地保留有馆藏。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "夜间战斗机",
+    "双发重型战斗机",
+    "二战德国",
+    "机载雷达",
+    "Bf 110",
+    "Nachtjäger",
+    "G-4"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 3,
+      "max": 3,
+      "note": "飞行员、雷达操作员/无线电员和机械师（观察员）三人。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "战斗机，无乘客座位。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.68,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据；英文维基 C-1 机长为 12.07 m。"
+    },
+    "wingspan": {
+      "value": 16.29,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据。"
+    },
+    "height": {
+      "value": 3.98,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据。"
+    },
+    "wingArea": {
+      "value": 38.36,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据。"
+    },
+    "notes": "英文维基规格表为 Bf 110 C-1，不是 G-4；本档案采用德文维基 G-4 专表。"
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 9800,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基列为 Flugmasse（起飞质量），未给出空重。"
+    },
+    "notes": "G-4 的空重未在所用资料中单列；早期 C-1 空重 4,425 kg 仅供参考，不套用于 G-4。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 585,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据；装雷达时约 550 km/h。"
+    },
+    "range": {
+      "value": 850,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据，不含两个 300 L 副油箱。"
+    },
+    "serviceCeiling": {
+      "value": 8000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德文维基 G-4 数据。"
+    },
+    "rateOfClimb": {
+      "value": 11,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "约值。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有 G-4 的完整数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Daimler-Benz DB 605B",
+      "type": "倒置 V12 液冷活塞发动机，配机械增压器",
+      "power": {
+        "value": 1085,
+        "unit": "kW",
+        "basis": "reported",
+        "sourceIds": [
+          "s2"
+        ],
+        "note": "起飞功率 1,475 PS（约 1,085 kW）；驱动三叶恒速螺旋桨。"
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵，配液压助力与配平系统",
+    "features": [
+      "双发双垂尾布局",
+      "三座夜战座舱",
+      "FuG 202/220 机载截击雷达",
+      "机械式主操纵与液压助力"
+    ],
+    "note": "该型未采用电传飞控；夜间截击依靠地面引导与机载雷达配合。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "后三点式；主起落架向后收入发动机舱，尾轮可收放。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "G-4 为夜间战斗机，无固定轰炸挂载；机翼挂点用于 300 L 副油箱，故按 0 kg 计。"
+    },
+    "gun": "机头 4× 7.92 mm MG 17 机枪与 2× 20 mm MG 151/20 机炮；后座 1× 7.92 mm MG 81Z 双联自卫机枪；部分飞机加装 2× 20 mm MG FF/M“斜射音乐”机炮。",
+    "weapons": [],
+    "notes": "该型以机炮为主要武器，目录中没有可对应的德国夜间截击武器，故 weapons 留空。Bf 110G-2 曾使用 Wfr.Gr. 21 火箭、G-4 可装“斜射音乐”，均不在目录；没有可靠资料表明 R4M 是 G-4 的标准装备，因此不用 r4m 占位。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/bf-110g-4/hero.jpg",
+      "width": 1689,
+      "height": 1327,
+      "alt": "1945 年 3 月停放在弗里茨拉尔机场的德国 Bf 110 G-4 夜间战斗机。",
+      "caption": "1945 年 3 月 30 日，德国弗里茨拉尔机场上的 Bf 110 G-4 夜间战斗机（隶属第 101 夜间战斗机联队第 6 中队）。",
+      "author": "U.S. Army Air Forces",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:German_Messerschmitt_Bf_110_G-4_at_Fritzlar_airfield%2C_Germany%2C_30_March_1945_(342-FH-3A20027-116041AC).jpg",
+      "sourceTitle": "File:German Messerschmitt Bf 110 G-4 at Fritzlar airfield, Germany, 30 March 1945 (342-FH-3A20027-116041AC).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/bf-110g-4/flight.jpg",
+      "width": 3681,
+      "height": 2938,
+      "alt": "1945 年 4 月美军士兵查看在弗里茨拉尔机场缴获的 Bf 110 G-4。",
+      "caption": "1945 年 4 月，美军第 365 战斗机大队飞行员在弗里茨拉尔机场查看被缴获的 Bf 110 G-4（W.Nr. 730089）。",
+      "author": "U.S. Army Air Forces",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Captured_Messerschmitt_Bf_110_G-4_at_Fritzlar_airfield%2C_Germany%2C_in_April_1945_(342-FH-3A20065-57307AC).jpg",
+      "sourceTitle": "File:Captured Messerschmitt Bf 110 G-4 at Fritzlar airfield, Germany, in April 1945 (342-FH-3A20065-57307AC).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Messerschmitt Bf 110",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_110",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Messerschmitt Bf 110",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Messerschmitt_Bf_110",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -1,0 +1,280 @@
+{
+  "id": "pzl-p-11c",
+  "familyId": "p-11-family",
+  "name": {
+    "zh": "PZL P.11c",
+    "en": "PZL P.11c",
+    "aliases": [
+      "P.11c",
+      "P.11",
+      "PZL P.11",
+      "十一号"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "pl"
+  ],
+  "organizations": [
+    {
+      "id": "pzl",
+      "role": "prime",
+      "note": "波兰国家航空工厂（Państwowe Zakłady Lotnicze，PZL）研制生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1934",
+  "introduced": "1935",
+  "retired": "1939",
+  "summary": "PZL P.11c 是波兰 PZL 在 1930 年代研制的全金属上单翼战斗机，1934 年起生产、1935 年前后进入波兰空军服役，是 1939 年波兰战役时波兰航空兵的主力战斗机。该机采用“普瓦夫斯基翼”和固定起落架，服役初期性能处于世界前列，但到 1939 年已落后于新一代战斗机；罗马尼亚曾许可生产 P.11f 并用于东线。",
+  "overview": [
+    {
+      "text": "P.11 由齐格蒙特·普瓦夫斯基（Zygmunt Puławski）主持设计，是 P.1、P.6、P.7 系列的延续。P.11/I 原型 1931 年 8 月首飞，随后发展出 P.11a、P.11b 和 P.11c。P.11c 于 1934 年开始生产，1935 年末开始装备波兰战斗机中队，1936 年停产，共生产约 150 架（部分旧资料记 175 架）；首批约 50 架装 Mercury V S2，其余装 Mercury VI S2。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "P.11c 采用高置“普瓦夫斯基翼”（海鸥翼）、全金属波纹蒙皮结构和固定式起落架，装 1 台 Bristol Mercury VI S2 星形活塞发动机。武器为机身 2 挺 7.92 mm wz.33 机枪，约三分之一加装 2 挺机翼机枪；机翼下可挂 4 枚 12.5 kg 小型炸弹。开放式座舱、固定桨距木制螺旋桨和较少的无线电设备反映了 1930 年代初的技术水平。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "1939 年 9 月，P.11c 与较旧的 P.7 是波兰仅有的战斗机，虽然性能已落后于 Bf 109 等新机，仍参加了抵抗德军和苏军的作战；部分飞机撤往罗马尼亚并被罗马尼亚空军接收。波兰战败后，P.11c 在波兰空军结束使用，罗马尼亚许可生产的 P.11f 则继续在东线作战。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗机",
+    "波兰",
+    "PZL",
+    "P.11c",
+    "Puławski wing",
+    "二战",
+    "fighter"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 7.55,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 10.719,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 2.85,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 17.9,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 1147,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 1800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 1,630 kg",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 390,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高度 5,000 m；海平面约 300 km/h",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 700,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 8000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "绝对升限 11,000 m",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 91.1,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Bristol Mercury VI S2（早期批次 Mercury V S2）",
+      "type": "九缸风冷星形活塞发动机",
+      "power": {
+        "value": 470,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "后期批次约 630 hp（470 kW）；早期约 50 架装 Mercury V S2（600 hp）。规格栏列 Mercury V.S2 与 560 shp，与章节标题及正文的 VI.S2 不一致。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "配 Szomański 双叶固定桨距木制螺旋桨，发动机安装在橡胶减振支座上。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵",
+    "features": [
+      "常规机械式主操纵",
+      "开放式座舱配透明风挡",
+      "固定式起落架"
+    ],
+    "notes": "该机为 1930 年代上半叶的常规机械操纵战斗机，无现代增稳或助力系统。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": false,
+    "notes": "固定式起落架，V 形流线支柱配 Avia 油压-气压减震器，尾部为尾橇。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 50,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "可挂 4 枚 12.5 kg 小型炸弹；项目武器目录无对应的小型炸弹，故 weapons 留空。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "gun": "2× 7.92 mm wz.33 机枪（机身，各 500 发）；约三分之一飞机加装 2 挺机翼 wz.33（各 300 发）",
+    "weapons": [],
+    "notes": "P.11c 以机枪为主要武器，目录中没有可对应的导弹或炸弹，因此 weapons 为空数组，机炮/机枪见 gun 字段。设计资料另称 P.11c 可挂 4 枚 12.5 kg 小型炸弹（共 50 kg），因目录无该弹药未写入 weapons。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pzl-p-11c/hero.jpg",
+      "width": 5225,
+      "height": 3031,
+      "alt": "克拉科夫波兰航空博物馆的 PZL P.11c",
+      "caption": "克拉科夫波兰航空博物馆收藏的 P.11c（波兰序列号 8.63），是 1939 年波兰空军唯一幸存的战斗机。",
+      "author": "Alan Wilson",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PZL_P.11c_'39_-_2'_(14336386246).jpg",
+      "sourceTitle": "File:PZL P.11c '39 - 2' (14336386246).jpg"
+    },
+    {
+      "id": "gallery",
+      "type": "photo",
+      "src": "/media/aircraft/pzl-p-11c/gallery.jpg",
+      "width": 8192,
+      "height": 6144,
+      "alt": "波兰航空博物馆的 PZL P.11c 另一视角",
+      "caption": "波兰航空博物馆展出的 P.11c（2023 年 4 月 7 日摄）。",
+      "author": "Zala",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PZL_P.11c_MLP_01.jpg",
+      "sourceTitle": "File:PZL P.11c MLP 01.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "PZL P.11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PZL_P.11",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "PZL P.11",
+      "publisher": "Wikipedia",
+      "url": "https://pl.wikipedia.org/wiki/PZL_P.11",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

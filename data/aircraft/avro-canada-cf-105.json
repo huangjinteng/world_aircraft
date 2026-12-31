@@ -1,0 +1,322 @@
+{
+  "id": "avro-canada-cf-105",
+  "familyId": "cf-105-family",
+  "name": {
+    "zh": "Avro Canada CF-105 Arrow",
+    "en": "Avro Canada CF-105 Arrow",
+    "aliases": [
+      "CF-105",
+      "Arrow",
+      "Avro Arrow",
+      "RL-201",
+      "CF-105 Arrow"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "ca"
+  ],
+  "organizations": [
+    {
+      "id": "avro-canada",
+      "role": "prime",
+      "note": "Avro Aircraft（Avro Canada）设计、研制并生产。"
+    }
+  ],
+  "status": "cancelled",
+  "firstFlight": "1958-03-25",
+  "summary": "Avro Canada CF-105 Arrow 是加拿大在 1950 年代研制的双发三角翼超音速全天候截击机，1958 年 3 月首飞，试飞中达到约 Mach 1.9。受成本上升、技术路线变化和政治决策影响，项目于 1959 年 2 月 20 日取消，已建成的 5 架 Mk 1 和未飞行的 Mk 2 均被拆毁，成为加拿大航空工业史上最具争议的项目之一。",
+  "overview": [
+    {
+      "text": "1950 年代初，加拿大皇家空军为应对苏联远程轰炸机威胁，提出 AIR 7-3 全天候截击机要求。Avro 在 C104/C105 研究基础上选择双发、三角翼、双座布局，1953 年 7 月获准开展详细设计，1955 年 3 月签订首批 5 架 Mk 1 和 35 架 Mk 2 的生产合同。首架 RL-201 于 1957 年 10 月 4 日公开下线，1958 年 3 月 25 日由试飞员 Janusz Żurakowski 驾驶首飞。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Arrow 采用大面积薄三角翼、机身内部大型武器舱和两台 Pratt & Whitney J75-P-3 加力涡喷（Mk 1）；Mk 2 计划换装 Orenda PS-13 Iroquois 发动机。飞机使用当时先进的电子信号/液压伺服操纵和增稳系统，并首次在航空上采用 4,000 psi 液压系统；五架 Mk 1 在试飞中达到约 Mach 1.9，展示了良好的操纵品质，但也发生过起落架和飞控系统故障。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "由于成本持续攀升、苏联转向弹道导弹威胁以及加拿大采用北美防空司令部的 Bomarc/SAGE 体系，总理 John Diefenbaker 于 1959 年 2 月 20 日宣布停止 Arrow 和 Iroquois 发动机发展。两个月内，生产线、工装、图纸、飞机和发动机被下令销毁；大量工程师后来加入 NASA 水星、双子星和阿波罗计划。加拿大航空与太空博物馆仍保存 RL-206 的座舱段、起落架和部分机翼构件。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "截击机",
+    "超音速",
+    "三角翼",
+    "加拿大",
+    "Avro Arrow",
+    "CF-105",
+    "取消项目"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座截击机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 23.7,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 15,
+      "unit": "m",
+      "basis": "reported",
+      "note": "50 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 6.45,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 113.8,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 22244,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 31119,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2104,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "50,000 ft 高度最大记录速度（约 Mach 1.98）；公开资料称 Mk 2 理论潜力超过 Mach 2。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 976,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 Mach 0.91，36,000 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 483,
+      "unit": "km",
+      "basis": "reported",
+      "note": "260 nmi 作战半径。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 16000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "52,000 ft（约 16,000 m）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 227,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.825,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "Mk 1 在载荷重量下的推重比。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由记录速度、巡航速度、升限与作战半径生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney J75-P-3",
+      "type": "加力涡喷发动机",
+      "thrustDry": {
+        "value": 73,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台 16,500 lbf（约 73 kN）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 105,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "每台 23,500 lbf（约 105 kN）。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "Mk 2 计划换装 Orenda PS-13 Iroquois，单台加力推力约 130 kN，但项目取消前未首飞。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压伺服操纵，配增稳系统（SAS）和准电传信号链路",
+    "features": [
+      "增稳系统（SAS）",
+      "电子信号驱动液压阀（准电传）",
+      "人工杆力反馈",
+      "4,000 psi 高压液压系统"
+    ],
+    "note": "Arrow 的操纵系统是早期电传/增稳技术的探索：驾驶杆输入由压力传感器转为电信号，再驱动液压伺服阀，并配人工杆力反馈。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架，主起落架收入薄三角翼内；试飞中发生过起落架收起故障和塌陷事故。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 1814,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "公开资料未给出额定载弹量；内置弹舱可挂 4 枚 1,000 lb（约 1,814 kg）通用炸弹，此处按此折算。另有 8 枚 AIM-4 Falcon 或 2 枚 AIR-2 Genie 的方案。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 0,
+    "internalStations": 8,
+    "weapons": [
+      {
+        "weaponId": "aim-4-falcon",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "Mk 2 计划以 Hughes MX-1179 火控搭配最多 8 枚 AIM-4 Falcon；项目取消前从未服役。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "武器均计划置于机身内置弹舱。AIR-2A Genie 核火箭、Canadair Velvet Glove 和 AIM-7 Sparrow II 等方案不在本目录中，且多数在项目取消前已被取消。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/avro-canada-cf-105/hero.jpg",
+      "width": 3000,
+      "height": 2370,
+      "alt": "首架 CF-105 Arrow（RL-201）于 1957 年 10 月 4 日公开下线",
+      "caption": "首架 CF-105 Arrow（RL-201）于 1957 年 10 月 4 日公开下线，当日苏联发射了斯普特尼克 1 号。",
+      "author": "Unknown photographer (Government of Canada)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avro_Arrow_04.jpg",
+      "sourceTitle": "File:Avro Arrow 04.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/avro-canada-cf-105/flight.jpg",
+      "width": 2726,
+      "height": 1853,
+      "alt": "CF-105 Arrow（RL-204，1958 年末）与一架 CF-100 Canuck",
+      "caption": "CF-105 Arrow（RL-204，1958 年末）与一架 CF-100 Canuck。",
+      "author": "Don Rogers",
+      "license": {
+        "name": "GFDL",
+        "url": "http://www.gnu.org/copyleft/fdl.html"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cf-105_Arrow002.jpg",
+      "sourceTitle": "File:Cf-105 Arrow002.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Avro Canada CF-105 Arrow",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avro_Canada_CF-105_Arrow",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1391390963"
+    },
+    {
+      "id": "s2",
+      "title": "Avro Canada Arrow",
+      "publisher": "Canadian Warplane Heritage Museum (CASPIR)",
+      "url": "https://caspir.warplane.com/aircraft/serial-search/aircraft-no/200000380",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

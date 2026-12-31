@@ -1,0 +1,409 @@
+{
+  "id": "a-10c",
+  "familyId": "a-10-family",
+  "name": {
+    "zh": "A-10C“雷电”II",
+    "en": "Fairchild Republic A-10C Thunderbolt II",
+    "aliases": [
+      "A-10C",
+      "A-10C Thunderbolt II",
+      "Thunderbolt II",
+      "Warthog",
+      "疣猪",
+      "雷电II"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "fairchild-republic",
+      "role": "prime",
+      "note": "费尔柴尔德-共和公司研制并生产 A-10 系列；A-10C 由美国空军主导升级。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2005-01-20",
+  "introduced": "2007-09",
+  "summary": "A-10C 是 A-10A 经精确交战（Precision Engagement）计划升级的精确攻击型，2005 年首飞、2007 年具备初始作战能力。它保留 GAU-8/A 30 毫米机炮、钛合金装甲座舱和长航时巡逻能力，同时加装现代火控、数据链和精确弹药，仍是美国空军近距空中支援的核心机型。美国空军计划以 F-35 等机型接替，但截至 2026 年退役进程已推迟。",
+  "overview": [
+    {
+      "text": "A-10 源于美国空军 1960 年代的 A-X 专用近距空中支援计划。YA-10A 于 1972 年 5 月 10 日首飞，1973 年在与 YA-9A 的对比试飞后获选；1975 年 10 月首架生产型试飞，1976 年 3 月开始交付。2005—2011 年，356 架 A-10A/OA-10A 在精确交战计划下升级为 A-10C，换装新的火控计算机、多功能显示器、Link 16 数据链、卫星通信和电子对抗设备，并具备投放精确制导武器的能力。首架 A-10C 于 2005 年 1 月 20 日首飞，2007 年 9 月达到初始作战能力。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "A-10 采用大展弦比平直下单翼和两台高位 TF34 涡扇发动机，翼面积大、低空低速操纵性好，可在简易跑道起降。座舱和飞控系统由约 540 kg 钛合金装甲保护，液压系统双余度并保留机械备份；机头装 1 门 30 毫米 GAU-8/A 七管机炮，全机 11 个挂点、最大外挂 7,260 kg。A-10C 通过 LITENING/Sniper 瞄准吊舱、精确制导炸弹和现代通信，弥补了早期型全天候精确打击能力的不足。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "A-10 仅由美国空军、空军预备役和空中国民警卫队使用，任务涵盖近距离空中支援、前方空中引导、战斗搜救和武装侦察。2025 年仍有约 270 架 A-10C 在役；国会在 2023 财年批准退役部分飞机，2026 年公开报道显示退役进程被推迟到 2030 年前后。A-10 没有出口，其最终替代者是 F-35 等机型，但围绕专用近距支援能力的争论仍在继续。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "攻击机",
+    "近距离空中支援",
+    "GAU-8",
+    "反装甲",
+    "A-10C",
+    "疣猪",
+    "Warthog",
+    "美国空军"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座攻击机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 16.26,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 17.53,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.47,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 47,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 11321,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 20865,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开规格另列 CAS 任务重量 21,361 kg，与最大起飞重量存在差异。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 706,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "海平面、干净构型；约 381 kn。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 560,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "约 300 kn。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 463,
+      "unit": "km",
+      "basis": "reported",
+      "note": "CAS 任务航程 250 nmi，含约 1 小时 53 分钟巡逻和 10 分钟作战。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 4150,
+      "unit": "km",
+      "basis": "reported",
+      "note": "转场航程，带 20 分钟余油。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 13700,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 30,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约 6,000 ft/min。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 482,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.47,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、巡航速度与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric TF34-GE-100A",
+      "type": "高位双转子涡扇发动机（无加力）",
+      "thrustDry": {
+        "value": 40.32,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 9,065 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "发动机舱布置在机身两侧上方，降低简易跑道上的异物吸入风险。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力操纵，配机械备份",
+    "features": [
+      "双余度液压系统",
+      "机械备份（manual reversion）",
+      "分体式减速副翼（deceleron）",
+      "增稳与自动飞行功能"
+    ],
+    "note": "未采用电传飞控，设计重点是抗损性、简易维护和低空低速操纵品质。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；前起落架偏右布置以容纳 GAU-8 机炮，主轮收起后部分外露，可在简易跑道起降。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 7260,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "16,000 lb，为 11 个挂点的额定能力。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 11,
+    "gun": "1× 30 mm GAU-8/A“复仇者”七管转管机炮，1,174 发",
+    "weapons": [
+      {
+        "weaponId": "agm-65-maverick",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "最多可挂 6 枚 AGM-65。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hydra-70",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "LAU-61/LAU-131 等 70 mm 火箭发射巢。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "gbu-12-paveway-ii",
+        "roles": [
+          "air-to-ground",
+          "close-air-support"
+        ],
+        "integration": "integrated",
+        "note": "激光制导炸弹，A-10C 通过 LITENING/Sniper 吊舱指示目标。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "gbu-31-jdam",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "2000 lb 级 GPS/INS 制导炸弹，A-10C 规格列出 JDAM 能力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "gbu-38-jdam",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "500 lb 级 GPS/INS 制导炸弹，A-10C 规格列出 JDAM 能力。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-9x-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "planned",
+        "note": "A-10C 现役自卫导弹为 AIM-9M；DOT&E 将 A-10 列为 AIM-9X 后续集成平台之一，尚未服役。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "notes": "A-10C 保留 GAU-8/A 机炮，并可挂 JDAM、Paveway 激光制导炸弹、AGM-65 Maverick 和 Hydra 70 火箭。AIM-9X 仍在集成计划中，目录中没有 AIM-9M 条目，因此以 AIM-9X 表示 Sidewinder 系列的后续能力。",
+    "sourceIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/a-10c/hero.jpg",
+      "width": 3000,
+      "height": 2000,
+      "alt": "美国空军 A-10C“雷电”II 攻击机在穆迪空军基地滑行",
+      "caption": "美国空军第 75 战斗机中队的 A-10C 在佐治亚州穆迪空军基地滑行（2017 年 12 月 6 日摄）。",
+      "author": "Staff Sgt. Ryan Callaghan / Moody Air Force Base",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:171206-F-NI493-1194_(25118881548).jpg",
+      "sourceTitle": "File:171206-F-NI493-1194 (25118881548).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/a-10c/flight.jpg",
+      "width": 2625,
+      "height": 1546,
+      "alt": "美国空军 A-10C 攻击机从帕劳国际机场起飞",
+      "caption": "美国空军第 23 联队的 A-10C 从帕劳国际机场起飞（2022 年 11 月 7 日摄）。",
+      "author": "Staff Sgt. Divine Cox, U.S. Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:23_WG_personnel_operate_out_of_Palau_during_Iron_Thunder_(7506719).jpg",
+      "sourceTitle": "File:23 WG personnel operate out of Palau during Iron Thunder (7506719).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Fairchild Republic A-10 Thunderbolt II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "A-10 Thunderbolt II",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/a-10/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "AIM-9X Block II Sidewinder — FY2025 Annual Report",
+      "publisher": "Director, Operational Test & Evaluation (DOT&E)",
+      "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2025/navy/2025aim-9x.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

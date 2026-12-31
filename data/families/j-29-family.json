@@ -1,0 +1,134 @@
+{
+  "id": "j-29-family",
+  "name": {
+    "zh": "Saab 29“圆桶”系列",
+    "en": "Saab 29 Tunnan family"
+  },
+  "aliases": [
+    "Saab 29",
+    "J 29",
+    "Tunnan",
+    "Flygande Tunnan",
+    "圆桶",
+    "飞行圆桶"
+  ],
+  "summary": "瑞典萨博研制的后掠翼喷气战斗机家族，1948 年首飞、1951 年服役，是西欧战后第一种批量生产的后掠翼喷气战斗机；包含 J 29A/B/E/F 战斗机、S 29C 侦察型和奥地利出口型，共生产 661 架，J 29F 是带加力燃烧室的最终改型。",
+  "timeline": [
+    {
+      "id": "j-29-prototype",
+      "designation": "Saab 29 原型机",
+      "designationEn": "Saab 29 prototype",
+      "year": "1948",
+      "status": "prototype",
+      "summary": "1945 年底启动的 JxR/R 1001 方案，1948 年 9 月 1 日由试飞员 Robert Moore 首飞；共 4 架原型，试飞中超过设计速度并发现起落架等问题。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "j-29a",
+      "designation": "J 29A",
+      "designationEn": "Saab J 29A Tunnan",
+      "year": "1951",
+      "status": "retired",
+      "summary": "首种量产型，装 de Havilland Ghost 涡喷；1951 年 5 月起交付 F 13 联队，至 1953 年共 224 架，是瑞典第一种批量服役的国产喷气战斗机之一。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "j-29b",
+      "designation": "J 29B / A 29B",
+      "designationEn": "Saab J 29B / A 29B Tunnan",
+      "year": "1953",
+      "status": "retired",
+      "summary": "增加机翼整体油箱并强化对地攻击能力的改型，亦可称 A 29B；1953–1955 年交付约 360 架（瑞典语维基为 361 架），后大量改装为 J 29E/F。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "s-29c",
+      "designation": "S 29C",
+      "designationEn": "Saab S 29C Tunnan",
+      "year": "1954",
+      "status": "retired",
+      "summary": "无武装照相侦察型，1954–1956 年交付 76 架；装 7 台相机和早期雷达告警接收机，曾随瑞典分遣队参加 1961–1964 年联合国刚果行动。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "j-29e",
+      "designation": "J 29E",
+      "designationEn": "Saab J 29E Tunnan",
+      "year": "1953",
+      "status": "retired",
+      "summary": "采用锯齿前缘机翼的改型，1953 年 12 月 3 日首飞；新造 29 架，另有多架 J 29B 和 S 29C 按此标准改装。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "j-29d",
+      "designation": "J 29D",
+      "designationEn": "Saab J 29D Tunnan",
+      "year": "1954",
+      "status": "prototype",
+      "summary": "1954 年 3 月首飞的加力试验型，验证瑞典自增加力燃烧室，使推力提高约 25%、最大速度达 1,060 km/h；为 J 29F 的动力方案铺路。",
+      "sourceIds": [
+        "f3"
+      ]
+    },
+    {
+      "id": "j-29f",
+      "designation": "J 29F",
+      "designationEn": "Saab J 29F Tunnan",
+      "year": "1954",
+      "status": "retired",
+      "aircraftId": "saab-j29f-tunnan",
+      "summary": "最终量产改型，由 J 29B/E 改装，采用 RM 2B 加力发动机和 E 型机翼；1954 年 3 月 20 日首飞，1955–1958 年改装约 308 架，可挂 Rb 24（AIM-9B）导弹，1976 年最后退出瑞典军用。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Saab 29 Tunnan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saab_29_Tunnan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Saab 29 Tunnan",
+      "publisher": "Wikipedia（瑞典语）",
+      "url": "https://sv.wikipedia.org/wiki/Saab_29_Tunnan",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Saab 29",
+      "publisher": "Wikipedia（德语）",
+      "url": "https://de.wikipedia.org/wiki/Saab_29",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

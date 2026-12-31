@@ -1,0 +1,114 @@
+{
+  "id": "l-39-family",
+  "name": {
+    "zh": "Aero L-39“信天翁”家族",
+    "en": "Aero L-39 Albatros family"
+  },
+  "aliases": [
+    "L-39 family",
+    "L-39 Albatros",
+    "Albatros family",
+    "L-39NG",
+    "Skyfox"
+  ],
+  "summary": "捷克斯洛伐克/捷克 Aero Vodochody 研制的喷气教练机家族，以 L-39C 教练型为核心，发展出拖靶型、武装训练型、轻型攻击型、L-59 改进型和 L-39NG/Skyfox 新一代教练机，是华约及众多出口用户的主力喷气教练机。",
+  "timeline": [
+    {
+      "id": "l-39-x-02",
+      "designation": "L-39（X-02 原型机）",
+      "designationEn": "Aero L-39 prototype X-02",
+      "year": "1968",
+      "status": "prototype",
+      "summary": "1964 年立项的 C-39 方案首架原型机 X-02 于 1968 年 11 月 4 日首飞，装 AI-25TL 涡扇，奠定 L-39 系列布局。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "aero-l-39c",
+      "designation": "L-39C",
+      "designationEn": "Aero L-39C Albatros",
+      "year": "1971",
+      "status": "in-service",
+      "aircraftId": "aero-l-39c",
+      "summary": "基本教练型，1971 年开始批产、1974 年进入捷克斯洛伐克空军服役，约生产 2,260 架，两个翼下挂点，仍是多国在役教练机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "l-39v",
+      "designation": "L-39V",
+      "designationEn": "Aero L-39V",
+      "year": "1972",
+      "status": "retired",
+      "summary": "单座拖靶型，1972 年首飞，可在机腹拖曳 KT-04 靶机；共制造原型 1 架和批产 8 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "l-39zo",
+      "designation": "L-39ZO",
+      "designationEn": "Aero L-39ZO",
+      "year": "1975",
+      "status": "in-service",
+      "summary": "出口用武装教练/轻型攻击型，1975 年 6 月 25 日首飞，4 个挂点、最大外挂约 1,150 kg，1977 年起交付伊拉克，共生产 337 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "l-39za",
+      "designation": "L-39ZA",
+      "designationEn": "Aero L-39ZA",
+      "year": "1976",
+      "status": "in-service",
+      "summary": "武装训练与轻型攻击型，1976 年 9 月 29 日首飞，加强起落架、外挂能力提高到约 1,290 kg，机腹可挂 GSh-23L 23 mm 机炮吊舱，共交付 208 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "l-39ms-l-59",
+      "designation": "L-39MS / L-59",
+      "designationEn": "Aero L-39MS / L-59 Super Albatros",
+      "year": "1986",
+      "status": "in-service",
+      "summary": "第二代改进型，1986 年 9 月 30 日首飞，加强机身、加长机头、换装 DV-2 发动机和更新航电，后改称 L-59。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "l-39ng-skyfox",
+      "designation": "L-39NG（Skyfox）",
+      "designationEn": "Aero L-39NG / L-39 Skyfox",
+      "year": "2018",
+      "status": "in-service",
+      "summary": "新一代改进型，2018 年 12 月首飞，换装 Williams FJ44 发动机、取消翼尖油箱并更新航电，2022 年取得捷克军用型号认证，2023 年以 Skyfox 名称恢复生产。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Aero L-39 Albatros",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Aero L-39 Albatros",
+      "publisher": "Wikipedia",
+      "url": "https://cs.wikipedia.org/wiki/Aero_L-39_Albatros",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

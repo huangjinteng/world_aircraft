@@ -1,0 +1,120 @@
+{
+  "id": "f28-family",
+  "name": {
+    "zh": "福克 F28“伙伴”系列",
+    "en": "Fokker F28 Fellowship family"
+  },
+  "aliases": [
+    "F28",
+    "F28 Fellowship",
+    "Fellowship",
+    "Fokker 28",
+    "伙伴"
+  ],
+  "summary": "荷兰福克研制的双发涡扇支线客机家族，1967 年首飞、1969 年服役，采用 T 形尾翼、尾置 Spey 涡扇和尾部减速板；从 F28-1000 发展到加长的 -2000、加宽机翼的 -3000/-4000 以及未成功的 -5000/-6000，共生产 241 架，1987 年停产，由 Fokker 70/100 接替。",
+  "timeline": [
+    {
+      "id": "f28-prototype",
+      "designation": "F28 原型机",
+      "designationEn": "Fokker F28 prototype",
+      "year": "1967",
+      "status": "prototype",
+      "summary": "首架原型 PH-JHG 于 1967 年 5 月 9 日首飞，总装仍在史基浦；1969 年 2 月 24 日获德国适航当局型号合格证。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f28-1000",
+      "designation": "F28-1000",
+      "designationEn": "Fokker F28-1000",
+      "year": "1969",
+      "status": "retired",
+      "summary": "首个生产型，载客 65 人，1969 年 3 月 28 日由 Braathens 投入航线；-1000C 设主舱大货门。荷兰语维基记载 -1000 共 97 架、-1000C 4 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f28-2000",
+      "designation": "F28-2000",
+      "designationEn": "Fokker F28-2000",
+      "year": "1971",
+      "status": "retired",
+      "summary": "加长机身型，可载 79 人，1971 年 4 月 28 日首飞、1972 年 8 月取证；只生产 9–10 架。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f28-6000",
+      "designation": "F28-6000",
+      "designationEn": "Fokker F28-6000",
+      "year": "1973",
+      "status": "retired",
+      "summary": "在 -2000 基础上加装前缘缝翼、加大翼展和更强发动机的试验型，1973 年 9 月 27 日首飞，仅 2 架，未获商业成功，后改为 -2000 标准交付。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f28-4000",
+      "designation": "F28-4000",
+      "designationEn": "Fokker F28-4000",
+      "year": "1976",
+      "status": "retired",
+      "aircraftId": "fokker-f28",
+      "summary": "在 -2000 基础上加宽机翼、增加应急出口的改型，1976 年 10 月 20 日面世、1976 年 12 月取证，最多载 85 人；共生产 112 架，是最成功的 F28 改型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f28-3000",
+      "designation": "F28-3000",
+      "designationEn": "Fokker F28-3000",
+      "year": "1978",
+      "status": "retired",
+      "summary": "在 -1000 基础上加宽机翼并加强结构的改进型，1978 年 7 月 19 日取证；-3000C 可装主舱货门，荷兰语维基记载 17 架（另 2 架 -3000C）。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f28-production-end",
+      "designation": "F28 停产",
+      "designationEn": "F28 production ends",
+      "year": "1987",
+      "status": "retired",
+      "summary": "F28 生产于 1987 年结束，共 241 架；后继 Fokker 70 和 Fokker 100 在 1980 年代中后期推出。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Fokker F28 Fellowship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fokker_F28_Fellowship",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Fokker F28",
+      "publisher": "Wikipedia（荷兰语）",
+      "url": "https://nl.wikipedia.org/wiki/Fokker_F28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

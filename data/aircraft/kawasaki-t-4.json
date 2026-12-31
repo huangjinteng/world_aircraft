@@ -1,0 +1,131 @@
+{
+  "id": "kawasaki-t-4",
+  "familyId": "kawasaki-t-4-family",
+  "name": {
+    "zh": "川崎 T-4 中级教练机",
+    "en": "Kawasaki T-4",
+    "aliases": ["T-4", "XT-4", "川崎T-4", "Kawasaki T-4", "ドルフィン"]
+  },
+  "categoryId": "trainer",
+  "countryIds": ["jp"],
+  "organizations": [
+    {
+      "id": "kawasaki",
+      "role": "prime",
+      "note": "川崎重工为 MT-X 计划的主承包商，三菱重工与富士重工各承担约 30% 的机体生产。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1985-07-29",
+  "introduced": "1988-09",
+  "summary": "川崎 T-4 是日本自行研制的双发亚音速中级喷气教练机，1985 年首飞、1988 年开始交付，长期承担航空自卫队飞行员的基础喷气训练、联络和要员运输任务。它也是“蓝色冲击波”特技飞行表演队的座机，并因国产 F3 涡扇发动机与较低的运用成本而具有代表性。",
+  "overview": [
+    {
+      "text": "T-4 源于航空自卫队替换 T-33 与 T-1 的 MT-X 计划。1981 年川崎重工的 KA-850 方案中标，同年与防卫厅签订基本设计契约。首架 XT-4 原型机于 1985 年 7 月 29 日首飞，量产型于 1988 年 9 月开始交付，2003 年交付最后一架；共生产 4 架 XT-4 原型机和 208 架量产型，全部由航空自卫队使用。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "该机采用串列双座、下单翼和两台石川岛播磨 F3-IHI-30 涡扇发动机，是日本继 T-1B 之后又一种发动机也完全国产的喷气教练机。设计强调高可靠性和低运营成本，机体按 7,500 飞行小时寿命设计，采用前缘根部延伸（LERX）改善大迎角特性；量产机不武装，仅保留 3 个挂点用于副油箱、训练炸弹和拖靶设备。自 1995 年起，T-4 接替 T-2 成为“蓝色冲击波”表演队的座机。",
+      "sourceIds": ["s1", "s2"]
+    },
+    {
+      "text": "航空自卫队自 2021 年起研究 T-4 的后继机，2024 年日美首脑会谈同意共同开发新一代教练机，2025 年三菱重工也提出以 T-X 参与替换竞标。T-4 在 2020 年代仍是航空自卫队各飞行队和航行支援部队使用最广泛的教练/联络机。",
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "tags": ["教练机", "中级教练机", "双发", "亚音速", "川崎重工", "蓝色冲击波", "T-4"],
+  "occupancy": {
+    "crew": { "min": 2, "max": 2 },
+    "passengers": { "typical": 0, "max": 0, "note": "串列双座教练机，学员在前座、教官在后座。" },
+    "sourceIds": ["s1", "s2"]
+  },
+  "dimensions": {
+    "length": { "value": 13.0, "unit": "m", "basis": "reported", "note": "含空速管；日文资料称机体部长 11.96 m。", "sourceIds": ["s1", "s2"] },
+    "wingspan": { "value": 9.94, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] },
+    "height": { "value": 4.6, "unit": "m", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "weights": {
+    "empty": { "value": 3700, "unit": "kg", "basis": "reported", "note": "英文资料数值；日文资料为 3,840 kg。", "sourceIds": ["s1", "s2"] },
+    "maxTakeoff": { "value": 7500, "unit": "kg", "basis": "reported", "sourceIds": ["s1", "s2"] }
+  },
+  "performance": {
+    "maxSpeed": { "value": 1038, "unit": "km/h", "basis": "reported", "note": "海平面；日文资料为 1,036 km/h（约 Mach 0.907）。", "sourceIds": ["s1", "s2"] },
+    "range": { "value": 1297, "unit": "km", "basis": "reported", "note": "机内燃油航程，日文资料数值。", "sourceIds": ["s2"] },
+    "ferryRange": { "value": 1668, "unit": "km", "basis": "reported", "note": "带两个 450 L 副油箱。", "sourceIds": ["s1", "s2"] },
+    "serviceCeiling": { "value": 15240, "unit": "m", "basis": "reported", "note": "50,000 ft；日文资料为 14,815 m。", "sourceIds": ["s1", "s2"] },
+    "rateOfClimb": { "value": 51, "unit": "m/s", "basis": "reported", "sourceIds": ["s1"] }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线，此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": ["s1"]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Ishikawajima-Harima F3-IHI-30",
+      "type": "涡扇发动机（无加力）",
+      "thrustDry": { "value": 16.32, "unit": "kN", "basis": "reported", "note": "单台；日文资料约 16.4 kN。", "sourceIds": ["s1", "s2"] },
+      "sourceIds": ["s1", "s2"]
+    }
+  ],
+  "flightControl": {
+    "system": "液压机械式飞行操纵",
+    "features": ["液压助力操纵", "前缘根部延伸（LERX）", "数字式航电系统"],
+    "notes": "该机强调操控性和可靠性，未采用电传飞控；数字航电与机上制氧系统（OBOGS）在服役时具有一定先进性。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；设计上注重短距起降与基地间转场。",
+    "sourceIds": ["s1", "s2"]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/kawasaki-t-4/hero.jpg",
+      "width": 5160,
+      "height": 3440,
+      "alt": "日本航空自卫队川崎 T-4 中级教练机在那霸航空祭停放展示",
+      "caption": "2018 年 12 月 8 日，日本航空自卫队川崎 T-4 教练机在冲绳那霸航空祭静态展示。",
+      "author": "Balon Greyjoy",
+      "license": { "name": "CC0", "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20181208_Kawasaki_T-4_parked_Naha_Air_Show_2018-1.jpg",
+      "sourceTitle": "File:20181208 Kawasaki T-4 parked Naha Air Show 2018-1.jpg"
+    },
+    {
+      "id": "static",
+      "type": "photo",
+      "src": "/media/aircraft/kawasaki-t-4/static.jpg",
+      "width": 5598,
+      "height": 3737,
+      "alt": "川崎 T-4 教练机在入间基地航空祭上展出",
+      "caption": "2015 年 11 月 3 日，川崎 T-4 在航空自卫队入间基地航空祭上展出。",
+      "author": "Shusuke Kasamatsu",
+      "license": { "name": "CC BY-SA 2.0", "url": "https://creativecommons.org/licenses/by-sa/2.0" },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iruma_Air_Base_Festival_2015_(22558962780).jpg",
+      "sourceTitle": "File:Iruma Air Base Festival 2015 (22558962780).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kawasaki T-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_T-4",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "T-4 (練習機)",
+      "publisher": "Wikipedia (Japanese)",
+      "url": "https://ja.wikipedia.org/wiki/T-4_(練習機)",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

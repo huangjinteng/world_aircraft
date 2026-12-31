@@ -1,0 +1,321 @@
+{
+  "id": "cac-ca-27-sabre",
+  "familyId": "ca-27-family",
+  "name": {
+    "zh": "CAC CA-27 Sabre（Avon Sabre）",
+    "en": "Commonwealth CA-27 Sabre",
+    "aliases": [
+      "CA-27",
+      "CAC Sabre",
+      "Avon Sabre",
+      "Sabre Mk 32",
+      "CA-27 Mk 32"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "au"
+  ],
+  "organizations": [
+    {
+      "id": "commonwealth-aircraft-corporation",
+      "role": "prime",
+      "note": "在北美 F-86F 基础上重新设计并许可生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1953-08-03",
+  "introduced": "1954",
+  "retired": "1971",
+  "summary": "CAC CA-27 Sabre（又称 Avon Sabre）是澳大利亚联邦飞机制造公司在北美 F-86F Sabre 基础上重新设计的后掠翼喷气战斗机，换装劳斯莱斯 Avon 涡喷、加大进气口并加强机体，1953 年 8 月首飞。它于 1954 年开始服役，先后装备 5 个 RAAF 中队，并出口马来西亚和印度尼西亚，1971 年从 RAAF 退役。",
+  "overview": [
+    {
+      "text": "1950 年代初，澳大利亚皇家空军选择在本土许可生产 F-86F Sabre。CAC 为适配推力更大的 Rolls-Royce Avon 涡喷，重新设计了超过 60% 的机身并把进气口面积加大约 25%，机体和设备也按澳大利亚条件修改。CA-26 原型于 1953 年 8 月 3 日首飞；1953–1961 年共生产 112 架，包括 22 架 Mk 30、20 架 Mk 31 和 69 架 Mk 32，另有 Mk 30 改装为 Mk 31。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "CA-27 装一台 Rolls-Royce Avon RA.26 涡喷（约 7,500 lbf），Mk 30 起加装前缘缝翼，Mk 31 延长前缘，Mk 32 增设翼下挂架。固定武器为两门 30 mm ADEN 机炮，每门 162 发；Mk 32 的 4 个挂点可挂最多 5,300 lb 外挂，包括 2 枚 AIM-9 Sidewinder、2 枚 1,000 lb 炸弹或 80 mm SURA R80 火箭，外侧挂点通常挂副油箱。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "RAAF 的 CA-27 于 1954 年开始交付，先后装备 5 个中队，1950 年代末参加马来亚紧急状态，1960 年代承担马来西亚和泰国的防空任务，最后一架于 1971 年 7 月从第 5 作战训练中队退役。出口型在马来西亚皇家空军和印度尼西亚空军服役，印度尼西亚直到 1982 年才将 CA-27 退役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗机",
+    "后掠翼",
+    "澳大利亚",
+    "Avon Sabre",
+    "CA-27",
+    "超音速",
+    "退役机型"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.43,
+      "unit": "m",
+      "basis": "calculated",
+      "note": "原文列 37 ft 6 in；VHU 藏机资料列 11.43 m。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "wingspan": {
+      "value": 11.3,
+      "unit": "m",
+      "basis": "calculated",
+      "note": "原文列 37 ft 1 in；VHU 藏机资料列 11.30 m。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "height": {
+      "value": 4.27,
+      "unit": "m",
+      "basis": "calculated",
+      "note": "原文列 14 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 28.08,
+      "unit": "m²",
+      "basis": "calculated",
+      "note": "原文列 302.3 sq ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 5443,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "12,000 lb；VHU 藏机资料列 5,443 kg。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 9621,
+      "unit": "kg",
+      "basis": "calculated",
+      "note": "原文列最大起飞重量 21,210 lb；正常起飞重量约 16,000 lb（7,258 kg）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1127,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "700 mph；VHU 藏机资料列 1,081 km/h，数值存在差异。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1856,
+      "unit": "km",
+      "basis": "reported",
+      "note": "1,153 mi；VHU 藏机资料列 1,850 km。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15850,
+      "unit": "m",
+      "basis": "reported",
+      "note": "52,000 ft；VHU 藏机资料列 15,850 m。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 61,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "12,000 ft/min，海平面。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程、升限与爬升率生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce Avon RA.26",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 33.4,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "7,500 lbf（约 33.4 kN）；VHU 藏机资料标为 Avon Mk.26、33 kN。",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ]
+      },
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压动力操纵（不可逆助力）",
+    "features": [
+      "液压动力操纵",
+      "后掠翼",
+      "前缘缝翼（Mk 30 起）",
+      "翼下挂架（Mk 32）"
+    ],
+    "note": "RAAF 资料称 CA-27 是澳大利亚首种采用动力飞行操纵、后掠翼并具备超音速能力的战斗机。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 2400,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "公开资料列 5,300 lb（约 2,400 kg）外挂能力，4 个挂点；常挂 2 枚 1,000 lb 炸弹，外侧挂点多为副油箱湿式挂架。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 4,
+    "gun": "2× 30 mm ADEN 机炮，每门 162 发",
+    "weapons": [
+      {
+        "weaponId": "aim-9b-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "Mk 32 翼下挂架可挂 2 枚 AIM-9 Sidewinder 空空导弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "另可挂最多 2 枚 1,000 lb 炸弹和 24 枚 80 mm SURA R80 火箭，这些武器不在本目录中。机炮口径：英文维基百科规格为 30 mm ADEN；捷克 VHU 展品页写作 20 mm，本档案采用 30 mm。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/cac-ca-27-sabre/hero.jpg",
+      "width": 2000,
+      "height": 1334,
+      "alt": "澳洲航空历史基金会借展给 Temora 航空博物馆的 CAC Sabre Mk 32（VH-IPN，原 A94-983）在 2015 年 Avalon 航展降落",
+      "caption": "借展给 Temora 航空博物馆的 CAC Sabre Mk 32（VH-IPN，原 A94-983）在 2015 年 Avalon 国际航展降落。",
+      "author": "Bidgee",
+      "license": {
+        "name": "CC BY-SA 3.0 au",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Australian_Air_Force,_on_loan_to_the_Temora_Aviation_Museum,_%28VH-IPN,_former_military_registration_A94-983%29_CAC_Sabre_Mk.32_landing_at_Avalon_during_the_2015_Australian_International_Airshow.jpg",
+      "sourceTitle": "File:Royal Australian Air Force, on loan to the Temora Aviation Museum, (VH-IPN, former military registration A94-983) CAC Sabre Mk.32 landing at Avalon during the 2015 Australian International Airshow.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/cac-ca-27-sabre/flight.jpg",
+      "width": 2175,
+      "height": 1026,
+      "alt": "首架生产型 CAC CA-27 Sabre（A94-901）在 Bankstown 机场，涂装为第 76 中队黑豹表演队",
+      "caption": "首架生产型 CAC CA-27 Sabre（A94-901，Mk 30）在 Bankstown 机场，涂装为第 76 中队“黑豹”特技表演队。",
+      "author": "YSSYguy",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AvonSabre.JPG",
+      "sourceTitle": "File:AvonSabre.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CAC Sabre",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CAC_Sabre",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1387029614"
+    },
+    {
+      "id": "s2",
+      "title": "Introduction of the Sabre Aircraft",
+      "publisher": "Royal Australian Air Force",
+      "url": "https://www.airforce.gov.au/about-us/history/our-journey/introduction-sabre-aircraft",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Stíhací letoun CAC CA-27 Avon Sabre, S/N A94-923",
+      "publisher": "Vojenský historický ústav Praha (Military History Institute Prague)",
+      "url": "https://www.vhu.cz/exhibit/stihaci-letoun-cac-ca-27-avon-sabre-sn-a94-923/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

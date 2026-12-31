@@ -1,0 +1,83 @@
+{
+  "id": "kc-390-family",
+  "name": {
+    "zh": "Embraer C-390 Millennium / KC-390 家族",
+    "en": "Embraer C-390 Millennium / KC-390 family"
+  },
+  "aliases": [
+    "KC-390 family",
+    "C-390 Millennium",
+    "KC-390 Millennium",
+    "EMB-390"
+  ],
+  "summary": "巴西航空工业公司研制的中型双发喷气式战术运输/空中加油机家族，从 KC-390 原型机发展为 2019 年服役的 C-390 Millennium，并衍生出出口型和反潜/海上巡逻研究构型。",
+  "timeline": [
+    {
+      "id": "kc-390-prototype",
+      "designation": "KC-390 原型机",
+      "designationEn": "Embraer KC-390 prototype",
+      "year": "2015",
+      "status": "prototype",
+      "summary": "首架原型机于 2014 年 10 月 21 日下线，2015 年 2 月 3 日首飞，飞行约 1 小时 30 分钟，重点检验电传飞控和基本飞行品质；随后又制造了第二架原型。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "kc-390-millennium",
+      "designation": "KC-390 / C-390 Millennium",
+      "designationEn": "Embraer KC-390 / C-390 Millennium",
+      "year": "2019",
+      "status": "in-service",
+      "aircraftId": "embraer-kc-390",
+      "summary": "批产型于 2019 年 9 月首架交付巴西空军，系列随后更名 C-390 Millennium；可在运输、空投、医疗后送、搜救和空中加油等任务之间快速切换。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "portugal-kc-390",
+      "designation": "葡萄牙 KC-390 Millennium",
+      "designationEn": "Portuguese Air Force KC-390 Millennium",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "葡萄牙空军 2023 年开始接收 KC-390 Millennium，成为首个出口用户；匈牙利、荷兰、奥地利等国随后订购或宣布采购该机。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "c-390-ivr",
+      "designation": "C-390 IVR",
+      "designationEn": "Embraer C-390 IVR",
+      "year": "2024",
+      "status": "planned",
+      "summary": "2024 年 12 月宣布的反潜/海上巡逻研究构型，计划由 Embraer 与巴西空军联合发展，以替换巴西的 P-3AM Orion；仍处于研究阶段。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Embraer C-390 Millennium",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1392970264"
+    },
+    {
+      "id": "f2",
+      "title": "Embraer C-390",
+      "publisher": "AIRPOWER24 / Austrian Federal Ministry of Defence",
+      "url": "https://www.airpower.gv.at/embraer_c-390/?lang=en",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

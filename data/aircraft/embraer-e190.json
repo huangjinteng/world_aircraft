@@ -1,0 +1,274 @@
+{
+  "id": "embraer-e190",
+  "familyId": "e190-family",
+  "name": {
+    "zh": "Embraer E190（ERJ 190）",
+    "en": "Embraer E190",
+    "aliases": [
+      "Embraer 190",
+      "ERJ-190",
+      "E190",
+      "E190LR",
+      "E-Jet 190"
+    ]
+  },
+  "categoryId": "airliner",
+  "countryIds": [
+    "br"
+  ],
+  "organizations": [
+    {
+      "id": "embraer",
+      "role": "prime",
+      "note": "Embraer 设计、研制并总装。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "2004-03-12",
+  "introduced": "2005",
+  "summary": "Embraer E190 是巴西航空工业公司 E-Jet 家族中加长的窄体支线客机，2004 年 3 月首飞、2005 年由 JetBlue 投入运营。它采用 2+2 四座并排客舱、两台 CF34-10E 涡扇和电传飞控，兼顾低密度干线与支线航线，至今仍是多国航空公司的主力机型。",
+  "overview": [
+    {
+      "text": "E-Jet 家族 1999 年在巴黎航展正式启动，E190 是 E170/E175 的加长衍生型，换装面积更大的机翼和平尾、增加两对机翼上方应急出口，并使用推力更大的 GE CF34-10E。E190 原型机于 2004 年 3 月 12 日首飞，启动客户 JetBlue 在 2003 年订购 100 架，2005 年接收首架。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "E190 采用四座并排（2+2）客舱和“双泡”机身截面，典型两舱布局 96 座（8 商务 + 88 经济），单级高密度最多 114 座。两台 CF34-10E 涡扇配备 FADEC，机身内可载约 13,000 kg 燃油；驾驶舱使用霍尼韦尔 Primus Epic 航电和电传飞控，并与 E195 保持高度通用。E190 提供 STD、LR、AR 三种重量/航程型别。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "E190 在 2000 年代至 2010 年代广泛服役于 JetBlue、加拿大航空、美国航空、Alliance Airlines、Aeroméxico Connect、天津航空和 KLM Cityhopper 等用户；其中加拿大航空和美国航空的机队已于 2020 年前后退役，Alliance 则成为较大的 E190 运营商。巴西航空工业其后推出换装齿轮传动涡扇的 E190-E2，第一代 E190 仍有多国用户在役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "支线客机",
+    "窄体客机",
+    "巴西制造",
+    "E-Jet",
+    "Embraer E190",
+    "四座并排",
+    "电传飞控"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 96,
+      "max": 114,
+      "note": "典型两舱 8J+88Y 共 96 座，单级高密度最高 114 座；Embraer 较早的机场规划手册列最大 106 座，资料存在差异。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 36.25,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 28.73,
+      "unit": "m",
+      "basis": "reported",
+      "note": "含翼梢小翼。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 10.57,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 92.53,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 27837,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "运行空重（OEW）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 51800,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "E190 系列最大起飞重量；LR/AR 型别在此基础上增加。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 0.82,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "41,000 ft（12,479 m）高度，约 870 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 0.78,
+      "unit": "Mach",
+      "basis": "reported",
+      "note": "41,000 ft 高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 4537,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2,450 nmi，含 100 nmi 备降与典型任务余油。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 12479,
+      "unit": "m",
+      "basis": "reported",
+      "note": "41,000 ft。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大/巡航速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric CF34-10E",
+      "type": "高涵道比涡扇发动机",
+      "thrustDry": {
+        "value": 89,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "规格表列每台 20,000 lbf（约 89 kN）；正文另列该型最大 20,360 lbf（90.6 kN）。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "note": "配 FADEC 全权限数字发动机控制；客户可在 -10E5、-10E5A1、-10E6、-10E6A1、-10E7 等型别中选择。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "数字电传飞控（Fly-by-Wire）",
+    "features": [
+      "数字电传主操纵",
+      "霍尼韦尔 Primus Epic 航电套件",
+      "翼梢小翼",
+      "双人制驾驶舱"
+    ],
+    "note": "E190 与 E195 共用驾驶舱、发动机和型号等级，机翼与起落架结构较 E170/E175 加大。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/embraer-e190/hero.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "荷兰皇家航空 Cityhopper 的 Embraer 190LR（PH-EZA）在伦敦希思罗机场",
+      "caption": "荷兰皇家航空 Cityhopper 的 Embraer 190LR（PH-EZA）首次以小幅修订涂装造访伦敦希思罗机场。",
+      "author": "Richard Vandervord",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KLM_Cityhopper_-_Embraer_190LR_-_AN2571563.jpg",
+      "sourceTitle": "File:KLM Cityhopper - Embraer 190LR - AN2571563.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/embraer-e190/flight.jpg",
+      "width": 3000,
+      "height": 1875,
+      "alt": "JetBlue 的 Embraer E190（N279JB）在美国韦斯特切斯特县机场降落",
+      "caption": "JetBlue 的 Embraer E190（N279JB）在美国韦斯特切斯特县机场 16 号跑道降落；JetBlue 是 E190 的启动客户。",
+      "author": "Dave Montiverdi",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N279JB_-_KHPN_-_14-4-22.jpg",
+      "sourceTitle": "File:N279JB - KHPN - 14-4-22.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Embraer E-Jet family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1392689936"
+    },
+    {
+      "id": "s2",
+      "title": "E190",
+      "publisher": "Embraer",
+      "url": "https://embraer.com/e-jets/e190/en/",
+      "accessedAt": "2026-12-31",
+      "type": "official"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

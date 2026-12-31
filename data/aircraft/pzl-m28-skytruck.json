@@ -1,0 +1,296 @@
+{
+  "id": "pzl-m28-skytruck",
+  "familyId": "m28-family",
+  "name": {
+    "zh": "PZL M28“空中卡车”",
+    "en": "PZL M28 Skytruck",
+    "aliases": [
+      "M28",
+      "M28 Skytruck",
+      "PZL M28",
+      "Skytruck",
+      "Bryza",
+      "C-145A",
+      "空中卡车"
+    ]
+  },
+  "categoryId": "transport",
+  "countryIds": [
+    "pl"
+  ],
+  "organizations": [
+    {
+      "id": "pzl",
+      "role": "prime",
+      "note": "PZL Mielec 研制生产；公司 2007 年被 Sikorsky 收购，现属 Lockheed Martin。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1993-07-24",
+  "summary": "M28“空中卡车”是波兰 PZL Mielec 在苏联 An-28 基础上研制的双发涡桨轻型通用运输机，1993 年首飞、1996 年取得波兰适航证，具备短距起降和简易跑道起降能力。该机广泛用于客运、货运、伞降、海巡和搜救，民用和军用用户分布于波兰、美国等国。",
+  "overview": [
+    {
+      "text": "M28 的前身是苏联 Antonov An-28。An-28 于 1969 年首飞，1978 年将生产转移至波兰 PZL Mielec；波兰自 1984 年起批产 An-28。1990 年代，PZL Mielec 推出换装普惠加拿大 PT6A-65B 涡桨、Hartzell 五叶螺旋桨和西方航电的 M28 Skytruck，1993 年 7 月 24 日首飞，1996 年 3 月获波兰适航证，2004 年 3 月 19 日获美国 FAR Part 23 合格证。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "M28 采用双发上单翼、斜撑、双垂直尾翼和固定前三点式起落架，全金属机体。前缘缝翼随迎角自动放出，单发失效时对侧机翼扰流板自动打开以抑制滚转；进气道惯性分离器和上单翼布局降低了未铺装跑道上的外来物损伤风险。舱内可布置 19 个旅客座位、17 个伞兵座位或货运构型，最大商载约 2,300 kg；后部向内开启的舱门便于装卸、空投和登机。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "波兰军队使用的军用型称 M28B，海军海上巡逻型称 Bryza（“海风”），美国空军特种作战司令部使用的型号称 C-145A。该机与 Viking Air Twin Otter、Let 410、Dornier 228 等轻型运输机竞争，除波兰外还出口到多个国家和地区，主要执行运输、巡逻和海上侦察任务。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "通用运输机",
+    "短距起降",
+    "涡桨飞机",
+    "M28",
+    "Skytruck",
+    "Bryza",
+    "C-145A",
+    "transport"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 19,
+      "max": 19,
+      "note": "2-1 布局最多 19 名旅客"
+    },
+    "troops": {
+      "typical": 17,
+      "max": 17,
+      "note": "伞降构型最多 17 名伞兵"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 13.1,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 22.06,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.9,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 39.72,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "客舱长 5.26 m、宽 1.74 m、高 1.72 m。"
+  },
+  "weights": {
+    "empty": {
+      "value": 4354,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 7500,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "cargo": {
+    "maxPayload": {
+      "value": 2300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "规格栏列 19 名旅客或 2,300 kg 货物；Aviation Week 称最大商载 5,070 lb（约 2,300 kg）。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 355,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 244,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1592,
+      "unit": "km",
+      "basis": "reported",
+      "note": "高度 3,000 m，带 45 分钟备份油",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3100,
+      "unit": "km",
+      "basis": "reported",
+      "note": "客舱加装转场油箱",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 7620,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 12.29,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、巡航速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney Canada PT6A-65B",
+      "type": "涡轮螺旋桨发动机",
+      "power": {
+        "value": 820,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "单台功率",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "驱动 Hartzell HC-B5MP-3D10876ASK 五叶恒速可倒桨距螺旋桨。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵，配自动增升与滚转辅助装置",
+    "features": [
+      "发动机失效时对侧机翼扰流板自动打开，抑制滚转",
+      "前缘缝翼随迎角自动放出",
+      "常规机械式主操纵",
+      "双发涡桨上单翼布局"
+    ],
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定前三点式起落架，配低压轮胎，适合未铺装跑道和短距起降作业。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pzl-m28-skytruck/hero.jpg",
+      "width": 3501,
+      "height": 2334,
+      "alt": "PZL M28 Skytruck 轻型运输机",
+      "caption": "一架 M28 Skytruck 在航空展上（2022 年 7 月 14 日摄）。",
+      "author": "Airwolfhound",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M28_Skytruck_(52253542903).jpg",
+      "sourceTitle": "File:M28 Skytruck (52253542903).jpg"
+    },
+    {
+      "id": "static",
+      "type": "photo",
+      "src": "/media/aircraft/pzl-m28-skytruck/static.jpg",
+      "width": 3894,
+      "height": 2579,
+      "alt": "2017 年克拉科夫航空野餐会上的 M28 SP-DDA",
+      "caption": "带有机腹行李舱的 M28 Skytruck（SP-DDA）在 2017 年克拉科夫航空野餐会上空。",
+      "author": "Jakub Hałun",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170624_M-28_Skytruck_SP-DDA_9248_DxO.jpg",
+      "sourceTitle": "File:20170624 M-28 Skytruck SP-DDA 9248 DxO.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "PZL M28 Skytruck",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PZL_M28_Skytruck",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "PZL M28",
+      "publisher": "Wikipedia",
+      "url": "https://pl.wikipedia.org/wiki/PZL_M28",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

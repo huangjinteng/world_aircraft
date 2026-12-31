@@ -1,0 +1,92 @@
+{
+  "id": "super-tucano-family",
+  "name": {
+    "zh": "Embraer EMB 314 Super Tucano（A-29）家族",
+    "en": "Embraer EMB 314 Super Tucano family"
+  },
+  "aliases": [
+    "Super Tucano family",
+    "A-29 family",
+    "EMB-314",
+    "ALX"
+  ],
+  "summary": "在 EMB 312 Tucano 教练机基础上发展的单发涡桨轻型攻击/高级教练机家族，从 EMB-312H 验证机、ALX/EMB-314 原型到 A-29A/B 批产型，并派生出口型 A-29N 和巴西空军的 A-29M 现代化升级。",
+  "timeline": [
+    {
+      "id": "emb-312h",
+      "designation": "EMB-312H",
+      "designationEn": "Embraer EMB-312H",
+      "year": "1991",
+      "status": "prototype",
+      "summary": "1980 年代末以 EMB-312 为基础发展的概念验证机，1991 年 9 月首飞；加长机身、加强结构、座舱增压并换装更大功率的 PT6A-67R，为 ALX 项目奠定基础。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "emb-314-alx-prototype",
+      "designation": "EMB-314 / ALX 原型",
+      "designationEn": "Embraer EMB-314 / ALX prototype",
+      "year": "1999",
+      "status": "prototype",
+      "summary": "巴西空军 ALX 项目的生产构型原型，1999 年 6 月 2 日首飞，随后定名 EMB-314 Super Tucano；双座原型于 1999 年 10 月首飞。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "a-29a",
+      "designation": "A-29A / A-29B",
+      "designationEn": "Embraer A-29A / A-29B Super Tucano",
+      "year": "2003",
+      "status": "in-service",
+      "aircraftId": "embraer-emb314-super-tucano",
+      "summary": "首种批产型，2003 年 12 月起交付巴西空军；巴西接收 33 架单座 A-29A 和 66 架双座 A-29B。A-29A 增设 400 L 机内油箱，A-29B 为串列双座。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "a-29n",
+      "designation": "A-29N",
+      "designationEn": "Embraer A-29N Super Tucano",
+      "year": "2023",
+      "status": "in-service",
+      "summary": "面向北约国家的改型，2023 年公布，增加北约标准设备、数据链并支持单人操作；葡萄牙 2024 年批准采购 12 架，首批飞机在 OGMA 交付。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "a-29m",
+      "designation": "A-29M",
+      "designationEn": "Embraer A-29M Super Tucano",
+      "year": "2024",
+      "status": "planned",
+      "summary": "2024 年 11 月巴西空军与 Embraer 签署 68 架 A-29M 现代化升级合同，内容包括数据链、数字平显、头盔显示器、干扰弹、激光测距仪和扩展的制导武器能力；2025 年又提出反无人机改进。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Embraer EMB 314 Super Tucano",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393234819"
+    },
+    {
+      "id": "f2",
+      "title": "A-29 Super Tucano",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/a-29/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

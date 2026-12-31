@@ -1,0 +1,287 @@
+{
+  "id": "pzl-ts-11-iskra",
+  "familyId": "ts-11-family",
+  "name": {
+    "zh": "PZL TS-11“火花”",
+    "en": "PZL TS-11 Iskra",
+    "aliases": [
+      "TS-11",
+      "Iskra",
+      "Spark",
+      "TS-11 Iskra",
+      "火花"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "pl"
+  ],
+  "organizations": [
+    {
+      "id": "pzl",
+      "role": "prime",
+      "note": "PZL-Mielec（WSK PZL Mielec）生产；设计工作始于波兰航空研究所，后转交 PZL-Mielec。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1960-02-05",
+  "introduced": "1963",
+  "retired": "2021",
+  "summary": "TS-11“火花”是波兰 PZL-Mielec 研制的双座喷气教练机，也是波兰第一种自主设计的喷气飞机，1960 年首飞、1963 年交付，生产至 1987 年，在波兰空军服役逾 50 年，2021 年退役。该机采用单台涡喷、中单翼和 T 形尾翼，除教练外还用于侦察和“红白火花”表演队。",
+  "overview": [
+    {
+      "text": "1950 年代，波兰航空研究所（IL）在塔德乌什·索乌蒂克（Tadeusz Sołtyk）领导下启动国产喷气教练机研究，后由 PZL-Mielec 接续，型号 TS-11 取自其姓名首字母。首架原型 1960 年 2 月 5 日首飞，装进口 Armstrong Siddeley Viper 发动机；后续原型改用波兰仿制型，其中两架于 1961 年 3 月和 7 月首飞。1963 年起交付首批生产型 TS-11 Iskra bis A。该机曾参与华约标准教练机竞标，但败于 L-29，波兰仍继续采购自用。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "TS-11 为全金属中单翼布局，两人串列弹射座椅，单台 WSK SO-3 涡喷位于机身内，尾喷口位于尾翼下方。固定武装为机头 1 门 23 mm NS-23/NR-23 机炮（约 80 发），翼下 4 个挂点可挂炸弹、S-5 火箭弹巢或机枪吊舱。TS-11R 侦察型装有 Bendix RDR 雷达和 AFA-39 相机。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "该机共有 100 架 bis A、117 架 bis B、24 架 bis D（另有 76 架 bis D 出口印度）等生产型，生产至 1987 年。印度空军长期使用；波兰空军的“红白火花”表演队使用至 2021 年 8 月 22 日，同年该机从波兰空军退役。退役后部分飞机被出售给美国、澳大利亚等国的私人用户，成为可飞行的教练机收藏。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气教练机",
+    "波兰",
+    "TS-11",
+    "Iskra",
+    "Spark",
+    "教练机",
+    "trainer"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员在前、教员在后，串列双座"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座教练机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 11.15,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 10.06,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 17.5,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2560,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 3840,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "正常起飞重量 3,734 kg",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 720,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高度 5,000 m；不可超过速度 750 km/h",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 600,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 1250,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11000,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 14.8,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 213,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.3,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整数值飞行包线；此处由最大速度、巡航速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "WSK SO-3",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 9.81,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "notes": "TS-11 后期原型曾使用 WSK HO-10，生产型改用 SO-1、SO-3 系列。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵系统",
+    "features": [
+      "常规机械式主操纵",
+      "中单翼、翼根进气布局",
+      "尾喷口位于垂直尾翼下方",
+      "串列双座配弹射座椅"
+    ],
+    "notes": "该机作为低成本喷气教练机采用常规布局与操纵方式。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/pzl-ts-11-iskra/hero.jpg",
+      "width": 2496,
+      "height": 1536,
+      "alt": "2007 年 Góraszka 国际航空野餐会上的 TS-11“火花”",
+      "caption": "波兰“红白火花”表演队的 TS-11 Iskra 在 2007 年 Góraszka 国际航空野餐会上。",
+      "author": "Leafnode（原摄影：Lukas skywalker）",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PZL_TS-11_Iskrai_(cropped).jpg",
+      "sourceTitle": "File:PZL TS-11 Iskrai (cropped).jpg"
+    },
+    {
+      "id": "display",
+      "type": "photo",
+      "src": "/media/aircraft/pzl-ts-11-iskra/display.jpg",
+      "width": 640,
+      "height": 426,
+      "alt": "2007 年克拉科夫航展上的 TS-11“火花”",
+      "caption": "“红白火花”表演队的 TS-11 Iskra 在 2007 年克拉科夫航展上进行飞行表演。",
+      "author": "Marek Ślusarczyk (Tupungato)",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PZL_TS-11_Iskra_aircraft.JPG",
+      "sourceTitle": "File:PZL TS-11 Iskra aircraft.JPG"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "PZL TS-11 Iskra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PZL_TS-11_Iskra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "PZL TS-11 Iskra",
+      "publisher": "Wikipedia",
+      "url": "https://pl.wikipedia.org/wiki/PZL_TS-11_Iskra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

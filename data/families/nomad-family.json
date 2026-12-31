@@ -1,0 +1,92 @@
+{
+  "id": "nomad-family",
+  "name": {
+    "zh": "GAF Nomad 家族",
+    "en": "GAF Nomad family"
+  },
+  "aliases": [
+    "Nomad family",
+    "N22B",
+    "N24A",
+    "Missionmaster",
+    "Searchmaster"
+  ],
+  "summary": "澳大利亚 Government Aircraft Factories 研制的双发涡桨轻型运输机家族，包括 N22/N24 两种机身、N22B/N24A 生产型、军用 Missionmaster、海岸巡逻 Searchmaster 和未能量产的 GA18 复产计划。",
+  "timeline": [
+    {
+      "id": "nomad-prototype",
+      "designation": "N.2 / N22 原型",
+      "designationEn": "GAF Nomad N.2 / N22 prototype",
+      "year": "1971",
+      "status": "prototype",
+      "summary": "Nomad 的首飞原型于 1971 年 7 月 23 日首飞；加长机身的 N24 原型于 1971 年 12 月 5 日首飞，共建造两架 N.2 原型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "n22b",
+      "designation": "N22B",
+      "designationEn": "GAF Nomad N22B",
+      "year": "1975",
+      "status": "retired",
+      "aircraftId": "gaf-nomad",
+      "summary": "初始生产型，1975 年起批产，载客 12–13 人，装两台 Allison 250-B17B/C；澳大利亚陆军、RAAF 和多个出口用户使用，1990 年代逐步退役。本档案规格取 N22B。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "n24a",
+      "designation": "N24 / N24A",
+      "designationEn": "GAF Nomad N24 / N24A",
+      "year": "1971",
+      "status": "retired",
+      "summary": "机身加长 1.14 m 的运输型，N24 于 1971 年 12 月 5 日首飞，N24A 改进型可载 16–17 人；与 N22 系列共用机翼和发动机。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "searchmaster",
+      "designation": "Nomad Searchmaster",
+      "designationEn": "GAF Nomad Searchmaster",
+      "status": "retired",
+      "summary": "在 N22B 基础上发展的海岸巡逻/监视型，包括 Searchmaster B、L、LI 和 LII，装备雷达等任务设备，曾出口印度尼西亚和菲律宾。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "ga18",
+      "designation": "GA18",
+      "designationEn": "GippsAero GA18",
+      "year": "2011",
+      "status": "cancelled",
+      "summary": "GippsAero 于 2008 年取得 Nomad 型号合格证，2011 年宣布推进 18 座 GA18 复产计划；因资源和资金问题进展缓慢，至 2020 年工厂关闭时项目终止。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "GAF Nomad",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GAF_Nomad",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia",
+      "revision": "1393861259"
+    },
+    {
+      "id": "f2",
+      "title": "The Australian GAF Nomad aircraft",
+      "publisher": "Naval Historical Society of Australia",
+      "url": "https://navyhistory.au/the-australian-gaf-nomad-aircraft/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

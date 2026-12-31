@@ -1,0 +1,296 @@
+{
+  "id": "macchi-c202",
+  "familyId": "c202-family",
+  "name": {
+    "zh": "马基 C.202“雷霆”",
+    "en": "Macchi C.202 Folgore",
+    "aliases": [
+      "C.202",
+      "MC.202",
+      "M.C.202",
+      "Folgore",
+      "雷电",
+      "雷霆"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "it"
+  ],
+  "organizations": [
+    {
+      "id": "macchi",
+      "role": "prime",
+      "note": "Aeronautica Macchi 设计，Mario Castoldi 主持；Breda 与 SAI Ambrosini 参与批量生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1940-08-10",
+  "introduced": "1941-07",
+  "retired": "1948",
+  "summary": "马基 C.202“雷霆”（Folgore）是意大利在二战中最优秀的量产战斗机之一，由 C.200 发展而来，换装液冷 DB 601 发动机并重新设计流线型机身。它于 1940 年 8 月首飞、1941 年 7 月服役，机动性和速度优于同时期的 Hurricane 和 P-40，但仅装两挺 12.7 mm 与后期两挺 7.7 mm 机枪，火力偏弱。",
+  "overview": [
+    {
+      "text": "1930 年代意大利战斗机普遍采用星形发动机，C.200“箭”的性能在 1941 年前后已显不足。马基总设计师马里奥·卡斯托尔迪决定以 C.200 的机翼、尾翼和起落架为基础，改装戴姆勒-奔驰 DB 601 液冷发动机并重新设计更流线的机身；阿尔法·罗密欧获得许可生产该发动机，命名为 RA.1000 R.C.41-I“季风”。原型机于 1940 年 8 月 10 日首飞，1941 年 7 月进入意大利皇家空军服役。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "C.202 为全金属下单翼单座战斗机，装一台阿尔法·罗密欧 RA.1000（864 kW，1,159 hp），三叶恒速螺旋桨。机长 8.85 m、翼展 10.58 m、空重 2,491 kg、最大起飞重量 2,930 kg，最大速度 600 km/h（5,600 m）、升限 11,500 m、航程 765 km。机头两挺 12.7 mm Breda-SAFAT 机枪，Series VII 起可在翼内加装两挺 7.7 mm 机枪；后者常被飞行员拆除。早期无线电和氧气系统不可靠，机头火力也明显弱于同期英国和美国战斗机。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "C.202 在 1941 年秋首次参加马耳他上空的战斗，随后活跃于北非、突尼斯、西西里、意大利本土和有限的东线战场。意大利王牌大多飞过该型，1942 年北非战斗中 Folgore 部队一度取得优于 Bf 109 的交换比。1943 年停战后剩余飞机大多转为训练用途；战后意大利空军使用到 1948 年，埃及还接收了以 C.202 机体改装 DB 605 的飞机。C.202 的总产量因资料不同在 1,100 架左右，Breda、Macchi 和 SAI 三家公司共交付约 1,106 架。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "活塞战斗机",
+    "二战意大利",
+    "液冷发动机",
+    "马基",
+    "C.202",
+    "Folgore",
+    "雷霆"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无乘客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 8.85,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 10.58,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.49,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 16.82,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 2491,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 2930,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "部分早期生产批次的最大起飞重量约 3,069 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 600,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "5,600 m 高度；试飞中曾达约 603 km/h。"
+    },
+    "range": {
+      "value": 765,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 11500,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 18.1,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 174.2,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "约值。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Alfa Romeo RA.1000 R.C.41-I Monsone",
+      "type": "倒置 V12 液冷活塞发动机（DB 601 许可型）",
+      "power": {
+        "value": 864,
+        "unit": "kW",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "起飞功率 1,159 hp（2,500 rpm）；早期飞机使用原装 DB 601A-1。"
+      },
+      "notes": "驱动 Piaggio P1001 三叶恒速变距螺旋桨。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵（飞行操纵面与配平）",
+    "features": [
+      "机械式主操纵",
+      "配平片",
+      "主起落架可收放",
+      "固定式尾轮"
+    ],
+    "note": "没有电传飞控或动力助力；左翼比右翼长约 21 cm 以抵消螺旋桨扭矩。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "主起落架向内收入机翼，尾轮固定不可收；早期原型机曾用可收尾轮。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 0,
+      "unit": "kg",
+      "basis": "estimated",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "note": "标准制空型不携带外挂武器；C.202CB 虽可挂 2×50/100/160 kg 意大利炸弹，但本档案按纯机炮制空型记录，故按 0 kg 计。"
+    },
+    "gun": "2× 12.7 mm Breda-SAFAT 机枪（机头，各 360–400 发）；Series VII 起可在翼内加装 2× 7.7 mm Breda-SAFAT 机枪（各 500 发）。",
+    "weapons": [],
+    "notes": "标准 C.202 以机枪为唯一固定武器，目录中没有对应意大利炸弹/火箭，故 weapons 留空。C.202CB 战斗轰炸型可挂 2 枚 50/100/160 kg 炸弹，但未用其他国家弹药占位。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/macchi-c202/hero.jpg",
+      "width": 3762,
+      "height": 1632,
+      "alt": "美国史密森尼国家航空航天博物馆展出的马基 C.202 Folgore 战斗机。",
+      "caption": "美国史密森尼国家航空航天博物馆展出的 C.202 Folgore。",
+      "author": "Wilson44691",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macchi_C202_Folgore_112511.jpg",
+      "sourceTitle": "File:Macchi C202 Folgore 112511.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/macchi-c202/flight.jpg",
+      "width": 1000,
+      "height": 609,
+      "alt": "圣迭戈航空航天博物馆档案中的马基 C.202 飞行照片。",
+      "caption": "圣迭戈航空航天博物馆档案馆藏的 C.202 飞行照片。",
+      "author": "San Diego Air & Space Museum Archives",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macchi_MC-202_(16760028958).jpg",
+      "sourceTitle": "File:Macchi MC-202 (16760028958).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Macchi C.202 Folgore",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Macchi_C.202_Folgore",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Macchi M.C.202",
+      "publisher": "Wikipedia (Italiano)",
+      "url": "https://it.wikipedia.org/wiki/Macchi_M.C.202",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

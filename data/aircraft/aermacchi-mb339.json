@@ -1,0 +1,276 @@
+{
+  "id": "aermacchi-mb339",
+  "familyId": "mb-339-family",
+  "name": {
+    "zh": "马基 MB-339",
+    "en": "Aermacchi MB-339",
+    "aliases": [
+      "MB-339",
+      "MB 339",
+      "Aermacchi MB-339A",
+      "Macchi MB-339"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "it"
+  ],
+  "organizations": [
+    {
+      "id": "macchi",
+      "role": "prime",
+      "note": "Aermacchi 研制；2012 年后成为 Alenia Aermacchi / Leonardo 的一部分，taxonomy 统一归入 macchi。"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1976-08-12",
+  "introduced": "1979",
+  "summary": "阿莱马基 MB-339 是意大利研制的串列双座喷气教练/轻型攻击机，1976 年首飞、1979 年开始服役，用于替代 MB-326。它装一台 Viper 涡喷发动机，具有六个翼下挂点和轻攻击能力，“三色箭”表演队自 1982 年起使用 MB-339PAN；意大利空军的 T-339A 教练型已于 2025 年 6 月退役，但 PAN、CD 型及其他国家用户仍在服役。",
+  "overview": [
+    {
+      "text": "MB-339 是 Aermacchi 为意大利空军替换 MB-326 而研制的。1972 年公司受命研究后继机，最终选择在 MB-326K 基础上改进，而不是全新设计；原型机 MB-339X 于 1976 年 8 月 12 日首飞，1979 年开始交付意大利空军。与 MB-326 相比，主要改进是重新设计的机头（抬高后座以获得更好的教员视野）、放大的垂尾和重新布置的座舱。意大利共接收 101 架 MB-339A 系列，约占该型总产量的一半。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "MB-339 采用常规布局、平直翼、翼尖油箱和翼根进气，装一台 Rolls-Royce Viper 632-43 涡喷发动机（17.8 kN）。机长 10.97 m、翼展 10.86 m、空重 3,075 kg、最大起飞重量 5,897 kg（带外挂）；最大速度 898 km/h、升限 14,630 m、内部燃油航程 1,760 km。起落架为前三点可收放式，配 Martin-Baker 弹射座椅。六个翼下挂点可带 1,815 kg 外挂，包括教练/轻攻击用的机枪或 30 mm 机炮吊舱、SNEB 火箭、Mk 82 等普通炸弹；出口型和 C 型可挂 AIM-9L 或 R.550 Magic，K 型还可挂 AGM-65 Maverick。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "除意大利外，MB-339 出口阿根廷、阿联酋、马来西亚、尼日利亚、秘鲁、新西兰、加纳和厄立特里亚等国。阿根廷海军的 MB-339A 曾在 1982 年福克兰战争中对英国军舰实施攻击；厄立特里亚的 MB-339CE 曾在 1998–2000 年与埃塞俄比亚的冲突中承担攻击任务。新西兰的 18 架 MB-339CB 退役后部分转入民用假想敌训练。“三色箭”自 1982 年起使用 MB-339PAN，2024 年意大利宣布将由 M-346 逐步接替。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "喷气教练机",
+    "轻型攻击机",
+    "飞行表演",
+    "意大利",
+    "马基",
+    "MB-339",
+    "三色箭"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员在前座，教员在后座（略高）。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "串列双座教练机，无额外乘客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 10.97,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 10.86,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "含翼尖油箱。"
+    },
+    "height": {
+      "value": 3.6,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 19.3,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 3075,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 5897,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "带外挂的最大起飞重量；干净构型正常起飞重量约 4,400 kg。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 898,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "海平面。"
+    },
+    "range": {
+      "value": 1760,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "内部燃油。"
+    },
+    "ferryRange": {
+      "value": 2110,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "带两个副油箱。"
+    },
+    "serviceCeiling": {
+      "value": 14630,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 33.5,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处由最大速度、升限和航程生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Rolls-Royce Viper Mk.632-43",
+      "type": "涡喷发动机",
+      "thrustDry": {
+        "value": 17.8,
+        "unit": "kN",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "约 4,000 lbf；MB-339C 等改型换装 Viper 680-43（19.57 kN）。"
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压/机械式操纵",
+    "features": [
+      "串列双座，后座抬高",
+      "增压座舱",
+      "Martin-Baker 弹射座椅",
+      "液压助力副翼与机械操纵升降舵、方向舵"
+    ],
+    "note": "未采用电传飞控；MB-339CD 改为全数字化座舱但不改变基本操纵体制。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式，低压轮胎可适应半铺装跑道。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/aermacchi-mb339/hero.jpg",
+      "width": 986,
+      "height": 611,
+      "alt": "2008 年皇家国际航空纹身会上停放的阿莱马基 MB-339 教练机。",
+      "caption": "2008 年皇家国际航空纹身会上的 MB-339（61-155）。",
+      "author": "Tim Felce (Airwolfhound)",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MB339_-_RIAT_2008_(2674540983).jpg",
+      "sourceTitle": "File:MB339 - RIAT 2008 (2674540983).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/aermacchi-mb339/flight.jpg",
+      "width": 2000,
+      "height": 1333,
+      "alt": "马来西亚皇家空军的阿莱马基 MB-339 教练机。",
+      "caption": "马来西亚皇家空军的 MB-339，摄于 2009 年兰卡威航展。",
+      "author": "Alert5",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMAF_Aermacchi_MB-339.jpg",
+      "sourceTitle": "File:RMAF Aermacchi MB-339.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Aermacchi MB-339",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aermacchi_MB-339",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Aermacchi MB-339",
+      "publisher": "Wikipedia (Italiano)",
+      "url": "https://it.wikipedia.org/wiki/Aermacchi_MB-339",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

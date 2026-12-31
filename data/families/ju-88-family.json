@@ -1,0 +1,127 @@
+{
+  "id": "ju-88-family",
+  "name": {
+    "zh": "容克 Ju 88 家族",
+    "en": "Junkers Ju 88 family"
+  },
+  "aliases": [
+    "Ju 88",
+    "Ju 88 系列",
+    "Junkers Ju 88"
+  ],
+  "summary": "德国容克公司 1930 年代研制的双发多用途作战飞机家族，从快速轰炸机发展为俯冲轰炸机、重型战斗机、夜间战斗机、侦察机、鱼雷机和高速轰炸机；A-4 是最重要的轰炸型，G 系列是专用夜战型。",
+  "timeline": [
+    {
+      "id": "ju-88-v1",
+      "designation": "Ju 88 V1",
+      "designationEn": "Junkers Ju 88 V1",
+      "status": "prototype",
+      "summary": "首架原型机于 1936 年 12 月 21 日首飞（D-AQEN），装两台 DB 600 发动机，试飞中达到约 580 km/h。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1936"
+    },
+    {
+      "id": "ju-88-a-1",
+      "designation": "Ju 88A-1",
+      "designationEn": "Junkers Ju 88A-1",
+      "status": "retired",
+      "summary": "首个生产型，装 Jumo 211B/G 发动机，翼展约 18.25 m；1939 年 9 月只有 12 架随第 1 轰炸机联队参加波兰战役。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1939"
+    },
+    {
+      "id": "ju-88-a-4",
+      "designation": "Ju 88A-4",
+      "designationEn": "Junkers Ju 88A-4",
+      "status": "retired",
+      "summary": "最重要的批量生产轰炸型，换装 Jumo 211J 发动机、加长翼展、加强起落架和自卫武器；最大载弹量 3,000 kg，广泛用于西线、地中海、东线和北非。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1941",
+      "aircraftId": "ju-88a-4"
+    },
+    {
+      "id": "ju-88-a-17",
+      "designation": "Ju 88A-17",
+      "designationEn": "Junkers Ju 88A-17",
+      "status": "retired",
+      "summary": "基于 A-4 的专用鱼雷轰炸机，取消机腹 Bola 吊舱，翼下各挂一具鱼雷挂架，乘员 3 人。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1942"
+    },
+    {
+      "id": "ju-88-c-6",
+      "designation": "Ju 88C-6",
+      "designationEn": "Junkers Ju 88C-6",
+      "status": "retired",
+      "summary": "基于 A-4 的重型战斗机/夜间战斗机，机头改为实心金属结构并装固定机炮；共生产约 900 架，是 Ju 88 夜战系列的重要型号。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1942"
+    },
+    {
+      "id": "ju-88-d-1",
+      "designation": "Ju 88D-1",
+      "designationEn": "Junkers Ju 88D-1",
+      "status": "retired",
+      "summary": "基于 A-4 的远程照相侦察型，拆除部分武器并安装相机，用于战略侦察。",
+      "sourceIds": [
+        "f1"
+      ],
+      "year": "1942"
+    },
+    {
+      "id": "ju-88-g-6",
+      "designation": "Ju 88G-6",
+      "designationEn": "Junkers Ju 88G-6",
+      "status": "retired",
+      "summary": "专用夜间战斗机，换装 Jumo 213A 发动机并采用 Ju 188 尾翼，机头装 FuG 220/218 雷达，可加装斜射音乐机炮。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1944"
+    },
+    {
+      "id": "ju-88-s-1",
+      "designation": "Ju 88S-1",
+      "designationEn": "Junkers Ju 88S-1",
+      "status": "retired",
+      "summary": "取消机腹 Bola 吊舱的高速轰炸型，装 BMW 801 G-2 发动机和 GM-1 加力，无外挂时最大速度约 600 km/h。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ],
+      "year": "1943"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Junkers Ju 88",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Ju_88",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Junkers Ju 88",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Junkers_Ju_88",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ]
+}

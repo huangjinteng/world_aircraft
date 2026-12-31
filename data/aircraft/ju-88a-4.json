@@ -1,0 +1,331 @@
+{
+  "id": "ju-88a-4",
+  "familyId": "ju-88-family",
+  "name": {
+    "zh": "容克 Ju 88A-4",
+    "en": "Junkers Ju 88A-4",
+    "aliases": [
+      "Ju 88A-4",
+      "Ju 88 A-4",
+      "Ju-88A-4",
+      "Ju 88"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "de"
+  ],
+  "organizations": [
+    {
+      "id": "junkers",
+      "role": "prime",
+      "note": "Junkers Flugzeug- und Motorenwerke 研制；A-4 由 Dessau、Bernburg 等主厂及多家许可工厂生产。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1941",
+  "introduced": "1941",
+  "retired": "1945",
+  "summary": "Ju 88A-4 是容克 Ju 88 系列最重要的批量生产轰炸型，1941 年起服役，换装 Jumo 211J 发动机并加长翼展，最大载弹量约 3,000 kg。它作为快速水平/俯冲轰炸机广泛用于西线、地中海、东线和北非，是二战德国产量最大的双发轰炸机改型之一。",
+  "overview": [
+    {
+      "text": "Ju 88 源于德国航空部 1934 年提出的多用途飞机要求，后转向“快速轰炸机”概念；容克的方案在 1935 年前后确定为双发下单翼布局，V1 原型机于 1936 年 12 月 21 日首飞。最初设想依靠速度摆脱战斗机，但 1938 年后按轰炸机需求改成可俯冲轰炸的重型机体，乘员增至四人。A-4 是 A 系列的重大改进型，采用 Jumo 211J 发动机和加长翼展，并加强了起落架。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "A-4 的乘员为四人，机长 14.4 m、翼展 20 m、空重 9,860 kg、最大起飞重量 14,000 kg；两台 Jumo 211J 各 1,000 kW，最大速度 470 km/h（5,300 m，12,500 kg），航程 1,790 km，升限 8,200 m。自卫武器包括机首、机腹和座舱后部的 7.92 mm MG 81 机枪。内部弹舱可载约 1,400 kg，翼下四个挂架可外挂炸弹，最大载弹量 3,000 kg；外挂时会明显降低性能，满载时通常需要火箭助推起飞。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "Ju 88A-4 从 1941 年起成为德国轰炸部队的主力，参与东线、地中海、北非和本土防御，也被芬兰、意大利、罗马尼亚、西班牙等国使用。除轰炸型外，Ju 88 机体还被改为重型战斗机、夜间战斗机、侦察机、鱼雷机和俯冲轰炸机；德国工厂的持续生产使 Ju 88 成为二战中产量最高的双发德国飞机。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "资料差异：德文维基 A-4 数据为机长 14.36 m、翼展 20.08 m、机高 4.85 m、最大起飞质量 13,750 kg（带火箭助推 14,000 kg）、无外挂最大速度 500 km/h、升限 7,500 m；英文维基规格表则给出 470 km/h 与 8,200 m。本档案的性能数值主要采用英文维基 Specifications，并在各数值 note 中保留德文维基的差异。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "俯冲轰炸机",
+    "双发轰炸机",
+    "二战德国",
+    "容克",
+    "Ju 88",
+    "A-4",
+    "Schnellbomber"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 4,
+      "max": 4,
+      "note": "飞行员、投弹手/前机枪手、无线电员/后机枪手、领航员/腹机枪手。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "轰炸机，无乘客座位。"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "德文维基为 14.36 m。"
+    },
+    "wingspan": {
+      "value": 20,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "德文维基为 20.08 m。"
+    },
+    "height": {
+      "value": 4.8,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "德文维基为 4.85 m。"
+    },
+    "wingArea": {
+      "value": 54.5,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "德文维基为 54.7 m²。"
+    },
+    "notes": "英文维基规格表与德文维基存在数厘米至数厘米级差异，本档案取英文维基值。"
+  },
+  "weights": {
+    "empty": {
+      "value": 9860,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 14000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "英文维基规格表 14,000 kg；德文维基列最大起飞质量 13,750 kg，带火箭助推时 14,000 kg。"
+    },
+    "notes": "正常起飞重量约 12,105 kg（英文维基）；A-4 空重和最大起飞重量随设备、挂载与是否带助推火箭变化。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 470,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "5,300 m、12,500 kg；德文维基给出无外挂 500 km/h，差异见正文。"
+    },
+    "cruiseSpeed": {
+      "value": 370,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "5,300 m 经济巡航。"
+    },
+    "range": {
+      "value": 1790,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "带 2,896 L 燃油；部分资料给出不同载荷下的航程。"
+    },
+    "ferryRange": {
+      "value": 2730,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "带 4,028 L 燃油的转场航程。"
+    },
+    "serviceCeiling": {
+      "value": 8200,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "英文维基 A-4 规格；德文维基给出 7,500 m。"
+    },
+    "wingLoading": {
+      "value": 220,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "约值。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料没有完整数值化飞行包线；此处由最大速度、巡航速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Junkers Jumo 211J-1 / 211J-2",
+      "type": "倒置 V12 液冷活塞发动机",
+      "power": {
+        "value": 1000,
+        "unit": "kW",
+        "basis": "reported",
+        "sourceIds": [
+          "s1"
+        ],
+        "note": "起飞功率约 1,000 kW（1,340 hp）；A-4 也可能装 Jumo 211F-2（1,350 hp）。"
+      },
+      "notes": "驱动三叶 VDM 变距螺旋桨；环形散热器布置在发动机前方。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式操纵，配液压助力与俯冲恢复自动装置",
+    "features": [
+      "机械式主操纵",
+      "液压助力",
+      "俯冲自动改出装置",
+      "双发双垂尾"
+    ],
+    "note": "Ju 88A 系列按俯冲轰炸要求加强机体并安装减速板、自动改出装置，1943 年后改为较浅的 45° 俯冲。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "后三点式；主起落架为单支柱，收起时支柱扭转 90°，尾轮可收放。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3000,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "最大外挂 3,000 kg；内部弹舱另可载约 1,400 kg，但内部与外部最大值不同时使用。"
+    },
+    "hardpoints": 4,
+    "internalStations": 2,
+    "gun": "1× 7.92 mm MG 81J（机首）、1× MG 81J（机腹前部）、2× MG 81J（座舱后方）、1× MG 81Z 双联（后腹部 Bola 炮位），均为活动机枪。",
+    "weapons": [
+      {
+        "weaponId": "sc-250",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "250 kg 通用炸弹；A-4 的典型载弹还包括 SC 500、SC 1000、SD 1000 等，目录未收录这些德国炸弹型号。",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "notes": "A-4 可挂载德国 SC/SD 系列通用/半穿甲炸弹和鱼雷，最大载弹量 3,000 kg；目录仅有 sc-250 对应 250 kg 级，故其它德制炸弹仅在文字中说明。内部弹舱按两个弹舱计。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/ju-88a-4/hero.jpg",
+      "width": 2616,
+      "height": 3533,
+      "alt": "1943 年 10 月在意大利福贾机场被美军缴获的 Ju 88A-4 轰炸机。",
+      "caption": "1943 年 10 月，盟军在意大利福贾机场缴获的 Ju 88 A-4（Wk.Nr. 4300227）。",
+      "author": "U.S. Army Air Forces",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Captured_German_Junkers_Ju_88A-4_at_Foggia%2C_Italy%2C_in_October_1943_(342-FH-3A23114-C26676AC).jpg",
+      "sourceTitle": "File:Captured German Junkers Ju 88A-4 at Foggia, Italy, in October 1943 (342-FH-3A23114-C26676AC).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/ju-88a-4/flight.jpg",
+      "width": 3737,
+      "height": 2787,
+      "alt": "另一角度的 Ju 88A-4 缴获现场照片。",
+      "caption": "同一架 Ju 88 A-4（Wk.Nr. 4300227）在福贾机场的另一角度；该机后被送往美国进行技术评估。",
+      "author": "U.S. Army Air Forces",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Captured_German_Junkers_Ju_88A-4_at_Foggia%2C_Italy%2C_October_1943_(342-FH-3A23116-53226AC).jpg",
+      "sourceTitle": "File:Captured German Junkers Ju 88A-4 at Foggia, Italy, October 1943 (342-FH-3A23116-53226AC).jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Junkers Ju 88",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Ju_88",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Junkers Ju 88",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Junkers_Ju_88",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

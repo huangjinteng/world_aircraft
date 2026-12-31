@@ -1,0 +1,284 @@
+{
+  "id": "valmet-vinka",
+  "familyId": "vinka-family",
+  "name": {
+    "zh": "瓦尔梅特 L-70“风”",
+    "en": "Valmet L-70 Vinka",
+    "aliases": [
+      "Vinka",
+      "L-70",
+      "L-70 Vinka",
+      "Valmet Vinka",
+      "LEKO-70",
+      "L-70 Miltrainer"
+    ]
+  },
+  "categoryId": "trainer",
+  "countryIds": [
+    "fi"
+  ],
+  "organizations": [
+    {
+      "id": "valmet",
+      "role": "prime",
+      "note": "芬兰国营瓦尔梅特（Valmet）库奥雷韦西工厂生产；原型编号 LEKO-70。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1975-07-01",
+  "introduced": "1980-10-13",
+  "retired": "2022-09-01",
+  "summary": "Valmet L-70 Vinka 是芬兰瓦尔梅特公司为芬兰空军研制的单发活塞式初级教练机，1975 年 7 月首飞、1980 年 10 月服役，共生产 30 架。该机为全金属低翼、固定前三点起落架和并列双座布局，装 200 马力 Lycoming AEIO-360 发动机，用于飞行学员初级训练，并具备联络运输能力；2022 年 9 月 1 日全部退役，由 Grob G 115E 接替。",
+  "overview": [
+    {
+      "text": "瓦尔梅特于 1970 年 9 月开始为芬兰空军研制 Saab Safir 的替代机，芬兰空军 1973 年 3 月追加研制订单；原型 LEKO-70 于 1975 年 7 月 1 日在哈利机场首飞。芬兰空军 1977 年 1 月 28 日订购 30 架，命名为 Vinka，在库奥雷韦西工厂生产，1980 年 10 月 13 日开始交付、1982 年交付完毕。出口演示型称 L-70 Miltrainer，但未能获得订单；涡轮改型 L-80 TP 因原型事故中止，随后发展为 L-90 Redigo。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "Vinka 为全金属下单翼、固定前三点起落架、并列双座布局，学员与教员在大滑动座舱盖下并排；装一台 200 马力 Lycoming AEIO-360-A1B6 四缸活塞发动机和双叶可变距螺旋桨。除训练外，可加装两个座位或担架执行联络/医疗任务，翼下四个挂点可带轻型外挂。公开规格给出空重 767 千克、最大起飞重量 1,250 千克、最大速度 240 千米/小时、航程 860 千米、升限 5,000 米。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "30 架 Vinka 长期在考哈瓦空军学院用于学员的约 100 小时初级飞行训练，后来转至于韦斯屈莱；2022 年 9 月 1 日在服役 40 余年后全部退役，由 28 架前英国皇家空军的 Grob G 115E 取代，最后一架 Vinka 的退役飞行由曾驾驶该型首飞的老飞行员完成。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "教练机",
+    "初级教练机",
+    "活塞式",
+    "芬兰",
+    "Valmet",
+    "Vinka"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2,
+      "note": "学员与教员并排乘坐。"
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 2,
+      "note": "联络任务时可加装 2 个座位或一具担架及医护人员。"
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 7.5,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 9.85,
+      "unit": "m",
+      "basis": "reported",
+      "note": "芬兰语维基为 9.633 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 3.31,
+      "unit": "m",
+      "basis": "reported",
+      "note": "芬兰语维基为 2.8 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 14,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 767,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "芬兰语维基为 792 kg（原始构型）、现构型约 805 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 1250,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 240,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "英文维基为 240 km/h；芬兰语维基为海平面 230–240 km/h。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "cruiseSpeed": {
+      "value": 222,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "75% 功率、1,525 m 高度。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 860,
+      "unit": "km",
+      "basis": "reported",
+      "note": "芬兰语维基为 840 km（145 km/h 时）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 5000,
+      "unit": "m",
+      "basis": "reported",
+      "note": "芬兰语维基指出最大重量时约 3,500 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 5.7,
+      "unit": "m/s",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；参考示意由最大速度、巡航速度和升限生成，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 1,
+      "designation": "Lycoming AEIO-360-A1B6",
+      "type": "四缸水平对置活塞发动机",
+      "power": {
+        "value": 149,
+        "unit": "kW",
+        "basis": "reported",
+        "note": "约 200 hp。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "note": "配双叶可变距螺旋桨。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械操纵（双套操纵）",
+    "features": [
+      "并列双座、双套飞行操纵",
+      "全金属低翼结构",
+      "常规机械式主操纵"
+    ],
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": false,
+    "notes": "固定前三点式起落架。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/valmet-vinka/hero.jpg",
+      "width": 1580,
+      "height": 1156,
+      "alt": "瓦尔梅特 L-70 Miltrainer（OH-VAA）在芬兰奥里佩机场起飞后",
+      "caption": "2013 年 7 月，出口演示型 Valmet L-70 Miltrainer（OH-VAA）在芬兰奥里佩机场起飞后。",
+      "author": "Htm",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valmet_L-70_Miltrainer_OH-VAA_1_(cropped).jpg",
+      "sourceTitle": "File:Valmet L-70 Miltrainer OH-VAA 1 (cropped).jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/valmet-vinka/flight.jpg",
+      "width": 584,
+      "height": 357,
+      "alt": "1983 年停放在坦佩雷泰斯科机场的 Valmet L-70 Miltrainer",
+      "caption": "1983 年，Valmet L-70 Miltrainer 停放在芬兰坦佩雷泰斯科机场。",
+      "author": "J-P Kärnä",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valmet_L-70_Miltrainer.jpg",
+      "sourceTitle": "File:Valmet L-70 Miltrainer.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Valmet L-70 Vinka",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Valmet_L-70_Vinka",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "Valmet L-70 Vinka",
+      "publisher": "Wikipedia（芬兰语）",
+      "url": "https://fi.wikipedia.org/wiki/Valmet_L-70_Vinka",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

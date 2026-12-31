@@ -1,0 +1,385 @@
+{
+  "id": "f-5e",
+  "familyId": "f-5-family",
+  "name": {
+    "zh": "F-5E“虎”II",
+    "en": "Northrop F-5E Tiger II",
+    "aliases": [
+      "F-5E",
+      "Tiger II",
+      "虎II",
+      "F-5E Tiger II"
+    ]
+  },
+  "categoryId": "fighter",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "northrop",
+      "role": "prime"
+    }
+  ],
+  "status": "in-service",
+  "firstFlight": "1972-08-11",
+  "introduced": "1973-04",
+  "summary": "F-5E“虎”II 是诺斯罗普 F-5 家族的轻型超音速战斗机，1972 年首飞，1973 年开始交付。它换装 J85-GE-21 发动机和现代雷达，保留双发、低成本和易维护的特点，是冷战后期最成功的出口战斗机之一。截至 2020 年代，F-5E 仍有多国在用，并作为美军假想敌飞机使用。",
+  "overview": [
+    {
+      "text": "F-5E 是诺斯罗普在 1970 年国际战斗机（IFA）竞标中推出的 F-5A 后继型，最初称 F-5A-21，1971 年定名 F-5E“虎”II。首架 F-5E 于 1972 年 8 月 11 日首飞，1973 年 4 月交付首批作战部队。诺斯罗普共生产 792 架 F-5E、146 架 F-5F 和 12 架 RF-5E，瑞士、韩国和台湾还进行了许可生产。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "F-5E 换装两台推力更大的 J85-GE-21 加力涡喷发动机，机身加长、机翼边条增大，并装 AN/APQ-153/159 雷达。机头两侧各装 1 门 20 毫米 M39A2 机炮，翼尖和翼下共 7 个挂点，可带 AIM-9“响尾蛇”、Mk 80 系列炸弹、火箭巢和副油箱，最大外挂 7,000 lb（3,175 kg）。F-5E 采用传统的液压助力操纵，未装电传飞控，以低成本、易维护和短距起降见长。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "F-5E 没有在美国空军一线部队服役，但美国海军和海军陆战队的假想敌中队长期使用 F-5E/F，后期还接收了改装自瑞士 F-5E 的 F-5N。出口用户包括伊朗、巴西、墨西哥、泰国、摩洛哥、新加坡等，许多国家将其升级为 F-5EM、F-5S、F-5T/TH 等现代化改型。截至 2020 年代，F-5E 仍在多国服役，同时作为假想敌和训练平台使用。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "轻型战斗机",
+    "多用途战斗机",
+    "F-5E",
+    "虎II",
+    "Tiger II",
+    "出口型",
+    "假想敌"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 1,
+      "max": 1
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "单座战斗机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 14.69,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 8.13,
+      "unit": "m",
+      "basis": "reported",
+      "note": "翼尖挂 AIM-9 时约 8.53 m。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 4.08,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 17.28,
+      "unit": "m²",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 4347,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 11192,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "notes": "干净构型正常起飞重量约 7,142 kg（15,745 lb）。"
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 1731,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "36,000 ft 时 Mach 1.63；其他资料常取约 1,700 km/h。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 891,
+      "unit": "km",
+      "basis": "reported",
+      "note": "干净构型 481 nmi。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "ferryRange": {
+      "value": 3723,
+      "unit": "km",
+      "basis": "reported",
+      "note": "2,010 nmi。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "combatRadius": {
+      "value": 222,
+      "unit": "km",
+      "basis": "reported",
+      "note": "带 2 枚 Sidewinder 和 5,200 lb 外挂，海平面最大功率作战 5 分钟。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 15789,
+      "unit": "m",
+      "basis": "reported",
+      "note": "51,800 ft；FAS 同值。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 175.3,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约 34,500 ft/min，海平面。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 649,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "最大起飞重量时约 133 lb/ft²。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.4,
+      "unit": "ratio",
+      "basis": "reported",
+      "note": "最大起飞重量、起飞推力。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "General Electric J85-GE-21",
+      "type": "带加力涡喷发动机",
+      "thrustDry": {
+        "value": 15.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 3,500 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 22.2,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 5,000 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规液压助力操纵",
+    "features": [
+      "液压助力主操纵",
+      "机械备份",
+      "无电传飞控",
+      "翼尖导弹发射轨"
+    ],
+    "note": "F-5E 以低成本、易维护为目标，未采用电传飞控；其机动性主要来自推重比、翼载荷和增大的边条翼。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；前起落架为双轮（借用 CF-5 设计），主起落架向机身收放，无舰载拦阻钩。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 3175,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "7,000 lb，为 7 个挂点的合计能力。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 7,
+    "gun": "2× 20 mm M39A2 机炮，每门 280 发",
+    "weapons": [
+      {
+        "weaponId": "aim-9l-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "翼尖挂架和翼下挂架；部分升级型可挂 4 枚。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "aim-9b-sidewinder",
+        "roles": [
+          "air-to-air"
+        ],
+        "integration": "integrated",
+        "note": "早期 F-5E 的典型翼尖挂载，出口用户广泛使用。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Mk 80 系列 500 lb 通用炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "m117",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "750 lb 级通用炸弹，多国用户使用；公开规格以 Mk 80 系列为主。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "hydra-70",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "LAU-61/LAU-68 70 mm 火箭发射巢。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "7 个挂点包括 2 个翼尖导弹轨、4 个翼下挂点和 1 个机腹挂点，最大外挂 7,000 lb（3,175 kg）。出口升级型可换装 Grifo-F 等雷达并集成更多武器，不视为基本 F-5E 的标配。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-5e/hero.jpg",
+      "width": 1322,
+      "height": 856,
+      "alt": "美国空军国家博物馆的 F-5E“虎”II 战斗机",
+      "caption": "美国空军国家博物馆的 F-5E“虎”II（尾号 11419）。",
+      "author": "National Museum of the USAF",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northrop_F-5E_(Tail_No._11419)_(cropped).jpg",
+      "sourceTitle": "File:Northrop F-5E (Tail No. 11419) (cropped).jpg"
+    },
+    {
+      "id": "formation",
+      "type": "photo",
+      "src": "/media/aircraft/f-5e/formation.jpg",
+      "width": 1800,
+      "height": 1165,
+      "alt": "三架美国空军假想敌部队的 F-5E 编队飞行",
+      "caption": "美国空军第 527 战术战斗机训练中队的 3 架 F-5E 假想敌机在英格兰阿尔康伯里上空编队飞行（1983 年 1 月 15 日摄）。",
+      "author": "U.S. Air Force (Bwmoll3, Wikimedia Commons)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_F-5E_agressors_from_Alconbury_1983.jpg",
+      "sourceTitle": "File:Three F-5E agressors from Alconbury 1983.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Northrop F-5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_F-5",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-5 Tiger",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/f-5.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

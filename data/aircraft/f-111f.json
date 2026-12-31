@@ -1,0 +1,368 @@
+{
+  "id": "f-111f",
+  "familyId": "f-111-family",
+  "name": {
+    "zh": "F-111F“土豚”",
+    "en": "General Dynamics F-111F Aardvark",
+    "aliases": [
+      "F-111F",
+      "F-111",
+      "Aardvark",
+      "土豚"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "us"
+  ],
+  "organizations": [
+    {
+      "id": "general-dynamics",
+      "role": "prime"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1970",
+  "introduced": "1972-01",
+  "retired": "1996",
+  "summary": "F-111F 是通用动力 F-111 家族为美国战术空军司令部研制的最后一种型号，1970—1976 年生产 106 架。它换装推力更大的 TF30-P-100 涡扇发动机，配 Mark IIB 航电和 Pave Tack 激光/红外瞄准系统，1986 年参与“黄金峡谷”行动、1991 年参加海湾战争。F-111F 于 1996 年全部退役，由 F-15E 接替。",
+  "overview": [
+    {
+      "text": "F-111 是 1960 年代 TFX（战术战斗机实验）计划的产物，1962 年选定通用动力方案，1964 年 12 月 F-111A 首飞。F-111F 是战术空军司令部使用的最后一个型号，1969 年批准研制，1970—1976 年生产 106 架；它换装推力更大的 TF30-P-100 加力涡扇发动机、三叉戟 II 进气道和加强的翼根承力结构，航电采用 Mark IIB 混合方案。F-111F 于 1972 年 1 月开始服役，1996 年全部退役，由 F-15E 接替。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "F-111F 采用双座并列座舱、可变后掠翼（16°—72.5°）和整体式乘员逃生舱。机腹弹舱可带两枚 2,000 lb 级武器或副油箱，机翼和机腹另有 9 个外部挂点，公开规格的最大外挂能力为 31,500 lb（约 14,300 kg）。1980 年代初起，F-111F 在弹舱内加装 AVQ-26 Pave Tack 前视红外与激光指示系统，可自主投放激光制导炸弹；低空地形跟随雷达和远程续航能力使它成为冷战欧洲战场低空突防的重要平台。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "text": "F-111F 仅装备美国空军，主要部署在英国 Lakenheath 的第 48 战术战斗机联队。1986 年“黄金峡谷”行动中，从英国起飞的 F-111F 参与了对利比亚目标的远程打击；1991 年海湾战争中，该型执行了低空夜间精确轰炸任务。F-111 家族还包括 FB-111A 战略轰炸型、EF-111A 电子战型和澳大利亚的 F-111C；F-111F 本身没有 AGM-69 SRAM 的挂载能力，这种导弹仅装备 FB-111A。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗轰炸机",
+    "战术轰炸机",
+    "变后掠翼",
+    "F-111F",
+    "土豚",
+    "Aardvark",
+    "美国空军",
+    "退役"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双座战斗轰炸机，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 22.4,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingspan": {
+      "value": 19.2,
+      "unit": "m",
+      "basis": "reported",
+      "note": "机翼全展开 63 ft；全后掠 32 ft（约 9.75 m）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "height": {
+      "value": 5.22,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingArea": {
+      "value": 61.07,
+      "unit": "m²",
+      "basis": "reported",
+      "note": "全展开；全后掠时约 48.78 m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "weights": {
+    "empty": {
+      "value": 21410,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "47,200 lb；FAS 列为 21,367 kg。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "maxTakeoff": {
+      "value": 45359,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 2656,
+      "unit": "km/h",
+      "basis": "reported",
+      "note": "高空 1,434 kn / Mach 2.5；海平面 795 kn（约 1,472 km/h，Mach 1.2）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "range": {
+      "value": 5945,
+      "unit": "km",
+      "basis": "reported",
+      "note": "3,210 nmi；FAS 列带外挂油箱航程 3,565 mi（约 5,738 km）。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "serviceCeiling": {
+      "value": 20117,
+      "unit": "m",
+      "basis": "reported",
+      "note": "66,000 ft；FAS 列为 60,000 ft 以上。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "rateOfClimb": {
+      "value": 131.5,
+      "unit": "m/s",
+      "basis": "reported",
+      "note": "约 25,890 ft/min。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "wingLoading": {
+      "value": 615,
+      "unit": "kg/m²",
+      "basis": "reported",
+      "note": "全展开机翼；全后掠时约 771 kg/m²。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "thrustToWeight": {
+      "value": 0.61,
+      "unit": "ratio",
+      "basis": "reported",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未提供完整的数值化飞行包线；此处由最大速度、航程与升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Pratt & Whitney TF30-P-100",
+      "type": "带加力涡扇发动机",
+      "thrustDry": {
+        "value": 64.8,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 14,560 lbf。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "thrustAfterburner": {
+        "value": 111.6,
+        "unit": "kN",
+        "basis": "reported",
+        "note": "单台约 25,100 lbf；1985—1986 年部分飞机升级为 TF30-P-109。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "液压助力操纵，配可变后掠翼控制",
+    "features": [
+      "可变后掠翼（16°—72.5°）",
+      "自动地形跟随雷达",
+      "双座整体逃生舱",
+      "液压助力主操纵"
+    ],
+    "note": "F-111F 未采用电传飞控；低空高速突防主要依靠自动地形跟随雷达和发动机推力。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "landingGear": {
+    "layout": "tricycle",
+    "retractable": true,
+    "notes": "前三点式可收放起落架；前起落架为双轮，主起落架为单轮，机身较重，依靠可变后掠翼和减速板缩短着陆滑跑。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 14300,
+      "unit": "kg",
+      "basis": "reported",
+      "note": "31,500 lb，为 9 个外部挂点的额定能力；典型任务载荷低于此值。",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    "hardpoints": 9,
+    "internalStations": 2,
+    "gun": "1× 20 mm M61A1“火神”六管机炮（内置于弹舱，通常不装）",
+    "weapons": [
+      {
+        "weaponId": "mk-82",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Mk 82 500 lb 通用炸弹，F-111F 常见低空投放弹药。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "m117",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Wikipedia 规格以 Mk 117 之名列出该 750 lb 级通用炸弹。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "gbu-12-paveway-ii",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "note": "Paveway II 500 lb 激光制导炸弹，配合 Pave Tack 或外部照射使用。",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "weaponId": "b43",
+        "roles": [
+          "land-attack"
+        ],
+        "integration": "integrated",
+        "note": "F-111F 可携带核重力炸弹；规格同时列出 B61/B43。",
+        "sourceIds": [
+          "s1"
+        ]
+      }
+    ],
+    "notes": "9 个外部挂点（8 个翼下、1 个机腹）加弹舱内 2 个挂载点；公开规格的最大外挂能力为 31,500 lb（约 14,300 kg）。AGM-69 SRAM 只装备 FB-111A，F-111F 未使用；GBU-28、GBU-15、AGM-130 和 AIM-9 等不在目录中。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/f-111f/hero.jpg",
+      "width": 948,
+      "height": 539,
+      "alt": "美国空军 F-111F“土豚”战斗轰炸机",
+      "caption": "美国空军第 494 战术战斗机中队的 F-111F（74-0184）。",
+      "author": "United States Air Force",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:494th_Tactical_Fighter_Squadron_-_General_Dynamics_F-111F_-_74-0184.jpg",
+      "sourceTitle": "File:494th Tactical Fighter Squadron - General Dynamics F-111F - 74-0184.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/f-111f/flight.jpg",
+      "width": 1910,
+      "height": 2780,
+      "alt": "F-111F 在地中海上空接受 KC-10A 空中加油",
+      "caption": "美国空军第 48 战术战斗机联队的 F-111F 在地中海上空接受 KC-10A 加油（摄于加油操作员窗口）。",
+      "author": "Department of Defense. American Forces Information Service. Defense Visual Information Center",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_air-to-air_overhead_view_of_a_48th_Tactical_Fighter_Wing_F-111F_aircraft_as_seen_through_the_boom_operator's_window_of_a_KC-10A_Extender_aircraft_during_refueling_operations_over_-_DPLA_-_244579f3dd70ce8c141e619bc91a05bd.jpeg",
+      "sourceTitle": "File:An air-to-air overhead view of a 48th Tactical Fighter Wing F-111F aircraft as seen through the boom operator's window of a KC-10A Extender aircraft during refueling operations over - DPLA - 244579f3dd70ce8c141e619bc91a05bd.jpeg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "General Dynamics F-111 Aardvark",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "F-111",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/f-111.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "F-111 (16.885J Aircraft Systems Engineering, Fall 2004)",
+      "publisher": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/c1ea68389ca0a7780d5c3c28058a22c4_f_111_final_c_87_127.pdf",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

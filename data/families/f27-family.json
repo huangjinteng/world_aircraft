@@ -1,0 +1,105 @@
+{
+  "id": "f27-family",
+  "name": {
+    "zh": "福克 F27“友谊”系列",
+    "en": "Fokker F27 Friendship family"
+  },
+  "aliases": [
+    "F27",
+    "F27 Friendship",
+    "Friendship",
+    "Fokker 27",
+    "友好/友谊"
+  ],
+  "summary": "荷兰福克研制的双发涡桨支线客机家族，1955 年首飞、1958 年服役，以高置翼、增压客舱、“达特”涡桨和胶接结构为特征；从 F27-100 发展出加长的 F27-500、军用 Troopship、海上巡逻型，以及美国 Fairchild 许可生产的 F-27 和加长型 FH-227，1987 年停产。",
+  "timeline": [
+    {
+      "id": "f27-prototype",
+      "designation": "F27 原型机",
+      "designationEn": "Fokker F27 prototype",
+      "year": "1955",
+      "status": "prototype",
+      "summary": "首架原型 PH-NIV 于 1955 年 11 月 24 日首飞；第二架原型加长 0.9 m 并提高载客量，为批产型奠定基础。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "f27-100",
+      "designation": "F27-100",
+      "designationEn": "Fokker F27-100",
+      "year": "1958",
+      "status": "retired",
+      "summary": "首个生产型，载客 44 人，1958 年交付启动用户爱尔兰航空并于同年 11 月投入航线。",
+      "sourceIds": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "id": "fairchild-f-27",
+      "designation": "Fairchild F-27",
+      "designationEn": "Fairchild F-27",
+      "year": "1958",
+      "status": "retired",
+      "summary": "美国 Fairchild 按许可证生产的 F-27，1958 年 4 月 12 日首飞；生产持续到 1973 年，Fairchild 独立发展出加长的 FH-227，美国生产合计约 207 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "f27-500",
+      "designation": "F27-500",
+      "designationEn": "Fokker F27-500",
+      "year": "1967",
+      "status": "retired",
+      "aircraftId": "fokker-f27",
+      "summary": "机身加长 1.5 m 的客货两用型，1967 年 11 月首飞，最多载 52 人，是产量最大、最常见的 F27 客运改型；亦发展出军用/货运型和 F27-500F。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "f27-production-end",
+      "designation": "F27 停产",
+      "designationEn": "F27 production ends",
+      "year": "1987",
+      "status": "retired",
+      "summary": "F27 于 1987 年停产，后继机型为 Fokker 50。英文维基统计福克生产 592 架、Fairchild 生产 207 架，不同来源的总数在 787–799 架之间。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "Fokker F27 Friendship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fokker_F27_Friendship",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "Fokker F27",
+      "publisher": "Wikipedia（荷兰语）",
+      "url": "https://nl.wikipedia.org/wiki/Fokker_F27",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Fokker F27 Friendship",
+      "publisher": "Modern Airliners",
+      "url": "https://modernairliners.com/fokker-f27-friendship/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "id": "de-havilland-mosquito-fb6",
+  "familyId": "mosquito-family",
+  "name": {
+    "zh": "德·哈维兰 Mosquito FB.VI",
+    "en": "de Havilland Mosquito FB.VI",
+    "aliases": [
+      "Mosquito FB Mk VI",
+      "Mosquito FB.VI",
+      "蚊式 FB.VI",
+      "Wooden Wonder",
+      "Mossie"
+    ]
+  },
+  "categoryId": "bomber",
+  "countryIds": [
+    "gb"
+  ],
+  "organizations": [
+    {
+      "id": "de-havilland",
+      "role": "prime",
+      "note": "德·哈维兰（de Havilland Aircraft Company）设计并总装；机身与机翼部件由家具、汽车等企业分包。"
+    }
+  ],
+  "status": "retired",
+  "firstFlight": "1943-02",
+  "introduced": "1943",
+  "summary": "Mosquito FB.VI 是德·哈维兰「蚊」式木质多用途战机的战斗轰炸型，1943 年初服役，是产量最大的改型。它在机头装 4 挺 .303 in 机枪、机腹装 4 门 20 mm 机炮，弹舱与翼下可挂 500 lb 炸弹或 8 枚火箭，广泛用于低空精确打击、反舰和入侵任务。",
+  "overview": [
+    {
+      "text": "Mosquito（DH.98）由德·哈维兰自筹资金构思为一种依靠速度生存的轻型快速轰炸机，机体大量使用桦木胶合板和轻木夹层，由家具与汽车企业协同生产。原型 W4050 于 1940 年 11 月 25 日首飞，1941 年即表现出超过当时多数战斗机的速度，并由此发展出轰炸、侦察、夜间战斗机、战斗轰炸机和舰载等一长串改型。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "text": "FB.VI 是产量最大的战斗轰炸型，1943 年初投入使用。它在 F.II 战斗机基础上加强机翼，机头固定装 4 挺 .303 in 机枪，机腹弹舱前部装 4 门 20 mm Hispano 机炮；弹舱可挂 2 枚 250 lb 炸弹，翼下再挂 2 枚 250 lb 炸弹或 8 枚 60 lb 火箭，后期换用 500 lb 炸弹，翼下还可带副油箱。双人机组（飞行员与领航员）并排而坐，全机依靠木质承力结构、两台 Merlin 活塞发动机和良好的高速性能生存。",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "text": "FB.VI 被用于低空精确打击、反舰和夜间入侵：1944 年 2 月 18 日第 2 大队突袭亚眠监狱（Operation Jericho），1944 年 4 月 11 日第 613 中队袭击海牙的盖世太保档案馆，1945 年 3 月 21 日哥本哈根的「壳屋」行动也有 FB.VI 参与；海岸司令部的 FB.VI 则以火箭攻击船只和 U 艇。FB.VI 也出口澳大利亚、土耳其等国，加拿大和澳大利亚还许可生产了 FB.21/26/40 等衍生型，战后继续使用到 1950 年代。",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "tags": [
+    "战斗轰炸机",
+    "二战",
+    "木质结构",
+    "英制",
+    "多用途",
+    "蚊式"
+  ],
+  "occupancy": {
+    "crew": {
+      "min": 2,
+      "max": 2
+    },
+    "passengers": {
+      "typical": 0,
+      "max": 0,
+      "note": "双人机组，无旅客座位"
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "dimensions": {
+    "length": {
+      "value": 12.55,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s4"
+      ],
+      "note": "含机头机炮的长度约 41 ft 2 in（12.55 m）；机体基准长度常记为 12.34 m。"
+    },
+    "wingspan": {
+      "value": 16.51,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2",
+        "s4"
+      ]
+    }
+  },
+  "weights": {
+    "maxTakeoff": {
+      "value": 10096,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "德·哈维兰博物馆给出的全重（A.U.W.）22,258 lb（10,096 kg）；旧版公开资料另有 22,300 lb（10,115 kg）说法。"
+    }
+  },
+  "performance": {
+    "maxSpeed": {
+      "value": 608,
+      "unit": "km/h",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "在约 4,000 m 高度（12,000–13,000 ft 量级）；公开资料多记 378 mph。"
+    },
+    "range": {
+      "value": 2985,
+      "unit": "km",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "转场航程约 1,855 mi（2,985 km）；作战任务航程较短。"
+    },
+    "serviceCeiling": {
+      "value": 10058,
+      "unit": "m",
+      "basis": "reported",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "33,000 ft（10,058 m）。"
+    }
+  },
+  "flightEnvelope": {
+    "mode": "derived",
+    "note": "公开资料未给出完整的数值化飞行包线；此处由最大速度、航程和升限生成参考示意，不代表真实飞行限制。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "powerplant": [
+    {
+      "count": 2,
+      "designation": "Rolls-Royce Merlin 21",
+      "type": "V-12 液冷活塞发动机",
+      "power": {
+        "value": 1090,
+        "unit": "kW",
+        "basis": "reported",
+        "sourceIds": [
+          "s2"
+        ],
+        "note": "单台 1,460 hp（1,090 kW）；FB.VI 后期生产型使用 Merlin 25（约 1,620 hp），加拿大 FB.26 使用 Packard Merlin 225。"
+      },
+      "note": "三叶恒速螺旋桨；发动机舱集成散热器。",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "flightControl": {
+    "system": "常规机械式飞行操纵（液压助力）",
+    "features": [
+      "常规机械式主操纵面",
+      "织物蒙皮副翼、升降舵和方向舵",
+      "双发独立控制"
+    ],
+    "note": "该机未采用电传飞控；木质承力结构与轻质操纵面赋予其较轻的杆力。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "landingGear": {
+    "layout": "tailwheel",
+    "retractable": true,
+    "notes": "主起落架向后收入发动机舱，尾轮固定；采用橡胶压缩式减震。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "armament": {
+    "maxPayload": {
+      "value": 907,
+      "unit": "kg",
+      "basis": "reported",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "公开资料给出的内挂加翼下总载弹量约 2,000 lb（907 kg）；典型为 2×250 lb 弹舱内加 2×250 lb 翼下，或 8 枚火箭，后期可换 500 lb 炸弹。"
+    },
+    "hardpoints": 2,
+    "gun": "4× 20 mm Hispano Mk.II 机炮（机腹，每门 150 发）+ 4× .303 in（7.7 mm）Browning 机枪（机头）",
+    "weapons": [
+      {
+        "weaponId": "british-500lb-mc",
+        "roles": [
+          "air-to-ground"
+        ],
+        "integration": "integrated",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s4"
+        ],
+        "note": "弹舱和翼下挂架可挂 500 lb MC 炸弹；标准配置为 4×250 lb，后期可换用 500 lb。RP-3 60 lb 火箭弹不在武器目录。"
+      }
+    ],
+    "notes": "弹舱可带 4 枚 500 lb MC 炸弹（见 1944 年第 464 中队装弹照片）；早期/标准配置为 2×250 lb 弹舱内加 2×250 lb 翼下，或 8 枚 RP-3 火箭。反舰型 FB.XVIII 另装 57 mm Molins 机炮。",
+    "sourceIds": [
+      "s1",
+      "s3"
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "/media/aircraft/de-havilland-mosquito-fb6/hero.jpg",
+      "width": 944,
+      "height": 544,
+      "alt": "第 613 中队的 Mosquito FB.VI（NS898，SY-Z）停放在 RAF Lasham",
+      "caption": "第 613 中队 Mosquito FB.VI（NS898，SY-Z）停放在 RAF Lasham，1944 年 6 月摄。",
+      "author": "Ringwayobserver",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:613_Squadron_Mosquito_FB.VI_at_RAF_Lasham_June_1944.jpg",
+      "sourceTitle": "File:613 Squadron Mosquito FB.VI at RAF Lasham June 1944.jpg"
+    },
+    {
+      "id": "flight",
+      "type": "photo",
+      "src": "/media/aircraft/de-havilland-mosquito-fb6/flight.jpg",
+      "width": 1300,
+      "height": 935,
+      "alt": "Banff 打击联队的 Mosquito 在卡特加特海峡攻击德军护航船队",
+      "caption": "1945 年 4 月 5 日，Banff 打击联队的 Mosquito 在卡特加特海峡攻击德军护航船队。",
+      "author": "HQ Coastal Command, Royal Air Force official photographer",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_1939-1945-_Coastal_Command_C5212.jpg",
+      "sourceTitle": "File:Royal Air Force 1939-1945- Coastal Command C5212.jpg"
+    },
+    {
+      "id": "detail",
+      "type": "detail",
+      "src": "/media/aircraft/de-havilland-mosquito-fb6/detail.jpg",
+      "width": 1772,
+      "height": 2139,
+      "alt": "地勤人员为 Mosquito FB.VI 的弹舱装填四枚 500 lb MC 炸弹",
+      "caption": "地勤准备为第 464 中队 RAAF 的 Mosquito FB.VI（MM403，SB-V）弹舱装填 4 枚 500 lb MC 炸弹（1944 年）。",
+      "author": "Royal Air Force official photographer, Devon S A (Flt Lt)",
+      "license": {
+        "name": "Public domain"
+      },
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force-_2nd_Tactical_Air_Force,_1943-1945._CH12407.jpg",
+      "sourceTitle": "File:Royal Air Force- 2nd Tactical Air Force, 1943-1945. CH12407.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "De Havilland Mosquito",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Mosquito",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s2",
+      "title": "de Havilland DH98 Mosquito FB Mk.VI",
+      "publisher": "The de Havilland Aircraft Museum",
+      "url": "https://www.dehavillandmuseum.co.uk/aircraft/de-havilland-dh98-mosquito-fb-mk-vi/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    },
+    {
+      "id": "s3",
+      "title": "De Havilland DH.98 Mosquito",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/De_Havilland_DH.98_Mosquito",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "s4",
+      "title": "Mosquito F.B. Mk.VI Series 2",
+      "publisher": "1C Game Studios – IL-2 Sturmovik",
+      "url": "https://il2sturmovik.com/museum/fighters/mosquito-fb-mkvi-ser2/",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

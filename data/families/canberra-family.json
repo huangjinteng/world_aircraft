@@ -1,0 +1,130 @@
+{
+  "id": "canberra-family",
+  "name": {
+    "zh": "英国电气 Canberra 家族",
+    "en": "English Electric Canberra family"
+  },
+  "aliases": [
+    "Canberra family",
+    "Canberra 系列",
+    "堪培拉家族",
+    "English Electric Canberra"
+  ],
+  "summary": "英国电气研制的英国第一种一线喷气式轰炸机家族。从 1949 年的 A.1/B.1 原型，到 B.2、B.6 轰炸型，再到 B(I) 战斗轰炸型、PR 侦察型、T 教练型和出口型；澳大利亚还许可生产了 B.20 等型，美国 Martin 则按许可生产为 B-57。",
+  "timeline": [
+    {
+      "id": "canberra-a1",
+      "designation": "English Electric A.1 / Canberra B.1",
+      "designationEn": "English Electric A.1 / Canberra B.1",
+      "year": "1949",
+      "status": "prototype",
+      "summary": "首架原型 VN799 于 1949 年 5 月 13 日首飞；装 2 台 Rolls-Royce Avon，采用高展弦比机翼和机头进气，共建造 4 架 B.1 原型。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "canberra-b2",
+      "designation": "Canberra B.2",
+      "designationEn": "English Electric Canberra B.2",
+      "year": "1951",
+      "status": "retired",
+      "summary": "首种批产型，乘员 3 人，装 Avon R.A.3 发动机和翼尖副油箱；共生产 418 架，1951 年起交付 RAF，并出口澳大利亚、美国和委内瑞拉等。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "canberra-b6",
+      "designation": "Canberra B.6",
+      "designationEn": "English Electric Canberra B.6",
+      "year": "1954",
+      "status": "retired",
+      "aircraftId": "english-electric-canberra-b6",
+      "summary": "第二代轰炸型，基于 B.5 的机翼整体油箱和 Avon 109，航程比 B.2 增加约 800 英里；首架生产型 1954 年 1 月 26 日首飞，共生产 106 架（含 12 架出口），1954 年 6 月起装备第 101 中队。",
+      "sourceIds": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "id": "canberra-bi6",
+      "designation": "Canberra B(I).6",
+      "designationEn": "English Electric Canberra B(I).6",
+      "status": "retired",
+      "summary": "由 B.6 改装的临时战斗轰炸型，机腹可拆吊舱装 4 门 20 mm Hispano Mk.V 机炮，翼下增加 2 个挂点并装 LABS 低空投弹系统；共生产 22 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "canberra-pr3",
+      "designation": "Canberra PR.3",
+      "designationEn": "English Electric Canberra PR.3",
+      "year": "1950",
+      "status": "retired",
+      "summary": "照相侦察型，机身加长容纳相机舱，取消机头平板风挡；原型 1950 年 3 月 19 日首飞，1953 年服役，乘员 2 人。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "canberra-pr7",
+      "designation": "Canberra PR.7",
+      "designationEn": "English Electric Canberra PR.7",
+      "status": "retired",
+      "summary": "基于 B.6 的侦察型，采用 PR.3 的相机舱和加长机身，但保留 B.6 的 Avon 109 与增大的内油；共生产 74 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "canberra-bi8",
+      "designation": "Canberra B(I).8",
+      "designationEn": "English Electric Canberra B(I).8",
+      "year": "1954",
+      "status": "retired",
+      "summary": "第三代战斗轰炸型，重新设计前机身、改用偏置气泡座舱，保留机腹 20 mm 机炮吊舱和翼下挂点；原型 1954 年 7 月 23 日首飞，共生产 72 架。",
+      "sourceIds": [
+        "f1"
+      ]
+    },
+    {
+      "id": "canberra-pr9",
+      "designation": "Canberra PR.9",
+      "designationEn": "English Electric Canberra PR.9",
+      "status": "retired",
+      "summary": "最后一种批产侦察型，机身加长、翼展增加 4 ft，换装 Avon 206 发动机，1950 年代末起服役直到 2006 年。",
+      "sourceIds": [
+        "f1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1",
+      "title": "English Electric Canberra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/English_Electric_Canberra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f2",
+      "title": "English Electric Canberra",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/English_Electric_Canberra",
+      "accessedAt": "2026-12-31",
+      "type": "wikipedia"
+    },
+    {
+      "id": "f3",
+      "title": "Canberra",
+      "publisher": "Federation of American Scientists (FAS)",
+      "url": "https://nuke.fas.org/guide/uk/bomber/canberra.htm",
+      "accessedAt": "2026-12-31",
+      "type": "reference"
+    }
+  ]
+}
